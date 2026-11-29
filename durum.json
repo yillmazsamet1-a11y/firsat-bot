@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-11-29 19:28:54",
-  "toplam_paylasim": 322,
-  "paylasilan_adet": 0,
+  "son_tarama": "2026-11-29 20:23:35",
+  "toplam_paylasim": 323,
+  "paylasilan_adet": 1,
   "bulunan_link": 2,
-  "durum": "uyari",
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-11-29 20:23:35",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-11-29 19:28:54",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-11-28 17:29:33",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (3 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-28 16:41:36",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (4 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
-    "satis": "3.329,99 TL",
-    "ind": "%25",
-    "eski": "4.439,99 TL",
-    "asin": "B0CX91612Y",
-    "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
-    "zaman": "2026-11-29 05:51:51"
+    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
+    "satis": "2.300,00 TL",
+    "ind": "%41",
+    "eski": "3.900,00 TL",
+    "asin": "B0FZBHW15X",
+    "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
+    "zaman": "2026-11-29 20:23:35"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
+      "satis": "2.300,00 TL",
+      "ind": "%41",
+      "eski": "3.900,00 TL",
+      "asin": "B0FZBHW15X",
+      "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-29 20:23:35"
+    },
     {
       "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
       "satis": "3.329,99 TL",
@@ -456,16 +466,6 @@
       "asin": "B08LVRS3H5",
       "link": "https://www.amazon.com.tr/dp/B08LVRS3H5?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/617nhxBieEL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 16:29:44"
-    },
-    {
-      "title": "Bright Elegance BE-2220 2'li Standlı Pilli LED Işıklı Otomatik Tuz ve Karabiber",
-      "satis": "799,00 TL",
-      "ind": "%24",
-      "eski": "1.048,95 TL",
-      "asin": "B0DT7658WY",
-      "link": "https://www.amazon.com.tr/dp/B0DT7658WY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/515YjinM8iL._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 16:29:44"
     }
   ]
