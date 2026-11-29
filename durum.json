@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-11-29 04:55:12",
-  "toplam_paylasim": 321,
+  "son_tarama": "2026-11-29 05:51:51",
+  "toplam_paylasim": 322,
   "paylasilan_adet": 1,
-  "bulunan_link": 2,
+  "bulunan_link": 3,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-11-29 05:51:51",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (3 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-11-29 04:55:12",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-11-28 02:27:18",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-28 01:29:43",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
-    "satis": "2.632,00 TL",
-    "ind": "%20",
-    "eski": "3.290,00 TL",
-    "asin": "B0FVM5SLX9",
-    "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
-    "zaman": "2026-11-29 04:55:12"
+    "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
+    "satis": "3.329,99 TL",
+    "ind": "%25",
+    "eski": "4.439,99 TL",
+    "asin": "B0CX91612Y",
+    "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
+    "zaman": "2026-11-29 05:51:51"
   },
   "son_paylasimlar": [
+    {
+      "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
+      "satis": "3.329,99 TL",
+      "ind": "%25",
+      "eski": "4.439,99 TL",
+      "asin": "B0CX91612Y",
+      "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-29 05:51:51"
+    },
     {
       "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
       "satis": "2.632,00 TL",
@@ -457,16 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DT7658WY?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/515YjinM8iL._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 16:29:44"
-    },
-    {
-      "title": "Ninja Crispi Pro 5-in-1 Cam Hazneli Pişirme Sistemi - Stone",
-      "satis": "15.999,00 TL",
-      "ind": "%6",
-      "eski": "16.999,00 TL",
-      "asin": "B0GL27XFXV",
-      "link": "https://www.amazon.com.tr/dp/B0GL27XFXV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/711cQp6lczL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 16:11:52"
     }
   ]
 }
