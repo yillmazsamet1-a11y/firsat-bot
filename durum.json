@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-11-29 03:33:54",
-  "toplam_paylasim": 320,
-  "paylasilan_adet": 0,
-  "bulunan_link": 1,
-  "durum": "uyari",
+  "son_tarama": "2026-11-29 04:55:12",
+  "toplam_paylasim": 321,
+  "paylasilan_adet": 1,
+  "bulunan_link": 2,
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-11-29 04:55:12",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-11-29 03:33:54",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (1 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-11-28 01:29:43",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-11-28 00:28:51",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
-    "satis": "2.300,00 TL",
-    "ind": "%41",
-    "eski": "3.900,00 TL",
-    "asin": "B0FZBHW15X",
-    "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
-    "zaman": "2026-11-28 20:11:44"
+    "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
+    "satis": "2.632,00 TL",
+    "ind": "%20",
+    "eski": "3.290,00 TL",
+    "asin": "B0FVM5SLX9",
+    "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
+    "zaman": "2026-11-29 04:55:12"
   },
   "son_paylasimlar": [
+    {
+      "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
+      "satis": "2.632,00 TL",
+      "ind": "%20",
+      "eski": "3.290,00 TL",
+      "asin": "B0FVM5SLX9",
+      "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-29 04:55:12"
+    },
     {
       "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
       "satis": "2.300,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0GL27XFXV",
       "link": "https://www.amazon.com.tr/dp/B0GL27XFXV?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/711cQp6lczL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 16:11:52"
-    },
-    {
-      "title": "McStorey MacBook Türkçe Q Klavye Koruyucu M1-M5 | Air 13.6 A2681 A3113 A3240 A3449",
-      "satis": "305,00 TL",
-      "ind": "%4",
-      "eski": "319,00 TL",
-      "asin": "B0BFLVZCX1",
-      "link": "https://www.amazon.com.tr/dp/B0BFLVZCX1?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71Hm4jHe4cL._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 16:11:52"
     }
   ]
