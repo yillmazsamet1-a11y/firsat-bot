@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-11-30 15:28:34",
-  "toplam_paylasim": 325,
-  "paylasilan_adet": 0,
-  "bulunan_link": 3,
-  "durum": "uyari",
+  "son_tarama": "2026-11-30 16:55:34",
+  "toplam_paylasim": 329,
+  "paylasilan_adet": 4,
+  "bulunan_link": 7,
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-11-30 16:55:34",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-11-30 15:28:34",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (3 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-11-29 09:57:57",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-29 08:53:55",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
-    "satis": "3.329,99 TL",
-    "ind": "%25",
-    "eski": "4.439,99 TL",
-    "asin": "B0CX91612Y",
-    "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
-    "zaman": "2026-11-30 05:58:49"
+    "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.47 Litre - Beyaz (Frost) | Paslanmaz Çelik",
+    "satis": "1.790,00 TL",
+    "ind": "%20",
+    "eski": "2.239,00 TL",
+    "asin": "B0HCCZ46C3",
+    "link": "https://www.amazon.com.tr/dp/B0HCCZ46C3?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/21kRLUmfFHL._AC_SR480,440_.jpg",
+    "zaman": "2026-11-30 16:55:34"
   },
   "son_paylasimlar": [
+    {
+      "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.47 Litre - Beyaz (Frost) | Paslanmaz Çelik",
+      "satis": "1.790,00 TL",
+      "ind": "%20",
+      "eski": "2.239,00 TL",
+      "asin": "B0HCCZ46C3",
+      "link": "https://www.amazon.com.tr/dp/B0HCCZ46C3?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/21kRLUmfFHL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 16:55:34"
+    },
+    {
+      "title": "Sylvanian Families Kırmızı Çatılı Başlangıç Evi",
+      "satis": "1.699,00 TL",
+      "ind": "%22",
+      "eski": "2.187,88 TL",
+      "asin": "B09S3ST9V7",
+      "link": "https://www.amazon.com.tr/dp/B09S3ST9V7?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61AW7oz-4XL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 16:55:34"
+    },
+    {
+      "title": "UGREEN Uzun Manyetik Araç İçi Telefon Tutucu, Siyah",
+      "satis": "469,00 TL",
+      "ind": "%45",
+      "eski": "853,46 TL",
+      "asin": "B0B3XBGBXY",
+      "link": "https://www.amazon.com.tr/dp/B0B3XBGBXY?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51CPKxRHpHL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 16:55:34"
+    },
+    {
+      "title": "Şarjlı Araç Süpürgesi Çok Fonksiyonlu, 2in1 Ev-Ofis-Araba 14.000PA Güç, Yedek Filtre",
+      "satis": "999,00 TL",
+      "ind": "%50",
+      "eski": "1.999,90 TL",
+      "asin": "B0H1D3JXG6",
+      "link": "https://www.amazon.com.tr/dp/B0H1D3JXG6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51URlyr+VRL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 16:55:34"
+    },
     {
       "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
       "satis": "3.329,99 TL",
@@ -426,46 +466,6 @@
       "asin": "B09CGRQ965",
       "link": "https://www.amazon.com.tr/dp/B09CGRQ965?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61N1O88SDRL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 16:29:44"
-    },
-    {
-      "title": "Emsan Közde Türk Kahve Makinesi Shiny Black",
-      "satis": "1.115,00 TL",
-      "ind": "%14",
-      "eski": "1.299,00 TL",
-      "asin": "B0GNN6JYSC",
-      "link": "https://www.amazon.com.tr/dp/B0GNN6JYSC?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71oqIVEKwxL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 16:29:44"
-    },
-    {
-      "title": "SONGMICS Ofis Sandalyesi, 360 Döner Sandalye, Sallanma Fonksiyonlu, Nefes Alabilir",
-      "satis": "4.129,00 TL",
-      "ind": "%19",
-      "eski": "5.074,65 TL",
-      "asin": "B082PWGGMD",
-      "link": "https://www.amazon.com.tr/dp/B082PWGGMD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/716sVrBRM6L._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 16:29:44"
-    },
-    {
-      "title": "Nescafe Dolce Gusto Cafe Au Lait 48 Kapsül 160 Gr x 3",
-      "satis": "729,93 TL",
-      "ind": "%20",
-      "eski": "907,99 TL",
-      "asin": "B0BYD7SKDZ",
-      "link": "https://www.amazon.com.tr/dp/B0BYD7SKDZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61-8R3od7eL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 16:29:44"
-    },
-    {
-      "title": "Thrustmaster T128 - PS5, PS4 ve PC Uyumlu Force Feedback Yarış Direksiyonu ve",
-      "satis": "10.999,00 TL",
-      "ind": "%22",
-      "eski": "14.083,08 TL",
-      "asin": "B0B3MSFMWN",
-      "link": "https://www.amazon.com.tr/dp/B0B3MSFMWN?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81qJLljsYyL._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 16:29:44"
     }
   ]
