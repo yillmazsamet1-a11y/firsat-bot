@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-11-30 19:08:49",
-  "toplam_paylasim": 330,
+  "son_tarama": "2026-11-30 20:16:13",
+  "toplam_paylasim": 331,
   "paylasilan_adet": 1,
   "bulunan_link": 8,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-11-30 20:16:13",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-11-30 19:08:49",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-11-29 13:12:27",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (1 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-29 12:13:49",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Stevig 1 Hand Leak-Proof Sızdırmaz Çelik Termos 1500 Mililitre Green ST-252",
-    "satis": "1.299,00 TL",
-    "ind": "%27",
-    "eski": "1.784,92 TL",
-    "asin": "B0FP2SFV4Z",
-    "link": "https://www.amazon.com.tr/dp/B0FP2SFV4Z?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61wTXejeoFL._AC_SR480,440_.jpg",
-    "zaman": "2026-11-30 19:08:49"
+    "title": "Ugreen, MFi Lisanslı USB-A & Lightning Örgülü Data ve Şarj Kablosu, 1.5 Metre, Beyaz",
+    "satis": "782,99 TL",
+    "ind": "%21",
+    "eski": "987,02 TL",
+    "asin": "B08QDRNCV4",
+    "link": "https://www.amazon.com.tr/dp/B08QDRNCV4?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51DIICyWmbL._AC_SR480,440_.jpg",
+    "zaman": "2026-11-30 20:16:13"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ugreen, MFi Lisanslı USB-A & Lightning Örgülü Data ve Şarj Kablosu, 1.5 Metre, Beyaz",
+      "satis": "782,99 TL",
+      "ind": "%21",
+      "eski": "987,02 TL",
+      "asin": "B08QDRNCV4",
+      "link": "https://www.amazon.com.tr/dp/B08QDRNCV4?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51DIICyWmbL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 20:16:13"
+    },
     {
       "title": "Stevig 1 Hand Leak-Proof Sızdırmaz Çelik Termos 1500 Mililitre Green ST-252",
       "satis": "1.299,00 TL",
@@ -457,16 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H72DJLKT?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61Z0Siz7t5L._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 18:01:39"
-    },
-    {
-      "title": "Kawa D11 2 Kameralı Ön/Arka 4K+1080P Sony STARVIS Sensörlü Yapay Zeka Destekli Wi-Fi",
-      "satis": "7.499,00 TL",
-      "ind": "%11",
-      "eski": "8.414,10 TL",
-      "asin": "B0DS68FFRB",
-      "link": "https://www.amazon.com.tr/dp/B0DS68FFRB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61u7hGfeuuL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 16:29:44"
     }
   ]
 }
