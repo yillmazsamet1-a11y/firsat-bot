@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-11-30 18:01:14",
-  "toplam_paylasim": 329,
-  "paylasilan_adet": 0,
-  "bulunan_link": 7,
-  "durum": "uyari",
+  "son_tarama": "2026-11-30 19:08:49",
+  "toplam_paylasim": 330,
+  "paylasilan_adet": 1,
+  "bulunan_link": 8,
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-11-30 19:08:49",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-11-30 18:01:14",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-11-29 12:13:49",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-29 11:17:18",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.47 Litre - Beyaz (Frost) | Paslanmaz Çelik",
-    "satis": "1.790,00 TL",
-    "ind": "%20",
-    "eski": "2.239,00 TL",
-    "asin": "B0HCCZ46C3",
-    "link": "https://www.amazon.com.tr/dp/B0HCCZ46C3?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/21kRLUmfFHL._AC_SR480,440_.jpg",
-    "zaman": "2026-11-30 16:55:34"
+    "title": "Stevig 1 Hand Leak-Proof Sızdırmaz Çelik Termos 1500 Mililitre Green ST-252",
+    "satis": "1.299,00 TL",
+    "ind": "%27",
+    "eski": "1.784,92 TL",
+    "asin": "B0FP2SFV4Z",
+    "link": "https://www.amazon.com.tr/dp/B0FP2SFV4Z?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61wTXejeoFL._AC_SR480,440_.jpg",
+    "zaman": "2026-11-30 19:08:49"
   },
   "son_paylasimlar": [
+    {
+      "title": "Stevig 1 Hand Leak-Proof Sızdırmaz Çelik Termos 1500 Mililitre Green ST-252",
+      "satis": "1.299,00 TL",
+      "ind": "%27",
+      "eski": "1.784,92 TL",
+      "asin": "B0FP2SFV4Z",
+      "link": "https://www.amazon.com.tr/dp/B0FP2SFV4Z?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61wTXejeoFL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 19:08:49"
+    },
     {
       "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.47 Litre - Beyaz (Frost) | Paslanmaz Çelik",
       "satis": "1.790,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0DS68FFRB",
       "link": "https://www.amazon.com.tr/dp/B0DS68FFRB?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61u7hGfeuuL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 16:29:44"
-    },
-    {
-      "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi, MyLatte, ECAM292.81.B | LatteCrema",
-      "satis": "22.999,00 TL",
-      "ind": "%12",
-      "eski": "25.999,00 TL",
-      "asin": "B09CGRQ965",
-      "link": "https://www.amazon.com.tr/dp/B09CGRQ965?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61N1O88SDRL._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 16:29:44"
     }
   ]
