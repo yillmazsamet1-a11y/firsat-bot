@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-11-30 20:16:13",
-  "toplam_paylasim": 331,
-  "paylasilan_adet": 1,
-  "bulunan_link": 8,
+  "son_tarama": "2026-11-30 21:20:56",
+  "toplam_paylasim": 334,
+  "paylasilan_adet": 3,
+  "bulunan_link": 10,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-11-30 21:20:56",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-11-30 20:16:13",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-11-29 14:08:13",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-29 13:12:27",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (1 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Ugreen, MFi Lisanslı USB-A & Lightning Örgülü Data ve Şarj Kablosu, 1.5 Metre, Beyaz",
-    "satis": "782,99 TL",
-    "ind": "%21",
-    "eski": "987,02 TL",
-    "asin": "B08QDRNCV4",
-    "link": "https://www.amazon.com.tr/dp/B08QDRNCV4?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51DIICyWmbL._AC_SR480,440_.jpg",
-    "zaman": "2026-11-30 20:16:13"
+    "title": "Home Wave 6'lı Gri Pötikare Bavul İçi Düzenleyici Set",
+    "satis": "352,00 TL",
+    "ind": "%20",
+    "eski": "440,00 TL",
+    "asin": "B0FNWW56CV",
+    "link": "https://www.amazon.com.tr/dp/B0FNWW56CV?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71jZ3KG1r7L._AC_SR480,440_.jpg",
+    "zaman": "2026-11-30 21:20:56"
   },
   "son_paylasimlar": [
+    {
+      "title": "Home Wave 6'lı Gri Pötikare Bavul İçi Düzenleyici Set",
+      "satis": "352,00 TL",
+      "ind": "%20",
+      "eski": "440,00 TL",
+      "asin": "B0FNWW56CV",
+      "link": "https://www.amazon.com.tr/dp/B0FNWW56CV?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71jZ3KG1r7L._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 21:20:56"
+    },
+    {
+      "title": "PAPILLOW Luxury Aloe Vera Yastık 50x70 Aloe Veralı Yastık (Standart) dokulu kumaş",
+      "satis": "1.434,51 TL",
+      "ind": "%22",
+      "eski": "1.832,60 TL",
+      "asin": "B0CZ9XXWC1",
+      "link": "https://www.amazon.com.tr/dp/B0CZ9XXWC1?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51SILQsgwnL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 21:20:56"
+    },
+    {
+      "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
+      "satis": "2.300,00 TL",
+      "ind": "%41",
+      "eski": "3.900,00 TL",
+      "asin": "B0FZBHW15X",
+      "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 21:20:56"
+    },
     {
       "title": "Ugreen, MFi Lisanslı USB-A & Lightning Örgülü Data ve Şarj Kablosu, 1.5 Metre, Beyaz",
       "satis": "782,99 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0B3RJNZXG?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81US+8C0u8L._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 20:27:43"
-    },
-    {
-      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-      "satis": "589,90 TL",
-      "ind": "%35",
-      "eski": "908,28 TL",
-      "asin": "B0DFHKSLLP",
-      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71K+YpFkvpL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 20:27:43"
-    },
-    {
-      "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
-      "satis": "2.300,00 TL",
-      "ind": "%41",
-      "eski": "3.900,00 TL",
-      "asin": "B0FZBHW15X",
-      "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 19:20:10"
-    },
-    {
-      "title": "SKG 8511 Presso Kablosuz Memory Foam Masaj Yastığı | Profesyonel 3D Yoğurma",
-      "satis": "3.999,00 TL",
-      "ind": "%26",
-      "eski": "5.439,32 TL",
-      "asin": "B0H72DJLKT",
-      "link": "https://www.amazon.com.tr/dp/B0H72DJLKT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61Z0Siz7t5L._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 18:01:39"
     }
   ]
 }
