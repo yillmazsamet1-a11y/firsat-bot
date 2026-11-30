@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-11-30 22:34:49",
-  "toplam_paylasim": 334,
-  "paylasilan_adet": 0,
+  "son_tarama": "2026-11-30 23:24:23",
+  "toplam_paylasim": 335,
+  "paylasilan_adet": 1,
   "bulunan_link": 9,
-  "durum": "uyari",
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-11-30 23:24:23",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-11-30 22:34:49",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-11-29 15:58:10",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-29 14:57:59",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Home Wave 6'lı Gri Pötikare Bavul İçi Düzenleyici Set",
-    "satis": "352,00 TL",
-    "ind": "%20",
-    "eski": "440,00 TL",
-    "asin": "B0FNWW56CV",
-    "link": "https://www.amazon.com.tr/dp/B0FNWW56CV?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71jZ3KG1r7L._AC_SR480,440_.jpg",
-    "zaman": "2026-11-30 21:20:56"
+    "title": "Stevig 3 Bubble Two-Cap Straw Tumbler Çelik Termos 600 Mililitre Lightest Sky ST-247",
+    "satis": "1.219,00 TL",
+    "ind": "%36",
+    "eski": "1.899,90 TL",
+    "asin": "B0FP2GGC34",
+    "link": "https://www.amazon.com.tr/dp/B0FP2GGC34?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61mm8XFFHmL._AC_SR480,440_.jpg",
+    "zaman": "2026-11-30 23:24:23"
   },
   "son_paylasimlar": [
+    {
+      "title": "Stevig 3 Bubble Two-Cap Straw Tumbler Çelik Termos 600 Mililitre Lightest Sky ST-247",
+      "satis": "1.219,00 TL",
+      "ind": "%36",
+      "eski": "1.899,90 TL",
+      "asin": "B0FP2GGC34",
+      "link": "https://www.amazon.com.tr/dp/B0FP2GGC34?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61mm8XFFHmL._AC_SR480,440_.jpg",
+      "zaman": "2026-11-30 23:24:23"
+    },
     {
       "title": "Home Wave 6'lı Gri Pötikare Bavul İçi Düzenleyici Set",
       "satis": "352,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0GYQ3RJJR",
       "link": "https://www.amazon.com.tr/dp/B0GYQ3RJJR?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/711HCC6WVsL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 20:27:43"
-    },
-    {
-      "title": "Thrustmaster T128 Yarış Direksiyonu – Hibrit Force Feedback Teknolojisi – Manyetik",
-      "satis": "9.999,00 TL",
-      "ind": "%33",
-      "eski": "14.999,00 TL",
-      "asin": "B0B3RJNZXG",
-      "link": "https://www.amazon.com.tr/dp/B0B3RJNZXG?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81US+8C0u8L._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 20:27:43"
     }
   ]
