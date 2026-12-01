@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-01 14:57:45",
-  "toplam_paylasim": 337,
-  "paylasilan_adet": 0,
-  "bulunan_link": 1,
-  "durum": "uyari",
+  "son_tarama": "2026-12-01 17:05:55",
+  "toplam_paylasim": 342,
+  "paylasilan_adet": 5,
+  "bulunan_link": 6,
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-01 17:05:55",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (6 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-01 14:57:45",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (1 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-11-30 00:59:24",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-30 00:09:17",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (1 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
-    "satis": "3.329,99 TL",
-    "ind": "%25",
-    "eski": "4.439,99 TL",
-    "asin": "B0CX91612Y",
-    "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-01 07:50:29"
+    "title": "Sonos Era 100, 3 Class-D Amfi, Çift Açılı Tweeter, Güçlü Woofer, Wi-Fi 6, Bluetooth",
+    "satis": "15.999,00 TL",
+    "ind": "%20",
+    "eski": "19.999,00 TL",
+    "asin": "B0BXLLX7NQ",
+    "link": "https://www.amazon.com.tr/dp/B0BXLLX7NQ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/619SmYo+h6L._AC_SR480,440_.jpg",
+    "zaman": "2026-12-01 17:05:55"
   },
   "son_paylasimlar": [
+    {
+      "title": "Sonos Era 100, 3 Class-D Amfi, Çift Açılı Tweeter, Güçlü Woofer, Wi-Fi 6, Bluetooth",
+      "satis": "15.999,00 TL",
+      "ind": "%20",
+      "eski": "19.999,00 TL",
+      "asin": "B0BXLLX7NQ",
+      "link": "https://www.amazon.com.tr/dp/B0BXLLX7NQ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/619SmYo+h6L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-01 17:05:55"
+    },
+    {
+      "title": "Ocean Home Textile 4'lü Mega Boy Gri Çizgili Stuff & Things Baza Altı Hurç Set 74 x",
+      "satis": "720,00 TL",
+      "ind": "%20",
+      "eski": "900,00 TL",
+      "asin": "B0GN3V13P5",
+      "link": "https://www.amazon.com.tr/dp/B0GN3V13P5?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61FIycxrQGL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-01 17:05:55"
+    },
+    {
+      "title": "Bosch Professional, Bosch Profesyonel Ayarlı Pense 250mm (1X Pense 250mm)",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "2.001,91 TL",
+      "asin": "B0D2HVW2RZ",
+      "link": "https://www.amazon.com.tr/dp/B0D2HVW2RZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41O5+hJgJSL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-01 17:05:55"
+    },
+    {
+      "title": "PAPILLOW Çok Amaçlı Destek Yastığı Tam Silindir 46 * 14",
+      "satis": "1.049,00 TL",
+      "ind": "%32",
+      "eski": "1.550,00 TL",
+      "asin": "B0CNH1TPLD",
+      "link": "https://www.amazon.com.tr/dp/B0CNH1TPLD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/3186h7JXVkL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-01 17:05:55"
+    },
+    {
+      "title": "Orret Home 7'si 1 Arada Çok Fonksiyonlu Kamp Düdüğü, Pusula, LED Işık, Termometre",
+      "satis": "149,00 TL",
+      "ind": "%40",
+      "eski": "249,00 TL",
+      "asin": "B0HLSQ6PD8",
+      "link": "https://www.amazon.com.tr/dp/B0HLSQ6PD8?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/6134t-gg1BL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-01 17:05:55"
+    },
     {
       "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
       "satis": "3.329,99 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HJWZZVDB?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61qnxloIg8L._AC_SR480,440_.jpg",
       "zaman": "2026-11-28 03:22:35"
-    },
-    {
-      "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
-      "satis": "2.632,00 TL",
-      "ind": "%20",
-      "eski": "3.290,00 TL",
-      "asin": "B0FVM5SLX9",
-      "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 01:29:43"
-    },
-    {
-      "title": "URBAN Care Style Guide Deniz Tuzu Etkili Doğal Dalga Sağlayan Saç Spreyi 200 ml",
-      "satis": "150,00 TL",
-      "ind": "%29",
-      "eski": "210,00 TL",
-      "asin": "B09ZTYPVFW",
-      "link": "https://www.amazon.com.tr/dp/B09ZTYPVFW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41MjAUW7aUL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 00:28:51"
-    },
-    {
-      "title": "JBL BAR 1300M2, Dolby Atmos 11.1.4 Soundbar,Wrl.Subw. | Çıkarılabilir Hoparlör, 8",
-      "satis": "59.949,00 TL",
-      "ind": "%20",
-      "eski": "74.899,00 TL",
-      "asin": "B0FHJ21Q2H",
-      "link": "https://www.amazon.com.tr/dp/B0FHJ21Q2H?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/513JmoTHb0L._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 23:27:36"
-    },
-    {
-      "title": "Toppin Audio DX1 II Gaming DAC & Headphone Amplifier | Silver",
-      "satis": "7.399,90 TL",
-      "ind": "%26",
-      "eski": "9.999,90 TL",
-      "asin": "B0HCMNYGMK",
-      "link": "https://www.amazon.com.tr/dp/B0HCMNYGMK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51TfiqMeEjL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 22:27:41"
-    },
-    {
-      "title": "Einhell Akülü Çim Makası Ve Kenar Kesme Seti ASET26-019 | GC-CG 18 Li + GC-CT 18/24",
-      "satis": "5.799,00 TL",
-      "ind": "%26",
-      "eski": "7.813,20 TL",
-      "asin": "B0GY1ZLLGF",
-      "link": "https://www.amazon.com.tr/dp/B0GY1ZLLGF?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71jU7CRTFQL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 21:21:03"
     }
   ]
 }
