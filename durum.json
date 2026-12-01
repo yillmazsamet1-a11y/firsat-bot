@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-01 21:17:00",
-  "toplam_paylasim": 342,
-  "paylasilan_adet": 0,
+  "son_tarama": "2026-12-01 23:33:06",
+  "toplam_paylasim": 343,
+  "paylasilan_adet": 1,
   "bulunan_link": 5,
-  "durum": "uyari",
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-01 23:33:06",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (5 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-01 21:17:00",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (5 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-11-30 03:26:11",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (1 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-30 02:32:15",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Sonos Era 100, 3 Class-D Amfi, Çift Açılı Tweeter, Güçlü Woofer, Wi-Fi 6, Bluetooth",
-    "satis": "15.999,00 TL",
-    "ind": "%20",
-    "eski": "19.999,00 TL",
-    "asin": "B0BXLLX7NQ",
-    "link": "https://www.amazon.com.tr/dp/B0BXLLX7NQ?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/619SmYo+h6L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-01 17:05:55"
+    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
+    "satis": "2.300,00 TL",
+    "ind": "%41",
+    "eski": "3.900,00 TL",
+    "asin": "B0FZBHW15X",
+    "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-01 23:33:06"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
+      "satis": "2.300,00 TL",
+      "ind": "%41",
+      "eski": "3.900,00 TL",
+      "asin": "B0FZBHW15X",
+      "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-01 23:33:06"
+    },
     {
       "title": "Sonos Era 100, 3 Class-D Amfi, Çift Açılı Tweeter, Güçlü Woofer, Wi-Fi 6, Bluetooth",
       "satis": "15.999,00 TL",
@@ -457,16 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CYV8W48S?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51jl3cCdafL._AC_SR480,440_.jpg",
       "zaman": "2026-11-28 04:49:34"
-    },
-    {
-      "title": "Inissia D40 Siyah ve Kireç Çözme Kiti",
-      "satis": "6.999,00 TL",
-      "ind": "%42",
-      "eski": "12.168,00 TL",
-      "asin": "B0HJWZZVDB",
-      "link": "https://www.amazon.com.tr/dp/B0HJWZZVDB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61qnxloIg8L._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 03:22:35"
     }
   ]
 }
