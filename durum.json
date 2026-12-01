@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-01 03:39:00",
-  "toplam_paylasim": 335,
-  "paylasilan_adet": 0,
+  "son_tarama": "2026-12-01 05:53:27",
+  "toplam_paylasim": 336,
+  "paylasilan_adet": 1,
   "bulunan_link": 3,
-  "durum": "uyari",
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-01 05:53:27",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (3 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-01 03:39:00",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (3 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-11-29 20:23:35",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-11-29 19:28:54",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Stevig 3 Bubble Two-Cap Straw Tumbler Çelik Termos 600 Mililitre Lightest Sky ST-247",
-    "satis": "1.219,00 TL",
-    "ind": "%36",
-    "eski": "1.899,90 TL",
-    "asin": "B0FP2GGC34",
-    "link": "https://www.amazon.com.tr/dp/B0FP2GGC34?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61mm8XFFHmL._AC_SR480,440_.jpg",
-    "zaman": "2026-11-30 23:24:23"
+    "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
+    "satis": "2.632,00 TL",
+    "ind": "%20",
+    "eski": "3.290,00 TL",
+    "asin": "B0FVM5SLX9",
+    "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-01 05:53:27"
   },
   "son_paylasimlar": [
+    {
+      "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
+      "satis": "2.632,00 TL",
+      "ind": "%20",
+      "eski": "3.290,00 TL",
+      "asin": "B0FVM5SLX9",
+      "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-01 05:53:27"
+    },
     {
       "title": "Stevig 3 Bubble Two-Cap Straw Tumbler Çelik Termos 600 Mililitre Lightest Sky ST-247",
       "satis": "1.219,00 TL",
@@ -457,16 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HJWNL7BP?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61uRnNOwJWL._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 21:21:03"
-    },
-    {
-      "title": "Einhell Akülü Ağaç Kesme ve Dal Kesme Seti ASET26-018 | FORTEXXA 18/30 + GE-GS",
-      "satis": "9.999,00 TL",
-      "ind": "%33",
-      "eski": "14.942,40 TL",
-      "asin": "B0GYQ3RJJR",
-      "link": "https://www.amazon.com.tr/dp/B0GYQ3RJJR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/711HCC6WVsL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 20:27:43"
     }
   ]
 }
