@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-01 05:53:27",
-  "toplam_paylasim": 336,
+  "son_tarama": "2026-12-01 07:50:29",
+  "toplam_paylasim": 337,
   "paylasilan_adet": 1,
   "bulunan_link": 3,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-01 07:50:29",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (3 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-01 05:53:27",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (3 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-11-29 21:12:36",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-11-29 20:23:35",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (2 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
-    "satis": "2.632,00 TL",
-    "ind": "%20",
-    "eski": "3.290,00 TL",
-    "asin": "B0FVM5SLX9",
-    "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-01 05:53:27"
+    "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
+    "satis": "3.329,99 TL",
+    "ind": "%25",
+    "eski": "4.439,99 TL",
+    "asin": "B0CX91612Y",
+    "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-01 07:50:29"
   },
   "son_paylasimlar": [
+    {
+      "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
+      "satis": "3.329,99 TL",
+      "ind": "%25",
+      "eski": "4.439,99 TL",
+      "asin": "B0CX91612Y",
+      "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-01 07:50:29"
+    },
     {
       "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
       "satis": "2.632,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0GY1ZLLGF",
       "link": "https://www.amazon.com.tr/dp/B0GY1ZLLGF?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71jU7CRTFQL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-27 21:21:03"
-    },
-    {
-      "title": "Inissia C40 Kırmızı ve Kireç Çözme Kiti",
-      "satis": "6.999,00 TL",
-      "ind": "%42",
-      "eski": "12.168,00 TL",
-      "asin": "B0HJWNL7BP",
-      "link": "https://www.amazon.com.tr/dp/B0HJWNL7BP?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61uRnNOwJWL._AC_SR480,440_.jpg",
       "zaman": "2026-11-27 21:21:03"
     }
   ]
