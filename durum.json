@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-03 14:59:08",
+  "son_tarama": "2026-12-03 17:11:52",
   "toplam_paylasim": 343,
   "paylasilan_adet": 0,
   "bulunan_link": 0,
   "durum": "uyari",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-03 17:11:52",
+      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
+      "tip": "uyari"
+    },
     {
       "zaman": "2026-12-03 14:59:08",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
@@ -148,11 +153,6 @@
     },
     {
       "zaman": "2026-12-01 02:36:33",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (3 aday incelendi).",
-      "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-01 01:33:00",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (3 aday incelendi).",
       "tip": "uyari"
     }
