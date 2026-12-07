@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-07 23:24:37",
-  "toplam_paylasim": 411,
+  "son_tarama": "2026-12-08 00:30:20",
+  "toplam_paylasim": 417,
   "paylasilan_adet": 6,
-  "bulunan_link": 9,
+  "bulunan_link": 8,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 00:30:20",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-07 23:24:37",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-06 18:24:42",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 17:32:27",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Metis Ajanda 2027: Eşyanın Aynasından",
-    "satis": "136,00 TL",
-    "ind": "%11",
-    "eski": "153,60 TL",
-    "asin": "6053164844",
-    "link": "https://www.amazon.com.tr/dp/6053164844?tag=anlikiindirim-21",
+    "title": "Kiwi Aprilla AHD-2151 Profesyonel Saç Kurutma Makinesi 2000 W, AC Motor, 2 Hız ve 2",
+    "satis": "99,00 TL",
+    "ind": "%12",
+    "eski": "758,99 TL",
+    "asin": "B0CM9G2LS4",
+    "link": "https://www.amazon.com.tr/dp/B0CM9G2LS4?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-07 23:24:37"
+    "zaman": "2026-12-08 00:30:20"
   },
   "son_paylasimlar": [
+    {
+      "title": "Kiwi Aprilla AHD-2151 Profesyonel Saç Kurutma Makinesi 2000 W, AC Motor, 2 Hız ve 2",
+      "satis": "99,00 TL",
+      "ind": "%12",
+      "eski": "758,99 TL",
+      "asin": "B0CM9G2LS4",
+      "link": "https://www.amazon.com.tr/dp/B0CM9G2LS4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 00:30:20"
+    },
+    {
+      "title": "Tefal EasyBake Alman Kek Kalıbı - Gri - 22 cm",
+      "satis": "699,00 TL",
+      "ind": "%13",
+      "eski": "799,90 TL",
+      "asin": "B09WVZFRN2",
+      "link": "https://www.amazon.com.tr/dp/B09WVZFRN2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 00:30:20"
+    },
+    {
+      "title": "Reflex Crunchy Bubbles Kısırlaştırılmış Somonlu Yetişkin Kedi Maması 10 kg",
+      "satis": "99,00 TL",
+      "ind": "%14",
+      "eski": "1.166,99 TL",
+      "asin": "B0H841GJ5R",
+      "link": "https://www.amazon.com.tr/dp/B0H841GJ5R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 00:30:20"
+    },
+    {
+      "title": "Tommy Hilfiger Essential Fleece Hoody Sweatshirt Erkek",
+      "satis": "59,00 TL",
+      "ind": "%20",
+      "eski": "2.724,59 TL",
+      "asin": "B0CSDN9P1K",
+      "link": "https://www.amazon.com.tr/dp/B0CSDN9P1K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 00:30:20"
+    },
+    {
+      "title": "Tommy Jeans tjm original stretch shirt Erkek SHIRT lavender lustre XL",
+      "satis": "52,00 TL",
+      "ind": "%35",
+      "eski": "1.876,52 TL",
+      "asin": "B07774JD2W",
+      "link": "https://www.amazon.com.tr/dp/B07774JD2W?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 00:30:20"
+    },
+    {
+      "title": "Jouis Şemsiye Protokol 24 Telli Baston Şemsiye Teflon Kaplama Uv Koruma, Rüzgar",
+      "satis": "80,00 TL",
+      "ind": "%90",
+      "eski": "824,80 TL",
+      "asin": "B0HLTBZ56V",
+      "link": "https://www.amazon.com.tr/dp/B0HLTBZ56V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 00:30:20"
+    },
     {
       "title": "Metis Ajanda 2027: Eşyanın Aynasından",
       "satis": "136,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CKXVZQMY?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-07 20:48:19"
-    },
-    {
-      "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
-      "satis": "74,00 TL",
-      "ind": "%26",
-      "eski": "246,74 TL",
-      "asin": "B0HG1VGHQQ",
-      "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 20:48:19"
-    },
-    {
-      "title": "Orret Home Lateks Halı Kaydırmaz, Kaydırmaz Mat,Halı Ve Kilimler İçin Kaydırmaz Halı",
-      "satis": "90,00 TL",
-      "ind": "%42",
-      "eski": "154,90 TL",
-      "asin": "B0CWZ76BVZ",
-      "link": "https://www.amazon.com.tr/dp/B0CWZ76BVZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 20:48:19"
-    },
-    {
-      "title": "SIRMA Doğal Zengin Mineralli Churchill Maden Suyu 24 Adet 250 Mililitre",
-      "satis": "90,00 TL",
-      "ind": "%53",
-      "eski": "323,90 TL",
-      "asin": "B0GHS52DM1",
-      "link": "https://www.amazon.com.tr/dp/B0GHS52DM1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 20:48:19"
-    },
-    {
-      "title": "PUMA Puma Rickie Classic Unisex Yetişkin Spor Ayakkabı PUMA White-Puma Silver 42.5",
-      "satis": "90,00 TL",
-      "ind": "%96",
-      "eski": "2.398,90 TL",
-      "asin": "B0BK98Q3Q5",
-      "link": "https://www.amazon.com.tr/dp/B0BK98Q3Q5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 20:48:19"
-    },
-    {
-      "title": "Evcil Hayvan Tıraş Makinesi, 4 Farklı Boyut Başlık, Güçlü Motor ile Etkili Temizlik",
-      "satis": "2.565,00 TL",
-      "ind": "%10",
-      "eski": "2.850,00 TL",
-      "asin": "B0H89QFB8S",
-      "link": "https://www.amazon.com.tr/dp/B0H89QFB8S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 19:44:27"
-    },
-    {
-      "title": "PUMA Softride Mayve Wn s Kadın Spor Ayakkabı Ice Coffee-Alpine Snow 40",
-      "satis": "2.363,00 TL",
-      "ind": "%15",
-      "eski": "2.778,00 TL",
-      "asin": "B0DJ8ZQS3C",
-      "link": "https://www.amazon.com.tr/dp/B0DJ8ZQS3C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 19:44:27"
     }
   ]
 }
