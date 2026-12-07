@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-07 16:06:34",
-  "toplam_paylasim": 343,
-  "paylasilan_adet": 0,
-  "bulunan_link": 0,
-  "durum": "uyari",
+  "son_tarama": "2026-12-07 16:20:09",
+  "toplam_paylasim": 358,
+  "paylasilan_adet": 15,
+  "bulunan_link": 15,
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-07 16:20:09",
+      "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-07 16:06:34",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
@@ -150,24 +155,169 @@
       "zaman": "2026-12-06 11:52:42",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 10:58:49",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
-    "satis": "2.300,00 TL",
-    "ind": "%41",
-    "eski": "3.900,00 TL",
-    "asin": "B0FZBHW15X",
-    "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-01 23:33:06"
+    "title": "PUMA POP Crossbody Bag Kadın Omuz Çantası PUMA Black-Leopard AOP Tek Beden",
+    "satis": "365,00 TL",
+    "ind": "%14",
+    "eski": "1.013,00 TL",
+    "asin": "B0FY2W8NLC",
+    "link": "https://www.amazon.com.tr/dp/B0FY2W8NLC?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-07 16:20:09"
   },
   "son_paylasimlar": [
+    {
+      "title": "PUMA POP Crossbody Bag Kadın Omuz Çantası PUMA Black-Leopard AOP Tek Beden",
+      "satis": "365,00 TL",
+      "ind": "%14",
+      "eski": "1.013,00 TL",
+      "asin": "B0FY2W8NLC",
+      "link": "https://www.amazon.com.tr/dp/B0FY2W8NLC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Nasıl Yırtarız?",
+      "satis": "176,70 TL",
+      "ind": "%14",
+      "eski": "206,21 TL",
+      "asin": "625879937X",
+      "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Rachel Price'ın Geri Dönüşü",
+      "satis": "386,36 TL",
+      "ind": "%20",
+      "eski": "483,05 TL",
+      "asin": "6254148978",
+      "link": "https://www.amazon.com.tr/dp/6254148978?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst desert sky/desert sky/desert sky XXL",
+      "satis": "60,00 TL",
+      "ind": "%23",
+      "eski": "78,00 TL",
+      "asin": "B0FFZKXNLH",
+      "link": "https://www.amazon.com.tr/dp/B0FFZKXNLH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Ducavelli Chelsea Hakiki Deri Kaydırmaz Taban Fermuarlı Günlük Bot Siyah, 42",
+      "satis": "60,00 TL",
+      "ind": "%25",
+      "eski": "1.496,16 TL",
+      "asin": "B09HY1KHJ2",
+      "link": "https://www.amazon.com.tr/dp/B09HY1KHJ2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Hawk Gaming HK550 Hall Effect Manyetik Switch Rapid Trigger…",
+      "satis": "365,00 TL",
+      "ind": "%25",
+      "eski": "2.999,00 TL",
+      "asin": "B0H7WRD711",
+      "link": "https://www.amazon.com.tr/dp/B0H7WRD711?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "NXT Wally Moc",
+      "satis": "60,00 TL",
+      "ind": "%29",
+      "eski": "84,00 TL",
+      "asin": "B0FT1GH32T",
+      "link": "https://www.amazon.com.tr/dp/B0FT1GH32T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Under Armour Erkek Dynamic Select Cross Trainer, (001) Siyah/Beyaz/Siyah, 7",
+      "satis": "90,00 TL",
+      "ind": "%35",
+      "eski": "2.515,00 TL",
+      "asin": "B0BGQLRPGY",
+      "link": "https://www.amazon.com.tr/dp/B0BGQLRPGY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Camper Chasis Erkek Ayakkabı Lacivert 41",
+      "satis": "60,00 TL",
+      "ind": "%40",
+      "eski": "100,00 TL",
+      "asin": "B09ZVLJVCT",
+      "link": "https://www.amazon.com.tr/dp/B09ZVLJVCT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Camper Bayan Casi Myra K201629 Mary Jane, siyah 001, 39 EU",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "201,00 TL",
+      "asin": "B0C8K1FBCF",
+      "link": "https://www.amazon.com.tr/dp/B0C8K1FBCF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Tenda 4G03 Pro LTE yönlendirici, mobil WLAN yönlendirici SIM kartı (4G Cat4 ila 150",
+      "satis": "365,00 TL",
+      "ind": "%83",
+      "eski": "2.099,00 TL",
+      "asin": "B09M2LNDC1",
+      "link": "https://www.amazon.com.tr/dp/B09M2LNDC1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "BUCKHEAD Çocuk Mavi Kleoppy Bot, Mavi, 31",
+      "satis": "365,00 TL",
+      "ind": "%86",
+      "eski": "2.699,91 TL",
+      "asin": "B0HSYGQKT6",
+      "link": "https://www.amazon.com.tr/dp/B0HSYGQKT6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Exception 17 inç Laptop Çantası, Evrak Çantası, Su Geçirmez Kumaş (337 petrol)",
+      "satis": "90,00 TL",
+      "ind": "%88",
+      "eski": "769,00 TL",
+      "asin": "B0DWLV266V",
+      "link": "https://www.amazon.com.tr/dp/B0DWLV266V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Xiaomi Sound Pocket S28D 5W IP67 Taşınabilir Bluetooth Hoparlör, Yavru Ağzı",
+      "satis": "90,00 TL",
+      "ind": "%89",
+      "eski": "848,00 TL",
+      "asin": "B0FN7XC2J7",
+      "link": "https://www.amazon.com.tr/dp/B0FN7XC2J7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
+    {
+      "title": "Drom Harmoni Paslanmaz Krom Tepe Duş Seti 5 Yıl Garantili",
+      "satis": "60,00 TL",
+      "ind": "%97",
+      "eski": "1.990,00 TL",
+      "asin": "B0FJ6FPQXG",
+      "link": "https://www.amazon.com.tr/dp/B0FJ6FPQXG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 16:20:09"
+    },
     {
       "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
       "satis": "2.300,00 TL",
@@ -317,156 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HCCZ46C3?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/21kRLUmfFHL._AC_SR480,440_.jpg",
       "zaman": "2026-11-30 16:55:34"
-    },
-    {
-      "title": "Sylvanian Families Kırmızı Çatılı Başlangıç Evi",
-      "satis": "1.699,00 TL",
-      "ind": "%22",
-      "eski": "2.187,88 TL",
-      "asin": "B09S3ST9V7",
-      "link": "https://www.amazon.com.tr/dp/B09S3ST9V7?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61AW7oz-4XL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 16:55:34"
-    },
-    {
-      "title": "UGREEN Uzun Manyetik Araç İçi Telefon Tutucu, Siyah",
-      "satis": "469,00 TL",
-      "ind": "%45",
-      "eski": "853,46 TL",
-      "asin": "B0B3XBGBXY",
-      "link": "https://www.amazon.com.tr/dp/B0B3XBGBXY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51CPKxRHpHL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 16:55:34"
-    },
-    {
-      "title": "Şarjlı Araç Süpürgesi Çok Fonksiyonlu, 2in1 Ev-Ofis-Araba 14.000PA Güç, Yedek Filtre",
-      "satis": "999,00 TL",
-      "ind": "%50",
-      "eski": "1.999,90 TL",
-      "asin": "B0H1D3JXG6",
-      "link": "https://www.amazon.com.tr/dp/B0H1D3JXG6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51URlyr+VRL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 16:55:34"
-    },
-    {
-      "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
-      "satis": "3.329,99 TL",
-      "ind": "%25",
-      "eski": "4.439,99 TL",
-      "asin": "B0CX91612Y",
-      "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 05:58:49"
-    },
-    {
-      "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
-      "satis": "2.632,00 TL",
-      "ind": "%20",
-      "eski": "3.290,00 TL",
-      "asin": "B0FVM5SLX9",
-      "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 04:56:56"
-    },
-    {
-      "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
-      "satis": "2.300,00 TL",
-      "ind": "%41",
-      "eski": "3.900,00 TL",
-      "asin": "B0FZBHW15X",
-      "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-29 20:23:35"
-    },
-    {
-      "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
-      "satis": "3.329,99 TL",
-      "ind": "%25",
-      "eski": "4.439,99 TL",
-      "asin": "B0CX91612Y",
-      "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-29 05:51:51"
-    },
-    {
-      "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
-      "satis": "2.632,00 TL",
-      "ind": "%20",
-      "eski": "3.290,00 TL",
-      "asin": "B0FVM5SLX9",
-      "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-29 04:55:12"
-    },
-    {
-      "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
-      "satis": "2.300,00 TL",
-      "ind": "%41",
-      "eski": "3.900,00 TL",
-      "asin": "B0FZBHW15X",
-      "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 20:11:44"
-    },
-    {
-      "title": "Sony PlayStation Kılıflı Pulse Elite Headset Kulaklık (Resmi Distribütör Bilkom",
-      "satis": "7.299,00 TL",
-      "ind": "%27",
-      "eski": "10.056,36 TL",
-      "asin": "B0G93P3CQR",
-      "link": "https://www.amazon.com.tr/dp/B0G93P3CQR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/619NnSrYabL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 16:41:36"
-    },
-    {
-      "title": "GROHE Vitalio Comfort 110 El Duşu, 2 Akışlı (Yağmur & Jet), SmartSwitch, 110mm Kare",
-      "satis": "1.428,00 TL",
-      "ind": "%39",
-      "eski": "2.348,10 TL",
-      "asin": "B0CN4MVPGP",
-      "link": "https://www.amazon.com.tr/dp/B0CN4MVPGP?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61WJQutI9eL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 11:55:08"
-    },
-    {
-      "title": "Jacobs Origins Brazil & Colombia Filtre Kahve 200 g",
-      "satis": "272,90 TL",
-      "ind": "%24",
-      "eski": "359,00 TL",
-      "asin": "B0FN4J5HT3",
-      "link": "https://www.amazon.com.tr/dp/B0FN4J5HT3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71DXj8-6IyL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 08:43:21"
-    },
-    {
-      "title": "VASAGLE Çamaşır Sepeti, 3 Bölmeli Çamaşır Sepeti, Çıkarılabilir Çamaşır Torbaları",
-      "satis": "3.469,00 TL",
-      "ind": "%32",
-      "eski": "5.129,00 TL",
-      "asin": "B09QM62V5K",
-      "link": "https://www.amazon.com.tr/dp/B09QM62V5K?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81ahC5x81CL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 05:42:41"
-    },
-    {
-      "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Antrasit)",
-      "satis": "3.329,99 TL",
-      "ind": "%25",
-      "eski": "4.439,99 TL",
-      "asin": "B0CX91612Y",
-      "link": "https://www.amazon.com.tr/dp/B0CX91612Y?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/519SBMr7BFL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 04:49:34"
-    },
-    {
-      "title": "adidas Terrex Ax4w Yürüyüş ayakkabısı Kadın",
-      "satis": "3.600,00 TL",
-      "ind": "%33",
-      "eski": "5.399,00 TL",
-      "asin": "B0CYV8W48S",
-      "link": "https://www.amazon.com.tr/dp/B0CYV8W48S?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51jl3cCdafL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-28 04:49:34"
     }
   ]
 }
