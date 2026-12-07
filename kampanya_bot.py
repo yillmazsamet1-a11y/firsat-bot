@@ -13,7 +13,7 @@ TAG = os.environ.get("AMAZON_ASSOCIATE_TAG", "anlikiindirim-21").strip()
 
 MIN_INDIRIM = int(os.environ.get("MIN_INDIRIM", "10"))
 MIN_FIYAT = float(os.environ.get("MIN_FIYAT", "50"))
-GORSEL_ZORUNLU = os.environ.get("GORSEL_ZORUNLU", "1").strip() != "0"
+GORSEL_ZORUNLU = os.environ.get("GORSEL_ZORUNLU", "0").strip() != "0"
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 GECMIS_DOSYASI = os.path.join(BASE_DIR, "paylasilan_gecmisi.json")
