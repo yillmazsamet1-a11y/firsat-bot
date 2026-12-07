@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-07 21:48:45",
-  "toplam_paylasim": 405,
-  "paylasilan_adet": 13,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-07 23:24:37",
+  "toplam_paylasim": 411,
+  "paylasilan_adet": 6,
+  "bulunan_link": 9,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-07 23:24:37",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-07 21:48:45",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-06 17:32:27",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 16:44:18",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "KAFT Mor Unisex Ribana Örgü Bere (Kapelo - Plum)",
-    "satis": "800,00 TL",
-    "ind": "%10",
-    "eski": "890,00 TL",
-    "asin": "B0FT1F9P47",
-    "link": "https://www.amazon.com.tr/dp/B0FT1F9P47?tag=anlikiindirim-21",
+    "title": "Metis Ajanda 2027: Eşyanın Aynasından",
+    "satis": "136,00 TL",
+    "ind": "%11",
+    "eski": "153,60 TL",
+    "asin": "6053164844",
+    "link": "https://www.amazon.com.tr/dp/6053164844?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-07 21:48:45"
+    "zaman": "2026-12-07 23:24:37"
   },
   "son_paylasimlar": [
+    {
+      "title": "Metis Ajanda 2027: Eşyanın Aynasından",
+      "satis": "136,00 TL",
+      "ind": "%11",
+      "eski": "153,60 TL",
+      "asin": "6053164844",
+      "link": "https://www.amazon.com.tr/dp/6053164844?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 23:24:37"
+    },
+    {
+      "title": "Tommy Hilfiger TJW MUST TOTE Kadın Tote Çanta Black OS",
+      "satis": "85,00 TL",
+      "ind": "%16",
+      "eski": "2.958,85 TL",
+      "asin": "B0FVYDRQMW",
+      "link": "https://www.amazon.com.tr/dp/B0FVYDRQMW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 23:24:37"
+    },
+    {
+      "title": "+2 renk/desen",
+      "satis": "52,00 TL",
+      "ind": "%93",
+      "eski": "705,52 TL",
+      "asin": "B0FGQCDWLG",
+      "link": "https://www.amazon.com.tr/dp/B0FGQCDWLG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 23:24:37"
+    },
+    {
+      "title": "3’li Valiz Seti Büyük + Orta + Kabin Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.329,99 TL",
+      "asin": "B0DK7487WC",
+      "link": "https://www.amazon.com.tr/dp/B0DK7487WC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 23:24:37"
+    },
+    {
+      "title": "Everlast Ny Street Füme Erkek Eşofman Altı",
+      "satis": "50,00 TL",
+      "ind": "%98",
+      "eski": "2.745,50 TL",
+      "asin": "B0H82K49MX",
+      "link": "https://www.amazon.com.tr/dp/B0H82K49MX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 23:24:37"
+    },
+    {
+      "title": "Camper Erkek Runner Four Ayakkabı Siyah 41 EU",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "4.700,98 TL",
+      "asin": "B0DQWQP9G4",
+      "link": "https://www.amazon.com.tr/dp/B0DQWQP9G4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 23:24:37"
+    },
     {
       "title": "KAFT Mor Unisex Ribana Örgü Bere (Kapelo - Plum)",
       "satis": "800,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DJ8ZQS3C?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-07 19:44:27"
-    },
-    {
-      "title": "Tommy Hilfiger tjm rlx washed cord shirt ext Erkek Shirt Pecan Nut S",
-      "satis": "80,00 TL",
-      "ind": "%46",
-      "eski": "3.268,80 TL",
-      "asin": "B0FL6CP7ZF",
-      "link": "https://www.amazon.com.tr/dp/B0FL6CP7ZF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 19:44:27"
-    },
-    {
-      "title": "42W Tavan Vantilatörü LED Avize 64cm 5 Kanat 6 Kademeli Fan Ters Dönüş ve Gece",
-      "satis": "2.449,00 TL",
-      "ind": "%55",
-      "eski": "5.490,00 TL",
-      "asin": "B0GZ8CFBNM",
-      "link": "https://www.amazon.com.tr/dp/B0GZ8CFBNM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 19:44:27"
-    },
-    {
-      "title": "3’lü Valiz Seti Büyük + Orta + Kabin Boy ABS Geniş Hacimli Darbe Dayanıklı 4 Teker",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.269,99 TL",
-      "asin": "B0GVKXSG7V",
-      "link": "https://www.amazon.com.tr/dp/B0GVKXSG7V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 19:44:27"
-    },
-    {
-      "title": "Atelier Rebul Yeşil Çay Banyo & Vücut Bakımı Hediye Seti",
-      "satis": "50,00 TL",
-      "ind": "%98",
-      "eski": "2.507,50 TL",
-      "asin": "B0H1RS8P3B",
-      "link": "https://www.amazon.com.tr/dp/B0H1RS8P3B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 19:44:27"
-    },
-    {
-      "title": "Camper Kadın Pelotas K201608-041",
-      "satis": "62,00 TL",
-      "ind": "%98",
-      "eski": "3.038,62 TL",
-      "asin": "B0GFGFY1B5",
-      "link": "https://www.amazon.com.tr/dp/B0GFGFY1B5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 19:44:27"
-    },
-    {
-      "title": "Calvin Klein TRUNK 3 PK Erkek Boxer Dark Sapphire/DIAMOND LOGO+Establis S",
-      "satis": "64,00 TL",
-      "ind": "%11",
-      "eski": "1.365,64 TL",
-      "asin": "B0GFMX275T",
-      "link": "https://www.amazon.com.tr/dp/B0GFMX275T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 18:44:14"
     }
   ]
 }
