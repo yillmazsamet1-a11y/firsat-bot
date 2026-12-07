@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 01:36:36",
-  "toplam_paylasim": 421,
-  "paylasilan_adet": 4,
-  "bulunan_link": 5,
+  "son_tarama": "2026-12-08 02:38:04",
+  "toplam_paylasim": 424,
+  "paylasilan_adet": 3,
+  "bulunan_link": 7,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 02:38:04",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 01:36:36",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (5 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-06 20:14:21",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 19:20:41",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "American Tourister Urban Groove-Ug16 Backpack City Mono Sırt Çantası",
-    "satis": "2.465,00 TL",
-    "ind": "%22",
-    "eski": "3.170,90 TL",
-    "asin": "B0GWF2D22S",
-    "link": "https://www.amazon.com.tr/dp/B0GWF2D22S?tag=anlikiindirim-21",
+    "title": "NPO Nicefeel FC1596 Taşınabilir,Şarjlı,Masajlı,Diş Teli/Protez Bakım Profesyonel",
+    "satis": "1.199,00 TL",
+    "ind": "%14",
+    "eski": "1.399,00 TL",
+    "asin": "B09RK71B4N",
+    "link": "https://www.amazon.com.tr/dp/B09RK71B4N?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 01:36:36"
+    "zaman": "2026-12-08 02:38:04"
   },
   "son_paylasimlar": [
+    {
+      "title": "NPO Nicefeel FC1596 Taşınabilir,Şarjlı,Masajlı,Diş Teli/Protez Bakım Profesyonel",
+      "satis": "1.199,00 TL",
+      "ind": "%14",
+      "eski": "1.399,00 TL",
+      "asin": "B09RK71B4N",
+      "link": "https://www.amazon.com.tr/dp/B09RK71B4N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 02:38:04"
+    },
+    {
+      "title": "Calvin Klein Erkek Low Rise Trunk 3pk İç çamaşırı 1 Black / 1 Coblt Water / 1 Blue",
+      "satis": "86,00 TL",
+      "ind": "%15",
+      "eski": "1.388,86 TL",
+      "asin": "B07FMBSGW1",
+      "link": "https://www.amazon.com.tr/dp/B07FMBSGW1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 02:38:04"
+    },
+    {
+      "title": "Under Armour UA JET '23 Erkek Basketbol Ayakkabısı Mod Gray/Ares Red/White 44.5",
+      "satis": "3.042,00 TL",
+      "ind": "%28",
+      "eski": "4.205,00 TL",
+      "asin": "B0D15YWCZM",
+      "link": "https://www.amazon.com.tr/dp/B0D15YWCZM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 02:38:04"
+    },
     {
       "title": "American Tourister Urban Groove-Ug16 Backpack City Mono Sırt Çantası",
       "satis": "2.465,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HNP24V4V?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 8077",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.820,99 TL",
-      "asin": "B0HNNVKRX4",
-      "link": "https://www.amazon.com.tr/dp/B0HNNVKRX4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Tommy Hilfiger TJW ESSENTIAL CREW SWEATER EXT Kadın Kazak Dark Night Navy XS",
-      "satis": "89,00 TL",
-      "ind": "%97",
-      "eski": "2.646,89 TL",
-      "asin": "B0F4QNDPF8",
-      "link": "https://www.amazon.com.tr/dp/B0F4QNDPF8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri (YURT",
-      "satis": "891,00 TL",
-      "ind": "%10",
-      "eski": "990,00 TL",
-      "asin": "B0GYFG8G7Z",
-      "link": "https://www.amazon.com.tr/dp/B0GYFG8G7Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 20:48:19"
     }
   ]
 }
