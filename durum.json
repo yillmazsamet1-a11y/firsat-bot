@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-07 19:44:27",
-  "toplam_paylasim": 383,
-  "paylasilan_adet": 7,
-  "bulunan_link": 7,
+  "son_tarama": "2026-12-07 20:48:19",
+  "toplam_paylasim": 392,
+  "paylasilan_adet": 9,
+  "bulunan_link": 9,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-07 20:48:19",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-07 19:44:27",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-06 15:34:34",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 14:37:22",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Evcil Hayvan Tıraş Makinesi, 4 Farklı Boyut Başlık, Güçlü Motor ile Etkili Temizlik",
-    "satis": "2.565,00 TL",
+    "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri (YURT",
+    "satis": "891,00 TL",
     "ind": "%10",
-    "eski": "2.850,00 TL",
-    "asin": "B0H89QFB8S",
-    "link": "https://www.amazon.com.tr/dp/B0H89QFB8S?tag=anlikiindirim-21",
+    "eski": "990,00 TL",
+    "asin": "B0GYFG8G7Z",
+    "link": "https://www.amazon.com.tr/dp/B0GYFG8G7Z?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-07 19:44:27"
+    "zaman": "2026-12-07 20:48:19"
   },
   "son_paylasimlar": [
+    {
+      "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri (YURT",
+      "satis": "891,00 TL",
+      "ind": "%10",
+      "eski": "990,00 TL",
+      "asin": "B0GYFG8G7Z",
+      "link": "https://www.amazon.com.tr/dp/B0GYFG8G7Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 20:48:19"
+    },
+    {
+      "title": "PUMA Rebound Retro SD Unisex Yetişkin Spor Ayakkabı, Frosted Ivory-N Navy-Toasted, 42",
+      "satis": "2.642,00 TL",
+      "ind": "%14",
+      "eski": "3.077,22 TL",
+      "asin": "B0G318JD4S",
+      "link": "https://www.amazon.com.tr/dp/B0G318JD4S?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 20:48:19"
+    },
+    {
+      "title": "Nasıl Yırtarız?",
+      "satis": "70,00 TL",
+      "ind": "%14",
+      "eski": "176,70 TL",
+      "asin": "625879937X",
+      "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 20:48:19"
+    },
+    {
+      "title": "MERRELL Promorph Erkek Koşu/Fitness Ayakkabı, Siyah/Beyaz, 44",
+      "satis": "4.885,00 TL",
+      "ind": "%14",
+      "eski": "5.698,53 TL",
+      "asin": "B0DT17GJZC",
+      "link": "https://www.amazon.com.tr/dp/B0DT17GJZC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 20:48:19"
+    },
+    {
+      "title": "adidas DURAMO SPEED M Erkek Spor Ayakkabı, cobalt blue, 42",
+      "satis": "2.126,00 TL",
+      "ind": "%18",
+      "eski": "2.600,99 TL",
+      "asin": "B0CKXVZQMY",
+      "link": "https://www.amazon.com.tr/dp/B0CKXVZQMY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 20:48:19"
+    },
+    {
+      "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
+      "satis": "74,00 TL",
+      "ind": "%26",
+      "eski": "246,74 TL",
+      "asin": "B0HG1VGHQQ",
+      "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 20:48:19"
+    },
+    {
+      "title": "Orret Home Lateks Halı Kaydırmaz, Kaydırmaz Mat,Halı Ve Kilimler İçin Kaydırmaz Halı",
+      "satis": "90,00 TL",
+      "ind": "%42",
+      "eski": "154,90 TL",
+      "asin": "B0CWZ76BVZ",
+      "link": "https://www.amazon.com.tr/dp/B0CWZ76BVZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 20:48:19"
+    },
+    {
+      "title": "SIRMA Doğal Zengin Mineralli Churchill Maden Suyu 24 Adet 250 Mililitre",
+      "satis": "90,00 TL",
+      "ind": "%53",
+      "eski": "323,90 TL",
+      "asin": "B0GHS52DM1",
+      "link": "https://www.amazon.com.tr/dp/B0GHS52DM1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 20:48:19"
+    },
+    {
+      "title": "PUMA Puma Rickie Classic Unisex Yetişkin Spor Ayakkabı PUMA White-Puma Silver 42.5",
+      "satis": "90,00 TL",
+      "ind": "%96",
+      "eski": "2.398,90 TL",
+      "asin": "B0BK98Q3Q5",
+      "link": "https://www.amazon.com.tr/dp/B0BK98Q3Q5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 20:48:19"
+    },
     {
       "title": "Evcil Hayvan Tıraş Makinesi, 4 Farklı Boyut Başlık, Güçlü Motor ile Etkili Temizlik",
       "satis": "2.565,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HPCP8PWR?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-07 17:31:58"
-    },
-    {
-      "title": "Camper Kadın Kor K201799-009",
-      "satis": "73,00 TL",
-      "ind": "%98",
-      "eski": "4.439,73 TL",
-      "asin": "B0GFG973BD",
-      "link": "https://www.amazon.com.tr/dp/B0GFG973BD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 17:31:58"
-    },
-    {
-      "title": "Belkin UltraCharge Pro 10000 mAh 25 W Qi2 Manyetik Halkalı…",
-      "satis": "77,00 TL",
-      "ind": "%98",
-      "eski": "3.644,77 TL",
-      "asin": "B0GNZNTKDJ",
-      "link": "https://www.amazon.com.tr/dp/B0GNZNTKDJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 17:31:58"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B0741ZWDSF",
-      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 17:31:58"
-    },
-    {
-      "title": "Camper C-Runner K21 Ayakkabı Erkek Gri 41",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "5.223,52 TL",
-      "asin": "B0029U2G24",
-      "link": "https://www.amazon.com.tr/dp/B0029U2G24?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 17:31:58"
-    },
-    {
-      "title": "PUMA POP Crossbody Bag Kadın Omuz Çantası PUMA Black-Leopard AOP Tek Beden",
-      "satis": "365,00 TL",
-      "ind": "%14",
-      "eski": "1.013,00 TL",
-      "asin": "B0FY2W8NLC",
-      "link": "https://www.amazon.com.tr/dp/B0FY2W8NLC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "Nasıl Yırtarız?",
-      "satis": "176,70 TL",
-      "ind": "%14",
-      "eski": "206,21 TL",
-      "asin": "625879937X",
-      "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "Rachel Price'ın Geri Dönüşü",
-      "satis": "386,36 TL",
-      "ind": "%20",
-      "eski": "483,05 TL",
-      "asin": "6254148978",
-      "link": "https://www.amazon.com.tr/dp/6254148978?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst desert sky/desert sky/desert sky XXL",
-      "satis": "60,00 TL",
-      "ind": "%23",
-      "eski": "78,00 TL",
-      "asin": "B0FFZKXNLH",
-      "link": "https://www.amazon.com.tr/dp/B0FFZKXNLH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "Ducavelli Chelsea Hakiki Deri Kaydırmaz Taban Fermuarlı Günlük Bot Siyah, 42",
-      "satis": "60,00 TL",
-      "ind": "%25",
-      "eski": "1.496,16 TL",
-      "asin": "B09HY1KHJ2",
-      "link": "https://www.amazon.com.tr/dp/B09HY1KHJ2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
     }
   ]
 }
