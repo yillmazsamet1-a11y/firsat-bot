@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-07 18:44:14",
-  "toplam_paylasim": 376,
-  "paylasilan_adet": 11,
-  "bulunan_link": 11,
+  "son_tarama": "2026-12-07 19:44:27",
+  "toplam_paylasim": 383,
+  "paylasilan_adet": 7,
+  "bulunan_link": 7,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-07 19:44:27",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-07 18:44:14",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-06 14:37:22",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 13:41:52",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Calvin Klein TRUNK 3 PK Erkek Boxer Dark Sapphire/DIAMOND LOGO+Establis S",
-    "satis": "64,00 TL",
-    "ind": "%11",
-    "eski": "1.365,64 TL",
-    "asin": "B0GFMX275T",
-    "link": "https://www.amazon.com.tr/dp/B0GFMX275T?tag=anlikiindirim-21",
+    "title": "Evcil Hayvan Tıraş Makinesi, 4 Farklı Boyut Başlık, Güçlü Motor ile Etkili Temizlik",
+    "satis": "2.565,00 TL",
+    "ind": "%10",
+    "eski": "2.850,00 TL",
+    "asin": "B0H89QFB8S",
+    "link": "https://www.amazon.com.tr/dp/B0H89QFB8S?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-07 18:44:14"
+    "zaman": "2026-12-07 19:44:27"
   },
   "son_paylasimlar": [
+    {
+      "title": "Evcil Hayvan Tıraş Makinesi, 4 Farklı Boyut Başlık, Güçlü Motor ile Etkili Temizlik",
+      "satis": "2.565,00 TL",
+      "ind": "%10",
+      "eski": "2.850,00 TL",
+      "asin": "B0H89QFB8S",
+      "link": "https://www.amazon.com.tr/dp/B0H89QFB8S?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 19:44:27"
+    },
+    {
+      "title": "PUMA Softride Mayve Wn s Kadın Spor Ayakkabı Ice Coffee-Alpine Snow 40",
+      "satis": "2.363,00 TL",
+      "ind": "%15",
+      "eski": "2.778,00 TL",
+      "asin": "B0DJ8ZQS3C",
+      "link": "https://www.amazon.com.tr/dp/B0DJ8ZQS3C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 19:44:27"
+    },
+    {
+      "title": "Tommy Hilfiger tjm rlx washed cord shirt ext Erkek Shirt Pecan Nut S",
+      "satis": "80,00 TL",
+      "ind": "%46",
+      "eski": "3.268,80 TL",
+      "asin": "B0FL6CP7ZF",
+      "link": "https://www.amazon.com.tr/dp/B0FL6CP7ZF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 19:44:27"
+    },
+    {
+      "title": "42W Tavan Vantilatörü LED Avize 64cm 5 Kanat 6 Kademeli Fan Ters Dönüş ve Gece",
+      "satis": "2.449,00 TL",
+      "ind": "%55",
+      "eski": "5.490,00 TL",
+      "asin": "B0GZ8CFBNM",
+      "link": "https://www.amazon.com.tr/dp/B0GZ8CFBNM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 19:44:27"
+    },
+    {
+      "title": "3’lü Valiz Seti Büyük + Orta + Kabin Boy ABS Geniş Hacimli Darbe Dayanıklı 4 Teker",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.269,99 TL",
+      "asin": "B0GVKXSG7V",
+      "link": "https://www.amazon.com.tr/dp/B0GVKXSG7V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 19:44:27"
+    },
+    {
+      "title": "Atelier Rebul Yeşil Çay Banyo & Vücut Bakımı Hediye Seti",
+      "satis": "50,00 TL",
+      "ind": "%98",
+      "eski": "2.507,50 TL",
+      "asin": "B0H1RS8P3B",
+      "link": "https://www.amazon.com.tr/dp/B0H1RS8P3B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 19:44:27"
+    },
+    {
+      "title": "Camper Kadın Pelotas K201608-041",
+      "satis": "62,00 TL",
+      "ind": "%98",
+      "eski": "3.038,62 TL",
+      "asin": "B0GFGFY1B5",
+      "link": "https://www.amazon.com.tr/dp/B0GFGFY1B5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 19:44:27"
+    },
     {
       "title": "Calvin Klein TRUNK 3 PK Erkek Boxer Dark Sapphire/DIAMOND LOGO+Establis S",
       "satis": "64,00 TL",
@@ -395,76 +465,6 @@
       "eski": "1.496,16 TL",
       "asin": "B09HY1KHJ2",
       "link": "https://www.amazon.com.tr/dp/B09HY1KHJ2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "Hawk Gaming HK550 Hall Effect Manyetik Switch Rapid Trigger…",
-      "satis": "365,00 TL",
-      "ind": "%25",
-      "eski": "2.999,00 TL",
-      "asin": "B0H7WRD711",
-      "link": "https://www.amazon.com.tr/dp/B0H7WRD711?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "NXT Wally Moc",
-      "satis": "60,00 TL",
-      "ind": "%29",
-      "eski": "84,00 TL",
-      "asin": "B0FT1GH32T",
-      "link": "https://www.amazon.com.tr/dp/B0FT1GH32T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "Under Armour Erkek Dynamic Select Cross Trainer, (001) Siyah/Beyaz/Siyah, 7",
-      "satis": "90,00 TL",
-      "ind": "%35",
-      "eski": "2.515,00 TL",
-      "asin": "B0BGQLRPGY",
-      "link": "https://www.amazon.com.tr/dp/B0BGQLRPGY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "Camper Chasis Erkek Ayakkabı Lacivert 41",
-      "satis": "60,00 TL",
-      "ind": "%40",
-      "eski": "100,00 TL",
-      "asin": "B09ZVLJVCT",
-      "link": "https://www.amazon.com.tr/dp/B09ZVLJVCT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "Camper Bayan Casi Myra K201629 Mary Jane, siyah 001, 39 EU",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "201,00 TL",
-      "asin": "B0C8K1FBCF",
-      "link": "https://www.amazon.com.tr/dp/B0C8K1FBCF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "Tenda 4G03 Pro LTE yönlendirici, mobil WLAN yönlendirici SIM kartı (4G Cat4 ila 150",
-      "satis": "365,00 TL",
-      "ind": "%83",
-      "eski": "2.099,00 TL",
-      "asin": "B09M2LNDC1",
-      "link": "https://www.amazon.com.tr/dp/B09M2LNDC1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 16:20:09"
-    },
-    {
-      "title": "BUCKHEAD Çocuk Mavi Kleoppy Bot, Mavi, 31",
-      "satis": "365,00 TL",
-      "ind": "%86",
-      "eski": "2.699,91 TL",
-      "asin": "B0HSYGQKT6",
-      "link": "https://www.amazon.com.tr/dp/B0HSYGQKT6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-07 16:20:09"
     }
