@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-07 16:20:09",
-  "toplam_paylasim": 358,
-  "paylasilan_adet": 15,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-07 17:31:58",
+  "toplam_paylasim": 365,
+  "paylasilan_adet": 7,
+  "bulunan_link": 7,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-07 17:31:58",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-07 16:20:09",
       "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-06 12:46:17",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 11:52:42",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "PUMA POP Crossbody Bag Kadın Omuz Çantası PUMA Black-Leopard AOP Tek Beden",
-    "satis": "365,00 TL",
-    "ind": "%14",
-    "eski": "1.013,00 TL",
-    "asin": "B0FY2W8NLC",
-    "link": "https://www.amazon.com.tr/dp/B0FY2W8NLC?tag=anlikiindirim-21",
+    "title": "SONOFF ZigBee Mini R2 Akıllı Röle | ZBMINIR2",
+    "satis": "90,00 TL",
+    "ind": "%30",
+    "eski": "543,90 TL",
+    "asin": "B0DH29341J",
+    "link": "https://www.amazon.com.tr/dp/B0DH29341J?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-07 16:20:09"
+    "zaman": "2026-12-07 17:31:58"
   },
   "son_paylasimlar": [
+    {
+      "title": "SONOFF ZigBee Mini R2 Akıllı Röle | ZBMINIR2",
+      "satis": "90,00 TL",
+      "ind": "%30",
+      "eski": "543,90 TL",
+      "asin": "B0DH29341J",
+      "link": "https://www.amazon.com.tr/dp/B0DH29341J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 17:31:58"
+    },
+    {
+      "title": "Tommy Hilfiger ss tee cont. logo Erkek Shirt desert sky XL",
+      "satis": "98,00 TL",
+      "ind": "%92",
+      "eski": "1.240,98 TL",
+      "asin": "B0DT1HXHSQ",
+      "link": "https://www.amazon.com.tr/dp/B0DT1HXHSQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 17:31:58"
+    },
+    {
+      "title": "Deconox 3 Parça Paslanmaz Çelik Banyo Aksesuar Seti, Havl…",
+      "satis": "96,00 TL",
+      "ind": "%94",
+      "eski": "1.529,96 TL",
+      "asin": "B0HPCP8PWR",
+      "link": "https://www.amazon.com.tr/dp/B0HPCP8PWR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 17:31:58"
+    },
+    {
+      "title": "Camper Kadın Kor K201799-009",
+      "satis": "73,00 TL",
+      "ind": "%98",
+      "eski": "4.439,73 TL",
+      "asin": "B0GFG973BD",
+      "link": "https://www.amazon.com.tr/dp/B0GFG973BD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 17:31:58"
+    },
+    {
+      "title": "Belkin UltraCharge Pro 10000 mAh 25 W Qi2 Manyetik Halkalı…",
+      "satis": "77,00 TL",
+      "ind": "%98",
+      "eski": "3.644,77 TL",
+      "asin": "B0GNZNTKDJ",
+      "link": "https://www.amazon.com.tr/dp/B0GNZNTKDJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 17:31:58"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B0741ZWDSF",
+      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 17:31:58"
+    },
+    {
+      "title": "Camper C-Runner K21 Ayakkabı Erkek Gri 41",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "5.223,52 TL",
+      "asin": "B0029U2G24",
+      "link": "https://www.amazon.com.tr/dp/B0029U2G24?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-07 17:31:58"
+    },
     {
       "title": "PUMA POP Crossbody Bag Kadın Omuz Çantası PUMA Black-Leopard AOP Tek Beden",
       "satis": "365,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FVM5SLX9?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71Fo4XO1BDL._AC_SR480,440_.jpg",
       "zaman": "2026-12-01 05:53:27"
-    },
-    {
-      "title": "Stevig 3 Bubble Two-Cap Straw Tumbler Çelik Termos 600 Mililitre Lightest Sky ST-247",
-      "satis": "1.219,00 TL",
-      "ind": "%36",
-      "eski": "1.899,90 TL",
-      "asin": "B0FP2GGC34",
-      "link": "https://www.amazon.com.tr/dp/B0FP2GGC34?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61mm8XFFHmL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 23:24:23"
-    },
-    {
-      "title": "Home Wave 6'lı Gri Pötikare Bavul İçi Düzenleyici Set",
-      "satis": "352,00 TL",
-      "ind": "%20",
-      "eski": "440,00 TL",
-      "asin": "B0FNWW56CV",
-      "link": "https://www.amazon.com.tr/dp/B0FNWW56CV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71jZ3KG1r7L._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 21:20:56"
-    },
-    {
-      "title": "PAPILLOW Luxury Aloe Vera Yastık 50x70 Aloe Veralı Yastık (Standart) dokulu kumaş",
-      "satis": "1.434,51 TL",
-      "ind": "%22",
-      "eski": "1.832,60 TL",
-      "asin": "B0CZ9XXWC1",
-      "link": "https://www.amazon.com.tr/dp/B0CZ9XXWC1?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51SILQsgwnL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 21:20:56"
-    },
-    {
-      "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
-      "satis": "2.300,00 TL",
-      "ind": "%41",
-      "eski": "3.900,00 TL",
-      "asin": "B0FZBHW15X",
-      "link": "https://www.amazon.com.tr/dp/B0FZBHW15X?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51rIkYzyyXL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 21:20:56"
-    },
-    {
-      "title": "Ugreen, MFi Lisanslı USB-A & Lightning Örgülü Data ve Şarj Kablosu, 1.5 Metre, Beyaz",
-      "satis": "782,99 TL",
-      "ind": "%21",
-      "eski": "987,02 TL",
-      "asin": "B08QDRNCV4",
-      "link": "https://www.amazon.com.tr/dp/B08QDRNCV4?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51DIICyWmbL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 20:16:13"
-    },
-    {
-      "title": "Stevig 1 Hand Leak-Proof Sızdırmaz Çelik Termos 1500 Mililitre Green ST-252",
-      "satis": "1.299,00 TL",
-      "ind": "%27",
-      "eski": "1.784,92 TL",
-      "asin": "B0FP2SFV4Z",
-      "link": "https://www.amazon.com.tr/dp/B0FP2SFV4Z?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61wTXejeoFL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 19:08:49"
-    },
-    {
-      "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.47 Litre - Beyaz (Frost) | Paslanmaz Çelik",
-      "satis": "1.790,00 TL",
-      "ind": "%20",
-      "eski": "2.239,00 TL",
-      "asin": "B0HCCZ46C3",
-      "link": "https://www.amazon.com.tr/dp/B0HCCZ46C3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/21kRLUmfFHL._AC_SR480,440_.jpg",
-      "zaman": "2026-11-30 16:55:34"
     }
   ]
 }
