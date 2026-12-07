@@ -413,3 +413,248 @@ def firsatlari_cek(url: str, limit: int = 20) -> list[dict]:
     print("Filtre Elenenler:", elenen, "| Geçen aday:", len(sonuc), flush=True)
     sonuc.sort(key=lambda x: x.get("ind") or 0, reverse=True)
     return sonuc[:limit]
+
+
+def telegrama_gonder(foto_url: str, caption: str) -> bool:
+    if not TOKEN:
+        raise RuntimeError("TELEGRAM_BOT_TOKEN ortam değişkeni tanımlı değil.")
+    if foto_url:
+        try:
+            r = requests.post(
+                f"https://api.telegram.org/bot{TOKEN}/sendPhoto",
+                data={"chat_id": KANAL, "photo": foto_url, "caption": caption[:1024]},
+                timeout=25,
+            )
+            if r.ok:
+                return True
+        except Exception:
+            pass
+    if GORSEL_ZORUNLU and foto_url:
+        return False
+    r = requests.post(
+        f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+        data={"chat_id": KANAL, "text": caption, "disable_web_page_preview": False},
+        timeout=20,
+    )
+    r.raise_for_status()
+    return True
+
+
+def mevcut_durumu_oku() -> dict:
+    try:
+        with open(DURUM_DOSYASI, "r", encoding="utf-8") as f:
+            d = json.load(f)
+        if isinstance(d, dict):
+            return d
+    except Exception:
+        pass
+    return {}
+
+
+def durum_kaydet(durum: dict) -> None:
+    with open(DURUM_DOSYASI, "w", encoding="utf-8") as f:
+        json.dump(durum, f, ensure_ascii=False, indent=2)
+
+
+def durum_guncelle_kayit(
+    durum: dict,
+    yeni_kayitlar: list[dict],
+    aday_sayisi: int,
+    hatalar: list[dict],
+    zaman: str,
+    kaynak_notu: str = "",
+) -> dict:
+    onceki_liste = durum.get("son_paylasimlar") or []
+    temiz_onceki = []
+    if isinstance(onceki_liste, list):
+        for item in onceki_liste:
+            if not isinstance(item, dict):
+                continue
+            t = baslik_temizle(str(item.get("title") or ""))
+            if not t:
+                continue
+            s = str(item.get("satis") or item.get("price") or "").strip()
+            if not s or s.lower() == "undefined":
+                continue
+            ind = str(item.get("ind") or item.get("discount") or "%0").strip()
+            if not ind or ind.lower() == "undefined":
+                ind = "%0"
+            asin = str(item.get("asin") or "").strip()
+            link = str(item.get("link") or (f"https://www.amazon.com.tr/dp/{asin}?tag={TAG}" if asin else "")).strip()
+            temiz_onceki.append(
+                {
+                    "title": t,
+                    "satis": s,
+                    "ind": ind,
+                    "eski": str(item.get("eski") or ""),
+                    "asin": asin,
+                    "link": link,
+                    "img": str(item.get("img") or ""),
+                    "zaman": str(item.get("zaman") or zaman),
+                }
+            )
+
+    guncel_liste = (yeni_kayitlar + temiz_onceki)[:30]
+    toplam_yeni = int(durum.get("toplam_paylasim") or 0) + len(yeni_kayitlar)
+
+    ek_not = f" ({kaynak_notu})" if kaynak_notu else ""
+    bildirim_metni = f"{len(yeni_kayitlar)} yeni fırsat {KANAL} kanalına paylaşıldı ({aday_sayisi} aday incelendi){ek_not}."
+    bildirim_tip = "uyari" if len(yeni_kayitlar) == 0 else "ok"
+
+    eski_bildirimler = durum.get("bildirimler") or []
+    temiz_bildirimler = []
+    if isinstance(eski_bildirimler, list):
+        for b in eski_bildirimler:
+            if isinstance(b, dict):
+                m = str(b.get("mesaj") or b.get("text") or "").strip()
+                if m and m.lower() != "undefined":
+                    temiz_bildirimler.append(
+                        {
+                            "zaman": str(b.get("zaman") or b.get("time") or zaman),
+                            "mesaj": m,
+                            "tip": str(b.get("tip") or "ok"),
+                        }
+                    )
+
+    temiz_bildirimler.insert(0, {"zaman": zaman, "mesaj": bildirim_metni, "tip": bildirim_tip})
+    bildirimler = temiz_bildirimler[:30]
+
+    son_urun = yeni_kayitlar[0] if yeni_kayitlar else durum.get("son_urun")
+    if isinstance(son_urun, dict):
+        temiz_son = baslik_temizle(str(son_urun.get("title") or ""))
+        if temiz_son:
+            son_urun["title"] = temiz_son
+        if not son_urun.get("satis") or str(son_urun.get("satis")).lower() == "undefined":
+            son_urun["satis"] = guncel_liste[0]["satis"] if guncel_liste else "0,00 TL"
+        if not son_urun.get("ind") or str(son_urun.get("ind")).lower() == "undefined":
+            son_urun["ind"] = guncel_liste[0]["ind"] if guncel_liste else "%0"
+        if not son_urun.get("zaman"):
+            son_urun["zaman"] = zaman
+        asin_val = str(son_urun.get("asin") or "").strip()
+        if not son_urun.get("link") and asin_val:
+            son_urun["link"] = f"https://www.amazon.com.tr/dp/{asin_val}?tag={TAG}"
+
+    return {
+        "son_tarama": zaman,
+        "toplam_paylasim": toplam_yeni,
+        "paylasilan_adet": len(yeni_kayitlar),
+        "bulunan_link": aday_sayisi,
+        "durum": "hata" if hatalar else ("uyari" if len(yeni_kayitlar) == 0 else "ok"),
+        "hatalar": hatalar,
+        "bildirimler": bildirimler,
+        "son_urun": son_urun,
+        "son_paylasimlar": guncel_liste,
+    }
+
+
+def manuel_paylas_cli(args: list[str]) -> None:
+    if len(args) < 3:
+        print('Kullanım: python kampanya_bot.py --manuel "Başlık" "Fiyat" "Link veya ASIN" ["İndirim %"] ["Eski Fiyat"] ["Görsel URL"]')
+        sys.exit(1)
+
+    title = baslik_temizle(args[0]) or args[0].strip()
+    satis = fiyat_sayiya_cevir(args[1])
+    if not satis:
+        print("Geçersiz fiyat.")
+        sys.exit(1)
+
+    asin, link = asin_ve_link_ayarla(args[2])
+    ind = int(re.sub(r"\D", "", args[3])) if len(args) > 3 and re.sub(r"\D", "", args[3]) else None
+    eski = fiyat_sayiya_cevir(args[4]) if len(args) > 4 and args[4].strip() else None
+    img = gorsel_url_temizle(args[5]) if len(args) > 5 else ""
+
+    if ind is None and eski and eski > satis:
+        ind = round(((eski - satis) / eski) * 100)
+
+    fiyat_satiri = tr_para(satis)
+    ek = []
+    if ind:
+        ek.append("%" + str(ind) + " indirim")
+    if eski:
+        ek.append("(Eski: " + tr_para(eski) + ")")
+    if ek:
+        fiyat_satiri = fiyat_satiri + " — " + " ".join(ek)
+
+    mesaj = "\n\n".join(
+        [
+            title,
+            fiyat_satiri,
+            link,
+            "#tanitim #reklam #işbirliği",
+        ]
+    )
+
+    zaman = simdi_tr_str()
+    telegrama_gonder(img, mesaj)
+    paylasim_kaydet(title, satis)
+
+    kayit = {
+        "title": title,
+        "satis": tr_para(satis),
+        "ind": "%" + str(ind) if ind else "%0",
+        "eski": tr_para(eski) if eski else "",
+        "asin": asin,
+        "link": link,
+        "img": img,
+        "zaman": zaman,
+    }
+    durum = mevcut_durumu_oku()
+    yeni_durum = durum_guncelle_kayit(durum, [kayit], 1, [], zaman, kaynak_notu="manuel")
+    durum_kaydet(yeni_durum)
+    print(f"Manuel paylaşıldı: {title} | {tr_para(satis)} | {link}")
+
+
+def main() -> None:
+    if len(sys.argv) > 1 and sys.argv[1] == "--manuel":
+        manuel_paylas_cli(sys.argv[2:])
+        return
+
+    durum = mevcut_durumu_oku()
+    zaman = simdi_tr_str()
+    hatalar = []
+    yeni_paylasilanlar = []
+
+    try:
+        adaylar = firsatlari_cek(TARAMA_URL, limit=15)
+    except Exception as exc:
+        adaylar = []
+        hatalar.append({"zaman": zaman, "mesaj": f"Tarama hatası: {exc}"})
+
+    for u in adaylar:
+        baslik = u["title"]
+        fiyat = u["satis"]
+
+        if daha_once_paylasildi_mi(baslik, fiyat):
+            print(f"Atlandı (zaten paylaşıldı): {baslik} - {fiyat}", flush=True)
+            continue
+
+        try:
+            if telegrama_gonder(u["img"], u["mesaj"]):
+                paylasim_kaydet(baslik, fiyat)
+                yeni_paylasilanlar.append(u)
+                print(f"Paylaşıldı: {baslik} - {fiyat}", flush=True)
+                time.sleep(1.5)
+        except Exception as exc:
+            hatalar.append({"zaman": zaman, "mesaj": f"Gönderim hatası ({u.get('asin')}): {exc}"})
+
+    eklenen_kayitlar = [
+        {
+            "title": x["title"],
+            "satis": tr_para(x["satis"]),
+            "ind": "%" + str(x["ind"]) if x.get("ind") else "%0",
+            "eski": tr_para(x["eski"]) if x.get("eski") else "",
+            "asin": x["asin"],
+            "link": x["link"],
+            "img": x["img"],
+            "zaman": zaman,
+        }
+        for x in reversed(yeni_paylasilanlar)
+    ]
+
+    yeni_durum = durum_guncelle_kayit(durum, eklenen_kayitlar, len(adaylar), hatalar, zaman)
+    durum_kaydet(yeni_durum)
+    print(f"durum.json güncellendi | Son tarama: {zaman} | Yeni: {len(yeni_paylasilanlar)}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
