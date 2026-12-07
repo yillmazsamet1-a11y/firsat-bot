@@ -132,8 +132,9 @@ def paylasim_kaydet(baslik: str, fiyat) -> None:
 def fiyat_sayiya_cevir(metin: str) -> float | None:
     if not metin:
         return None
-    norm = re.sub(r"(\d{1,3}(?:\.\d{3})*)\s+(\d{2})\s*(TL|₺)", r"\1,\2", str(metin), flags=re.IGNORECASE)
-    temiz = re.sub(r"[^\d,\.]", "", norm).strip()
+    s = str(metin).strip()
+    s = re.sub(r"(\d{1,3}(?:\.\d{3})*)\s+(\d{2})\s*(?:TL|₺)?", r"\1,\2", s, flags=re.IGNORECASE)
+    temiz = re.sub(r"[^\d,\.]", "", s).strip()
     if not temiz:
         return None
     if "," in temiz:
@@ -263,10 +264,11 @@ def firsatlari_cek(url: str, limit: int = 20) -> list[dict]:
                             card = parent;
                         }
 
-                        const text = card ? (card.innerText || '') : (el.innerText || '');
+                        const root = card || el;
+                        const text = root.innerText || '';
                         const lines = text.split('\n').map(x => x.trim()).filter(Boolean);
 
-                        const imgs = card ? Array.from(card.querySelectorAll('img')) : Array.from(el.querySelectorAll('img'));
+                        const imgs = Array.from(root.querySelectorAll('img'));
                         let img = '';
                         let imgAlt = '';
                         for (const im of imgs) {
@@ -299,22 +301,45 @@ def firsatlari_cek(url: str, limit: int = 20) -> list[dict]:
                         }
                         if (rawTitle) stats.hasTitle++;
 
-                        let priceMatches = text.match(/(\d{1,3}(?:\.\d{3})*,\d{2}|\d+,\d{2}|\d{1,3}(?:\.\d{3})*)\s*(?:TL|₺)?/g) || [];
-                        priceMatches = priceMatches.filter(p => {
-                            const num = p.replace(/[^\d,]/g, '').replace(',', '.');
-                            const val = parseFloat(num);
-                            return !Number.isNaN(val) && val >= 50 && val <= 500000;
-                        });
-                        if (priceMatches.length > 0) stats.hasPrice++;
+                        // Sadece gerçek fiyat alanları ve TL/₺ etiketli değerler toplanır
+                        const rawPrices = [];
+                        for (const pEl of root.querySelectorAll('.a-price .a-offscreen, [data-a-color="price"] .a-offscreen, [data-a-strike="true"] .a-offscreen, .a-text-price .a-offscreen')) {
+                            const t = (pEl.textContent || '').trim();
+                            if (t) rawPrices.push(t);
+                        }
+
+                        // Amazon bölünmüş tam + kuruş yapısı (.a-price-whole + .a-price-fraction)
+                        for (const wholeEl of root.querySelectorAll('.a-price')) {
+                            const off = wholeEl.querySelector('.a-offscreen');
+                            if (off && (off.textContent || '').trim()) {
+                                rawPrices.push((off.textContent || '').trim());
+                                continue;
+                            }
+                            const w = wholeEl.querySelector('.a-price-whole');
+                            const f = wholeEl.querySelector('.a-price-fraction');
+                            if (w) {
+                                const wTxt = (w.textContent || '').replace(/[^\d.]/g, '');
+                                const fTxt = f ? (f.textContent || '').replace(/[^\d]/g, '') : '00';
+                                if (wTxt) rawPrices.push(`${wTxt},${fTxt || '00'} TL`);
+                            }
+                        }
+
+                        // Yedek: Metin içinde yalnızca TL veya ₺ birimi açıkça geçen fiyatlar
+                        const tlMatches = text.match(/\d{1,3}(?:\.\d{3})*(?:,\d{2})?\s*(?:TL|₺)/gi) || [];
+                        for (const m of tlMatches) {
+                            rawPrices.push(m.trim());
+                        }
+
+                        if (rawPrices.length > 0) stats.hasPrice++;
 
                         const discMatch = text.match(/%\s*(\d{1,2})\b/);
 
-                        if (rawTitle && priceMatches.length > 0) {
+                        if (rawTitle && rawPrices.length > 0) {
                             out.push({
                                 asin,
                                 rawTitle,
                                 img,
-                                prices: priceMatches.slice(0, 4),
+                                prices: rawPrices.slice(0, 6),
                                 discount: discMatch ? parseInt(discMatch[1], 10) : null
                             });
                         }
@@ -351,6 +376,8 @@ def firsatlari_cek(url: str, limit: int = 20) -> list[dict]:
             elenen["fiyat"] += 1
             continue
 
+        # En küçük geçerli fiyat güncel satış fiyatı, daha büyüğü varsa eski/liste fiyatıdır
+        fiyat_sayilari.sort()
         satis = fiyat_sayilari[0]
         if satis < MIN_FIYAT:
             elenen["fiyat"] += 1
