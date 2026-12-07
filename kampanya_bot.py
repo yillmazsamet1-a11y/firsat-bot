@@ -11,7 +11,7 @@ TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "9203702774:AAHRD7T3aprg_yOozgQv1I_
 KANAL = os.environ.get("TELEGRAM_CHANNEL_ID", "@anlikiindirim").strip()
 TAG = os.environ.get("AMAZON_ASSOCIATE_TAG", "anlikiindirim-21").strip()
 
-MIN_INDIRIM = int(os.environ.get("MIN_INDIRIM", "20"))
+MIN_INDIRIM = int(os.environ.get("MIN_INDIRIM", "10"))
 MIN_FIYAT = float(os.environ.get("MIN_FIYAT", "50"))
 GORSEL_ZORUNLU = os.environ.get("GORSEL_ZORUNLU", "1").strip() != "0"
 
@@ -221,8 +221,7 @@ def firsatlari_cek(url: str, limit: int = 20) -> list[dict]:
                         uniqueAsin: 0,
                         hasTitle: 0,
                         hasPrice: 0,
-                        hasImg: 0,
-                        sampleMissingPrice: []
+                        hasImg: 0
                     };
 
                     const candidates = Array.from(
@@ -250,7 +249,7 @@ def firsatlari_cek(url: str, limit: int = 20) -> list[dict]:
                         stats.uniqueAsin++;
 
                         let card = el;
-                        for (let i = 0; i < 5 && card && card.parentElement; i++) {
+                        for (let i = 0; i < 7 && card && card.parentElement; i++) {
                             const parent = card.parentElement;
                             const otherAsins = new Set();
                             for (const sub of parent.querySelectorAll('[data-asin], a[href*="/dp/"]')) {
@@ -307,9 +306,6 @@ def firsatlari_cek(url: str, limit: int = 20) -> list[dict]:
                             return !Number.isNaN(val) && val >= 50 && val <= 500000;
                         });
                         if (priceMatches.length > 0) stats.hasPrice++;
-                        else if (rawTitle && stats.sampleMissingPrice.length < 3) {
-                            stats.sampleMissingPrice.push({ asin, title: rawTitle.slice(0, 40), lines: lines.slice(0, 5) });
-                        }
 
                         const discMatch = text.match(/%\s*(\d{1,2})\b/);
 
