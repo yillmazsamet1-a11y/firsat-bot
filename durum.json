@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 20:08:27",
-  "toplam_paylasim": 533,
-  "paylasilan_adet": 7,
-  "bulunan_link": 10,
+  "son_tarama": "2026-12-08 20:56:43",
+  "toplam_paylasim": 543,
+  "paylasilan_adet": 10,
+  "bulunan_link": 14,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 20:56:43",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 20:08:27",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-07 13:53:39",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-07 12:36:02",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı, Triple Black/Black, 42",
-    "satis": "90,00 TL",
-    "ind": "%12",
-    "eski": "3.132,90 TL",
-    "asin": "B0FRB89VR9",
-    "link": "https://www.amazon.com.tr/dp/B0FRB89VR9?tag=anlikiindirim-21",
+    "title": "Planetaryum Galaksi Projektörü Gece Lambası - 12 Adet Full HD Uzay Projeksiyon",
+    "satis": "3.141,00 TL",
+    "ind": "%10",
+    "eski": "3.490,00 TL",
+    "asin": "B0DZ153K64",
+    "link": "https://www.amazon.com.tr/dp/B0DZ153K64?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 20:08:27"
+    "zaman": "2026-12-08 20:56:43"
   },
   "son_paylasimlar": [
+    {
+      "title": "Planetaryum Galaksi Projektörü Gece Lambası - 12 Adet Full HD Uzay Projeksiyon",
+      "satis": "3.141,00 TL",
+      "ind": "%10",
+      "eski": "3.490,00 TL",
+      "asin": "B0DZ153K64",
+      "link": "https://www.amazon.com.tr/dp/B0DZ153K64?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
+    {
+      "title": "Karaca New Year Yılbaşı Sweater Deer Yeşil Kupa 400 ml",
+      "satis": "98,00 TL",
+      "ind": "%10",
+      "eski": "476,98 TL",
+      "asin": "B0HSRNN6MJ",
+      "link": "https://www.amazon.com.tr/dp/B0HSRNN6MJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
+    {
+      "title": "Rick and Morty 10th Anniversary Omnibus Vol. 5",
+      "satis": "62,00 TL",
+      "ind": "%14",
+      "eski": "4.008,62 TL",
+      "asin": "B0FCDCFPFQ",
+      "link": "https://www.amazon.com.tr/dp/B0FCDCFPFQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
+    {
+      "title": "Razer Mouse Dock Pro ve Şarj Yuvası - Razer Oyun Fareleri için (Manyetik Kablosuz",
+      "satis": "3.599,00 TL",
+      "ind": "%15",
+      "eski": "4.255,00 TL",
+      "asin": "B0B6JKSFZC",
+      "link": "https://www.amazon.com.tr/dp/B0B6JKSFZC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
+    {
+      "title": "adidas RESPONSE W Kadın Ayakkabı Düşük Bilek (Futbol Dışı), Gri, 36",
+      "satis": "2.264,00 TL",
+      "ind": "%17",
+      "eski": "2.715,23 TL",
+      "asin": "B0CYT91S6H",
+      "link": "https://www.amazon.com.tr/dp/B0CYT91S6H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
+    {
+      "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
+      "satis": "54,00 TL",
+      "ind": "%19",
+      "eski": "322,54 TL",
+      "asin": "B0C2D3XZNB",
+      "link": "https://www.amazon.com.tr/dp/B0C2D3XZNB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
+    {
+      "title": "Mcdodo CC-3110 Gana Serisi 90W 2C1A Araç İçi Çakmaklık Hızlı Araç Şarj Cihazı",
+      "satis": "929,00 TL",
+      "ind": "%26",
+      "eski": "1.249,00 TL",
+      "asin": "B00P5ZW8T6",
+      "link": "https://www.amazon.com.tr/dp/B00P5ZW8T6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
+    {
+      "title": "Tommy Hilfiger TJW OVS BADGE OXFORD SHIRT EXT Kadın Gömlek, Beyaz, S",
+      "satis": "2.394,00 TL",
+      "ind": "%38",
+      "eski": "3.888,66 TL",
+      "asin": "B0DLH71XX2",
+      "link": "https://www.amazon.com.tr/dp/B0DLH71XX2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
+    {
+      "title": "Hasuba Masaüstü Dokunmatik LED Işıklı Çoklu Grup Priz - 4 So…",
+      "satis": "80,00 TL",
+      "ind": "%89",
+      "eski": "748,80 TL",
+      "asin": "B0HP85NXV8",
+      "link": "https://www.amazon.com.tr/dp/B0HP85NXV8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
+    {
+      "title": "Perwoll Hassas Bakım Sıvı Çamaşır Deterjanı 3 x 3L (150 Yıkama) Renkli + Siyah +",
+      "satis": "50,00 TL",
+      "ind": "%93",
+      "eski": "730,50 TL",
+      "asin": "B0CL29MPKL",
+      "link": "https://www.amazon.com.tr/dp/B0CL29MPKL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:56:43"
+    },
     {
       "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı, Triple Black/Black, 42",
       "satis": "90,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CH49H9NZ?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 16:45:01"
-    },
-    {
-      "title": "Belkin UltraCharge 20000 mAh USB-C Kablolu ve Ekranlı Power Bank, Kum Rengi | 20K",
-      "satis": "96,00 TL",
-      "ind": "%16",
-      "eski": "2.063,96 TL",
-      "asin": "B0GXBH5ZFY",
-      "link": "https://www.amazon.com.tr/dp/B0GXBH5ZFY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 16:45:01"
-    },
-    {
-      "title": "TREND FOOD İnce öğütülmüş Badem Unu 1 kg",
-      "satis": "90,00 TL",
-      "ind": "%16",
-      "eski": "1.049,90 TL",
-      "asin": "B0DTKSN4DX",
-      "link": "https://www.amazon.com.tr/dp/B0DTKSN4DX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 16:45:01"
-    },
-    {
-      "title": "Mil-Tec Swiss Swisseye Raptor güvenlik gözlüğü, kauçuk siyah, tek boy",
-      "satis": "86,00 TL",
-      "ind": "%10",
-      "eski": "3.105,86 TL",
-      "asin": "B003SWZXPE",
-      "link": "https://www.amazon.com.tr/dp/B003SWZXPE?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 15:18:53"
-    },
-    {
-      "title": "Tommy Jeans tjm reg s flag hoodie Erkek Sweatshirt silver grey heather S",
-      "satis": "67,00 TL",
-      "ind": "%12",
-      "eski": "2.183,67 TL",
-      "asin": "B0CVS1ZD11",
-      "link": "https://www.amazon.com.tr/dp/B0CVS1ZD11?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 15:18:53"
-    },
-    {
-      "title": "Orret Home Kalorifer Petek Üstü Isı Yönlendirici, 70-134 cm Ayarlanabilir Radyatör",
-      "satis": "799,00 TL",
-      "ind": "%13",
-      "eski": "918,85 TL",
-      "asin": "B0HPL57RKJ",
-      "link": "https://www.amazon.com.tr/dp/B0HPL57RKJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 15:18:53"
-    },
-    {
-      "title": "GÖNDERİR Bağcıklı Hakiki Deri Sneaker, 41, DDMA85142870, Kahverengi, Erkek",
-      "satis": "60,00 TL",
-      "ind": "%98",
-      "eski": "3.624,60 TL",
-      "asin": "B0HB5LWSND",
-      "link": "https://www.amazon.com.tr/dp/B0HB5LWSND?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 15:18:53"
-    },
-    {
-      "title": "3’lü Valiz Seti Büyük + Orta + Kabin Boy Polikarbon Geniş Hacimli Darbe Dayanıklı 4",
-      "satis": "99,00 TL",
-      "ind": "%98",
-      "eski": "4.709,99 TL",
-      "asin": "B0FX1MRLR2",
-      "link": "https://www.amazon.com.tr/dp/B0FX1MRLR2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 15:18:53"
-    },
-    {
-      "title": "su kalite ölçüm cihazı | tds ve ph ölçüm cihazı",
-      "satis": "1.737,00 TL",
-      "ind": "%10",
-      "eski": "1.930,00 TL",
-      "asin": "B0H6JKCH2W",
-      "link": "https://www.amazon.com.tr/dp/B0H6JKCH2W?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 14:10:47"
-    },
-    {
-      "title": "AEE® Mini Şarjlı Hava Üfleyici ve Vakumlu El Süpürgesi – 110.000 RPM, 200W Güçlü",
-      "satis": "99,00 TL",
-      "ind": "%90",
-      "eski": "999,99 TL",
-      "asin": "B0FRY7YVC9",
-      "link": "https://www.amazon.com.tr/dp/B0FRY7YVC9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 14:10:47"
-    },
-    {
-      "title": "Under Armour unisex-yetişkin Micro Essentials Konteyner, (011) Mod Gri/Mod",
-      "satis": "63,00 TL",
-      "ind": "%95",
-      "eski": "1.317,63 TL",
-      "asin": "B0BJL9GCF3",
-      "link": "https://www.amazon.com.tr/dp/B0BJL9GCF3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 14:10:47"
     }
   ]
 }
