@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 16:45:01",
-  "toplam_paylasim": 516,
+  "son_tarama": "2026-12-08 17:49:56",
+  "toplam_paylasim": 521,
   "paylasilan_adet": 5,
-  "bulunan_link": 7,
+  "bulunan_link": 10,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 17:49:56",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 16:45:01",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-07 09:15:42",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-07 07:58:38",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "KAFT Gri Erkek Basic Regular Sweatshirt (Ruga - Storm)",
-    "satis": "2.240,00 TL",
+    "title": "Zsd-808 Kronometre",
+    "satis": "99,00 TL",
     "ind": "%10",
-    "eski": "2.490,00 TL",
-    "asin": "B0FVMF5QPK",
-    "link": "https://www.amazon.com.tr/dp/B0FVMF5QPK?tag=anlikiindirim-21",
+    "eski": "297,99 TL",
+    "asin": "B0DW7B5CGY",
+    "link": "https://www.amazon.com.tr/dp/B0DW7B5CGY?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 16:45:01"
+    "zaman": "2026-12-08 17:49:56"
   },
   "son_paylasimlar": [
+    {
+      "title": "Zsd-808 Kronometre",
+      "satis": "99,00 TL",
+      "ind": "%10",
+      "eski": "297,99 TL",
+      "asin": "B0DW7B5CGY",
+      "link": "https://www.amazon.com.tr/dp/B0DW7B5CGY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 17:49:56"
+    },
+    {
+      "title": "Mor Işık UV El Feneri, 20W Güçlü LED Işıklı, 365nm Mor Işık, 3000 mAh Yüksek Şarj",
+      "satis": "4.851,00 TL",
+      "ind": "%10",
+      "eski": "5.390,00 TL",
+      "asin": "B0HDM76PTM",
+      "link": "https://www.amazon.com.tr/dp/B0HDM76PTM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 17:49:56"
+    },
+    {
+      "title": "Vicloon Yeniden Kullanılabilir El Isıtıcıları, 2 ADET Anında El Isıtıcıları, Kırmızı",
+      "satis": "199,00 TL",
+      "ind": "%17",
+      "eski": "238,80 TL",
+      "asin": "B0BK8ZQBDX",
+      "link": "https://www.amazon.com.tr/dp/B0BK8ZQBDX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 17:49:56"
+    },
+    {
+      "title": "Tommy Hilfiger TJW PLATFORM SNEAKER LEATHER MC Kadın Spor Ayakkabı Black 41",
+      "satis": "90,00 TL",
+      "ind": "%46",
+      "eski": "4.096,90 TL",
+      "asin": "B0GF9Z62H1",
+      "link": "https://www.amazon.com.tr/dp/B0GF9Z62H1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 17:49:56"
+    },
+    {
+      "title": "Camper Kadın Krs K201837-010",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "5.536,98 TL",
+      "asin": "B0GPXVLYR1",
+      "link": "https://www.amazon.com.tr/dp/B0GPXVLYR1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 17:49:56"
+    },
     {
       "title": "KAFT Gri Erkek Basic Regular Sweatshirt (Ruga - Storm)",
       "satis": "2.240,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HFQCH21Z?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 13:07:52"
-    },
-    {
-      "title": "Calvin Klein WEBBING STRAP DOPP KIT Erkek Makyaj/Tıraş Çantası Black OS",
-      "satis": "94,00 TL",
-      "ind": "%13",
-      "eski": "1.832,94 TL",
-      "asin": "B0DT1LF6J6",
-      "link": "https://www.amazon.com.tr/dp/B0DT1LF6J6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
-    },
-    {
-      "title": "PUMA Puma Caven III TDP Unisex Yetişkin Spor Ayakkabı Black-Bordeaux Red-White 37.5",
-      "satis": "2.410,00 TL",
-      "ind": "%13",
-      "eski": "2.784,43 TL",
-      "asin": "B0GMSKBNV5",
-      "link": "https://www.amazon.com.tr/dp/B0GMSKBNV5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
-    },
-    {
-      "title": "Enshall Premium Şarjlı Kablosuz El Masaj Termal &Hava Kompresyonlu Terapi EL MASAJI",
-      "satis": "1.799,00 TL",
-      "ind": "%14",
-      "eski": "2.099,00 TL",
-      "asin": "B0HK52R5HR",
-      "link": "https://www.amazon.com.tr/dp/B0HK52R5HR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
-    },
-    {
-      "title": "Tüm RVK Mobilya Dekorasyon fı…",
-      "satis": "999,00 TL",
-      "ind": "%15",
-      "eski": "",
-      "asin": "B0G4HBKM3T",
-      "link": "https://www.amazon.com.tr/dp/B0G4HBKM3T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
-    },
-    {
-      "title": "AEE® 2 Çift Yarım Parmak Eldiven – Örme Siyah Unisex Eldiven | Kesik Parmak",
-      "satis": "99,00 TL",
-      "ind": "%17",
-      "eski": "119,99 TL",
-      "asin": "B0DJMLLNQB",
-      "link": "https://www.amazon.com.tr/dp/B0DJMLLNQB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
     }
   ]
 }
