@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-09 01:00:41",
-  "toplam_paylasim": 570,
-  "paylasilan_adet": 7,
-  "bulunan_link": 12,
+  "son_tarama": "2026-12-09 02:02:05",
+  "toplam_paylasim": 578,
+  "paylasilan_adet": 8,
+  "bulunan_link": 11,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 02:02:05",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 01:00:41",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-07 17:31:58",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-07 16:20:09",
-      "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Ren Geyiği Şerit LED Işık, 1.7 Metre Uzunluğunda, 10 Adet 12 Cm Geyikli Tasarım, Pil",
-    "satis": "2.421,00 TL",
-    "ind": "%10",
-    "eski": "2.690,00 TL",
-    "asin": "B0G1RK5WWV",
-    "link": "https://www.amazon.com.tr/dp/B0G1RK5WWV?tag=anlikiindirim-21",
+    "title": "Eti Canga Yerfıstığı Kaplı Kakaolu Kremalı Gofret 34 Gram x 16 Adet",
+    "satis": "93,00 TL",
+    "ind": "%17",
+    "eski": "283,93 TL",
+    "asin": "B0H6G9WFVP",
+    "link": "https://www.amazon.com.tr/dp/B0H6G9WFVP?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 01:00:41"
+    "zaman": "2026-12-09 02:02:05"
   },
   "son_paylasimlar": [
+    {
+      "title": "Eti Canga Yerfıstığı Kaplı Kakaolu Kremalı Gofret 34 Gram x 16 Adet",
+      "satis": "93,00 TL",
+      "ind": "%17",
+      "eski": "283,93 TL",
+      "asin": "B0H6G9WFVP",
+      "link": "https://www.amazon.com.tr/dp/B0H6G9WFVP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 02:02:05"
+    },
+    {
+      "title": "Puma GSK Home Jersey R. Jr w/o S. Unisex Çocuk Forma Red Rhythm-Intense Orange 5-6",
+      "satis": "99,00 TL",
+      "ind": "%20",
+      "eski": "1.999,99 TL",
+      "asin": "B0FGBBG2K2",
+      "link": "https://www.amazon.com.tr/dp/B0FGBBG2K2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 02:02:05"
+    },
+    {
+      "title": "SONOFF Zigbee/Thread USB Dongle | Dongle Plus MG24",
+      "satis": "56,00 TL",
+      "ind": "%30",
+      "eski": "2.091,56 TL",
+      "asin": "B0FMJD288B",
+      "link": "https://www.amazon.com.tr/dp/B0FMJD288B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 02:02:05"
+    },
+    {
+      "title": "Anta Walking-3 Erkek Gri Spor Ayakkabı",
+      "satis": "90,00 TL",
+      "ind": "%94",
+      "eski": "1.598,90 TL",
+      "asin": "B0HJGQCFHR",
+      "link": "https://www.amazon.com.tr/dp/B0HJGQCFHR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 02:02:05"
+    },
+    {
+      "title": "Busstier Asorti Renk Evcil Hayvan Tımar Makas Seti 4 Adet Kedi Köpek Berber Makası",
+      "satis": "90,00 TL",
+      "ind": "%96",
+      "eski": "2.248,90 TL",
+      "asin": "B0H4H3PC4S",
+      "link": "https://www.amazon.com.tr/dp/B0H4H3PC4S?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 02:02:05"
+    },
+    {
+      "title": "2’li Valiz Seti Büyük + Orta Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker Siyah 1081",
+      "satis": "99,00 TL",
+      "ind": "%96",
+      "eski": "2.534,99 TL",
+      "asin": "B0DP7Q7LK7",
+      "link": "https://www.amazon.com.tr/dp/B0DP7Q7LK7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 02:02:05"
+    },
+    {
+      "title": "Tommy Hilfiger TJW MUST CAMERA BAG Kadın Çapraz Askılı Çanta Black OS",
+      "satis": "56,00 TL",
+      "ind": "%98",
+      "eski": "2.386,56 TL",
+      "asin": "B08RZ7TW39",
+      "link": "https://www.amazon.com.tr/dp/B08RZ7TW39?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 02:02:05"
+    },
+    {
+      "title": "Calvin Klein ls matte bomber jacket Erkek Mont black M",
+      "satis": "99,00 TL",
+      "ind": "%98",
+      "eski": "4.128,99 TL",
+      "asin": "B0FJ8W2NXN",
+      "link": "https://www.amazon.com.tr/dp/B0FJ8W2NXN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 02:02:05"
+    },
     {
       "title": "Ren Geyiği Şerit LED Işık, 1.7 Metre Uzunluğunda, 10 Adet 12 Cm Geyikli Tasarım, Pil",
       "satis": "2.421,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H7SFMX16?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 23:08:39"
-    },
-    {
-      "title": "Reflex Crunchy Bubbles Kısırlaştırılmış Somonlu Yetişkin Kedi Maması 10 kg",
-      "satis": "57,00 TL",
-      "ind": "%13",
-      "eski": "1.175,57 TL",
-      "asin": "B0H841GJ5R",
-      "link": "https://www.amazon.com.tr/dp/B0H841GJ5R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 21:58:38"
-    },
-    {
-      "title": "Carl Jung'un Rüya Okulu",
-      "satis": "90,00 TL",
-      "ind": "%21",
-      "eski": "1.483,90 TL",
-      "asin": "6057125363",
-      "link": "https://www.amazon.com.tr/dp/6057125363?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 21:58:38"
-    },
-    {
-      "title": "Tommy Hilfiger TJM REG S FLAG CREW Erkek Sweatshirt Sandy Beige M",
-      "satis": "77,00 TL",
-      "ind": "%41",
-      "eski": "2.386,77 TL",
-      "asin": "B0GFGKZ1PH",
-      "link": "https://www.amazon.com.tr/dp/B0GFGKZ1PH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 21:58:38"
-    },
-    {
-      "title": "SANDISK Phone Drive, Flash Sürücü 2'si 1 arada, iPhone Bellek 64 GB (iPhone, iPad",
-      "satis": "62,00 TL",
-      "ind": "%96",
-      "eski": "1.746,62 TL",
-      "asin": "B0DDQJLVJW",
-      "link": "https://www.amazon.com.tr/dp/B0DDQJLVJW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 21:58:38"
-    },
-    {
-      "title": "Calvin Klein WEBBING 2X STRAP CAMERA BAG Kadın Çapraz Askılı Çanta Fudge OS",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "3.724,52 TL",
-      "asin": "B0GGBLL9DR",
-      "link": "https://www.amazon.com.tr/dp/B0GGBLL9DR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 21:58:38"
-    },
-    {
-      "title": "Planetaryum Galaksi Projektörü Gece Lambası - 12 Adet Full HD Uzay Projeksiyon",
-      "satis": "3.141,00 TL",
-      "ind": "%10",
-      "eski": "3.490,00 TL",
-      "asin": "B0DZ153K64",
-      "link": "https://www.amazon.com.tr/dp/B0DZ153K64?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
-    },
-    {
-      "title": "Karaca New Year Yılbaşı Sweater Deer Yeşil Kupa 400 ml",
-      "satis": "98,00 TL",
-      "ind": "%10",
-      "eski": "476,98 TL",
-      "asin": "B0HSRNN6MJ",
-      "link": "https://www.amazon.com.tr/dp/B0HSRNN6MJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
-    },
-    {
-      "title": "Rick and Morty 10th Anniversary Omnibus Vol. 5",
-      "satis": "62,00 TL",
-      "ind": "%14",
-      "eski": "4.008,62 TL",
-      "asin": "B0FCDCFPFQ",
-      "link": "https://www.amazon.com.tr/dp/B0FCDCFPFQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
     }
   ]
 }
