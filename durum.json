@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 05:59:47",
-  "toplam_paylasim": 443,
-  "paylasilan_adet": 9,
-  "bulunan_link": 12,
+  "son_tarama": "2026-12-08 07:06:34",
+  "toplam_paylasim": 454,
+  "paylasilan_adet": 11,
+  "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 07:06:34",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 05:59:47",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-06 23:43:09",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 22:53:38",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Kadın Halka Detaylı Düğümlü El ve Omuz Çantası | Çıkarılabilir Uzun Askı, Fermuarlı",
-    "satis": "765,00 TL",
+    "title": "Schulzz Corsair Void Corsair Void Pro Kablolu Kablosuz Yedek Kulaklık Pedi Süngeri",
+    "satis": "99,00 TL",
     "ind": "%10",
-    "eski": "850,00 TL",
-    "asin": "B0HF6HS856",
-    "link": "https://www.amazon.com.tr/dp/B0HF6HS856?tag=anlikiindirim-21",
+    "eski": "494,99 TL",
+    "asin": "B0D6BCJ7MP",
+    "link": "https://www.amazon.com.tr/dp/B0D6BCJ7MP?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 05:59:47"
+    "zaman": "2026-12-08 07:06:34"
   },
   "son_paylasimlar": [
+    {
+      "title": "Schulzz Corsair Void Corsair Void Pro Kablolu Kablosuz Yedek Kulaklık Pedi Süngeri",
+      "satis": "99,00 TL",
+      "ind": "%10",
+      "eski": "494,99 TL",
+      "asin": "B0D6BCJ7MP",
+      "link": "https://www.amazon.com.tr/dp/B0D6BCJ7MP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "Kurtuluş Projesi",
+      "satis": "50,00 TL",
+      "ind": "%13",
+      "eski": "280,50 TL",
+      "asin": "6257442397",
+      "link": "https://www.amazon.com.tr/dp/6257442397?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "AndOutdoor 203047 Buz Kramponu, Unisex, Siyah, Tek Beden",
+      "satis": "81,00 TL",
+      "ind": "%15",
+      "eski": "261,81 TL",
+      "asin": "B079Q11D75",
+      "link": "https://www.amazon.com.tr/dp/B079Q11D75?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "Ice Tea Tropik Meyve Soğuk Çay 250ml x 6 Adet",
+      "satis": "74,00 TL",
+      "ind": "%26",
+      "eski": "246,74 TL",
+      "asin": "B0HG1S517Y",
+      "link": "https://www.amazon.com.tr/dp/B0HG1S517Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "Ice Tea Limon Soğuk Çay 250ml x 6 Adet",
+      "satis": "74,00 TL",
+      "ind": "%26",
+      "eski": "246,74 TL",
+      "asin": "B0HG1ZYQ85",
+      "link": "https://www.amazon.com.tr/dp/B0HG1ZYQ85?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "Yanan Tanrı: Haşhaş Savaşı 3",
+      "satis": "50,00 TL",
+      "ind": "%28",
+      "eski": "346,50 TL",
+      "asin": "6258327443",
+      "link": "https://www.amazon.com.tr/dp/6258327443?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "Schwarzkopf Men Perfect 90 Siyah Erkek Saç Boyası 3’Lü Set + Tarak Hediyeli",
+      "satis": "88,00 TL",
+      "ind": "%44",
+      "eski": "440,88 TL",
+      "asin": "B0GPDLGV96",
+      "link": "https://www.amazon.com.tr/dp/B0GPDLGV96?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "Mim and More Vanilla Matcha - Vanilya Aromalı Matcha, 50 Gr",
+      "satis": "389,00 TL",
+      "ind": "%57",
+      "eski": "899,00 TL",
+      "asin": "B0DKP6LDGN",
+      "link": "https://www.amazon.com.tr/dp/B0DKP6LDGN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "Busstier 3 modlu akıllı kedi oyun topu, temizleme tuşlu pet tarağı",
+      "satis": "90,00 TL",
+      "ind": "%70",
+      "eski": "299,90 TL",
+      "asin": "B0HR6DWRVW",
+      "link": "https://www.amazon.com.tr/dp/B0HR6DWRVW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "Kyro tech İngiltere AB Seyahat Adaptörü, UK G Tip 3 Pin’den Av…",
+      "satis": "54,00 TL",
+      "ind": "%73",
+      "eski": "201,91 TL",
+      "asin": "B0FNQXHVQK",
+      "link": "https://www.amazon.com.tr/dp/B0FNQXHVQK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
+    {
+      "title": "Yılbaşı Ahşap Kapı Süsü Noel Kapı Süsü, Yılbaşı Süsü Yılbaşı Temalı Hediyeler (30-20",
+      "satis": "50,00 TL",
+      "ind": "%87",
+      "eski": "382,50 TL",
+      "asin": "B0HN5T6314",
+      "link": "https://www.amazon.com.tr/dp/B0HN5T6314?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 07:06:34"
+    },
     {
       "title": "Kadın Halka Detaylı Düğümlü El ve Omuz Çantası | Çıkarılabilir Uzun Askı, Fermuarlı",
       "satis": "765,00 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08QTXM6J7?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 03:36:09"
-    },
-    {
-      "title": "NPO Nicefeel FC1596 Taşınabilir,Şarjlı,Masajlı,Diş Teli/Protez Bakım Profesyonel",
-      "satis": "1.199,00 TL",
-      "ind": "%14",
-      "eski": "1.399,00 TL",
-      "asin": "B09RK71B4N",
-      "link": "https://www.amazon.com.tr/dp/B09RK71B4N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 02:38:04"
-    },
-    {
-      "title": "Calvin Klein Erkek Low Rise Trunk 3pk İç çamaşırı 1 Black / 1 Coblt Water / 1 Blue",
-      "satis": "86,00 TL",
-      "ind": "%15",
-      "eski": "1.388,86 TL",
-      "asin": "B07FMBSGW1",
-      "link": "https://www.amazon.com.tr/dp/B07FMBSGW1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 02:38:04"
-    },
-    {
-      "title": "Under Armour UA JET '23 Erkek Basketbol Ayakkabısı Mod Gray/Ares Red/White 44.5",
-      "satis": "3.042,00 TL",
-      "ind": "%28",
-      "eski": "4.205,00 TL",
-      "asin": "B0D15YWCZM",
-      "link": "https://www.amazon.com.tr/dp/B0D15YWCZM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 02:38:04"
-    },
-    {
-      "title": "American Tourister Urban Groove-Ug16 Backpack City Mono Sırt Çantası",
-      "satis": "2.465,00 TL",
-      "ind": "%22",
-      "eski": "3.170,90 TL",
-      "asin": "B0GWF2D22S",
-      "link": "https://www.amazon.com.tr/dp/B0GWF2D22S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 01:36:36"
-    },
-    {
-      "title": "Tommy Hilfiger S Flag Half Zip Erkek Sweatshirt Black XL",
-      "satis": "88,00 TL",
-      "ind": "%26",
-      "eski": "3.069,88 TL",
-      "asin": "B0DQGWW6N5",
-      "link": "https://www.amazon.com.tr/dp/B0DQGWW6N5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 01:36:36"
-    },
-    {
-      "title": "Karaca Forever Bone Solemon 24 Parça 6 Kişilik Yemek Takımı",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "2.998,99 TL",
-      "asin": "B0H4VXWGC6",
-      "link": "https://www.amazon.com.tr/dp/B0H4VXWGC6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 01:36:36"
-    },
-    {
-      "title": "Camper Erkek Pelotas K101070-004",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.748,52 TL",
-      "asin": "B0FH7G8FND",
-      "link": "https://www.amazon.com.tr/dp/B0FH7G8FND?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 01:36:36"
-    },
-    {
-      "title": "Kiwi Aprilla AHD-2151 Profesyonel Saç Kurutma Makinesi 2000 W, AC Motor, 2 Hız ve 2",
-      "satis": "99,00 TL",
-      "ind": "%12",
-      "eski": "758,99 TL",
-      "asin": "B0CM9G2LS4",
-      "link": "https://www.amazon.com.tr/dp/B0CM9G2LS4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 00:30:20"
-    },
-    {
-      "title": "Tefal EasyBake Alman Kek Kalıbı - Gri - 22 cm",
-      "satis": "699,00 TL",
-      "ind": "%13",
-      "eski": "799,90 TL",
-      "asin": "B09WVZFRN2",
-      "link": "https://www.amazon.com.tr/dp/B09WVZFRN2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 00:30:20"
-    },
-    {
-      "title": "Reflex Crunchy Bubbles Kısırlaştırılmış Somonlu Yetişkin Kedi Maması 10 kg",
-      "satis": "99,00 TL",
-      "ind": "%14",
-      "eski": "1.166,99 TL",
-      "asin": "B0H841GJ5R",
-      "link": "https://www.amazon.com.tr/dp/B0H841GJ5R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 00:30:20"
-    },
-    {
-      "title": "Tommy Hilfiger Essential Fleece Hoody Sweatshirt Erkek",
-      "satis": "59,00 TL",
-      "ind": "%20",
-      "eski": "2.724,59 TL",
-      "asin": "B0CSDN9P1K",
-      "link": "https://www.amazon.com.tr/dp/B0CSDN9P1K?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 00:30:20"
     }
   ]
 }
