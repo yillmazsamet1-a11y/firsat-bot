@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 02:38:04",
-  "toplam_paylasim": 424,
-  "paylasilan_adet": 3,
-  "bulunan_link": 7,
+  "son_tarama": "2026-12-08 03:36:09",
+  "toplam_paylasim": 426,
+  "paylasilan_adet": 2,
+  "bulunan_link": 6,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 03:36:09",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (6 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 02:38:04",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-06 21:03:50",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 20:14:21",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "NPO Nicefeel FC1596 Taşınabilir,Şarjlı,Masajlı,Diş Teli/Protez Bakım Profesyonel",
-    "satis": "1.199,00 TL",
-    "ind": "%14",
-    "eski": "1.399,00 TL",
-    "asin": "B09RK71B4N",
-    "link": "https://www.amazon.com.tr/dp/B09RK71B4N?tag=anlikiindirim-21",
+    "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
+    "satis": "2.599,00 TL",
+    "ind": "%12",
+    "eski": "2.969,00 TL",
+    "asin": "B0GF96F91R",
+    "link": "https://www.amazon.com.tr/dp/B0GF96F91R?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 02:38:04"
+    "zaman": "2026-12-08 03:36:09"
   },
   "son_paylasimlar": [
+    {
+      "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
+      "satis": "2.599,00 TL",
+      "ind": "%12",
+      "eski": "2.969,00 TL",
+      "asin": "B0GF96F91R",
+      "link": "https://www.amazon.com.tr/dp/B0GF96F91R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 03:36:09"
+    },
+    {
+      "title": "Tommy Hilfiger 3P TRUNK PRINT Erkek Boxer Rasp Juice/Red/Heart Flag Aop L",
+      "satis": "88,00 TL",
+      "ind": "%41",
+      "eski": "1.537,88 TL",
+      "asin": "B08QTXM6J7",
+      "link": "https://www.amazon.com.tr/dp/B08QTXM6J7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 03:36:09"
+    },
     {
       "title": "NPO Nicefeel FC1596 Taşınabilir,Şarjlı,Masajlı,Diş Teli/Protez Bakım Profesyonel",
       "satis": "1.199,00 TL",
@@ -445,26 +465,6 @@
       "eski": "2.680,95 TL",
       "asin": "B08FC66T96",
       "link": "https://www.amazon.com.tr/dp/B08FC66T96?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Lacivert 26046",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.820,99 TL",
-      "asin": "B0HN5247R1",
-      "link": "https://www.amazon.com.tr/dp/B0HN5247R1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 26034",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.820,99 TL",
-      "asin": "B0HNP24V4V",
-      "link": "https://www.amazon.com.tr/dp/B0HNP24V4V?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-07 21:48:45"
     }
