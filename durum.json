@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 13:07:52",
-  "toplam_paylasim": 500,
-  "paylasilan_adet": 9,
-  "bulunan_link": 13,
+  "son_tarama": "2026-12-08 14:10:47",
+  "toplam_paylasim": 506,
+  "paylasilan_adet": 6,
+  "bulunan_link": 11,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 14:10:47",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 13:07:52",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-07 05:40:08",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-07 04:28:23",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
-    "satis": "90,00 TL",
+    "title": "su kalite ölçüm cihazı | tds ve ph ölçüm cihazı",
+    "satis": "1.737,00 TL",
     "ind": "%10",
-    "eski": "627,90 TL",
-    "asin": "B09NZGRMZ7",
-    "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
+    "eski": "1.930,00 TL",
+    "asin": "B0H6JKCH2W",
+    "link": "https://www.amazon.com.tr/dp/B0H6JKCH2W?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 13:07:52"
+    "zaman": "2026-12-08 14:10:47"
   },
   "son_paylasimlar": [
+    {
+      "title": "su kalite ölçüm cihazı | tds ve ph ölçüm cihazı",
+      "satis": "1.737,00 TL",
+      "ind": "%10",
+      "eski": "1.930,00 TL",
+      "asin": "B0H6JKCH2W",
+      "link": "https://www.amazon.com.tr/dp/B0H6JKCH2W?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 14:10:47"
+    },
+    {
+      "title": "AEE® Mini Şarjlı Hava Üfleyici ve Vakumlu El Süpürgesi – 110.000 RPM, 200W Güçlü",
+      "satis": "99,00 TL",
+      "ind": "%90",
+      "eski": "999,99 TL",
+      "asin": "B0FRY7YVC9",
+      "link": "https://www.amazon.com.tr/dp/B0FRY7YVC9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 14:10:47"
+    },
+    {
+      "title": "Under Armour unisex-yetişkin Micro Essentials Konteyner, (011) Mod Gri/Mod",
+      "satis": "63,00 TL",
+      "ind": "%95",
+      "eski": "1.317,63 TL",
+      "asin": "B0BJL9GCF3",
+      "link": "https://www.amazon.com.tr/dp/B0BJL9GCF3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 14:10:47"
+    },
+    {
+      "title": "2'li Valiz Seti Polikarbon Büyük Boy – Orta Boy Valiz Petrol 1808",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.539,99 TL",
+      "asin": "B0DP389TK6",
+      "link": "https://www.amazon.com.tr/dp/B0DP389TK6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 14:10:47"
+    },
+    {
+      "title": "4’lü Valiz Seti Büyük + Orta + Kabin Boy + Makyaj ABS Geniş Hacimli Dayanıklı 4",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.886,99 TL",
+      "asin": "B0GVKS9NWD",
+      "link": "https://www.amazon.com.tr/dp/B0GVKS9NWD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 14:10:47"
+    },
+    {
+      "title": "Camper Chasis Erkek Ayakkabı Siyah 40",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B07P6M9J75",
+      "link": "https://www.amazon.com.tr/dp/B07P6M9J75?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 14:10:47"
+    },
     {
       "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
       "satis": "90,00 TL",
@@ -405,66 +465,6 @@
       "eski": "1.329,00 TL",
       "asin": "B0HKY1XBMT",
       "link": "https://www.amazon.com.tr/dp/B0HKY1XBMT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 10:52:27"
-    },
-    {
-      "title": "Kokteyl Shaker Seti, 10 Parça Paslanmaz Çelik Barmenlik Seti | Boston Shaker Dahil",
-      "satis": "1.440,00 TL",
-      "ind": "%10",
-      "eski": "1.600,00 TL",
-      "asin": "B0HLFW4Y7Z",
-      "link": "https://www.amazon.com.tr/dp/B0HLFW4Y7Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 10:52:27"
-    },
-    {
-      "title": "adidas Erkek GRAND COURT 2.0 Tenis Ayakkabısı, core black, 43 1/3 EU",
-      "satis": "1.887,00 TL",
-      "ind": "%11",
-      "eski": "2.126,18 TL",
-      "asin": "B0D3XCLK3D",
-      "link": "https://www.amazon.com.tr/dp/B0D3XCLK3D?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 10:52:27"
-    },
-    {
-      "title": "Fillikutum Büyük Boy Yılbaşı Çam Dalı 270 Cm Garland 200 Dal Süslemeleri Dahil",
-      "satis": "1.299,00 TL",
-      "ind": "%13",
-      "eski": "1.499,00 TL",
-      "asin": "B0DMTH25B4",
-      "link": "https://www.amazon.com.tr/dp/B0DMTH25B4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 10:52:27"
-    },
-    {
-      "title": "PUMA BMW MMS Small Wallet Unisex Yetişkin Cüzdan PUMA Black Tek Beden",
-      "satis": "1.129,00 TL",
-      "ind": "%22",
-      "eski": "1.444,50 TL",
-      "asin": "B0H79CF9XN",
-      "link": "https://www.amazon.com.tr/dp/B0H79CF9XN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 10:52:27"
-    },
-    {
-      "title": "TUDORS Relax Fit Yarım Fermuarlı Sweatshirt, XS, SW240002, Bordo, erkek",
-      "satis": "98,00 TL",
-      "ind": "%44",
-      "eski": "811,98 TL",
-      "asin": "B0GHNQHPZD",
-      "link": "https://www.amazon.com.tr/dp/B0GHNQHPZD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 10:52:27"
-    },
-    {
-      "title": "Busstier Isı Yalıtımlı Yemek Termosu ve Lunch Box Çantası, Vidalı Kapaklı PP Dış",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "448,90 TL",
-      "asin": "B0HH9CQ97F",
-      "link": "https://www.amazon.com.tr/dp/B0HH9CQ97F?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 10:52:27"
     }
