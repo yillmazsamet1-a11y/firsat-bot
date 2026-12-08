@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 05:00:44",
-  "toplam_paylasim": 434,
-  "paylasilan_adet": 8,
-  "bulunan_link": 9,
+  "son_tarama": "2026-12-08 05:59:47",
+  "toplam_paylasim": 443,
+  "paylasilan_adet": 9,
+  "bulunan_link": 12,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 05:59:47",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 05:00:44",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-06 22:53:38",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 21:57:25",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Rampage YORU TKL Siyah/Gri Type-C Bağlantılı OUTEMU Red Swich Q Mekanik Gaming",
-    "satis": "1.439,00 TL",
-    "ind": "%11",
-    "eski": "1.609,00 TL",
-    "asin": "B0FT923GX7",
-    "link": "https://www.amazon.com.tr/dp/B0FT923GX7?tag=anlikiindirim-21",
+    "title": "Kadın Halka Detaylı Düğümlü El ve Omuz Çantası | Çıkarılabilir Uzun Askı, Fermuarlı",
+    "satis": "765,00 TL",
+    "ind": "%10",
+    "eski": "850,00 TL",
+    "asin": "B0HF6HS856",
+    "link": "https://www.amazon.com.tr/dp/B0HF6HS856?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 05:00:44"
+    "zaman": "2026-12-08 05:59:47"
   },
   "son_paylasimlar": [
+    {
+      "title": "Kadın Halka Detaylı Düğümlü El ve Omuz Çantası | Çıkarılabilir Uzun Askı, Fermuarlı",
+      "satis": "765,00 TL",
+      "ind": "%10",
+      "eski": "850,00 TL",
+      "asin": "B0HF6HS856",
+      "link": "https://www.amazon.com.tr/dp/B0HF6HS856?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:59:47"
+    },
+    {
+      "title": "SUVAY Bambu Desen Sıvı Geçirmez Alez – Ultra Sessiz Fitted Yatak Koruyucu, Nefes",
+      "satis": "99,00 TL",
+      "ind": "%10",
+      "eski": "341,99 TL",
+      "asin": "B0H4WWJKSZ",
+      "link": "https://www.amazon.com.tr/dp/B0H4WWJKSZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:59:47"
+    },
+    {
+      "title": "CARL’IN KIYAMET SENARYOSU (Karton Kapak)",
+      "satis": "80,00 TL",
+      "ind": "%13",
+      "eski": "268,80 TL",
+      "asin": "6259154879",
+      "link": "https://www.amazon.com.tr/dp/6259154879?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:59:47"
+    },
+    {
+      "title": "Orret Home 100 Adet Kablo Bağı Seti, Amerikan Kelepçesi, Cırt Elektrik Kablo Bağı",
+      "satis": "90,00 TL",
+      "ind": "%30",
+      "eski": "128,90 TL",
+      "asin": "B0DMW81WT4",
+      "link": "https://www.amazon.com.tr/dp/B0DMW81WT4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:59:47"
+    },
+    {
+      "title": "Kütahya Home Seramik Sufle Kabı 4'lü Kutulu Set, 10 cm Çap,…",
+      "satis": "95,00 TL",
+      "ind": "%66",
+      "eski": "279,95 TL",
+      "asin": "B0HR1Z8G4F",
+      "link": "https://www.amazon.com.tr/dp/B0HR1Z8G4F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:59:47"
+    },
+    {
+      "title": "DİJİTAL Baskül Bluetooth Vücut Analizi -Dijital Akıllı Tartı-Yağ Ölçer Tartı Akıllı",
+      "satis": "80,00 TL",
+      "ind": "%72",
+      "eski": "284,80 TL",
+      "asin": "B0DJDPS77B",
+      "link": "https://www.amazon.com.tr/dp/B0DJDPS77B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:59:47"
+    },
+    {
+      "title": "Men Perfect Schwarzkopf Men Perfect Saç Boyası 70- Koyu Kahve-Kolay Ve Hızlı Beyaz",
+      "satis": "62,00 TL",
+      "ind": "%88",
+      "eski": "498,62 TL",
+      "asin": "B0GPD7Y2XT",
+      "link": "https://www.amazon.com.tr/dp/B0GPD7Y2XT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:59:47"
+    },
+    {
+      "title": "32 Parça Farklı Fırça Uçlarına Sahip Guaj Akrilik Sulu ve Yağlı Boyaya Uygun Fırça",
+      "satis": "90,00 TL",
+      "ind": "%89",
+      "eski": "793,90 TL",
+      "asin": "B0DDHMZKNP",
+      "link": "https://www.amazon.com.tr/dp/B0DDHMZKNP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:59:47"
+    },
+    {
+      "title": "Bej Oversize Sweatshirt 50308055 VR011",
+      "satis": "66,00 TL",
+      "ind": "%92",
+      "eski": "849,66 TL",
+      "asin": "B0GV9MW1TT",
+      "link": "https://www.amazon.com.tr/dp/B0GV9MW1TT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:59:47"
+    },
     {
       "title": "Rampage YORU TKL Siyah/Gri Type-C Bağlantılı OUTEMU Red Swich Q Mekanik Gaming",
       "satis": "1.439,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CSDN9P1K?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 00:30:20"
-    },
-    {
-      "title": "Tommy Jeans tjm original stretch shirt Erkek SHIRT lavender lustre XL",
-      "satis": "52,00 TL",
-      "ind": "%35",
-      "eski": "1.876,52 TL",
-      "asin": "B07774JD2W",
-      "link": "https://www.amazon.com.tr/dp/B07774JD2W?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 00:30:20"
-    },
-    {
-      "title": "Jouis Şemsiye Protokol 24 Telli Baston Şemsiye Teflon Kaplama Uv Koruma, Rüzgar",
-      "satis": "80,00 TL",
-      "ind": "%90",
-      "eski": "824,80 TL",
-      "asin": "B0HLTBZ56V",
-      "link": "https://www.amazon.com.tr/dp/B0HLTBZ56V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 00:30:20"
-    },
-    {
-      "title": "Metis Ajanda 2027: Eşyanın Aynasından",
-      "satis": "136,00 TL",
-      "ind": "%11",
-      "eski": "153,60 TL",
-      "asin": "6053164844",
-      "link": "https://www.amazon.com.tr/dp/6053164844?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 23:24:37"
-    },
-    {
-      "title": "Tommy Hilfiger TJW MUST TOTE Kadın Tote Çanta Black OS",
-      "satis": "85,00 TL",
-      "ind": "%16",
-      "eski": "2.958,85 TL",
-      "asin": "B0FVYDRQMW",
-      "link": "https://www.amazon.com.tr/dp/B0FVYDRQMW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 23:24:37"
-    },
-    {
-      "title": "+2 renk/desen",
-      "satis": "52,00 TL",
-      "ind": "%93",
-      "eski": "705,52 TL",
-      "asin": "B0FGQCDWLG",
-      "link": "https://www.amazon.com.tr/dp/B0FGQCDWLG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 23:24:37"
-    },
-    {
-      "title": "3’li Valiz Seti Büyük + Orta + Kabin Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.329,99 TL",
-      "asin": "B0DK7487WC",
-      "link": "https://www.amazon.com.tr/dp/B0DK7487WC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 23:24:37"
-    },
-    {
-      "title": "Everlast Ny Street Füme Erkek Eşofman Altı",
-      "satis": "50,00 TL",
-      "ind": "%98",
-      "eski": "2.745,50 TL",
-      "asin": "B0H82K49MX",
-      "link": "https://www.amazon.com.tr/dp/B0H82K49MX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 23:24:37"
-    },
-    {
-      "title": "Camper Erkek Runner Four Ayakkabı Siyah 41 EU",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0DQWQP9G4",
-      "link": "https://www.amazon.com.tr/dp/B0DQWQP9G4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 23:24:37"
-    },
-    {
-      "title": "KAFT Mor Unisex Ribana Örgü Bere (Kapelo - Plum)",
-      "satis": "800,00 TL",
-      "ind": "%10",
-      "eski": "890,00 TL",
-      "asin": "B0FT1F9P47",
-      "link": "https://www.amazon.com.tr/dp/B0FT1F9P47?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
     }
   ]
 }
