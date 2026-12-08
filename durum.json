@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 11:56:04",
-  "toplam_paylasim": 491,
-  "paylasilan_adet": 14,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-08 13:07:52",
+  "toplam_paylasim": 500,
+  "paylasilan_adet": 9,
+  "bulunan_link": 13,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 13:07:52",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 11:56:04",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-07 04:28:23",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-07 03:08:04",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Calvin Klein WEBBING STRAP DOPP KIT Erkek Makyaj/Tıraş Çantası Black OS",
-    "satis": "94,00 TL",
-    "ind": "%13",
-    "eski": "1.832,94 TL",
-    "asin": "B0DT1LF6J6",
-    "link": "https://www.amazon.com.tr/dp/B0DT1LF6J6?tag=anlikiindirim-21",
+    "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
+    "satis": "90,00 TL",
+    "ind": "%10",
+    "eski": "627,90 TL",
+    "asin": "B09NZGRMZ7",
+    "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 11:56:04"
+    "zaman": "2026-12-08 13:07:52"
   },
   "son_paylasimlar": [
+    {
+      "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "627,90 TL",
+      "asin": "B09NZGRMZ7",
+      "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 13:07:52"
+    },
+    {
+      "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri M, L, XL",
+      "satis": "891,00 TL",
+      "ind": "%10",
+      "eski": "990,00 TL",
+      "asin": "B0GYFFNGV9",
+      "link": "https://www.amazon.com.tr/dp/B0GYFFNGV9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 13:07:52"
+    },
+    {
+      "title": "SOGUD Duş Başlığı Filtresi - 35 Aşamalı Duş Su Filtresi - Klor Kireç Tortu Pas",
+      "satis": "99,00 TL",
+      "ind": "%10",
+      "eski": "1.169,99 TL",
+      "asin": "B0H3HJ9TZZ",
+      "link": "https://www.amazon.com.tr/dp/B0H3HJ9TZZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 13:07:52"
+    },
+    {
+      "title": "PUMA Puma Club II Unisex Yetişkin Spor Ayakkabı, Amarena-PUMA White, 36",
+      "satis": "2.249,00 TL",
+      "ind": "%11",
+      "eski": "2.540,81 TL",
+      "asin": "B0F6357CD8",
+      "link": "https://www.amazon.com.tr/dp/B0F6357CD8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 13:07:52"
+    },
+    {
+      "title": "Tommy Hilfiger Erkek ETON TRIFOLD Cüzdan Black Tek Beden",
+      "satis": "54,00 TL",
+      "ind": "%11",
+      "eski": "2.426,54 TL",
+      "asin": "B00X0W9SGW",
+      "link": "https://www.amazon.com.tr/dp/B00X0W9SGW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 13:07:52"
+    },
+    {
+      "title": "PUMA Court Classic Clean Unisex Yetişkin Spor Ayakkabı PUMA White-Cool Light Gray 38",
+      "satis": "1.896,00 TL",
+      "ind": "%15",
+      "eski": "2.238,00 TL",
+      "asin": "B0D2KHYHWP",
+      "link": "https://www.amazon.com.tr/dp/B0D2KHYHWP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 13:07:52"
+    },
+    {
+      "title": "Star Wars: Revenge of the Sith: Episode III (Deluxe Edition)",
+      "satis": "69,00 TL",
+      "ind": "%17",
+      "eski": "2.079,69 TL",
+      "asin": "B0F1XFPRYG",
+      "link": "https://www.amazon.com.tr/dp/B0F1XFPRYG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 13:07:52"
+    },
+    {
+      "title": "MERRELL Morphlite Kadın Koşu/Fitness Ayakkabı, Beyaz/Flare, 41",
+      "satis": "3.245,00 TL",
+      "ind": "%24",
+      "eski": "4.264,00 TL",
+      "asin": "B0DMTGTQ4F",
+      "link": "https://www.amazon.com.tr/dp/B0DMTGTQ4F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 13:07:52"
+    },
+    {
+      "title": "Çağla Kapüşonlu Şişme Mont Klasik Stil 50310161 VR255",
+      "satis": "66,00 TL",
+      "ind": "%98",
+      "eski": "3.399,66 TL",
+      "asin": "B0HFQCH21Z",
+      "link": "https://www.amazon.com.tr/dp/B0HFQCH21Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 13:07:52"
+    },
     {
       "title": "Calvin Klein WEBBING STRAP DOPP KIT Erkek Makyaj/Tıraş Çantası Black OS",
       "satis": "94,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HH9CQ97F?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 10:52:27"
-    },
-    {
-      "title": "Papilla Redio Cingöz Tava - Yanmaz Yapışmaz Kırmızı Pankek, Krep ve Yumurta Tavası",
-      "satis": "95,00 TL",
-      "ind": "%81",
-      "eski": "499,95 TL",
-      "asin": "B0H263T5Y3",
-      "link": "https://www.amazon.com.tr/dp/B0H263T5Y3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 10:52:27"
-    },
-    {
-      "title": "Calvin Klein 3 EVA RUNNER MESH Erkek Spor Ayakkabı Black/Bright White 43",
-      "satis": "76,00 TL",
-      "ind": "%97",
-      "eski": "2.260,76 TL",
-      "asin": "B0D7HYHJ3M",
-      "link": "https://www.amazon.com.tr/dp/B0D7HYHJ3M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 10:52:27"
-    },
-    {
-      "title": "pawdaz Matatabi - Dıno (40x12cm) Bol Sesli, Bol Kokulu Kedi Oyuncağı (Pembe)",
-      "satis": "522,00 TL",
-      "ind": "%10",
-      "eski": "580,00 TL",
-      "asin": "B0BZFHD6HW",
-      "link": "https://www.amazon.com.tr/dp/B0BZFHD6HW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 09:22:02"
-    },
-    {
-      "title": "Spigen iPhone 18 Pro Max / 18 Pro ile Uyumlu Kamera Lens Koruyucu Cam Kolay Kurulum",
-      "satis": "899,00 TL",
-      "ind": "%10",
-      "eski": "999,00 TL",
-      "asin": "B0H4J4N5YH",
-      "link": "https://www.amazon.com.tr/dp/B0H4J4N5YH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 09:22:02"
-    },
-    {
-      "title": "5 Çift Pamuklu KUTULU Tenis Çorap Soket Boy - Unisex, Pam…",
-      "satis": "299,00 TL",
-      "ind": "%17",
-      "eski": "358,20 TL",
-      "asin": "B0F5QWRTCT",
-      "link": "https://www.amazon.com.tr/dp/B0F5QWRTCT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 09:22:02"
-    },
-    {
-      "title": "AEE® Uzun Yarım Yamuk Kargaburun Olta Pensesi 28 cm – Paslanmaz Çelik Balıkçılık",
-      "satis": "99,00 TL",
-      "ind": "%78",
-      "eski": "459,99 TL",
-      "asin": "B0GMXRHLQX",
-      "link": "https://www.amazon.com.tr/dp/B0GMXRHLQX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 09:22:02"
-    },
-    {
-      "title": "Deconox Borosilikat Cam Sürahi 2 Litre, Çelik Kapaklı, Desenli Şeffaf Gövde, Cam",
-      "satis": "95,00 TL",
-      "ind": "%79",
-      "eski": "449,95 TL",
-      "asin": "B0HQK23TWH",
-      "link": "https://www.amazon.com.tr/dp/B0HQK23TWH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 09:22:02"
-    },
-    {
-      "title": "AEE® 5’i 1 Arada Çok Fonksiyonlu Pense (215mm) | CR-V Krom Vanadyum Çelik | Tel",
-      "satis": "99,00 TL",
-      "ind": "%79",
-      "eski": "469,99 TL",
-      "asin": "B0GC7HH18W",
-      "link": "https://www.amazon.com.tr/dp/B0GC7HH18W?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 09:22:02"
-    },
-    {
-      "title": "ABC DETERJAN Matik Beyazlar & Renkliler 8 Kg",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "451,90 TL",
-      "asin": "B09RWWGG1T",
-      "link": "https://www.amazon.com.tr/dp/B09RWWGG1T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 09:22:02"
     }
   ]
 }
