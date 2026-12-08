@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 08:15:37",
-  "toplam_paylasim": 457,
-  "paylasilan_adet": 3,
-  "bulunan_link": 12,
+  "son_tarama": "2026-12-08 09:22:02",
+  "toplam_paylasim": 468,
+  "paylasilan_adet": 11,
+  "bulunan_link": 13,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 09:22:02",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 08:15:37",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-07 01:26:38",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-07 00:32:36",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, 1Metre, REMORAX Wahoo (1Ad x 1Metre",
-    "satis": "91,00 TL",
+    "title": "pawdaz Matatabi - Dıno (40x12cm) Bol Sesli, Bol Kokulu Kedi Oyuncağı (Pembe)",
+    "satis": "522,00 TL",
     "ind": "%10",
-    "eski": "170,91 TL",
-    "asin": "B0GVZM6GKX",
-    "link": "https://www.amazon.com.tr/dp/B0GVZM6GKX?tag=anlikiindirim-21",
+    "eski": "580,00 TL",
+    "asin": "B0BZFHD6HW",
+    "link": "https://www.amazon.com.tr/dp/B0BZFHD6HW?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 08:15:37"
+    "zaman": "2026-12-08 09:22:02"
   },
   "son_paylasimlar": [
+    {
+      "title": "pawdaz Matatabi - Dıno (40x12cm) Bol Sesli, Bol Kokulu Kedi Oyuncağı (Pembe)",
+      "satis": "522,00 TL",
+      "ind": "%10",
+      "eski": "580,00 TL",
+      "asin": "B0BZFHD6HW",
+      "link": "https://www.amazon.com.tr/dp/B0BZFHD6HW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "Spigen iPhone 18 Pro Max / 18 Pro ile Uyumlu Kamera Lens Koruyucu Cam Kolay Kurulum",
+      "satis": "899,00 TL",
+      "ind": "%10",
+      "eski": "999,00 TL",
+      "asin": "B0H4J4N5YH",
+      "link": "https://www.amazon.com.tr/dp/B0H4J4N5YH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "5 Çift Pamuklu KUTULU Tenis Çorap Soket Boy - Unisex, Pam…",
+      "satis": "299,00 TL",
+      "ind": "%17",
+      "eski": "358,20 TL",
+      "asin": "B0F5QWRTCT",
+      "link": "https://www.amazon.com.tr/dp/B0F5QWRTCT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "AEE® Uzun Yarım Yamuk Kargaburun Olta Pensesi 28 cm – Paslanmaz Çelik Balıkçılık",
+      "satis": "99,00 TL",
+      "ind": "%78",
+      "eski": "459,99 TL",
+      "asin": "B0GMXRHLQX",
+      "link": "https://www.amazon.com.tr/dp/B0GMXRHLQX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "Deconox Borosilikat Cam Sürahi 2 Litre, Çelik Kapaklı, Desenli Şeffaf Gövde, Cam",
+      "satis": "95,00 TL",
+      "ind": "%79",
+      "eski": "449,95 TL",
+      "asin": "B0HQK23TWH",
+      "link": "https://www.amazon.com.tr/dp/B0HQK23TWH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "AEE® 5’i 1 Arada Çok Fonksiyonlu Pense (215mm) | CR-V Krom Vanadyum Çelik | Tel",
+      "satis": "99,00 TL",
+      "ind": "%79",
+      "eski": "469,99 TL",
+      "asin": "B0GC7HH18W",
+      "link": "https://www.amazon.com.tr/dp/B0GC7HH18W?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "ABC DETERJAN Matik Beyazlar & Renkliler 8 Kg",
+      "satis": "90,00 TL",
+      "ind": "%80",
+      "eski": "451,90 TL",
+      "asin": "B09RWWGG1T",
+      "link": "https://www.amazon.com.tr/dp/B09RWWGG1T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "Deconox Ayaklı Çift Taraflı Makyaj Aynası, Normal ve Büyüteçli Yüzey, 360° Döner",
+      "satis": "95,00 TL",
+      "ind": "%81",
+      "eski": "499,95 TL",
+      "asin": "B0HGBNYP3K",
+      "link": "https://www.amazon.com.tr/dp/B0HGBNYP3K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "Karaca x Galatasaray Lisanslı 2 Kişilik Çay Fincan Takımı 230 ml",
+      "satis": "98,00 TL",
+      "ind": "%84",
+      "eski": "599,98 TL",
+      "asin": "B0H7JSDL6J",
+      "link": "https://www.amazon.com.tr/dp/B0H7JSDL6J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "Busstier Paslanmaz Çelik Taşınabilir Kedi Köpek Su Şişesi…",
+      "satis": "90,00 TL",
+      "ind": "%86",
+      "eski": "628,90 TL",
+      "asin": "B0HF13X6R5",
+      "link": "https://www.amazon.com.tr/dp/B0HF13X6R5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
+    {
+      "title": "Real 300 Parça Profesyonel Matkap Ucu, Aksesuar Takımı Taşınabilir Çantalı, Metal",
+      "satis": "67,00 TL",
+      "ind": "%89",
+      "eski": "583,94 TL",
+      "asin": "B0FJLX5LQ3",
+      "link": "https://www.amazon.com.tr/dp/B0FJLX5LQ3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 09:22:02"
+    },
     {
       "title": "Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, 1Metre, REMORAX Wahoo (1Ad x 1Metre",
       "satis": "91,00 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HR1Z8G4F?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 05:59:47"
-    },
-    {
-      "title": "DİJİTAL Baskül Bluetooth Vücut Analizi -Dijital Akıllı Tartı-Yağ Ölçer Tartı Akıllı",
-      "satis": "80,00 TL",
-      "ind": "%72",
-      "eski": "284,80 TL",
-      "asin": "B0DJDPS77B",
-      "link": "https://www.amazon.com.tr/dp/B0DJDPS77B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:59:47"
-    },
-    {
-      "title": "Men Perfect Schwarzkopf Men Perfect Saç Boyası 70- Koyu Kahve-Kolay Ve Hızlı Beyaz",
-      "satis": "62,00 TL",
-      "ind": "%88",
-      "eski": "498,62 TL",
-      "asin": "B0GPD7Y2XT",
-      "link": "https://www.amazon.com.tr/dp/B0GPD7Y2XT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:59:47"
-    },
-    {
-      "title": "32 Parça Farklı Fırça Uçlarına Sahip Guaj Akrilik Sulu ve Yağlı Boyaya Uygun Fırça",
-      "satis": "90,00 TL",
-      "ind": "%89",
-      "eski": "793,90 TL",
-      "asin": "B0DDHMZKNP",
-      "link": "https://www.amazon.com.tr/dp/B0DDHMZKNP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:59:47"
-    },
-    {
-      "title": "Bej Oversize Sweatshirt 50308055 VR011",
-      "satis": "66,00 TL",
-      "ind": "%92",
-      "eski": "849,66 TL",
-      "asin": "B0GV9MW1TT",
-      "link": "https://www.amazon.com.tr/dp/B0GV9MW1TT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:59:47"
-    },
-    {
-      "title": "Rampage YORU TKL Siyah/Gri Type-C Bağlantılı OUTEMU Red Swich Q Mekanik Gaming",
-      "satis": "1.439,00 TL",
-      "ind": "%11",
-      "eski": "1.609,00 TL",
-      "asin": "B0FT923GX7",
-      "link": "https://www.amazon.com.tr/dp/B0FT923GX7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:00:44"
-    },
-    {
-      "title": "SONOFF S60 ZigBee Akıllı Priz | S60ZB",
-      "satis": "51,00 TL",
-      "ind": "%22",
-      "eski": "918,51 TL",
-      "asin": "B0FDWG2R1F",
-      "link": "https://www.amazon.com.tr/dp/B0FDWG2R1F?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:00:44"
-    },
-    {
-      "title": "Sleepy Natural Yenidoğan Islak Bebek Bakım Havlusu 24X90 Adet",
-      "satis": "1.336,00 TL",
-      "ind": "%26",
-      "eski": "1.799,90 TL",
-      "asin": "B09YYPX2GC",
-      "link": "https://www.amazon.com.tr/dp/B09YYPX2GC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:00:44"
-    },
-    {
-      "title": "Essence Expressence Kurutucu Damla",
-      "satis": "90,00 TL",
-      "ind": "%42",
-      "eski": "154,90 TL",
-      "asin": "B0050NUCX2",
-      "link": "https://www.amazon.com.tr/dp/B0050NUCX2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:00:44"
-    },
-    {
-      "title": "Deconox One Click Mop Paleti 4XL Büyük Palet 32cm, 8 Adet Bez Hediyeli, Asansörlü",
-      "satis": "94,00 TL",
-      "ind": "%81",
-      "eski": "493,94 TL",
-      "asin": "B0FDMJVSP4",
-      "link": "https://www.amazon.com.tr/dp/B0FDMJVSP4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:00:44"
-    },
-    {
-      "title": "BY COMEOR Erkek Fermuar Cep Nakış Detaylı Düz Paça Rahat Kesim Eşofman Altı (Siyah",
-      "satis": "83,00 TL",
-      "ind": "%85",
-      "eski": "547,83 TL",
-      "asin": "B0D9YFPF57",
-      "link": "https://www.amazon.com.tr/dp/B0D9YFPF57?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:00:44"
-    },
-    {
-      "title": "Robeve Fulltech FTR40 Teleskopik Çoklu Priz Aşırı Gerilim Korumalı Uzatma Prizi",
-      "satis": "90,00 TL",
-      "ind": "%91",
-      "eski": "1.049,90 TL",
-      "asin": "B0HPCRW5QF",
-      "link": "https://www.amazon.com.tr/dp/B0HPCRW5QF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:00:44"
     }
   ]
 }
