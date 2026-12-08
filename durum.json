@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 17:49:56",
-  "toplam_paylasim": 521,
+  "son_tarama": "2026-12-08 18:50:54",
+  "toplam_paylasim": 526,
   "paylasilan_adet": 5,
-  "bulunan_link": 10,
+  "bulunan_link": 11,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 18:50:54",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 17:49:56",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-07 11:04:11",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-07 09:15:42",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Zsd-808 Kronometre",
-    "satis": "99,00 TL",
-    "ind": "%10",
-    "eski": "297,99 TL",
-    "asin": "B0DW7B5CGY",
-    "link": "https://www.amazon.com.tr/dp/B0DW7B5CGY?tag=anlikiindirim-21",
+    "title": "Papilla Argos 3 Parça Karnıyarık Tencere ve Tava Seti - 26 cm Ortak Cam Kapaklı Gri",
+    "satis": "50,00 TL",
+    "ind": "%14",
+    "eski": "863,50 TL",
+    "asin": "B0GRSHXYYK",
+    "link": "https://www.amazon.com.tr/dp/B0GRSHXYYK?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 17:49:56"
+    "zaman": "2026-12-08 18:50:54"
   },
   "son_paylasimlar": [
+    {
+      "title": "Papilla Argos 3 Parça Karnıyarık Tencere ve Tava Seti - 26 cm Ortak Cam Kapaklı Gri",
+      "satis": "50,00 TL",
+      "ind": "%14",
+      "eski": "863,50 TL",
+      "asin": "B0GRSHXYYK",
+      "link": "https://www.amazon.com.tr/dp/B0GRSHXYYK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 18:50:54"
+    },
+    {
+      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst white/white/white M",
+      "satis": "78,00 TL",
+      "ind": "%33",
+      "eski": "1.821,78 TL",
+      "asin": "B0FFZMHGWC",
+      "link": "https://www.amazon.com.tr/dp/B0FFZMHGWC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 18:50:54"
+    },
+    {
+      "title": "Calvin Klein LS EU 350TERRY MONOGRAM HOODIE Erkek Sweatshirt Dark Sapphire S",
+      "satis": "58,00 TL",
+      "ind": "%98",
+      "eski": "2.556,58 TL",
+      "asin": "B0FB9BC55H",
+      "link": "https://www.amazon.com.tr/dp/B0FB9BC55H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 18:50:54"
+    },
+    {
+      "title": "Calvin Klein HIKE RUNNER LACE UP SU MESH Erkek Spor Ayakkabı Bright White/Black 41",
+      "satis": "90,00 TL",
+      "ind": "%98",
+      "eski": "4.096,90 TL",
+      "asin": "B0H6XMND7F",
+      "link": "https://www.amazon.com.tr/dp/B0H6XMND7F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 18:50:54"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B0741ZWDSF",
+      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 18:50:54"
+    },
     {
       "title": "Zsd-808 Kronometre",
       "satis": "99,00 TL",
@@ -415,56 +465,6 @@
       "eski": "2.540,81 TL",
       "asin": "B0F6357CD8",
       "link": "https://www.amazon.com.tr/dp/B0F6357CD8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 13:07:52"
-    },
-    {
-      "title": "Tommy Hilfiger Erkek ETON TRIFOLD Cüzdan Black Tek Beden",
-      "satis": "54,00 TL",
-      "ind": "%11",
-      "eski": "2.426,54 TL",
-      "asin": "B00X0W9SGW",
-      "link": "https://www.amazon.com.tr/dp/B00X0W9SGW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 13:07:52"
-    },
-    {
-      "title": "PUMA Court Classic Clean Unisex Yetişkin Spor Ayakkabı PUMA White-Cool Light Gray 38",
-      "satis": "1.896,00 TL",
-      "ind": "%15",
-      "eski": "2.238,00 TL",
-      "asin": "B0D2KHYHWP",
-      "link": "https://www.amazon.com.tr/dp/B0D2KHYHWP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 13:07:52"
-    },
-    {
-      "title": "Star Wars: Revenge of the Sith: Episode III (Deluxe Edition)",
-      "satis": "69,00 TL",
-      "ind": "%17",
-      "eski": "2.079,69 TL",
-      "asin": "B0F1XFPRYG",
-      "link": "https://www.amazon.com.tr/dp/B0F1XFPRYG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 13:07:52"
-    },
-    {
-      "title": "MERRELL Morphlite Kadın Koşu/Fitness Ayakkabı, Beyaz/Flare, 41",
-      "satis": "3.245,00 TL",
-      "ind": "%24",
-      "eski": "4.264,00 TL",
-      "asin": "B0DMTGTQ4F",
-      "link": "https://www.amazon.com.tr/dp/B0DMTGTQ4F?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 13:07:52"
-    },
-    {
-      "title": "Çağla Kapüşonlu Şişme Mont Klasik Stil 50310161 VR255",
-      "satis": "66,00 TL",
-      "ind": "%98",
-      "eski": "3.399,66 TL",
-      "asin": "B0HFQCH21Z",
-      "link": "https://www.amazon.com.tr/dp/B0HFQCH21Z?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 13:07:52"
     }
