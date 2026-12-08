@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 18:50:54",
-  "toplam_paylasim": 526,
-  "paylasilan_adet": 5,
-  "bulunan_link": 11,
+  "son_tarama": "2026-12-08 20:08:27",
+  "toplam_paylasim": 533,
+  "paylasilan_adet": 7,
+  "bulunan_link": 10,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 20:08:27",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 18:50:54",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-07 12:36:02",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-07 11:04:11",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Papilla Argos 3 Parça Karnıyarık Tencere ve Tava Seti - 26 cm Ortak Cam Kapaklı Gri",
-    "satis": "50,00 TL",
-    "ind": "%14",
-    "eski": "863,50 TL",
-    "asin": "B0GRSHXYYK",
-    "link": "https://www.amazon.com.tr/dp/B0GRSHXYYK?tag=anlikiindirim-21",
+    "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı, Triple Black/Black, 42",
+    "satis": "90,00 TL",
+    "ind": "%12",
+    "eski": "3.132,90 TL",
+    "asin": "B0FRB89VR9",
+    "link": "https://www.amazon.com.tr/dp/B0FRB89VR9?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 18:50:54"
+    "zaman": "2026-12-08 20:08:27"
   },
   "son_paylasimlar": [
+    {
+      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı, Triple Black/Black, 42",
+      "satis": "90,00 TL",
+      "ind": "%12",
+      "eski": "3.132,90 TL",
+      "asin": "B0FRB89VR9",
+      "link": "https://www.amazon.com.tr/dp/B0FRB89VR9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:08:27"
+    },
+    {
+      "title": "Calvin Klein TRUNK 3 PK Erkek Boxer Black/Dark Purple/Charcoal Heather XL",
+      "satis": "75,00 TL",
+      "ind": "%26",
+      "eski": "1.365,75 TL",
+      "asin": "B0GFN9XDKN",
+      "link": "https://www.amazon.com.tr/dp/B0GFN9XDKN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:08:27"
+    },
+    {
+      "title": "Tommy Hilfiger 7P TRUNK WB Erkek Boxer B//Op Bl/Sk Bl/Nc P/A O/Bg/Bk/Bl Sp L",
+      "satis": "87,00 TL",
+      "ind": "%27",
+      "eski": "2.761,87 TL",
+      "asin": "B0GF35DNJL",
+      "link": "https://www.amazon.com.tr/dp/B0GF35DNJL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:08:27"
+    },
+    {
+      "title": "Deconox Silikon Kapaklı Borosilikat Cam Tencere 3,5 Litre, Şeffaf Cam Tencere, Siyah",
+      "satis": "95,00 TL",
+      "ind": "%93",
+      "eski": "1.299,95 TL",
+      "asin": "B0HKTCZTB2",
+      "link": "https://www.amazon.com.tr/dp/B0HKTCZTB2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:08:27"
+    },
+    {
+      "title": "Calvin Klein foil logo top zip cardcase Kadın Cüzdan Kahverengi Tek Beden",
+      "satis": "66,00 TL",
+      "ind": "%96",
+      "eski": "1.470,66 TL",
+      "asin": "B0DT1LTFW2",
+      "link": "https://www.amazon.com.tr/dp/B0DT1LTFW2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:08:27"
+    },
+    {
+      "title": "Tommy Hilfiger Erkek TH PREM LEA CC AND COIN Cüzdan Black Tek Beden",
+      "satis": "87,00 TL",
+      "ind": "%97",
+      "eski": "2.868,87 TL",
+      "asin": "B0FBX3J91J",
+      "link": "https://www.amazon.com.tr/dp/B0FBX3J91J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:08:27"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı, Kahverengi 42",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B074252FPH",
+      "link": "https://www.amazon.com.tr/dp/B074252FPH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 20:08:27"
+    },
     {
       "title": "Papilla Argos 3 Parça Karnıyarık Tencere ve Tava Seti - 26 cm Ortak Cam Kapaklı Gri",
       "satis": "50,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0BJL9GCF3?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 14:10:47"
-    },
-    {
-      "title": "2'li Valiz Seti Polikarbon Büyük Boy – Orta Boy Valiz Petrol 1808",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.539,99 TL",
-      "asin": "B0DP389TK6",
-      "link": "https://www.amazon.com.tr/dp/B0DP389TK6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 14:10:47"
-    },
-    {
-      "title": "4’lü Valiz Seti Büyük + Orta + Kabin Boy + Makyaj ABS Geniş Hacimli Dayanıklı 4",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.886,99 TL",
-      "asin": "B0GVKS9NWD",
-      "link": "https://www.amazon.com.tr/dp/B0GVKS9NWD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 14:10:47"
-    },
-    {
-      "title": "Camper Chasis Erkek Ayakkabı Siyah 40",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B07P6M9J75",
-      "link": "https://www.amazon.com.tr/dp/B07P6M9J75?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 14:10:47"
-    },
-    {
-      "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "627,90 TL",
-      "asin": "B09NZGRMZ7",
-      "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 13:07:52"
-    },
-    {
-      "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri M, L, XL",
-      "satis": "891,00 TL",
-      "ind": "%10",
-      "eski": "990,00 TL",
-      "asin": "B0GYFFNGV9",
-      "link": "https://www.amazon.com.tr/dp/B0GYFFNGV9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 13:07:52"
-    },
-    {
-      "title": "SOGUD Duş Başlığı Filtresi - 35 Aşamalı Duş Su Filtresi - Klor Kireç Tortu Pas",
-      "satis": "99,00 TL",
-      "ind": "%10",
-      "eski": "1.169,99 TL",
-      "asin": "B0H3HJ9TZZ",
-      "link": "https://www.amazon.com.tr/dp/B0H3HJ9TZZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 13:07:52"
-    },
-    {
-      "title": "PUMA Puma Club II Unisex Yetişkin Spor Ayakkabı, Amarena-PUMA White, 36",
-      "satis": "2.249,00 TL",
-      "ind": "%11",
-      "eski": "2.540,81 TL",
-      "asin": "B0F6357CD8",
-      "link": "https://www.amazon.com.tr/dp/B0F6357CD8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 13:07:52"
     }
   ]
 }
