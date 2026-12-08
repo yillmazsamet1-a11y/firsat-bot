@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-09 00:07:57",
-  "toplam_paylasim": 563,
-  "paylasilan_adet": 6,
-  "bulunan_link": 9,
+  "son_tarama": "2026-12-09 01:00:41",
+  "toplam_paylasim": 570,
+  "paylasilan_adet": 7,
+  "bulunan_link": 12,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 01:00:41",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 00:07:57",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-07 16:20:09",
       "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-07 16:06:34",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Tommy Hilfiger TJM REG OXFORD SHIRT EXT Erkek Uzun Kollu Gömlek Ecru S",
-    "satis": "73,00 TL",
+    "title": "Ren Geyiği Şerit LED Işık, 1.7 Metre Uzunluğunda, 10 Adet 12 Cm Geyikli Tasarım, Pil",
+    "satis": "2.421,00 TL",
     "ind": "%10",
-    "eski": "2.478,73 TL",
-    "asin": "B0D7HS85GN",
-    "link": "https://www.amazon.com.tr/dp/B0D7HS85GN?tag=anlikiindirim-21",
+    "eski": "2.690,00 TL",
+    "asin": "B0G1RK5WWV",
+    "link": "https://www.amazon.com.tr/dp/B0G1RK5WWV?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 00:07:57"
+    "zaman": "2026-12-09 01:00:41"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ren Geyiği Şerit LED Işık, 1.7 Metre Uzunluğunda, 10 Adet 12 Cm Geyikli Tasarım, Pil",
+      "satis": "2.421,00 TL",
+      "ind": "%10",
+      "eski": "2.690,00 TL",
+      "asin": "B0G1RK5WWV",
+      "link": "https://www.amazon.com.tr/dp/B0G1RK5WWV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 01:00:41"
+    },
+    {
+      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
+      "satis": "90,00 TL",
+      "ind": "%24",
+      "eski": "219,90 TL",
+      "asin": "B0HRH9NSVM",
+      "link": "https://www.amazon.com.tr/dp/B0HRH9NSVM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 01:00:41"
+    },
+    {
+      "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
+      "satis": "74,00 TL",
+      "ind": "%26",
+      "eski": "246,74 TL",
+      "asin": "B0HG1VGHQQ",
+      "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 01:00:41"
+    },
+    {
+      "title": "Animagic Goliath Parlayan Gökkuşağı Unicorn",
+      "satis": "91,00 TL",
+      "ind": "%94",
+      "eski": "1.512,91 TL",
+      "asin": "B01MSUL4CL",
+      "link": "https://www.amazon.com.tr/dp/B01MSUL4CL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 01:00:41"
+    },
+    {
+      "title": "Hummel Bubblegum Unisex Koşu Ayakkabısı, 36, 900485-9704",
+      "satis": "82,00 TL",
+      "ind": "%95",
+      "eski": "1.492,82 TL",
+      "asin": "B0DJ9DLLRM",
+      "link": "https://www.amazon.com.tr/dp/B0DJ9DLLRM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 01:00:41"
+    },
+    {
+      "title": "Calvin Klein LS EU 350TERRY BADGE CREWNECK SW Erkek Sweatshirt Bright White XL",
+      "satis": "73,00 TL",
+      "ind": "%97",
+      "eski": "2.696,73 TL",
+      "asin": "B0DK41HMNJ",
+      "link": "https://www.amazon.com.tr/dp/B0DK41HMNJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 01:00:41"
+    },
+    {
+      "title": "Tommy Jeans Erkek RYAN SLIM STR CH0237 Jeans Denim Medium 3238",
+      "satis": "79,00 TL",
+      "ind": "%97",
+      "eski": "2.658,79 TL",
+      "asin": "B0CVRYT485",
+      "link": "https://www.amazon.com.tr/dp/B0CVRYT485?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 01:00:41"
+    },
     {
       "title": "Tommy Hilfiger TJM REG OXFORD SHIRT EXT Erkek Uzun Kollu Gömlek Ecru S",
       "satis": "73,00 TL",
@@ -395,76 +465,6 @@
       "eski": "4.008,62 TL",
       "asin": "B0FCDCFPFQ",
       "link": "https://www.amazon.com.tr/dp/B0FCDCFPFQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
-    },
-    {
-      "title": "Razer Mouse Dock Pro ve Şarj Yuvası - Razer Oyun Fareleri için (Manyetik Kablosuz",
-      "satis": "3.599,00 TL",
-      "ind": "%15",
-      "eski": "4.255,00 TL",
-      "asin": "B0B6JKSFZC",
-      "link": "https://www.amazon.com.tr/dp/B0B6JKSFZC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
-    },
-    {
-      "title": "adidas RESPONSE W Kadın Ayakkabı Düşük Bilek (Futbol Dışı), Gri, 36",
-      "satis": "2.264,00 TL",
-      "ind": "%17",
-      "eski": "2.715,23 TL",
-      "asin": "B0CYT91S6H",
-      "link": "https://www.amazon.com.tr/dp/B0CYT91S6H?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
-    },
-    {
-      "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
-      "satis": "54,00 TL",
-      "ind": "%19",
-      "eski": "322,54 TL",
-      "asin": "B0C2D3XZNB",
-      "link": "https://www.amazon.com.tr/dp/B0C2D3XZNB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
-    },
-    {
-      "title": "Mcdodo CC-3110 Gana Serisi 90W 2C1A Araç İçi Çakmaklık Hızlı Araç Şarj Cihazı",
-      "satis": "929,00 TL",
-      "ind": "%26",
-      "eski": "1.249,00 TL",
-      "asin": "B00P5ZW8T6",
-      "link": "https://www.amazon.com.tr/dp/B00P5ZW8T6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
-    },
-    {
-      "title": "Tommy Hilfiger TJW OVS BADGE OXFORD SHIRT EXT Kadın Gömlek, Beyaz, S",
-      "satis": "2.394,00 TL",
-      "ind": "%38",
-      "eski": "3.888,66 TL",
-      "asin": "B0DLH71XX2",
-      "link": "https://www.amazon.com.tr/dp/B0DLH71XX2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
-    },
-    {
-      "title": "Hasuba Masaüstü Dokunmatik LED Işıklı Çoklu Grup Priz - 4 So…",
-      "satis": "80,00 TL",
-      "ind": "%89",
-      "eski": "748,80 TL",
-      "asin": "B0HP85NXV8",
-      "link": "https://www.amazon.com.tr/dp/B0HP85NXV8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:56:43"
-    },
-    {
-      "title": "Perwoll Hassas Bakım Sıvı Çamaşır Deterjanı 3 x 3L (150 Yıkama) Renkli + Siyah +",
-      "satis": "50,00 TL",
-      "ind": "%93",
-      "eski": "730,50 TL",
-      "asin": "B0CL29MPKL",
-      "link": "https://www.amazon.com.tr/dp/B0CL29MPKL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 20:56:43"
     }
