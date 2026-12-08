@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 15:18:53",
-  "toplam_paylasim": 511,
+  "son_tarama": "2026-12-08 16:45:01",
+  "toplam_paylasim": 516,
   "paylasilan_adet": 5,
-  "bulunan_link": 14,
+  "bulunan_link": 7,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 16:45:01",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 15:18:53",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-07 07:58:38",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-07 06:46:57",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Mil-Tec Swiss Swisseye Raptor güvenlik gözlüğü, kauçuk siyah, tek boy",
-    "satis": "86,00 TL",
+    "title": "KAFT Gri Erkek Basic Regular Sweatshirt (Ruga - Storm)",
+    "satis": "2.240,00 TL",
     "ind": "%10",
-    "eski": "3.105,86 TL",
-    "asin": "B003SWZXPE",
-    "link": "https://www.amazon.com.tr/dp/B003SWZXPE?tag=anlikiindirim-21",
+    "eski": "2.490,00 TL",
+    "asin": "B0FVMF5QPK",
+    "link": "https://www.amazon.com.tr/dp/B0FVMF5QPK?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 15:18:53"
+    "zaman": "2026-12-08 16:45:01"
   },
   "son_paylasimlar": [
+    {
+      "title": "KAFT Gri Erkek Basic Regular Sweatshirt (Ruga - Storm)",
+      "satis": "2.240,00 TL",
+      "ind": "%10",
+      "eski": "2.490,00 TL",
+      "asin": "B0FVMF5QPK",
+      "link": "https://www.amazon.com.tr/dp/B0FVMF5QPK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 16:45:01"
+    },
+    {
+      "title": "Galaksi Projeksiyon Gece Lambası, 12 Adet HD Yansıtma Diski, Gerçek Uzay",
+      "satis": "3.591,00 TL",
+      "ind": "%10",
+      "eski": "3.990,00 TL",
+      "asin": "B0H8F78YCX",
+      "link": "https://www.amazon.com.tr/dp/B0H8F78YCX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 16:45:01"
+    },
+    {
+      "title": "Haustier QQ003 Akıllı Otomatik Kedi Mama Kabı, Tuya App-Wifi Uzaktan Kontrol, 6lt",
+      "satis": "2.790,00 TL",
+      "ind": "%15",
+      "eski": "3.299,00 TL",
+      "asin": "B0CH49H9NZ",
+      "link": "https://www.amazon.com.tr/dp/B0CH49H9NZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 16:45:01"
+    },
+    {
+      "title": "Belkin UltraCharge 20000 mAh USB-C Kablolu ve Ekranlı Power Bank, Kum Rengi | 20K",
+      "satis": "96,00 TL",
+      "ind": "%16",
+      "eski": "2.063,96 TL",
+      "asin": "B0GXBH5ZFY",
+      "link": "https://www.amazon.com.tr/dp/B0GXBH5ZFY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 16:45:01"
+    },
+    {
+      "title": "TREND FOOD İnce öğütülmüş Badem Unu 1 kg",
+      "satis": "90,00 TL",
+      "ind": "%16",
+      "eski": "1.049,90 TL",
+      "asin": "B0DTKSN4DX",
+      "link": "https://www.amazon.com.tr/dp/B0DTKSN4DX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 16:45:01"
+    },
     {
       "title": "Mil-Tec Swiss Swisseye Raptor güvenlik gözlüğü, kauçuk siyah, tek boy",
       "satis": "86,00 TL",
@@ -415,56 +465,6 @@
       "eski": "119,99 TL",
       "asin": "B0DJMLLNQB",
       "link": "https://www.amazon.com.tr/dp/B0DJMLLNQB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
-    },
-    {
-      "title": "The Art of the Mass Effect Trilogy: Expanded Edition",
-      "satis": "69,00 TL",
-      "ind": "%25",
-      "eski": "2.079,69 TL",
-      "asin": "150672163X",
-      "link": "https://www.amazon.com.tr/dp/150672163X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
-    },
-    {
-      "title": "Tommy Hilfiger TJM REG LINEAR CREW EXT Erkek Sweatshirt Dark Blue XL",
-      "satis": "2.288,00 TL",
-      "ind": "%27",
-      "eski": "3.119,99 TL",
-      "asin": "B0F4QNQZWZ",
-      "link": "https://www.amazon.com.tr/dp/B0F4QNQZWZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
-    },
-    {
-      "title": "Busstier Peluş Kılıflı Sıcak Su Torbası, Hayvan Figürlü Sevimli Tasarım, Evde ve",
-      "satis": "90,00 TL",
-      "ind": "%60",
-      "eski": "223,90 TL",
-      "asin": "B0HPBDDWT6",
-      "link": "https://www.amazon.com.tr/dp/B0HPBDDWT6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
-    },
-    {
-      "title": "Deconox Elit Şeffaf PVC Dolap Düzenleyici, 60 L, 48 × 38 × 28 cm, Beyaz Kenarlı",
-      "satis": "95,00 TL",
-      "ind": "%83",
-      "eski": "569,95 TL",
-      "asin": "B0HPPHSSH7",
-      "link": "https://www.amazon.com.tr/dp/B0HPPHSSH7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 11:56:04"
-    },
-    {
-      "title": "Robeve Auhma AHB-13 Ultrasonik Cilt Temizleme ve Yüz Bakım Cihazı – 4 Modlu İyon",
-      "satis": "90,00 TL",
-      "ind": "%90",
-      "eski": "899,90 TL",
-      "asin": "B0HKDJPV54",
-      "link": "https://www.amazon.com.tr/dp/B0HKDJPV54?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 11:56:04"
     }
