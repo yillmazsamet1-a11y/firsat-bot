@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 07:06:34",
-  "toplam_paylasim": 454,
-  "paylasilan_adet": 11,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-08 08:15:37",
+  "toplam_paylasim": 457,
+  "paylasilan_adet": 3,
+  "bulunan_link": 12,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 08:15:37",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 07:06:34",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-07 00:32:36",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 23:43:09",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Schulzz Corsair Void Corsair Void Pro Kablolu Kablosuz Yedek Kulaklık Pedi Süngeri",
-    "satis": "99,00 TL",
+    "title": "Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, 1Metre, REMORAX Wahoo (1Ad x 1Metre",
+    "satis": "91,00 TL",
     "ind": "%10",
-    "eski": "494,99 TL",
-    "asin": "B0D6BCJ7MP",
-    "link": "https://www.amazon.com.tr/dp/B0D6BCJ7MP?tag=anlikiindirim-21",
+    "eski": "170,91 TL",
+    "asin": "B0GVZM6GKX",
+    "link": "https://www.amazon.com.tr/dp/B0GVZM6GKX?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 07:06:34"
+    "zaman": "2026-12-08 08:15:37"
   },
   "son_paylasimlar": [
+    {
+      "title": "Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, 1Metre, REMORAX Wahoo (1Ad x 1Metre",
+      "satis": "91,00 TL",
+      "ind": "%10",
+      "eski": "170,91 TL",
+      "asin": "B0GVZM6GKX",
+      "link": "https://www.amazon.com.tr/dp/B0GVZM6GKX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 08:15:37"
+    },
+    {
+      "title": "VICHYIE 20'si 1 Arada Klavye ve Kulaklık Temizleme Seti - AirPods 1/2/3/Pro, PC",
+      "satis": "90,00 TL",
+      "ind": "%77",
+      "eski": "388,90 TL",
+      "asin": "B0CH9ZQ459",
+      "link": "https://www.amazon.com.tr/dp/B0CH9ZQ459?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 08:15:37"
+    },
+    {
+      "title": "Busstier USB ve Type-C Girişli Çoklu Priz, Elektrik Uzatma Prizi, Telefon, Tablet",
+      "satis": "90,00 TL",
+      "ind": "%90",
+      "eski": "898,90 TL",
+      "asin": "B0HMD6B9M4",
+      "link": "https://www.amazon.com.tr/dp/B0HMD6B9M4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 08:15:37"
+    },
     {
       "title": "Schulzz Corsair Void Corsair Void Pro Kablolu Kablosuz Yedek Kulaklık Pedi Süngeri",
       "satis": "99,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HPCRW5QF?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 05:00:44"
-    },
-    {
-      "title": "AEE® 19 Parça Çantalı Profesyonel Trim Sökme Seti – Araç İçi Sökme ve Montaj Aleti",
-      "satis": "99,00 TL",
-      "ind": "%92",
-      "eski": "1.199,99 TL",
-      "asin": "B0H72H18XW",
-      "link": "https://www.amazon.com.tr/dp/B0H72H18XW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 05:00:44"
-    },
-    {
-      "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
-      "satis": "2.599,00 TL",
-      "ind": "%12",
-      "eski": "2.969,00 TL",
-      "asin": "B0GF96F91R",
-      "link": "https://www.amazon.com.tr/dp/B0GF96F91R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 03:36:09"
-    },
-    {
-      "title": "Tommy Hilfiger 3P TRUNK PRINT Erkek Boxer Rasp Juice/Red/Heart Flag Aop L",
-      "satis": "88,00 TL",
-      "ind": "%41",
-      "eski": "1.537,88 TL",
-      "asin": "B08QTXM6J7",
-      "link": "https://www.amazon.com.tr/dp/B08QTXM6J7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 03:36:09"
     }
   ]
 }
