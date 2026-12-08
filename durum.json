@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 21:58:38",
-  "toplam_paylasim": 548,
-  "paylasilan_adet": 5,
-  "bulunan_link": 8,
+  "son_tarama": "2026-12-08 23:08:39",
+  "toplam_paylasim": 557,
+  "paylasilan_adet": 9,
+  "bulunan_link": 13,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 23:08:39",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 21:58:38",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-07 15:59:59",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-07 14:51:52",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Reflex Crunchy Bubbles Kısırlaştırılmış Somonlu Yetişkin Kedi Maması 10 kg",
-    "satis": "57,00 TL",
-    "ind": "%13",
-    "eski": "1.175,57 TL",
-    "asin": "B0H841GJ5R",
-    "link": "https://www.amazon.com.tr/dp/B0H841GJ5R?tag=anlikiindirim-21",
+    "title": "Nasıl Yırtarız?",
+    "satis": "70,00 TL",
+    "ind": "%14",
+    "eski": "176,70 TL",
+    "asin": "625879937X",
+    "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 21:58:38"
+    "zaman": "2026-12-08 23:08:39"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nasıl Yırtarız?",
+      "satis": "70,00 TL",
+      "ind": "%14",
+      "eski": "176,70 TL",
+      "asin": "625879937X",
+      "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 23:08:39"
+    },
+    {
+      "title": "PUMA Softride Mayve Wn s Kadın Spor Ayakkabı Ice Coffee-Alpine Snow 40",
+      "satis": "2.363,00 TL",
+      "ind": "%15",
+      "eski": "2.778,00 TL",
+      "asin": "B0DJ8ZQS3C",
+      "link": "https://www.amazon.com.tr/dp/B0DJ8ZQS3C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 23:08:39"
+    },
+    {
+      "title": "Tommy Hilfiger 3P TRUNK WB Erkek Boxer Nb//White/Orna Green/Utility Olive L",
+      "satis": "64,00 TL",
+      "ind": "%17",
+      "eski": "1.365,64 TL",
+      "asin": "B08QTSWR8J",
+      "link": "https://www.amazon.com.tr/dp/B08QTSWR8J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 23:08:39"
+    },
+    {
+      "title": "Tommy Hilfiger TJM REG LINEAR CREW EXT Erkek Sweatshirt Dark Blue S",
+      "satis": "2.288,00 TL",
+      "ind": "%19",
+      "eski": "2.814,59 TL",
+      "asin": "B0F4QQ5DM2",
+      "link": "https://www.amazon.com.tr/dp/B0F4QQ5DM2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 23:08:39"
+    },
+    {
+      "title": "Eti Karam Gurme Bitter Çikolatalı Gofret 50 g x 24 Adet",
+      "satis": "56,00 TL",
+      "ind": "%19",
+      "eski": "580,56 TL",
+      "asin": "B07PJMB1JP",
+      "link": "https://www.amazon.com.tr/dp/B07PJMB1JP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 23:08:39"
+    },
+    {
+      "title": "Deconox 3 Parça Paslanmaz Çelik Oval Banyo Aksesuar Seti,…",
+      "satis": "95,00 TL",
+      "ind": "%94",
+      "eski": "1.699,95 TL",
+      "asin": "B0HNNXN37C",
+      "link": "https://www.amazon.com.tr/dp/B0HNNXN37C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 23:08:39"
+    },
+    {
+      "title": "Tommy Hilfiger TJW FLATFORM SNEAKER CHARMS Kadın Spor Ayakkabı Ecru 40",
+      "satis": "92,00 TL",
+      "ind": "%97",
+      "eski": "3.064,92 TL",
+      "asin": "B0FDFDJS27",
+      "link": "https://www.amazon.com.tr/dp/B0FDFDJS27?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 23:08:39"
+    },
+    {
+      "title": "Tommy Hilfiger tjm reg badge hoodie ext Erkek Sweatshirt Black M",
+      "satis": "92,00 TL",
+      "ind": "%97",
+      "eski": "2.723,92 TL",
+      "asin": "B0DKZWG2VH",
+      "link": "https://www.amazon.com.tr/dp/B0DKZWG2VH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 23:08:39"
+    },
+    {
+      "title": "Anta Air Walker Erkek Beyaz Spor Ayakkabı",
+      "satis": "51,00 TL",
+      "ind": "%97",
+      "eski": "1.721,51 TL",
+      "asin": "B0H7SFMX16",
+      "link": "https://www.amazon.com.tr/dp/B0H7SFMX16?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 23:08:39"
+    },
     {
       "title": "Reflex Crunchy Bubbles Kısırlaştırılmış Somonlu Yetişkin Kedi Maması 10 kg",
       "satis": "57,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FBX3J91J?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-08 20:08:27"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı, Kahverengi 42",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B074252FPH",
-      "link": "https://www.amazon.com.tr/dp/B074252FPH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 20:08:27"
-    },
-    {
-      "title": "Papilla Argos 3 Parça Karnıyarık Tencere ve Tava Seti - 26 cm Ortak Cam Kapaklı Gri",
-      "satis": "50,00 TL",
-      "ind": "%14",
-      "eski": "863,50 TL",
-      "asin": "B0GRSHXYYK",
-      "link": "https://www.amazon.com.tr/dp/B0GRSHXYYK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 18:50:54"
-    },
-    {
-      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst white/white/white M",
-      "satis": "78,00 TL",
-      "ind": "%33",
-      "eski": "1.821,78 TL",
-      "asin": "B0FFZMHGWC",
-      "link": "https://www.amazon.com.tr/dp/B0FFZMHGWC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 18:50:54"
-    },
-    {
-      "title": "Calvin Klein LS EU 350TERRY MONOGRAM HOODIE Erkek Sweatshirt Dark Sapphire S",
-      "satis": "58,00 TL",
-      "ind": "%98",
-      "eski": "2.556,58 TL",
-      "asin": "B0FB9BC55H",
-      "link": "https://www.amazon.com.tr/dp/B0FB9BC55H?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 18:50:54"
-    },
-    {
-      "title": "Calvin Klein HIKE RUNNER LACE UP SU MESH Erkek Spor Ayakkabı Bright White/Black 41",
-      "satis": "90,00 TL",
-      "ind": "%98",
-      "eski": "4.096,90 TL",
-      "asin": "B0H6XMND7F",
-      "link": "https://www.amazon.com.tr/dp/B0H6XMND7F?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 18:50:54"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B0741ZWDSF",
-      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 18:50:54"
-    },
-    {
-      "title": "Zsd-808 Kronometre",
-      "satis": "99,00 TL",
-      "ind": "%10",
-      "eski": "297,99 TL",
-      "asin": "B0DW7B5CGY",
-      "link": "https://www.amazon.com.tr/dp/B0DW7B5CGY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 17:49:56"
-    },
-    {
-      "title": "Mor Işık UV El Feneri, 20W Güçlü LED Işıklı, 365nm Mor Işık, 3000 mAh Yüksek Şarj",
-      "satis": "4.851,00 TL",
-      "ind": "%10",
-      "eski": "5.390,00 TL",
-      "asin": "B0HDM76PTM",
-      "link": "https://www.amazon.com.tr/dp/B0HDM76PTM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 17:49:56"
-    },
-    {
-      "title": "Vicloon Yeniden Kullanılabilir El Isıtıcıları, 2 ADET Anında El Isıtıcıları, Kırmızı",
-      "satis": "199,00 TL",
-      "ind": "%17",
-      "eski": "238,80 TL",
-      "asin": "B0BK8ZQBDX",
-      "link": "https://www.amazon.com.tr/dp/B0BK8ZQBDX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 17:49:56"
     }
   ]
 }
