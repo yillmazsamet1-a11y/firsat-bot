@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-08 03:36:09",
-  "toplam_paylasim": 426,
-  "paylasilan_adet": 2,
-  "bulunan_link": 6,
+  "son_tarama": "2026-12-08 05:00:44",
+  "toplam_paylasim": 434,
+  "paylasilan_adet": 8,
+  "bulunan_link": 9,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-08 05:00:44",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-08 03:36:09",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (6 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-06 21:57:25",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-06 21:03:50",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
-    "satis": "2.599,00 TL",
-    "ind": "%12",
-    "eski": "2.969,00 TL",
-    "asin": "B0GF96F91R",
-    "link": "https://www.amazon.com.tr/dp/B0GF96F91R?tag=anlikiindirim-21",
+    "title": "Rampage YORU TKL Siyah/Gri Type-C Bağlantılı OUTEMU Red Swich Q Mekanik Gaming",
+    "satis": "1.439,00 TL",
+    "ind": "%11",
+    "eski": "1.609,00 TL",
+    "asin": "B0FT923GX7",
+    "link": "https://www.amazon.com.tr/dp/B0FT923GX7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-08 03:36:09"
+    "zaman": "2026-12-08 05:00:44"
   },
   "son_paylasimlar": [
+    {
+      "title": "Rampage YORU TKL Siyah/Gri Type-C Bağlantılı OUTEMU Red Swich Q Mekanik Gaming",
+      "satis": "1.439,00 TL",
+      "ind": "%11",
+      "eski": "1.609,00 TL",
+      "asin": "B0FT923GX7",
+      "link": "https://www.amazon.com.tr/dp/B0FT923GX7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:00:44"
+    },
+    {
+      "title": "SONOFF S60 ZigBee Akıllı Priz | S60ZB",
+      "satis": "51,00 TL",
+      "ind": "%22",
+      "eski": "918,51 TL",
+      "asin": "B0FDWG2R1F",
+      "link": "https://www.amazon.com.tr/dp/B0FDWG2R1F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:00:44"
+    },
+    {
+      "title": "Sleepy Natural Yenidoğan Islak Bebek Bakım Havlusu 24X90 Adet",
+      "satis": "1.336,00 TL",
+      "ind": "%26",
+      "eski": "1.799,90 TL",
+      "asin": "B09YYPX2GC",
+      "link": "https://www.amazon.com.tr/dp/B09YYPX2GC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:00:44"
+    },
+    {
+      "title": "Essence Expressence Kurutucu Damla",
+      "satis": "90,00 TL",
+      "ind": "%42",
+      "eski": "154,90 TL",
+      "asin": "B0050NUCX2",
+      "link": "https://www.amazon.com.tr/dp/B0050NUCX2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:00:44"
+    },
+    {
+      "title": "Deconox One Click Mop Paleti 4XL Büyük Palet 32cm, 8 Adet Bez Hediyeli, Asansörlü",
+      "satis": "94,00 TL",
+      "ind": "%81",
+      "eski": "493,94 TL",
+      "asin": "B0FDMJVSP4",
+      "link": "https://www.amazon.com.tr/dp/B0FDMJVSP4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:00:44"
+    },
+    {
+      "title": "BY COMEOR Erkek Fermuar Cep Nakış Detaylı Düz Paça Rahat Kesim Eşofman Altı (Siyah",
+      "satis": "83,00 TL",
+      "ind": "%85",
+      "eski": "547,83 TL",
+      "asin": "B0D9YFPF57",
+      "link": "https://www.amazon.com.tr/dp/B0D9YFPF57?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:00:44"
+    },
+    {
+      "title": "Robeve Fulltech FTR40 Teleskopik Çoklu Priz Aşırı Gerilim Korumalı Uzatma Prizi",
+      "satis": "90,00 TL",
+      "ind": "%91",
+      "eski": "1.049,90 TL",
+      "asin": "B0HPCRW5QF",
+      "link": "https://www.amazon.com.tr/dp/B0HPCRW5QF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:00:44"
+    },
+    {
+      "title": "AEE® 19 Parça Çantalı Profesyonel Trim Sökme Seti – Araç İçi Sökme ve Montaj Aleti",
+      "satis": "99,00 TL",
+      "ind": "%92",
+      "eski": "1.199,99 TL",
+      "asin": "B0H72H18XW",
+      "link": "https://www.amazon.com.tr/dp/B0H72H18XW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-08 05:00:44"
+    },
     {
       "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
       "satis": "2.599,00 TL",
@@ -385,86 +465,6 @@
       "eski": "890,00 TL",
       "asin": "B0FT1F9P47",
       "link": "https://www.amazon.com.tr/dp/B0FT1F9P47?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Belkin BoostCharge 30 W USB-C GaN Şarj Cihazı + 2 m Örgülü USB-C Kablo | Kompakt GaN",
-      "satis": "91,00 TL",
-      "ind": "%11",
-      "eski": "795,91 TL",
-      "asin": "B0HGYWJL6Z",
-      "link": "https://www.amazon.com.tr/dp/B0HGYWJL6Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Busstier Peluş Kılıflı Sıcak Su Torbası, Hayvan Figürlü Sevimli Tasarım, Evde ve",
-      "satis": "300,00 TL",
-      "ind": "%14",
-      "eski": "349,00 TL",
-      "asin": "B0HRPJ5XXL",
-      "link": "https://www.amazon.com.tr/dp/B0HRPJ5XXL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Calvin Klein 90S CK CLASSIC BLACK TRUCKER Erkek Ceket CK CLASSIC BLACK L",
-      "satis": "93,00 TL",
-      "ind": "%14",
-      "eski": "3.046,93 TL",
-      "asin": "B0FDGQH4QL",
-      "link": "https://www.amazon.com.tr/dp/B0FDGQH4QL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Belkin UltraCharge MagSafe Uyumlu 2’si 1 Arada Qi2 25W Ka…",
-      "satis": "99,00 TL",
-      "ind": "%15",
-      "eski": "2.721,99 TL",
-      "asin": "B0FKHF1S1S",
-      "link": "https://www.amazon.com.tr/dp/B0FKHF1S1S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Tudors Erkek Relax Fit Rahat Kesim Geniş Kruvaze Yaka Çift Sıra Düğmeli Astarlı",
-      "satis": "96,00 TL",
-      "ind": "%37",
-      "eski": "2.664,96 TL",
-      "asin": "B0HN56LFWM",
-      "link": "https://www.amazon.com.tr/dp/B0HN56LFWM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Busstier Kışlık Peluş Kedi Evi, Yumuşak ve Konforlu Kedi Yatağı, Kapalı Uyku ve",
-      "satis": "90,00 TL",
-      "ind": "%91",
-      "eski": "989,90 TL",
-      "asin": "B0HRZS6RQB",
-      "link": "https://www.amazon.com.tr/dp/B0HRZS6RQB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Robeve Fulltech Prime 12’li Akım Korumalı Kule Priz 3680W - 1050J Koruma, PD20",
-      "satis": "90,00 TL",
-      "ind": "%94",
-      "eski": "1.399,90 TL",
-      "asin": "B0HJDBV1PT",
-      "link": "https://www.amazon.com.tr/dp/B0HJDBV1PT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-07 21:48:45"
-    },
-    {
-      "title": "Tommy Jeans TJM Scanton Chino Pant Pantolon Erkek",
-      "satis": "95,00 TL",
-      "ind": "%96",
-      "eski": "2.680,95 TL",
-      "asin": "B08FC66T96",
-      "link": "https://www.amazon.com.tr/dp/B08FC66T96?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-07 21:48:45"
     }
