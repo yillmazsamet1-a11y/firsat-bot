@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-10 00:48:17",
-  "toplam_paylasim": 689,
-  "paylasilan_adet": 8,
-  "bulunan_link": 10,
+  "son_tarama": "2026-12-10 01:53:46",
+  "toplam_paylasim": 694,
+  "paylasilan_adet": 5,
+  "bulunan_link": 9,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 01:53:46",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 00:48:17",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-08 11:56:04",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 10:52:27",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Eti Lifalif Yer Fıstıklı Ve Hurmalı Müsli 350 g",
-    "satis": "87,00 TL",
-    "ind": "%19",
-    "eski": "108,87 TL",
-    "asin": "B08Q55R6NF",
-    "link": "https://www.amazon.com.tr/dp/B08Q55R6NF?tag=anlikiindirim-21",
+    "title": "Belkin BoostCharge 30 W USB-C GaN Şarj Cihazı + 2 m Örgülü USB-C Kablo | Kompakt GaN",
+    "satis": "91,00 TL",
+    "ind": "%11",
+    "eski": "795,91 TL",
+    "asin": "B0HGYWJL6Z",
+    "link": "https://www.amazon.com.tr/dp/B0HGYWJL6Z?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 00:48:17"
+    "zaman": "2026-12-10 01:53:46"
   },
   "son_paylasimlar": [
+    {
+      "title": "Belkin BoostCharge 30 W USB-C GaN Şarj Cihazı + 2 m Örgülü USB-C Kablo | Kompakt GaN",
+      "satis": "91,00 TL",
+      "ind": "%11",
+      "eski": "795,91 TL",
+      "asin": "B0HGYWJL6Z",
+      "link": "https://www.amazon.com.tr/dp/B0HGYWJL6Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 01:53:46"
+    },
+    {
+      "title": "Mim and More Advent Calendar – 24 Günlük Yılbaşı Sürpriz Takvimi",
+      "satis": "1.990,00 TL",
+      "ind": "%20",
+      "eski": "2.500,00 TL",
+      "asin": "B0HP1MLRD3",
+      "link": "https://www.amazon.com.tr/dp/B0HP1MLRD3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 01:53:46"
+    },
+    {
+      "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g",
+      "satis": "87,00 TL",
+      "ind": "%22",
+      "eski": "108,87 TL",
+      "asin": "B00H5NKZ46",
+      "link": "https://www.amazon.com.tr/dp/B00H5NKZ46?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 01:53:46"
+    },
+    {
+      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst white/white/white XXL",
+      "satis": "63,00 TL",
+      "ind": "%42",
+      "eski": "1.697,63 TL",
+      "asin": "B0FFZNJ5PJ",
+      "link": "https://www.amazon.com.tr/dp/B0FFZNJ5PJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 01:53:46"
+    },
+    {
+      "title": "Calvin Klein BOLD CK CAMERA BAG Kadın Çapraz Askılı Çanta Black/White OS",
+      "satis": "88,00 TL",
+      "ind": "%97",
+      "eski": "2.632,88 TL",
+      "asin": "B0FDGYZZFY",
+      "link": "https://www.amazon.com.tr/dp/B0FDGYZZFY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 01:53:46"
+    },
     {
       "title": "Eti Lifalif Yer Fıstıklı Ve Hurmalı Müsli 350 g",
       "satis": "87,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CC9KVC6Q?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 21:07:29"
-    },
-    {
-      "title": "Süvari Siyah Klasik Ayakkabı, 43",
-      "satis": "92,00 TL",
-      "ind": "%96",
-      "eski": "2.266,92 TL",
-      "asin": "B0FPR1WVRF",
-      "link": "https://www.amazon.com.tr/dp/B0FPR1WVRF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 21:07:29"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B0741ZWDSF",
-      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 21:07:29"
-    },
-    {
-      "title": "KODAK EC35 35 mm Film Kamera, Yeniden Kullanılabilir, Odaklanmaz, Dahili Flaş, Slayt",
-      "satis": "2.295,00 TL",
-      "ind": "%18",
-      "eski": "2.799,00 TL",
-      "asin": "B0H3TBRV5T",
-      "link": "https://www.amazon.com.tr/dp/B0H3TBRV5T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 19:47:28"
-    },
-    {
-      "title": "Goodyear Kiş Antifirizli Cam Suyu 5 lt",
-      "satis": "50,00 TL",
-      "ind": "%84",
-      "eski": "318,50 TL",
-      "asin": "B0GWD4Z3NZ",
-      "link": "https://www.amazon.com.tr/dp/B0GWD4Z3NZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 19:47:28"
-    },
-    {
-      "title": "Calvin Klein BOLD CK CAMERA BAG Kadın Çapraz Askılı Çanta Tannin OS",
-      "satis": "67,00 TL",
-      "ind": "%97",
-      "eski": "2.597,67 TL",
-      "asin": "B0FW4WFK1P",
-      "link": "https://www.amazon.com.tr/dp/B0FW4WFK1P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 19:47:28"
     }
   ]
 }
