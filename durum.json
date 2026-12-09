@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-09 08:41:14",
-  "toplam_paylasim": 609,
-  "paylasilan_adet": 10,
-  "bulunan_link": 14,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-09 08:41:14",
-      "mesaj": "Gönderim hatası (B0CV9MJPF1): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "son_tarama": "2026-12-09 10:21:19",
+  "toplam_paylasim": 621,
+  "paylasilan_adet": 12,
+  "bulunan_link": 13,
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 10:21:19",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 08:41:14",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
@@ -155,24 +155,139 @@
       "zaman": "2026-12-08 00:30:20",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-07 23:24:37",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "BRICKS C1007 & 1008 |2'Lİ SET | Mini Blok Yapım Seti - Kutulu Ambalaj - Orijinal",
-    "satis": "95,00 TL",
+    "title": "Busstier Çelik Havan ve Tokmak Seti, Sarımsak Ezme ve Baharat Dövme İçin Manuel",
+    "satis": "90,00 TL",
     "ind": "%10",
-    "eski": "269,95 TL",
-    "asin": "B0HGGCFTVQ",
-    "link": "https://www.amazon.com.tr/dp/B0HGGCFTVQ?tag=anlikiindirim-21",
+    "eski": "890,90 TL",
+    "asin": "B0HSVKS8XK",
+    "link": "https://www.amazon.com.tr/dp/B0HSVKS8XK?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 08:41:14"
+    "zaman": "2026-12-09 10:21:19"
   },
   "son_paylasimlar": [
+    {
+      "title": "Busstier Çelik Havan ve Tokmak Seti, Sarımsak Ezme ve Baharat Dövme İçin Manuel",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "890,90 TL",
+      "asin": "B0HSVKS8XK",
+      "link": "https://www.amazon.com.tr/dp/B0HSVKS8XK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "Type C-C, ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, 1Metre, REMORAX Wahoo (1Ad x 1Metre",
+      "satis": "91,00 TL",
+      "ind": "%10",
+      "eski": "170,91 TL",
+      "asin": "B0H9LVS89P",
+      "link": "https://www.amazon.com.tr/dp/B0H9LVS89P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "AEE® 12 Parça Kombine Anahtar Takımı | CR-V Chrome Vanadium Çelik | Açık Ağız &",
+      "satis": "99,00 TL",
+      "ind": "%14",
+      "eski": "1.199,99 TL",
+      "asin": "B0H1MS4SM7",
+      "link": "https://www.amazon.com.tr/dp/B0H1MS4SM7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "RVK Mevsimlik Motosiklet Eldiveni Şehir İçi Kurye ve Günlük Sürüş İçin İdeal, Rüzgar",
+      "satis": "499,00 TL",
+      "ind": "%21",
+      "eski": "629,10 TL",
+      "asin": "B0C69QZW3K",
+      "link": "https://www.amazon.com.tr/dp/B0C69QZW3K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "Wefood Organik Hindistan Cevizi Yağı 250 ml 2'li",
+      "satis": "800,00 TL",
+      "ind": "%24",
+      "eski": "1.055,70 TL",
+      "asin": "B0HTKCKQVQ",
+      "link": "https://www.amazon.com.tr/dp/B0HTKCKQVQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "Deribond 2 Adet Klasik Erkek Kemer (125 cm)",
+      "satis": "99,00 TL",
+      "ind": "%32",
+      "eski": "512,99 TL",
+      "asin": "B0BHZMWZFK",
+      "link": "https://www.amazon.com.tr/dp/B0BHZMWZFK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "Hayat Doğal Mineralli Su 6x1 L",
+      "satis": "101,00 TL",
+      "ind": "%37",
+      "eski": "160,00 TL",
+      "asin": "B09RMXYGBJ",
+      "link": "https://www.amazon.com.tr/dp/B09RMXYGBJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "Klozet Örtüsü Tek Kullanımlık Klozet Poşeti Klozet Kapak Örtüsü Dispenseri 50 ADET",
+      "satis": "80,00 TL",
+      "ind": "%46",
+      "eski": "148,80 TL",
+      "asin": "B0DZ77D7BP",
+      "link": "https://www.amazon.com.tr/dp/B0DZ77D7BP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "Proline Aktif Karbon Granüllü & Aktif Karbon Formüllü Bentonit Kedi Kumu 6 Litre",
+      "satis": "67,00 TL",
+      "ind": "%68",
+      "eski": "206,67 TL",
+      "asin": "B0HCBG2QM1",
+      "link": "https://www.amazon.com.tr/dp/B0HCBG2QM1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "Deconox Paslanmaz Çelik Süzgeç 29 cm, Çift Yan Tutamaçlı Büyük Boy Delikli Kevgir",
+      "satis": "95,00 TL",
+      "ind": "%88",
+      "eski": "799,95 TL",
+      "asin": "B0HKT2WZBV",
+      "link": "https://www.amazon.com.tr/dp/B0HKT2WZBV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "Deconox 304 Paslanmaz Çelik Banyo Rafı ve Havluluk, 31 x 8,5 cm Duvar Tipi Entegre",
+      "satis": "96,00 TL",
+      "ind": "%89",
+      "eski": "899,96 TL",
+      "asin": "B0HPCBTVK9",
+      "link": "https://www.amazon.com.tr/dp/B0HPCBTVK9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
+    {
+      "title": "Exception Postacı Çantası, Omuz Çantası,Tablet Çantası uniseks (382 siyah siyah)",
+      "satis": "91,00 TL",
+      "ind": "%90",
+      "eski": "899,91 TL",
+      "asin": "B0D1NH2WVG",
+      "link": "https://www.amazon.com.tr/dp/B0D1NH2WVG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 10:21:19"
+    },
     {
       "title": "BRICKS C1007 & 1008 |2'Lİ SET | Mini Blok Yapım Seti - Kutulu Ambalaj - Orijinal",
       "satis": "95,00 TL",
@@ -352,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HKPPZWJR?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 05:44:17"
-    },
-    {
-      "title": "OBEV Büyük 500 mL Hava Nemlendirici Ultrasonik Ortam Nemlendirici Oda Nemlendirici",
-      "satis": "90,00 TL",
-      "ind": "%84",
-      "eski": "549,90 TL",
-      "asin": "B0BHJK6FSQ",
-      "link": "https://www.amazon.com.tr/dp/B0BHJK6FSQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 05:44:17"
-    },
-    {
-      "title": "Casalinghi Açık Mor Çift Taraflı Saten Kurdele 10 Metre 1 cm Genişlik – Hediye",
-      "satis": "99,00 TL",
-      "ind": "%10",
-      "eski": "116,99 TL",
-      "asin": "B0H2DRWP5T",
-      "link": "https://www.amazon.com.tr/dp/B0H2DRWP5T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 04:27:29"
-    },
-    {
-      "title": "Calvin Klein monogram embroidery baseball cap Kadın Şapka black OS",
-      "satis": "1.369,00 TL",
-      "ind": "%32",
-      "eski": "1.999,00 TL",
-      "asin": "B0DK38M5ZM",
-      "link": "https://www.amazon.com.tr/dp/B0DK38M5ZM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 04:27:29"
-    },
-    {
-      "title": "Tommy Jeans tjm original stretch shirt Erkek SHIRT lavender lustre XL",
-      "satis": "52,00 TL",
-      "ind": "%35",
-      "eski": "1.876,52 TL",
-      "asin": "B07774JD2W",
-      "link": "https://www.amazon.com.tr/dp/B07774JD2W?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 04:27:29"
-    },
-    {
-      "title": "Siyah Regular Fermuarlı Polo Yaka Kazak",
-      "satis": "92,00 TL",
-      "ind": "%93",
-      "eski": "1.294,92 TL",
-      "asin": "B0GV9H7C3K",
-      "link": "https://www.amazon.com.tr/dp/B0GV9H7C3K?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 04:27:29"
-    },
-    {
-      "title": "AEE® 7 Parça Mafsallı Cırcır Anahtar Seti | CR-V Chrome Vanadium Çelik | 72 Diş",
-      "satis": "99,00 TL",
-      "ind": "%94",
-      "eski": "1.799,99 TL",
-      "asin": "B0H1N1614R",
-      "link": "https://www.amazon.com.tr/dp/B0H1N1614R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 04:27:29"
-    },
-    {
-      "title": "Calvin Klein Erkek Low Rise Trunk 3pk İç çamaşırı 1 Black / 1 Coblt Water / 1 Blue",
-      "satis": "86,00 TL",
-      "ind": "%94",
-      "eski": "1.388,86 TL",
-      "asin": "B07FMNZTS9",
-      "link": "https://www.amazon.com.tr/dp/B07FMNZTS9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 04:27:29"
-    },
-    {
-      "title": "Rahat Kalıp Kaymaz Taban Outdoor Ayakkabı 42 | Burun Koruma Paneli",
-      "satis": "95,00 TL",
-      "ind": "%95",
-      "eski": "1.799,95 TL",
-      "asin": "B0HS41MN5J",
-      "link": "https://www.amazon.com.tr/dp/B0HS41MN5J?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 04:27:29"
-    },
-    {
-      "title": "Koyu Yeşil 3 İplik Regular Fit Fermuarlı Dik Yaka Basic Sweatshirt 50334032 VR079",
-      "satis": "60,00 TL",
-      "ind": "%96",
-      "eski": "1.599,60 TL",
-      "asin": "B0HQ7T9RP2",
-      "link": "https://www.amazon.com.tr/dp/B0HQ7T9RP2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 04:27:29"
-    },
-    {
-      "title": "NPO Nicefeel FC1596 Taşınabilir,Şarjlı,Masajlı,Diş Teli/Protez Bakım Profesyonel",
-      "satis": "1.199,00 TL",
-      "ind": "%14",
-      "eski": "1.399,00 TL",
-      "asin": "B09RK71B4N",
-      "link": "https://www.amazon.com.tr/dp/B09RK71B4N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 03:04:40"
-    },
-    {
-      "title": "PUMA Court Classic Vulc FS Unisex Yetişkin Spor Ayakkabı Chocolate Fondue-Soft Taupe",
-      "satis": "2.417,00 TL",
-      "ind": "%30",
-      "eski": "3.457,90 TL",
-      "asin": "B0H2WPCF2X",
-      "link": "https://www.amazon.com.tr/dp/B0H2WPCF2X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 03:04:40"
-    },
-    {
-      "title": "Deconox Silikon Kapaklı Borosilikat Cam Tencere 4,5 Litre, Şeffaf Cam Tencere, Siyah",
-      "satis": "95,00 TL",
-      "ind": "%90",
-      "eski": "999,95 TL",
-      "asin": "B0HKT8RQF1",
-      "link": "https://www.amazon.com.tr/dp/B0HKT8RQF1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 03:04:40"
     }
   ]
 }
