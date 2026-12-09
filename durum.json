@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-09 05:44:17",
-  "toplam_paylasim": 596,
-  "paylasilan_adet": 6,
-  "bulunan_link": 9,
+  "son_tarama": "2026-12-09 07:04:59",
+  "toplam_paylasim": 599,
+  "paylasilan_adet": 3,
+  "bulunan_link": 4,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 07:04:59",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (4 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 05:44:17",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-07 21:48:45",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-07 20:48:19",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Büyük Boy Ayarlı Çekmece Ayırıcı 2'li Paket I Çekmece bölücü I Uzayabilen ayırıcı I",
-    "satis": "51,00 TL",
-    "ind": "%10",
-    "eski": "698,51 TL",
-    "asin": "B0G9351PTX",
-    "link": "https://www.amazon.com.tr/dp/B0G9351PTX?tag=anlikiindirim-21",
+    "title": "AEE® Ayarlanabilir Doğalgaz Cam Menfezi Yazlık Kışlık Açılır Kapanır",
+    "satis": "99,00 TL",
+    "ind": "%13",
+    "eski": "113,99 TL",
+    "asin": "B0DR612T7Z",
+    "link": "https://www.amazon.com.tr/dp/B0DR612T7Z?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 05:44:17"
+    "zaman": "2026-12-09 07:04:59"
   },
   "son_paylasimlar": [
+    {
+      "title": "AEE® Ayarlanabilir Doğalgaz Cam Menfezi Yazlık Kışlık Açılır Kapanır",
+      "satis": "99,00 TL",
+      "ind": "%13",
+      "eski": "113,99 TL",
+      "asin": "B0DR612T7Z",
+      "link": "https://www.amazon.com.tr/dp/B0DR612T7Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 07:04:59"
+    },
+    {
+      "title": "Foucault Kendine Karşı",
+      "satis": "80,00 TL",
+      "ind": "%46",
+      "eski": "147,80 TL",
+      "asin": "6053148652",
+      "link": "https://www.amazon.com.tr/dp/6053148652?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 07:04:59"
+    },
+    {
+      "title": "Deconox Borosilikat Cam Saklama Kabı, 3 Bölmeli Dikdörtgen, Klipsli Kapaklı, Yemek",
+      "satis": "95,00 TL",
+      "ind": "%81",
+      "eski": "499,95 TL",
+      "asin": "B0HRBSS4LJ",
+      "link": "https://www.amazon.com.tr/dp/B0HRBSS4LJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 07:04:59"
+    },
     {
       "title": "Büyük Boy Ayarlı Çekmece Ayırıcı 2'li Paket I Çekmece bölücü I Uzayabilen ayırıcı I",
       "satis": "51,00 TL",
@@ -435,36 +465,6 @@
       "eski": "2.690,00 TL",
       "asin": "B0G1RK5WWV",
       "link": "https://www.amazon.com.tr/dp/B0G1RK5WWV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 01:00:41"
-    },
-    {
-      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
-      "satis": "90,00 TL",
-      "ind": "%24",
-      "eski": "219,90 TL",
-      "asin": "B0HRH9NSVM",
-      "link": "https://www.amazon.com.tr/dp/B0HRH9NSVM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 01:00:41"
-    },
-    {
-      "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
-      "satis": "74,00 TL",
-      "ind": "%26",
-      "eski": "246,74 TL",
-      "asin": "B0HG1VGHQQ",
-      "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 01:00:41"
-    },
-    {
-      "title": "Animagic Goliath Parlayan Gökkuşağı Unicorn",
-      "satis": "91,00 TL",
-      "ind": "%94",
-      "eski": "1.512,91 TL",
-      "asin": "B01MSUL4CL",
-      "link": "https://www.amazon.com.tr/dp/B01MSUL4CL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 01:00:41"
     }
