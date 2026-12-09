@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-10 01:53:46",
-  "toplam_paylasim": 694,
+  "son_tarama": "2026-12-10 02:54:49",
+  "toplam_paylasim": 699,
   "paylasilan_adet": 5,
-  "bulunan_link": 9,
+  "bulunan_link": 11,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 02:54:49",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 01:53:46",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-08 13:07:52",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 11:56:04",
-      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Belkin BoostCharge 30 W USB-C GaN Şarj Cihazı + 2 m Örgülü USB-C Kablo | Kompakt GaN",
-    "satis": "91,00 TL",
-    "ind": "%11",
-    "eski": "795,91 TL",
-    "asin": "B0HGYWJL6Z",
-    "link": "https://www.amazon.com.tr/dp/B0HGYWJL6Z?tag=anlikiindirim-21",
+    "title": "Belkin USB-C hub, 6'sı 1 arada çoklu bağlantı noktalı adaptör yuvası, 4K HDMI, USB-C",
+    "satis": "86,00 TL",
+    "ind": "%20",
+    "eski": "1.968,86 TL",
+    "asin": "B08PXVLQPM",
+    "link": "https://www.amazon.com.tr/dp/B08PXVLQPM?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 01:53:46"
+    "zaman": "2026-12-10 02:54:49"
   },
   "son_paylasimlar": [
+    {
+      "title": "Belkin USB-C hub, 6'sı 1 arada çoklu bağlantı noktalı adaptör yuvası, 4K HDMI, USB-C",
+      "satis": "86,00 TL",
+      "ind": "%20",
+      "eski": "1.968,86 TL",
+      "asin": "B08PXVLQPM",
+      "link": "https://www.amazon.com.tr/dp/B08PXVLQPM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 02:54:49"
+    },
+    {
+      "title": "PUMA POP Crossbody Bag Kadın Omuz Çantası PUMA Black-Leopard AOP Tek Beden",
+      "satis": "1.013,00 TL",
+      "ind": "%21",
+      "eski": "1.278,96 TL",
+      "asin": "B0FY2W8NLC",
+      "link": "https://www.amazon.com.tr/dp/B0FY2W8NLC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 02:54:49"
+    },
+    {
+      "title": "Kaymaz Tabanlı Su Geçirmez Bot 41",
+      "satis": "96,00 TL",
+      "ind": "%30",
+      "eski": "1.119,96 TL",
+      "asin": "B0HJZ52JP3",
+      "link": "https://www.amazon.com.tr/dp/B0HJZ52JP3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 02:54:49"
+    },
+    {
+      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
+      "satis": "50,00 TL",
+      "ind": "%34",
+      "eski": "269,50 TL",
+      "asin": "B00E3FQZK2",
+      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 02:54:49"
+    },
+    {
+      "title": "Anta Journey 3 Erkek Siyah Spor Ayakkabı",
+      "satis": "90,00 TL",
+      "ind": "%95",
+      "eski": "1.798,90 TL",
+      "asin": "B0HJGMX13P",
+      "link": "https://www.amazon.com.tr/dp/B0HJGMX13P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 02:54:49"
+    },
     {
       "title": "Belkin BoostCharge 30 W USB-C GaN Şarj Cihazı + 2 m Örgülü USB-C Kablo | Kompakt GaN",
       "satis": "91,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0D3J3LK1Z?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 22:14:07"
-    },
-    {
-      "title": "4’lü Valiz Seti Büyük + Orta + Kabin Boy + Makyaj ABS Geniş Hacimli Dayanıklı 4",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.704,99 TL",
-      "asin": "B0GVKQW82H",
-      "link": "https://www.amazon.com.tr/dp/B0GVKQW82H?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 22:14:07"
-    },
-    {
-      "title": "Camper Erkek Runner K101052-015",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0GFGB5JL3",
-      "link": "https://www.amazon.com.tr/dp/B0GFGB5JL3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 22:14:07"
-    },
-    {
-      "title": "Camper Chasis Erkek Ayakkabı Siyah 40",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B07P6M9J75",
-      "link": "https://www.amazon.com.tr/dp/B07P6M9J75?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 22:14:07"
-    },
-    {
-      "title": "Su Geçirmez Nefes Alabilen Outdoor Ayakkabı 41 | Kaymaz Taban",
-      "satis": "96,00 TL",
-      "ind": "%30",
-      "eski": "1.399,96 TL",
-      "asin": "B0HRKXH5M7",
-      "link": "https://www.amazon.com.tr/dp/B0HRKXH5M7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 21:07:29"
-    },
-    {
-      "title": "Calvin Klein trunk 3pk Erkek İç Çamaşırı black/black/black L",
-      "satis": "78,00 TL",
-      "ind": "%96",
-      "eski": "1.821,78 TL",
-      "asin": "B0CC9KVC6Q",
-      "link": "https://www.amazon.com.tr/dp/B0CC9KVC6Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 21:07:29"
     }
   ]
 }
