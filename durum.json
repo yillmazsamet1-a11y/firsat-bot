@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-09 14:20:20",
-  "toplam_paylasim": 635,
-  "paylasilan_adet": 7,
-  "bulunan_link": 8,
+  "son_tarama": "2026-12-09 15:57:45",
+  "toplam_paylasim": 647,
+  "paylasilan_adet": 12,
+  "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 15:57:45",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 14:20:20",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-08 03:36:09",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (6 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 02:38:04",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "TP-Link TC82 KIT, 2K 3MP, Renkli Gece Görüşü, Şarj Edilebilir, IP65 Sertifikalı",
-    "satis": "3.499,00 TL",
-    "ind": "%10",
-    "eski": "3.869,00 TL",
-    "asin": "B0D7H7S355",
-    "link": "https://www.amazon.com.tr/dp/B0D7H7S355?tag=anlikiindirim-21",
+    "title": "Tommy Hilfiger Erkek ETON TRIFOLD Cüzdan Black Tek Beden",
+    "satis": "54,00 TL",
+    "ind": "%11",
+    "eski": "2.426,54 TL",
+    "asin": "B00X0W9SGW",
+    "link": "https://www.amazon.com.tr/dp/B00X0W9SGW?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 14:20:20"
+    "zaman": "2026-12-09 15:57:45"
   },
   "son_paylasimlar": [
+    {
+      "title": "Tommy Hilfiger Erkek ETON TRIFOLD Cüzdan Black Tek Beden",
+      "satis": "54,00 TL",
+      "ind": "%11",
+      "eski": "2.426,54 TL",
+      "asin": "B00X0W9SGW",
+      "link": "https://www.amazon.com.tr/dp/B00X0W9SGW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "Fillikutum Büyük Boy Yılbaşı Çam Dalı 270 Cm Garland 200 Dal Süslemeleri Dahil",
+      "satis": "1.299,00 TL",
+      "ind": "%13",
+      "eski": "1.499,00 TL",
+      "asin": "B0DMTH25B4",
+      "link": "https://www.amazon.com.tr/dp/B0DMTH25B4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "MERRELL Agility Trail Erkek Koşu/Fitness Ayakkabı, Burlap, 44",
+      "satis": "3.424,00 TL",
+      "ind": "%16",
+      "eski": "4.096,00 TL",
+      "asin": "B0FCYJ4VBC",
+      "link": "https://www.amazon.com.tr/dp/B0FCYJ4VBC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "CAMPER Pix Kadın Ayakkabı, Çok Renkli-064, 36 EU",
+      "satis": "3.956,00 TL",
+      "ind": "%16",
+      "eski": "4.700,14 TL",
+      "asin": "B001L4M7FA",
+      "link": "https://www.amazon.com.tr/dp/B001L4M7FA?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "Belkin BoostCharge Kompakt Şarj Cihazı, 20 W, USB-C Güç Dağıtımı ile Hızlı Şarj",
+      "satis": "403,00 TL",
+      "ind": "%19",
+      "eski": "499,00 TL",
+      "asin": "B0F22XM22C",
+      "link": "https://www.amazon.com.tr/dp/B0F22XM22C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "Tommy Hilfiger 7P TRUNK Erkek Boxer B/W/Lva/Sky Bl/Dk Bl/Bur Verm/Ut Ol S",
+      "satis": "50,00 TL",
+      "ind": "%23",
+      "eski": "2.903,50 TL",
+      "asin": "B08QYCNCKL",
+      "link": "https://www.amazon.com.tr/dp/B08QYCNCKL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "Mass Effect: The Complete Comics",
+      "satis": "88,00 TL",
+      "ind": "%30",
+      "eski": "1.633,88 TL",
+      "asin": "1506719198",
+      "link": "https://www.amazon.com.tr/dp/1506719198?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "SONOFF SNZB-01M Zigbee 4 Tuşlu Kablosuz Akıllı Buton | SNZB-01M | 16 özel eylemler",
+      "satis": "89,00 TL",
+      "ind": "%30",
+      "eski": "1.274,89 TL",
+      "asin": "B0G2LNPCP7",
+      "link": "https://www.amazon.com.tr/dp/B0G2LNPCP7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "Tommy Hilfiger TH GLAM SATCHEL Kadın El Çantası Black OS",
+      "satis": "91,00 TL",
+      "ind": "%98",
+      "eski": "4.859,91 TL",
+      "asin": "B0G1Z6TR18",
+      "link": "https://www.amazon.com.tr/dp/B0G1Z6TR18?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "Siyah Slim Fit Yün Karışımlı Palto 50317440 VR046",
+      "satis": "66,00 TL",
+      "ind": "%99",
+      "eski": "5.099,66 TL",
+      "asin": "B0HFZ3BNYC",
+      "link": "https://www.amazon.com.tr/dp/B0HFZ3BNYC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "Camper Erkek Pelotas Soller Ayakkabı Beyaz 44 EU",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "3.798,52 TL",
+      "asin": "B0FH7HVTWJ",
+      "link": "https://www.amazon.com.tr/dp/B0FH7HVTWJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
+    {
+      "title": "CAMPER Erkek Peu Touring Spor ayakkabı, Siyah, 44",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B0BM51QC1S",
+      "link": "https://www.amazon.com.tr/dp/B0BM51QC1S?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 15:57:45"
+    },
     {
       "title": "TP-Link TC82 KIT, 2K 3MP, Renkli Gece Görüşü, Şarj Edilebilir, IP65 Sertifikalı",
       "satis": "3.499,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0C69QZW3K?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "Wefood Organik Hindistan Cevizi Yağı 250 ml 2'li",
-      "satis": "800,00 TL",
-      "ind": "%24",
-      "eski": "1.055,70 TL",
-      "asin": "B0HTKCKQVQ",
-      "link": "https://www.amazon.com.tr/dp/B0HTKCKQVQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "Deribond 2 Adet Klasik Erkek Kemer (125 cm)",
-      "satis": "99,00 TL",
-      "ind": "%32",
-      "eski": "512,99 TL",
-      "asin": "B0BHZMWZFK",
-      "link": "https://www.amazon.com.tr/dp/B0BHZMWZFK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "Hayat Doğal Mineralli Su 6x1 L",
-      "satis": "101,00 TL",
-      "ind": "%37",
-      "eski": "160,00 TL",
-      "asin": "B09RMXYGBJ",
-      "link": "https://www.amazon.com.tr/dp/B09RMXYGBJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "Klozet Örtüsü Tek Kullanımlık Klozet Poşeti Klozet Kapak Örtüsü Dispenseri 50 ADET",
-      "satis": "80,00 TL",
-      "ind": "%46",
-      "eski": "148,80 TL",
-      "asin": "B0DZ77D7BP",
-      "link": "https://www.amazon.com.tr/dp/B0DZ77D7BP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "Proline Aktif Karbon Granüllü & Aktif Karbon Formüllü Bentonit Kedi Kumu 6 Litre",
-      "satis": "67,00 TL",
-      "ind": "%68",
-      "eski": "206,67 TL",
-      "asin": "B0HCBG2QM1",
-      "link": "https://www.amazon.com.tr/dp/B0HCBG2QM1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "Deconox Paslanmaz Çelik Süzgeç 29 cm, Çift Yan Tutamaçlı Büyük Boy Delikli Kevgir",
-      "satis": "95,00 TL",
-      "ind": "%88",
-      "eski": "799,95 TL",
-      "asin": "B0HKT2WZBV",
-      "link": "https://www.amazon.com.tr/dp/B0HKT2WZBV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "Deconox 304 Paslanmaz Çelik Banyo Rafı ve Havluluk, 31 x 8,5 cm Duvar Tipi Entegre",
-      "satis": "96,00 TL",
-      "ind": "%89",
-      "eski": "899,96 TL",
-      "asin": "B0HPCBTVK9",
-      "link": "https://www.amazon.com.tr/dp/B0HPCBTVK9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "Exception Postacı Çantası, Omuz Çantası,Tablet Çantası uniseks (382 siyah siyah)",
-      "satis": "91,00 TL",
-      "ind": "%90",
-      "eski": "899,91 TL",
-      "asin": "B0D1NH2WVG",
-      "link": "https://www.amazon.com.tr/dp/B0D1NH2WVG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "BRICKS C1007 & 1008 |2'Lİ SET | Mini Blok Yapım Seti - Kutulu Ambalaj - Orijinal",
-      "satis": "95,00 TL",
-      "ind": "%10",
-      "eski": "269,95 TL",
-      "asin": "B0HGGCFTVQ",
-      "link": "https://www.amazon.com.tr/dp/B0HGGCFTVQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "Yuan Huan 3 - Bana da Anlat | Ödüllü Serinin Yeni Kitabı",
-      "satis": "234,00 TL",
-      "ind": "%14",
-      "eski": "272,61 TL",
-      "asin": "6253801341",
-      "link": "https://www.amazon.com.tr/dp/6253801341?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "Wefood İçilebilir Çikolata 180 gr 2'li",
-      "satis": "370,00 TL",
-      "ind": "%24",
-      "eski": "488,75 TL",
-      "asin": "B0HTK2V1NX",
-      "link": "https://www.amazon.com.tr/dp/B0HTK2V1NX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "Moliendo Ethiopia Yöresel Nespresso Uyumlu Alüminyum Kapsül 10 Adet",
-      "satis": "75,00 TL",
-      "ind": "%35",
-      "eski": "256,75 TL",
-      "asin": "B0HS7TY641",
-      "link": "https://www.amazon.com.tr/dp/B0HS7TY641?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
     }
   ]
 }
