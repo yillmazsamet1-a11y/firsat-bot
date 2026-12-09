@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-09 15:57:45",
-  "toplam_paylasim": 647,
-  "paylasilan_adet": 12,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-09 17:58:59",
+  "toplam_paylasim": 658,
+  "paylasilan_adet": 11,
+  "bulunan_link": 13,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 17:58:59",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 15:57:45",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-08 05:00:44",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 03:36:09",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (6 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Tommy Hilfiger Erkek ETON TRIFOLD Cüzdan Black Tek Beden",
-    "satis": "54,00 TL",
-    "ind": "%11",
-    "eski": "2.426,54 TL",
-    "asin": "B00X0W9SGW",
-    "link": "https://www.amazon.com.tr/dp/B00X0W9SGW?tag=anlikiindirim-21",
+    "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
+    "satis": "90,00 TL",
+    "ind": "%10",
+    "eski": "627,90 TL",
+    "asin": "B09NZGRMZ7",
+    "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 15:57:45"
+    "zaman": "2026-12-09 17:58:59"
   },
   "son_paylasimlar": [
+    {
+      "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "627,90 TL",
+      "asin": "B09NZGRMZ7",
+      "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "Calvin Klein TRUNK 3 PK Erkek Boxer Dark Sapphire/DIAMOND LOGO+Establis S",
+      "satis": "64,00 TL",
+      "ind": "%11",
+      "eski": "1.365,64 TL",
+      "asin": "B0GFMX275T",
+      "link": "https://www.amazon.com.tr/dp/B0GFMX275T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "Under Armour UA JET '23 Erkek Basketbol Ayakkabısı Mod Gray/Ares Red/White 44.5",
+      "satis": "3.042,00 TL",
+      "ind": "%28",
+      "eski": "4.205,00 TL",
+      "asin": "B0D15YWCZM",
+      "link": "https://www.amazon.com.tr/dp/B0D15YWCZM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "yayla Koçbaşı Nohut, 2 kg",
+      "satis": "81,00 TL",
+      "ind": "%43",
+      "eski": "230,81 TL",
+      "asin": "B07SRM4FMX",
+      "link": "https://www.amazon.com.tr/dp/B07SRM4FMX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "Tommy Hilfiger TJW PLATFORM SNEAKER LEATHER MC Kadın Spor Ayakkabı Black 41",
+      "satis": "90,00 TL",
+      "ind": "%46",
+      "eski": "4.096,90 TL",
+      "asin": "B0GF9Z62H1",
+      "link": "https://www.amazon.com.tr/dp/B0GF9Z62H1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "Tüm RVK Mobilya Dekorasyon fı…",
+      "satis": "999,00 TL",
+      "ind": "%65",
+      "eski": "",
+      "asin": "B0G4HBKM3T",
+      "link": "https://www.amazon.com.tr/dp/B0G4HBKM3T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "+2 renk/desen",
+      "satis": "52,00 TL",
+      "ind": "%93",
+      "eski": "705,52 TL",
+      "asin": "B0FGQCDWLG",
+      "link": "https://www.amazon.com.tr/dp/B0FGQCDWLG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "Tommy Hilfiger TJM SLIM SIGN CHEST SS TEE EXT Erkek Kısa Kollu Tişört Ecru L",
+      "satis": "53,00 TL",
+      "ind": "%94",
+      "eski": "898,53 TL",
+      "asin": "B0FDF5X1BC",
+      "link": "https://www.amazon.com.tr/dp/B0FDF5X1BC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "PUMA Shuffle Downtown Unisex Yetişkin Spor Ayakkabı PUMA White-PUMA Black-Gold 44.5",
+      "satis": "90,00 TL",
+      "ind": "%96",
+      "eski": "2.468,90 TL",
+      "asin": "B0F635CWPK",
+      "link": "https://www.amazon.com.tr/dp/B0F635CWPK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "Nine West DESTA 5PR Düz Bot Siyah Siyah Bağcıklı Kadın Postal Bot 37 | Kadın Botu",
+      "satis": "63,00 TL",
+      "ind": "%97",
+      "eski": "2.098,63 TL",
+      "asin": "B0HP6X913N",
+      "link": "https://www.amazon.com.tr/dp/B0HP6X913N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
+    {
+      "title": "Tommy Hilfiger TH BASKET CORE LEATHER Erkek Spor Ayakkabı White 44",
+      "satis": "82,00 TL",
+      "ind": "%97",
+      "eski": "3.247,82 TL",
+      "asin": "B0FVXX9HVB",
+      "link": "https://www.amazon.com.tr/dp/B0FVXX9HVB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 17:58:59"
+    },
     {
       "title": "Tommy Hilfiger Erkek ETON TRIFOLD Cüzdan Black Tek Beden",
       "satis": "54,00 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B09ZVJXC8H?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 14:20:20"
-    },
-    {
-      "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
-      "satis": "2.599,00 TL",
-      "ind": "%12",
-      "eski": "2.969,00 TL",
-      "asin": "B0GF96F91R",
-      "link": "https://www.amazon.com.tr/dp/B0GF96F91R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 12:31:53"
-    },
-    {
-      "title": "Reflex Crunchy Bubbles Kısırlaştırılmış Somonlu Yetişkin Kedi Maması 10 kg",
-      "satis": "87,00 TL",
-      "ind": "%13",
-      "eski": "1.183,87 TL",
-      "asin": "B0H841GJ5R",
-      "link": "https://www.amazon.com.tr/dp/B0H841GJ5R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 12:31:53"
-    },
-    {
-      "title": "PUMA BMW MMS Small Wallet Unisex Yetişkin Cüzdan PUMA Black Tek Beden",
-      "satis": "1.129,00 TL",
-      "ind": "%22",
-      "eski": "1.444,50 TL",
-      "asin": "B0H79CF9XN",
-      "link": "https://www.amazon.com.tr/dp/B0H79CF9XN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 12:31:53"
-    },
-    {
-      "title": "2’li Valiz Seti Orta + Kabin Boy ABS Geniş Hacimli Darbe Dayanıklı 4 Teker Taş-Taba",
-      "satis": "99,00 TL",
-      "ind": "%95",
-      "eski": "2.129,99 TL",
-      "asin": "B0GVKQM1ZB",
-      "link": "https://www.amazon.com.tr/dp/B0GVKQM1ZB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 12:31:53"
-    },
-    {
-      "title": "Rainbocorns S1-9258 Eggzania",
-      "satis": "91,00 TL",
-      "ind": "%96",
-      "eski": "2.294,91 TL",
-      "asin": "B0CJCRN9GM",
-      "link": "https://www.amazon.com.tr/dp/B0CJCRN9GM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 12:31:53"
-    },
-    {
-      "title": "Tommy Hilfiger TJW ESS DAILY TOTE Kadın Tote Çanta Dark Night Navy OS",
-      "satis": "66,00 TL",
-      "ind": "%97",
-      "eski": "2.597,66 TL",
-      "asin": "B0FVYD1V7Z",
-      "link": "https://www.amazon.com.tr/dp/B0FVYD1V7Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 12:31:53"
-    },
-    {
-      "title": "Siyah Regular Mono Yaka Torba Cep 4 Drop Klasik Ceket",
-      "satis": "92,00 TL",
-      "ind": "%97",
-      "eski": "2.806,92 TL",
-      "asin": "B0GTRP821Y",
-      "link": "https://www.amazon.com.tr/dp/B0GTRP821Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 12:31:53"
-    },
-    {
-      "title": "Busstier Çelik Havan ve Tokmak Seti, Sarımsak Ezme ve Baharat Dövme İçin Manuel",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "890,90 TL",
-      "asin": "B0HSVKS8XK",
-      "link": "https://www.amazon.com.tr/dp/B0HSVKS8XK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "Type C-C, ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, 1Metre, REMORAX Wahoo (1Ad x 1Metre",
-      "satis": "91,00 TL",
-      "ind": "%10",
-      "eski": "170,91 TL",
-      "asin": "B0H9LVS89P",
-      "link": "https://www.amazon.com.tr/dp/B0H9LVS89P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "AEE® 12 Parça Kombine Anahtar Takımı | CR-V Chrome Vanadium Çelik | Açık Ağız &",
-      "satis": "99,00 TL",
-      "ind": "%14",
-      "eski": "1.199,99 TL",
-      "asin": "B0H1MS4SM7",
-      "link": "https://www.amazon.com.tr/dp/B0H1MS4SM7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
-    },
-    {
-      "title": "RVK Mevsimlik Motosiklet Eldiveni Şehir İçi Kurye ve Günlük Sürüş İçin İdeal, Rüzgar",
-      "satis": "499,00 TL",
-      "ind": "%21",
-      "eski": "629,10 TL",
-      "asin": "B0C69QZW3K",
-      "link": "https://www.amazon.com.tr/dp/B0C69QZW3K?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 10:21:19"
     }
   ]
 }
