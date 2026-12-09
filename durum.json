@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-09 04:27:29",
-  "toplam_paylasim": 590,
-  "paylasilan_adet": 8,
-  "bulunan_link": 11,
+  "son_tarama": "2026-12-09 05:44:17",
+  "toplam_paylasim": 596,
+  "paylasilan_adet": 6,
+  "bulunan_link": 9,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 05:44:17",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 04:27:29",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-07 20:48:19",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-07 19:44:27",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Casalinghi Açık Mor Çift Taraflı Saten Kurdele 10 Metre 1 cm Genişlik – Hediye",
-    "satis": "99,00 TL",
+    "title": "Büyük Boy Ayarlı Çekmece Ayırıcı 2'li Paket I Çekmece bölücü I Uzayabilen ayırıcı I",
+    "satis": "51,00 TL",
     "ind": "%10",
-    "eski": "116,99 TL",
-    "asin": "B0H2DRWP5T",
-    "link": "https://www.amazon.com.tr/dp/B0H2DRWP5T?tag=anlikiindirim-21",
+    "eski": "698,51 TL",
+    "asin": "B0G9351PTX",
+    "link": "https://www.amazon.com.tr/dp/B0G9351PTX?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 04:27:29"
+    "zaman": "2026-12-09 05:44:17"
   },
   "son_paylasimlar": [
+    {
+      "title": "Büyük Boy Ayarlı Çekmece Ayırıcı 2'li Paket I Çekmece bölücü I Uzayabilen ayırıcı I",
+      "satis": "51,00 TL",
+      "ind": "%10",
+      "eski": "698,51 TL",
+      "asin": "B0G9351PTX",
+      "link": "https://www.amazon.com.tr/dp/B0G9351PTX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 05:44:17"
+    },
+    {
+      "title": "Kristal Natürel Sızma Zeytinyağı 3 L YD",
+      "satis": "1.100,00 TL",
+      "ind": "%11",
+      "eski": "1.232,50 TL",
+      "asin": "B0182YD4WQ",
+      "link": "https://www.amazon.com.tr/dp/B0182YD4WQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 05:44:17"
+    },
+    {
+      "title": "Nascita Pro Günlük Makyaj Fırça Seti 8'li",
+      "satis": "599,00 TL",
+      "ind": "%25",
+      "eski": "799,00 TL",
+      "asin": "B09GT486HJ",
+      "link": "https://www.amazon.com.tr/dp/B09GT486HJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 05:44:17"
+    },
+    {
+      "title": "Leydi Macbeth",
+      "satis": "216,00 TL",
+      "ind": "%33",
+      "eski": "324,00 TL",
+      "asin": "605265807X",
+      "link": "https://www.amazon.com.tr/dp/605265807X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 05:44:17"
+    },
+    {
+      "title": "Deconox Paslanmaz Çelik Makarna Süzgeci 26 cm, Çift Kulplu ve Taban Halkalı Geniş",
+      "satis": "95,00 TL",
+      "ind": "%84",
+      "eski": "599,95 TL",
+      "asin": "B0HKPPZWJR",
+      "link": "https://www.amazon.com.tr/dp/B0HKPPZWJR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 05:44:17"
+    },
+    {
+      "title": "OBEV Büyük 500 mL Hava Nemlendirici Ultrasonik Ortam Nemlendirici Oda Nemlendirici",
+      "satis": "90,00 TL",
+      "ind": "%84",
+      "eski": "549,90 TL",
+      "asin": "B0BHJK6FSQ",
+      "link": "https://www.amazon.com.tr/dp/B0BHJK6FSQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 05:44:17"
+    },
     {
       "title": "Casalinghi Açık Mor Çift Taraflı Saten Kurdele 10 Metre 1 cm Genişlik – Hediye",
       "satis": "99,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B01MSUL4CL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 01:00:41"
-    },
-    {
-      "title": "Hummel Bubblegum Unisex Koşu Ayakkabısı, 36, 900485-9704",
-      "satis": "82,00 TL",
-      "ind": "%95",
-      "eski": "1.492,82 TL",
-      "asin": "B0DJ9DLLRM",
-      "link": "https://www.amazon.com.tr/dp/B0DJ9DLLRM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 01:00:41"
-    },
-    {
-      "title": "Calvin Klein LS EU 350TERRY BADGE CREWNECK SW Erkek Sweatshirt Bright White XL",
-      "satis": "73,00 TL",
-      "ind": "%97",
-      "eski": "2.696,73 TL",
-      "asin": "B0DK41HMNJ",
-      "link": "https://www.amazon.com.tr/dp/B0DK41HMNJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 01:00:41"
-    },
-    {
-      "title": "Tommy Jeans Erkek RYAN SLIM STR CH0237 Jeans Denim Medium 3238",
-      "satis": "79,00 TL",
-      "ind": "%97",
-      "eski": "2.658,79 TL",
-      "asin": "B0CVRYT485",
-      "link": "https://www.amazon.com.tr/dp/B0CVRYT485?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 01:00:41"
-    },
-    {
-      "title": "Tommy Hilfiger TJM REG OXFORD SHIRT EXT Erkek Uzun Kollu Gömlek Ecru S",
-      "satis": "73,00 TL",
-      "ind": "%10",
-      "eski": "2.478,73 TL",
-      "asin": "B0D7HS85GN",
-      "link": "https://www.amazon.com.tr/dp/B0D7HS85GN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 00:07:57"
-    },
-    {
-      "title": "Reflex Crunchy Bubbles Kısırlaştırılmış Somonlu Yetişkin Kedi Maması 10 kg",
-      "satis": "86,00 TL",
-      "ind": "%13",
-      "eski": "1.179,86 TL",
-      "asin": "B0H841GJ5R",
-      "link": "https://www.amazon.com.tr/dp/B0H841GJ5R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 00:07:57"
-    },
-    {
-      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
-      "satis": "51,00 TL",
-      "ind": "%13",
-      "eski": "4.696,51 TL",
-      "asin": "B0DK22VCK3",
-      "link": "https://www.amazon.com.tr/dp/B0DK22VCK3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 00:07:57"
     }
   ]
 }
