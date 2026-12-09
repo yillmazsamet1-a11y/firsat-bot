@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-09 07:04:59",
-  "toplam_paylasim": 599,
-  "paylasilan_adet": 3,
-  "bulunan_link": 4,
-  "durum": "ok",
-  "hatalar": [],
+  "son_tarama": "2026-12-09 08:41:14",
+  "toplam_paylasim": 609,
+  "paylasilan_adet": 10,
+  "bulunan_link": 14,
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-09 08:41:14",
+      "mesaj": "Gönderim hatası (B0CV9MJPF1): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 08:41:14",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 07:04:59",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (4 aday incelendi).",
@@ -150,24 +160,119 @@
       "zaman": "2026-12-07 23:24:37",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-07 21:48:45",
-      "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "AEE® Ayarlanabilir Doğalgaz Cam Menfezi Yazlık Kışlık Açılır Kapanır",
-    "satis": "99,00 TL",
-    "ind": "%13",
-    "eski": "113,99 TL",
-    "asin": "B0DR612T7Z",
-    "link": "https://www.amazon.com.tr/dp/B0DR612T7Z?tag=anlikiindirim-21",
+    "title": "BRICKS C1007 & 1008 |2'Lİ SET | Mini Blok Yapım Seti - Kutulu Ambalaj - Orijinal",
+    "satis": "95,00 TL",
+    "ind": "%10",
+    "eski": "269,95 TL",
+    "asin": "B0HGGCFTVQ",
+    "link": "https://www.amazon.com.tr/dp/B0HGGCFTVQ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 07:04:59"
+    "zaman": "2026-12-09 08:41:14"
   },
   "son_paylasimlar": [
+    {
+      "title": "BRICKS C1007 & 1008 |2'Lİ SET | Mini Blok Yapım Seti - Kutulu Ambalaj - Orijinal",
+      "satis": "95,00 TL",
+      "ind": "%10",
+      "eski": "269,95 TL",
+      "asin": "B0HGGCFTVQ",
+      "link": "https://www.amazon.com.tr/dp/B0HGGCFTVQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
+    {
+      "title": "Yuan Huan 3 - Bana da Anlat | Ödüllü Serinin Yeni Kitabı",
+      "satis": "234,00 TL",
+      "ind": "%14",
+      "eski": "272,61 TL",
+      "asin": "6253801341",
+      "link": "https://www.amazon.com.tr/dp/6253801341?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
+    {
+      "title": "Wefood İçilebilir Çikolata 180 gr 2'li",
+      "satis": "370,00 TL",
+      "ind": "%24",
+      "eski": "488,75 TL",
+      "asin": "B0HTK2V1NX",
+      "link": "https://www.amazon.com.tr/dp/B0HTK2V1NX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
+    {
+      "title": "Moliendo Ethiopia Yöresel Nespresso Uyumlu Alüminyum Kapsül 10 Adet",
+      "satis": "75,00 TL",
+      "ind": "%35",
+      "eski": "256,75 TL",
+      "asin": "B0HS7TY641",
+      "link": "https://www.amazon.com.tr/dp/B0HS7TY641?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
+    {
+      "title": "MADNOVA Apple iPhone iPhone 14 Pro Max İle Uyumlu Hizalama…",
+      "satis": "90,00 TL",
+      "ind": "%47",
+      "eski": "169,90 TL",
+      "asin": "B0F2NCNKVQ",
+      "link": "https://www.amazon.com.tr/dp/B0F2NCNKVQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
+    {
+      "title": "SIRMA Doğal Zengin Mineralli Churchill Maden Suyu 24 Adet 250 Mililitre",
+      "satis": "90,00 TL",
+      "ind": "%53",
+      "eski": "323,90 TL",
+      "asin": "B0GHS52DM1",
+      "link": "https://www.amazon.com.tr/dp/B0GHS52DM1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
+    {
+      "title": "Deconox 2 Adet Hasır Amerikan Servisi 2'li Set, Yuvarlak, 35×35…",
+      "satis": "95,00 TL",
+      "ind": "%65",
+      "eski": "269,95 TL",
+      "asin": "B0HPTQWT7G",
+      "link": "https://www.amazon.com.tr/dp/B0HPTQWT7G?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
+    {
+      "title": "Eti Burçak Fesleğenli Tahıl Cipsi 40 g x 14 Adet",
+      "satis": "56,00 TL",
+      "ind": "%67",
+      "eski": "168,56 TL",
+      "asin": "B0G2XQFVXH",
+      "link": "https://www.amazon.com.tr/dp/B0G2XQFVXH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
+    {
+      "title": "Deconox 4'lü Yuvarlak Bambu Çerezlik - Doğal Bambu Sunum Kasesi, Zeytinlik ve",
+      "satis": "86,00 TL",
+      "ind": "%68",
+      "eski": "264,86 TL",
+      "asin": "B0B2MV116F",
+      "link": "https://www.amazon.com.tr/dp/B0B2MV116F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
+    {
+      "title": "Deconox Pure Model Şeffaf Cam Vazo - Optikli (Çizgili) Dokulu, Modern Dekoratif",
+      "satis": "86,00 TL",
+      "ind": "%70",
+      "eski": "283,86 TL",
+      "asin": "B0H1SJNR1T",
+      "link": "https://www.amazon.com.tr/dp/B0H1SJNR1T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 08:41:14"
+    },
     {
       "title": "AEE® Ayarlanabilir Doğalgaz Cam Menfezi Yazlık Kışlık Açılır Kapanır",
       "satis": "99,00 TL",
@@ -367,106 +472,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HKT8RQF1?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 03:04:40"
-    },
-    {
-      "title": "Calvin Klein foil logo conv shou﻿lder bag Kadın El Çantası Kahverengi Tek Beden",
-      "satis": "87,00 TL",
-      "ind": "%97",
-      "eski": "2.941,87 TL",
-      "asin": "B0DT1MW5VG",
-      "link": "https://www.amazon.com.tr/dp/B0DT1MW5VG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 03:04:40"
-    },
-    {
-      "title": "Eti Canga Yerfıstığı Kaplı Kakaolu Kremalı Gofret 34 Gram x 16 Adet",
-      "satis": "93,00 TL",
-      "ind": "%17",
-      "eski": "283,93 TL",
-      "asin": "B0H6G9WFVP",
-      "link": "https://www.amazon.com.tr/dp/B0H6G9WFVP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 02:02:05"
-    },
-    {
-      "title": "Puma GSK Home Jersey R. Jr w/o S. Unisex Çocuk Forma Red Rhythm-Intense Orange 5-6",
-      "satis": "99,00 TL",
-      "ind": "%20",
-      "eski": "1.999,99 TL",
-      "asin": "B0FGBBG2K2",
-      "link": "https://www.amazon.com.tr/dp/B0FGBBG2K2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 02:02:05"
-    },
-    {
-      "title": "SONOFF Zigbee/Thread USB Dongle | Dongle Plus MG24",
-      "satis": "56,00 TL",
-      "ind": "%30",
-      "eski": "2.091,56 TL",
-      "asin": "B0FMJD288B",
-      "link": "https://www.amazon.com.tr/dp/B0FMJD288B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 02:02:05"
-    },
-    {
-      "title": "Anta Walking-3 Erkek Gri Spor Ayakkabı",
-      "satis": "90,00 TL",
-      "ind": "%94",
-      "eski": "1.598,90 TL",
-      "asin": "B0HJGQCFHR",
-      "link": "https://www.amazon.com.tr/dp/B0HJGQCFHR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 02:02:05"
-    },
-    {
-      "title": "Busstier Asorti Renk Evcil Hayvan Tımar Makas Seti 4 Adet Kedi Köpek Berber Makası",
-      "satis": "90,00 TL",
-      "ind": "%96",
-      "eski": "2.248,90 TL",
-      "asin": "B0H4H3PC4S",
-      "link": "https://www.amazon.com.tr/dp/B0H4H3PC4S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 02:02:05"
-    },
-    {
-      "title": "2’li Valiz Seti Büyük + Orta Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker Siyah 1081",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.534,99 TL",
-      "asin": "B0DP7Q7LK7",
-      "link": "https://www.amazon.com.tr/dp/B0DP7Q7LK7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 02:02:05"
-    },
-    {
-      "title": "Tommy Hilfiger TJW MUST CAMERA BAG Kadın Çapraz Askılı Çanta Black OS",
-      "satis": "56,00 TL",
-      "ind": "%98",
-      "eski": "2.386,56 TL",
-      "asin": "B08RZ7TW39",
-      "link": "https://www.amazon.com.tr/dp/B08RZ7TW39?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 02:02:05"
-    },
-    {
-      "title": "Calvin Klein ls matte bomber jacket Erkek Mont black M",
-      "satis": "99,00 TL",
-      "ind": "%98",
-      "eski": "4.128,99 TL",
-      "asin": "B0FJ8W2NXN",
-      "link": "https://www.amazon.com.tr/dp/B0FJ8W2NXN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 02:02:05"
-    },
-    {
-      "title": "Ren Geyiği Şerit LED Işık, 1.7 Metre Uzunluğunda, 10 Adet 12 Cm Geyikli Tasarım, Pil",
-      "satis": "2.421,00 TL",
-      "ind": "%10",
-      "eski": "2.690,00 TL",
-      "asin": "B0G1RK5WWV",
-      "link": "https://www.amazon.com.tr/dp/B0G1RK5WWV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 01:00:41"
     }
   ]
 }
