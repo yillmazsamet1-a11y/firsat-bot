@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-09 19:47:28",
-  "toplam_paylasim": 662,
+  "son_tarama": "2026-12-09 21:07:29",
+  "toplam_paylasim": 666,
   "paylasilan_adet": 4,
-  "bulunan_link": 7,
-  "durum": "ok",
-  "hatalar": [],
+  "bulunan_link": 6,
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-09 21:07:29",
+      "mesaj": "Gönderim hatası (B0HSB3JBP6): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 21:07:29",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (6 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 19:47:28",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
@@ -150,24 +160,59 @@
       "zaman": "2026-12-08 07:06:34",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 05:59:47",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "KODAK EC35 35 mm Film Kamera, Yeniden Kullanılabilir, Odaklanmaz, Dahili Flaş, Slayt",
-    "satis": "2.295,00 TL",
-    "ind": "%18",
-    "eski": "2.799,00 TL",
-    "asin": "B0H3TBRV5T",
-    "link": "https://www.amazon.com.tr/dp/B0H3TBRV5T?tag=anlikiindirim-21",
+    "title": "Su Geçirmez Nefes Alabilen Outdoor Ayakkabı 41 | Kaymaz Taban",
+    "satis": "96,00 TL",
+    "ind": "%30",
+    "eski": "1.399,96 TL",
+    "asin": "B0HRKXH5M7",
+    "link": "https://www.amazon.com.tr/dp/B0HRKXH5M7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 19:47:28"
+    "zaman": "2026-12-09 21:07:29"
   },
   "son_paylasimlar": [
+    {
+      "title": "Su Geçirmez Nefes Alabilen Outdoor Ayakkabı 41 | Kaymaz Taban",
+      "satis": "96,00 TL",
+      "ind": "%30",
+      "eski": "1.399,96 TL",
+      "asin": "B0HRKXH5M7",
+      "link": "https://www.amazon.com.tr/dp/B0HRKXH5M7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 21:07:29"
+    },
+    {
+      "title": "Calvin Klein trunk 3pk Erkek İç Çamaşırı black/black/black L",
+      "satis": "78,00 TL",
+      "ind": "%96",
+      "eski": "1.821,78 TL",
+      "asin": "B0CC9KVC6Q",
+      "link": "https://www.amazon.com.tr/dp/B0CC9KVC6Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 21:07:29"
+    },
+    {
+      "title": "Süvari Siyah Klasik Ayakkabı, 43",
+      "satis": "92,00 TL",
+      "ind": "%96",
+      "eski": "2.266,92 TL",
+      "asin": "B0FPR1WVRF",
+      "link": "https://www.amazon.com.tr/dp/B0FPR1WVRF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 21:07:29"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B0741ZWDSF",
+      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 21:07:29"
+    },
     {
       "title": "KODAK EC35 35 mm Film Kamera, Yeniden Kullanılabilir, Odaklanmaz, Dahili Flaş, Slayt",
       "satis": "2.295,00 TL",
@@ -427,46 +472,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FH7HVTWJ?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "CAMPER Erkek Peu Touring Spor ayakkabı, Siyah, 44",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B0BM51QC1S",
-      "link": "https://www.amazon.com.tr/dp/B0BM51QC1S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "TP-Link TC82 KIT, 2K 3MP, Renkli Gece Görüşü, Şarj Edilebilir, IP65 Sertifikalı",
-      "satis": "3.499,00 TL",
-      "ind": "%10",
-      "eski": "3.869,00 TL",
-      "asin": "B0D7H7S355",
-      "link": "https://www.amazon.com.tr/dp/B0D7H7S355?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 14:20:20"
-    },
-    {
-      "title": "SONOFF S60 ZigBee Akıllı Priz | S60ZB",
-      "satis": "51,00 TL",
-      "ind": "%22",
-      "eski": "918,51 TL",
-      "asin": "B0FDWG2R1F",
-      "link": "https://www.amazon.com.tr/dp/B0FDWG2R1F?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 14:20:20"
-    },
-    {
-      "title": "VICHYIE 20'si 1 Arada Klavye ve Kulaklık Temizleme Seti - AirPods 1/2/3/Pro, PC",
-      "satis": "90,00 TL",
-      "ind": "%77",
-      "eski": "388,90 TL",
-      "asin": "B0CH9ZQ459",
-      "link": "https://www.amazon.com.tr/dp/B0CH9ZQ459?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 14:20:20"
     }
   ]
 }
