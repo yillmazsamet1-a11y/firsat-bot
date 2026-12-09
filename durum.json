@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-09 21:07:29",
-  "toplam_paylasim": 666,
-  "paylasilan_adet": 4,
-  "bulunan_link": 6,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-09 21:07:29",
-      "mesaj": "Gönderim hatası (B0HSB3JBP6): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "son_tarama": "2026-12-09 22:14:07",
+  "toplam_paylasim": 674,
+  "paylasilan_adet": 8,
+  "bulunan_link": 11,
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 22:14:07",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 21:07:29",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (6 aday incelendi).",
@@ -155,24 +155,99 @@
       "zaman": "2026-12-08 08:15:37",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 07:06:34",
-      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Su Geçirmez Nefes Alabilen Outdoor Ayakkabı 41 | Kaymaz Taban",
-    "satis": "96,00 TL",
-    "ind": "%30",
-    "eski": "1.399,96 TL",
-    "asin": "B0HRKXH5M7",
-    "link": "https://www.amazon.com.tr/dp/B0HRKXH5M7?tag=anlikiindirim-21",
+    "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri M, L, XL",
+    "satis": "891,00 TL",
+    "ind": "%10",
+    "eski": "990,00 TL",
+    "asin": "B0GYFFNGV9",
+    "link": "https://www.amazon.com.tr/dp/B0GYFFNGV9?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 21:07:29"
+    "zaman": "2026-12-09 22:14:07"
   },
   "son_paylasimlar": [
+    {
+      "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri M, L, XL",
+      "satis": "891,00 TL",
+      "ind": "%10",
+      "eski": "990,00 TL",
+      "asin": "B0GYFFNGV9",
+      "link": "https://www.amazon.com.tr/dp/B0GYFFNGV9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 22:14:07"
+    },
+    {
+      "title": "AEE® Kışlık Polar Eldiven Siyah, İnce ve Esnek Polar Kumaş, Lastikli Bilekli Sıcak",
+      "satis": "99,00 TL",
+      "ind": "%45",
+      "eski": "179,99 TL",
+      "asin": "B0HM8BBB4V",
+      "link": "https://www.amazon.com.tr/dp/B0HM8BBB4V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 22:14:07"
+    },
+    {
+      "title": "DİJİTAL Baskül Bluetooth Vücut Analizi -Dijital Akıllı Tartı-Yağ Ölçer Tartı Akıllı",
+      "satis": "80,00 TL",
+      "ind": "%72",
+      "eski": "284,80 TL",
+      "asin": "B0DJDPS77B",
+      "link": "https://www.amazon.com.tr/dp/B0DJDPS77B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 22:14:07"
+    },
+    {
+      "title": "3’lü Valiz Seti Büyük + Orta + Kabin Boy ABS Geniş Hacimli Darbe Dayanıklı 4 Teker",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.269,99 TL",
+      "asin": "B0GVKXSG7V",
+      "link": "https://www.amazon.com.tr/dp/B0GVKXSG7V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 22:14:07"
+    },
+    {
+      "title": "Tommy Jeans Erkek RYAN SLIM STR AI0255 Jeans Denim Dark 3230",
+      "satis": "87,00 TL",
+      "ind": "%97",
+      "eski": "3.395,87 TL",
+      "asin": "B0D3J3LK1Z",
+      "link": "https://www.amazon.com.tr/dp/B0D3J3LK1Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 22:14:07"
+    },
+    {
+      "title": "4’lü Valiz Seti Büyük + Orta + Kabin Boy + Makyaj ABS Geniş Hacimli Dayanıklı 4",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.704,99 TL",
+      "asin": "B0GVKQW82H",
+      "link": "https://www.amazon.com.tr/dp/B0GVKQW82H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 22:14:07"
+    },
+    {
+      "title": "Camper Erkek Runner K101052-015",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "4.700,98 TL",
+      "asin": "B0GFGB5JL3",
+      "link": "https://www.amazon.com.tr/dp/B0GFGB5JL3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 22:14:07"
+    },
+    {
+      "title": "Camper Chasis Erkek Ayakkabı Siyah 40",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B07P6M9J75",
+      "link": "https://www.amazon.com.tr/dp/B07P6M9J75?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 22:14:07"
+    },
     {
       "title": "Su Geçirmez Nefes Alabilen Outdoor Ayakkabı 41 | Kaymaz Taban",
       "satis": "96,00 TL",
@@ -390,86 +465,6 @@
       "eski": "4.096,00 TL",
       "asin": "B0FCYJ4VBC",
       "link": "https://www.amazon.com.tr/dp/B0FCYJ4VBC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "CAMPER Pix Kadın Ayakkabı, Çok Renkli-064, 36 EU",
-      "satis": "3.956,00 TL",
-      "ind": "%16",
-      "eski": "4.700,14 TL",
-      "asin": "B001L4M7FA",
-      "link": "https://www.amazon.com.tr/dp/B001L4M7FA?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "Belkin BoostCharge Kompakt Şarj Cihazı, 20 W, USB-C Güç Dağıtımı ile Hızlı Şarj",
-      "satis": "403,00 TL",
-      "ind": "%19",
-      "eski": "499,00 TL",
-      "asin": "B0F22XM22C",
-      "link": "https://www.amazon.com.tr/dp/B0F22XM22C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "Tommy Hilfiger 7P TRUNK Erkek Boxer B/W/Lva/Sky Bl/Dk Bl/Bur Verm/Ut Ol S",
-      "satis": "50,00 TL",
-      "ind": "%23",
-      "eski": "2.903,50 TL",
-      "asin": "B08QYCNCKL",
-      "link": "https://www.amazon.com.tr/dp/B08QYCNCKL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "Mass Effect: The Complete Comics",
-      "satis": "88,00 TL",
-      "ind": "%30",
-      "eski": "1.633,88 TL",
-      "asin": "1506719198",
-      "link": "https://www.amazon.com.tr/dp/1506719198?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "SONOFF SNZB-01M Zigbee 4 Tuşlu Kablosuz Akıllı Buton | SNZB-01M | 16 özel eylemler",
-      "satis": "89,00 TL",
-      "ind": "%30",
-      "eski": "1.274,89 TL",
-      "asin": "B0G2LNPCP7",
-      "link": "https://www.amazon.com.tr/dp/B0G2LNPCP7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "Tommy Hilfiger TH GLAM SATCHEL Kadın El Çantası Black OS",
-      "satis": "91,00 TL",
-      "ind": "%98",
-      "eski": "4.859,91 TL",
-      "asin": "B0G1Z6TR18",
-      "link": "https://www.amazon.com.tr/dp/B0G1Z6TR18?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "Siyah Slim Fit Yün Karışımlı Palto 50317440 VR046",
-      "satis": "66,00 TL",
-      "ind": "%99",
-      "eski": "5.099,66 TL",
-      "asin": "B0HFZ3BNYC",
-      "link": "https://www.amazon.com.tr/dp/B0HFZ3BNYC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 15:57:45"
-    },
-    {
-      "title": "Camper Erkek Pelotas Soller Ayakkabı Beyaz 44 EU",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "3.798,52 TL",
-      "asin": "B0FH7HVTWJ",
-      "link": "https://www.amazon.com.tr/dp/B0FH7HVTWJ?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 15:57:45"
     }
