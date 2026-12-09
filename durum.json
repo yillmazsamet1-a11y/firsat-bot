@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-09 03:04:40",
-  "toplam_paylasim": 582,
-  "paylasilan_adet": 4,
-  "bulunan_link": 14,
+  "son_tarama": "2026-12-09 04:27:29",
+  "toplam_paylasim": 590,
+  "paylasilan_adet": 8,
+  "bulunan_link": 11,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 04:27:29",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 03:04:40",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-07 19:44:27",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-07 18:44:14",
-      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "NPO Nicefeel FC1596 Taşınabilir,Şarjlı,Masajlı,Diş Teli/Protez Bakım Profesyonel",
-    "satis": "1.199,00 TL",
-    "ind": "%14",
-    "eski": "1.399,00 TL",
-    "asin": "B09RK71B4N",
-    "link": "https://www.amazon.com.tr/dp/B09RK71B4N?tag=anlikiindirim-21",
+    "title": "Casalinghi Açık Mor Çift Taraflı Saten Kurdele 10 Metre 1 cm Genişlik – Hediye",
+    "satis": "99,00 TL",
+    "ind": "%10",
+    "eski": "116,99 TL",
+    "asin": "B0H2DRWP5T",
+    "link": "https://www.amazon.com.tr/dp/B0H2DRWP5T?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 03:04:40"
+    "zaman": "2026-12-09 04:27:29"
   },
   "son_paylasimlar": [
+    {
+      "title": "Casalinghi Açık Mor Çift Taraflı Saten Kurdele 10 Metre 1 cm Genişlik – Hediye",
+      "satis": "99,00 TL",
+      "ind": "%10",
+      "eski": "116,99 TL",
+      "asin": "B0H2DRWP5T",
+      "link": "https://www.amazon.com.tr/dp/B0H2DRWP5T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 04:27:29"
+    },
+    {
+      "title": "Calvin Klein monogram embroidery baseball cap Kadın Şapka black OS",
+      "satis": "1.369,00 TL",
+      "ind": "%32",
+      "eski": "1.999,00 TL",
+      "asin": "B0DK38M5ZM",
+      "link": "https://www.amazon.com.tr/dp/B0DK38M5ZM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 04:27:29"
+    },
+    {
+      "title": "Tommy Jeans tjm original stretch shirt Erkek SHIRT lavender lustre XL",
+      "satis": "52,00 TL",
+      "ind": "%35",
+      "eski": "1.876,52 TL",
+      "asin": "B07774JD2W",
+      "link": "https://www.amazon.com.tr/dp/B07774JD2W?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 04:27:29"
+    },
+    {
+      "title": "Siyah Regular Fermuarlı Polo Yaka Kazak",
+      "satis": "92,00 TL",
+      "ind": "%93",
+      "eski": "1.294,92 TL",
+      "asin": "B0GV9H7C3K",
+      "link": "https://www.amazon.com.tr/dp/B0GV9H7C3K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 04:27:29"
+    },
+    {
+      "title": "AEE® 7 Parça Mafsallı Cırcır Anahtar Seti | CR-V Chrome Vanadium Çelik | 72 Diş",
+      "satis": "99,00 TL",
+      "ind": "%94",
+      "eski": "1.799,99 TL",
+      "asin": "B0H1N1614R",
+      "link": "https://www.amazon.com.tr/dp/B0H1N1614R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 04:27:29"
+    },
+    {
+      "title": "Calvin Klein Erkek Low Rise Trunk 3pk İç çamaşırı 1 Black / 1 Coblt Water / 1 Blue",
+      "satis": "86,00 TL",
+      "ind": "%94",
+      "eski": "1.388,86 TL",
+      "asin": "B07FMNZTS9",
+      "link": "https://www.amazon.com.tr/dp/B07FMNZTS9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 04:27:29"
+    },
+    {
+      "title": "Rahat Kalıp Kaymaz Taban Outdoor Ayakkabı 42 | Burun Koruma Paneli",
+      "satis": "95,00 TL",
+      "ind": "%95",
+      "eski": "1.799,95 TL",
+      "asin": "B0HS41MN5J",
+      "link": "https://www.amazon.com.tr/dp/B0HS41MN5J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 04:27:29"
+    },
+    {
+      "title": "Koyu Yeşil 3 İplik Regular Fit Fermuarlı Dik Yaka Basic Sweatshirt 50334032 VR079",
+      "satis": "60,00 TL",
+      "ind": "%96",
+      "eski": "1.599,60 TL",
+      "asin": "B0HQ7T9RP2",
+      "link": "https://www.amazon.com.tr/dp/B0HQ7T9RP2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 04:27:29"
+    },
     {
       "title": "NPO Nicefeel FC1596 Taşınabilir,Şarjlı,Masajlı,Diş Teli/Protez Bakım Profesyonel",
       "satis": "1.199,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DK22VCK3?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 00:07:57"
-    },
-    {
-      "title": "Busstier 128 Parça Hassas Tornavida Seti, Elektronik Tamir ve Bakım İçin Çok Uçlu",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.160,90 TL",
-      "asin": "B0HJCP6ZBN",
-      "link": "https://www.amazon.com.tr/dp/B0HJCP6ZBN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 00:07:57"
-    },
-    {
-      "title": "Nike Erkek Superfly 10 Kulübü, Siyah/Buz Mavisi, 9",
-      "satis": "76,00 TL",
-      "ind": "%98",
-      "eski": "3.242,76 TL",
-      "asin": "B0DPHVN2C1",
-      "link": "https://www.amazon.com.tr/dp/B0DPHVN2C1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 00:07:57"
-    },
-    {
-      "title": "Camper Erkek TWS Ayakkabı Beyaz 45 EU",
-      "satis": "50,00 TL",
-      "ind": "%99",
-      "eski": "5.498,50 TL",
-      "asin": "B0FH7HDM6M",
-      "link": "https://www.amazon.com.tr/dp/B0FH7HDM6M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 00:07:57"
-    },
-    {
-      "title": "Nasıl Yırtarız?",
-      "satis": "70,00 TL",
-      "ind": "%14",
-      "eski": "176,70 TL",
-      "asin": "625879937X",
-      "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 23:08:39"
-    },
-    {
-      "title": "PUMA Softride Mayve Wn s Kadın Spor Ayakkabı Ice Coffee-Alpine Snow 40",
-      "satis": "2.363,00 TL",
-      "ind": "%15",
-      "eski": "2.778,00 TL",
-      "asin": "B0DJ8ZQS3C",
-      "link": "https://www.amazon.com.tr/dp/B0DJ8ZQS3C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 23:08:39"
-    },
-    {
-      "title": "Tommy Hilfiger 3P TRUNK WB Erkek Boxer Nb//White/Orna Green/Utility Olive L",
-      "satis": "64,00 TL",
-      "ind": "%17",
-      "eski": "1.365,64 TL",
-      "asin": "B08QTSWR8J",
-      "link": "https://www.amazon.com.tr/dp/B08QTSWR8J?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 23:08:39"
-    },
-    {
-      "title": "Tommy Hilfiger TJM REG LINEAR CREW EXT Erkek Sweatshirt Dark Blue S",
-      "satis": "2.288,00 TL",
-      "ind": "%19",
-      "eski": "2.814,59 TL",
-      "asin": "B0F4QQ5DM2",
-      "link": "https://www.amazon.com.tr/dp/B0F4QQ5DM2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 23:08:39"
-    },
-    {
-      "title": "Eti Karam Gurme Bitter Çikolatalı Gofret 50 g x 24 Adet",
-      "satis": "56,00 TL",
-      "ind": "%19",
-      "eski": "580,56 TL",
-      "asin": "B07PJMB1JP",
-      "link": "https://www.amazon.com.tr/dp/B07PJMB1JP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-08 23:08:39"
     }
   ]
 }
