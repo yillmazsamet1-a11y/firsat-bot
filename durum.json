@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-09 12:31:53",
-  "toplam_paylasim": 628,
+  "son_tarama": "2026-12-09 14:20:20",
+  "toplam_paylasim": 635,
   "paylasilan_adet": 7,
-  "bulunan_link": 10,
+  "bulunan_link": 8,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-09 14:20:20",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-09 12:31:53",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-08 02:38:04",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 01:36:36",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (5 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
-    "satis": "2.599,00 TL",
-    "ind": "%12",
-    "eski": "2.969,00 TL",
-    "asin": "B0GF96F91R",
-    "link": "https://www.amazon.com.tr/dp/B0GF96F91R?tag=anlikiindirim-21",
+    "title": "TP-Link TC82 KIT, 2K 3MP, Renkli Gece Görüşü, Şarj Edilebilir, IP65 Sertifikalı",
+    "satis": "3.499,00 TL",
+    "ind": "%10",
+    "eski": "3.869,00 TL",
+    "asin": "B0D7H7S355",
+    "link": "https://www.amazon.com.tr/dp/B0D7H7S355?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-09 12:31:53"
+    "zaman": "2026-12-09 14:20:20"
   },
   "son_paylasimlar": [
+    {
+      "title": "TP-Link TC82 KIT, 2K 3MP, Renkli Gece Görüşü, Şarj Edilebilir, IP65 Sertifikalı",
+      "satis": "3.499,00 TL",
+      "ind": "%10",
+      "eski": "3.869,00 TL",
+      "asin": "B0D7H7S355",
+      "link": "https://www.amazon.com.tr/dp/B0D7H7S355?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 14:20:20"
+    },
+    {
+      "title": "SONOFF S60 ZigBee Akıllı Priz | S60ZB",
+      "satis": "51,00 TL",
+      "ind": "%22",
+      "eski": "918,51 TL",
+      "asin": "B0FDWG2R1F",
+      "link": "https://www.amazon.com.tr/dp/B0FDWG2R1F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 14:20:20"
+    },
+    {
+      "title": "VICHYIE 20'si 1 Arada Klavye ve Kulaklık Temizleme Seti - AirPods 1/2/3/Pro, PC",
+      "satis": "90,00 TL",
+      "ind": "%77",
+      "eski": "388,90 TL",
+      "asin": "B0CH9ZQ459",
+      "link": "https://www.amazon.com.tr/dp/B0CH9ZQ459?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 14:20:20"
+    },
+    {
+      "title": "+2 renk/desen",
+      "satis": "95,00 TL",
+      "ind": "%88",
+      "eski": "799,95 TL",
+      "asin": "B0FGQJRBQL",
+      "link": "https://www.amazon.com.tr/dp/B0FGQJRBQL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 14:20:20"
+    },
+    {
+      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 26034",
+      "satis": "99,00 TL",
+      "ind": "%96",
+      "eski": "2.820,99 TL",
+      "asin": "B0HGTQWNMY",
+      "link": "https://www.amazon.com.tr/dp/B0HGTQWNMY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 14:20:20"
+    },
+    {
+      "title": "Camper Erkek Runner Four Ayakkabı Siyah 40 EU",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "4.700,98 TL",
+      "asin": "B0DQWHP399",
+      "link": "https://www.amazon.com.tr/dp/B0DQWHP399?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 14:20:20"
+    },
+    {
+      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Beyaz-003, 43 EU",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "5.223,52 TL",
+      "asin": "B09ZVJXC8H",
+      "link": "https://www.amazon.com.tr/dp/B09ZVJXC8H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-09 14:20:20"
+    },
     {
       "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
       "satis": "2.599,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HS7TY641?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "MADNOVA Apple iPhone iPhone 14 Pro Max İle Uyumlu Hizalama…",
-      "satis": "90,00 TL",
-      "ind": "%47",
-      "eski": "169,90 TL",
-      "asin": "B0F2NCNKVQ",
-      "link": "https://www.amazon.com.tr/dp/B0F2NCNKVQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "SIRMA Doğal Zengin Mineralli Churchill Maden Suyu 24 Adet 250 Mililitre",
-      "satis": "90,00 TL",
-      "ind": "%53",
-      "eski": "323,90 TL",
-      "asin": "B0GHS52DM1",
-      "link": "https://www.amazon.com.tr/dp/B0GHS52DM1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "Deconox 2 Adet Hasır Amerikan Servisi 2'li Set, Yuvarlak, 35×35…",
-      "satis": "95,00 TL",
-      "ind": "%65",
-      "eski": "269,95 TL",
-      "asin": "B0HPTQWT7G",
-      "link": "https://www.amazon.com.tr/dp/B0HPTQWT7G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "Eti Burçak Fesleğenli Tahıl Cipsi 40 g x 14 Adet",
-      "satis": "56,00 TL",
-      "ind": "%67",
-      "eski": "168,56 TL",
-      "asin": "B0G2XQFVXH",
-      "link": "https://www.amazon.com.tr/dp/B0G2XQFVXH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "Deconox 4'lü Yuvarlak Bambu Çerezlik - Doğal Bambu Sunum Kasesi, Zeytinlik ve",
-      "satis": "86,00 TL",
-      "ind": "%68",
-      "eski": "264,86 TL",
-      "asin": "B0B2MV116F",
-      "link": "https://www.amazon.com.tr/dp/B0B2MV116F?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "Deconox Pure Model Şeffaf Cam Vazo - Optikli (Çizgili) Dokulu, Modern Dekoratif",
-      "satis": "86,00 TL",
-      "ind": "%70",
-      "eski": "283,86 TL",
-      "asin": "B0H1SJNR1T",
-      "link": "https://www.amazon.com.tr/dp/B0H1SJNR1T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 08:41:14"
-    },
-    {
-      "title": "AEE® Ayarlanabilir Doğalgaz Cam Menfezi Yazlık Kışlık Açılır Kapanır",
-      "satis": "99,00 TL",
-      "ind": "%13",
-      "eski": "113,99 TL",
-      "asin": "B0DR612T7Z",
-      "link": "https://www.amazon.com.tr/dp/B0DR612T7Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 07:04:59"
     }
   ]
 }
