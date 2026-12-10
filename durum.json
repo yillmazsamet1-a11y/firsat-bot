@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-10 12:18:38",
-  "toplam_paylasim": 752,
-  "paylasilan_adet": 11,
-  "bulunan_link": 13,
-  "durum": "ok",
-  "hatalar": [],
+  "son_tarama": "2026-12-10 14:02:49",
+  "toplam_paylasim": 760,
+  "paylasilan_adet": 8,
+  "bulunan_link": 12,
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-10 14:02:49",
+      "mesaj": "Gönderim hatası (B0HR1S73SB): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 14:02:49",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 12:18:38",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
@@ -150,24 +160,99 @@
       "zaman": "2026-12-08 20:08:27",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 18:50:54",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Vicco Bobo Taba Anatomik Rahat Kız Çocuk Bot 946.F26K.206, 33",
-    "satis": "91,00 TL",
+    "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri (YURT",
+    "satis": "891,00 TL",
     "ind": "%10",
-    "eski": "2.249,91 TL",
-    "asin": "B0HPFPVYLF",
-    "link": "https://www.amazon.com.tr/dp/B0HPFPVYLF?tag=anlikiindirim-21",
+    "eski": "990,00 TL",
+    "asin": "B0GYFG8G7Z",
+    "link": "https://www.amazon.com.tr/dp/B0GYFG8G7Z?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 12:18:38"
+    "zaman": "2026-12-10 14:02:49"
   },
   "son_paylasimlar": [
+    {
+      "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri (YURT",
+      "satis": "891,00 TL",
+      "ind": "%10",
+      "eski": "990,00 TL",
+      "asin": "B0GYFG8G7Z",
+      "link": "https://www.amazon.com.tr/dp/B0GYFG8G7Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 14:02:49"
+    },
+    {
+      "title": "PUMA Trinity 2 Unisex Yetişkin Spor Ayakkabı PUMA Black-PUMA Silver 42.5",
+      "satis": "2.869,00 TL",
+      "ind": "%14",
+      "eski": "3.320,75 TL",
+      "asin": "B0DSLX257Y",
+      "link": "https://www.amazon.com.tr/dp/B0DSLX257Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 14:02:49"
+    },
+    {
+      "title": "adidas Jogger Set Bl Ft Çocuk Bisiklet Yaka Eşofman Takımı, 6 YAŞ, 01-JW2435-4",
+      "satis": "1.699,00 TL",
+      "ind": "%17",
+      "eski": "2.039,00 TL",
+      "asin": "B0DJFG8KB1",
+      "link": "https://www.amazon.com.tr/dp/B0DJFG8KB1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 14:02:49"
+    },
+    {
+      "title": "Skechers Kadın Ultra Flex 3.0 - Never Netter Eller Serbest Slip-ins, Siyah/Siyah, 7.5",
+      "satis": "60,00 TL",
+      "ind": "%20",
+      "eski": "1.959,60 TL",
+      "asin": "B0CKS6RYPH",
+      "link": "https://www.amazon.com.tr/dp/B0CKS6RYPH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 14:02:49"
+    },
+    {
+      "title": "Moliendo New Year Blend (Öğütülmüş Filtre Kahve) 250 g",
+      "satis": "52,00 TL",
+      "ind": "%21",
+      "eski": "413,52 TL",
+      "asin": "B09NLV316L",
+      "link": "https://www.amazon.com.tr/dp/B09NLV316L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 14:02:49"
+    },
+    {
+      "title": "PUMA Puma Turino II Unisex Yetişkin Spor Ayakkabı Silver Fog-Black-White-Gum 38",
+      "satis": "2.841,00 TL",
+      "ind": "%30",
+      "eski": "4.063,90 TL",
+      "asin": "B0FWKM8JCY",
+      "link": "https://www.amazon.com.tr/dp/B0FWKM8JCY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 14:02:49"
+    },
+    {
+      "title": "Tommy Hilfiger TJM XSLIM 3 PACK TEE EXT Erkek Kısa Kollu Tişört Black/Dark Blue/Ecru",
+      "satis": "97,00 TL",
+      "ind": "%69",
+      "eski": "2.396,97 TL",
+      "asin": "B0DSWK1G3R",
+      "link": "https://www.amazon.com.tr/dp/B0DSWK1G3R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 14:02:49"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı, Kahverengi 42",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B074252FPH",
+      "link": "https://www.amazon.com.tr/dp/B074252FPH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 14:02:49"
+    },
     {
       "title": "Vicco Bobo Taba Anatomik Rahat Kız Çocuk Bot 946.F26K.206, 33",
       "satis": "91,00 TL",
@@ -387,86 +472,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CL29MPKL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 10:04:01"
-    },
-    {
-      "title": "Dekoratif Dünya Küresi Masaüstü, Dünya Haritası Tasarımlı Şık Dekoratif Dünya",
-      "satis": "50,00 TL",
-      "ind": "%10",
-      "eski": "355,50 TL",
-      "asin": "B0GRWBBVVQ",
-      "link": "https://www.amazon.com.tr/dp/B0GRWBBVVQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 08:12:51"
-    },
-    {
-      "title": "AEE® 2 Çift Yarım Parmak Eldiven – Örme Siyah Unisex Eldiven | Kesik Parmak",
-      "satis": "99,00 TL",
-      "ind": "%17",
-      "eski": "119,99 TL",
-      "asin": "B0DJMLLNQB",
-      "link": "https://www.amazon.com.tr/dp/B0DJMLLNQB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 08:12:51"
-    },
-    {
-      "title": "Wefood Organik Nar Ekşisi 350 Gr 8681749104789",
-      "satis": "50,00 TL",
-      "ind": "%17",
-      "eski": "467,50 TL",
-      "asin": "B09VLFJXNC",
-      "link": "https://www.amazon.com.tr/dp/B09VLFJXNC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 08:12:51"
-    },
-    {
-      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
-      "satis": "90,00 TL",
-      "ind": "%24",
-      "eski": "219,90 TL",
-      "asin": "B0HRH9NSVM",
-      "link": "https://www.amazon.com.tr/dp/B0HRH9NSVM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 08:12:51"
-    },
-    {
-      "title": "Cam Demlik Isıya Dayanıklı Borosilikat,Kendinden Süzgeçli,Cam Çaydanlık Paslanmaz",
-      "satis": "80,00 TL",
-      "ind": "%43",
-      "eski": "274,80 TL",
-      "asin": "B0G4FHCC6R",
-      "link": "https://www.amazon.com.tr/dp/B0G4FHCC6R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 08:12:51"
-    },
-    {
-      "title": "Davidoff Espresso Brazil 10Lu Kapsül Kahve – Nespresso Uyumludur",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B0GYDPWMB6",
-      "link": "https://www.amazon.com.tr/dp/B0GYDPWMB6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 08:12:51"
-    },
-    {
-      "title": "Deconox Saplı Paslanmaz Çelik Süzgeç, Büyük Boy Metal Süzgeç 22 * 10 Cm - Estetik ve",
-      "satis": "86,00 TL",
-      "ind": "%70",
-      "eski": "283,86 TL",
-      "asin": "B0CGNPSDHL",
-      "link": "https://www.amazon.com.tr/dp/B0CGNPSDHL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 08:12:51"
-    },
-    {
-      "title": "Deconox One Click Mop Paleti 4XL Büyük Palet 32cm, 8 Adet Bez Hediyeli, Asansörlü",
-      "satis": "94,00 TL",
-      "ind": "%81",
-      "eski": "493,94 TL",
-      "asin": "B0FDMJVSP4",
-      "link": "https://www.amazon.com.tr/dp/B0FDMJVSP4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 08:12:51"
     }
   ]
 }
