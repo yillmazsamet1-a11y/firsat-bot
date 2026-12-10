@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-10 04:26:49",
-  "toplam_paylasim": 707,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-10 06:20:05",
+  "toplam_paylasim": 721,
+  "paylasilan_adet": 14,
   "bulunan_link": 15,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-10 04:26:49",
-      "mesaj": "Gönderim hatası (B09NTNMXL8): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 06:20:05",
+      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 04:26:49",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -155,24 +155,159 @@
       "zaman": "2026-12-08 15:18:53",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 14:10:47",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "APEXEL Profesyonel Makro Fotoğraf Lensi Çift Lens Tek Lens iPhone Piksel Samsung",
-    "satis": "1.599,00 TL",
-    "ind": "%16",
-    "eski": "1.893,12 TL",
-    "asin": "B07TPLKT7D",
-    "link": "https://www.amazon.com.tr/dp/B07TPLKT7D?tag=anlikiindirim-21",
+    "title": "pawdaz Matatabi - Fısh (24x11cm) Bol Sesli, Bol Kokulu Kedi Oyuncağı (Golden)",
+    "satis": "477,00 TL",
+    "ind": "%10",
+    "eski": "530,00 TL",
+    "asin": "B0C2HKZ8VD",
+    "link": "https://www.amazon.com.tr/dp/B0C2HKZ8VD?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 04:26:49"
+    "zaman": "2026-12-10 06:20:05"
   },
   "son_paylasimlar": [
+    {
+      "title": "pawdaz Matatabi - Fısh (24x11cm) Bol Sesli, Bol Kokulu Kedi Oyuncağı (Golden)",
+      "satis": "477,00 TL",
+      "ind": "%10",
+      "eski": "530,00 TL",
+      "asin": "B0C2HKZ8VD",
+      "link": "https://www.amazon.com.tr/dp/B0C2HKZ8VD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Goodyear Seat Leon 2005-2025 Supermute 2'li Muz Silecek Takımı 650 Milimetre 650",
+      "satis": "62,00 TL",
+      "ind": "%10",
+      "eski": "292,62 TL",
+      "asin": "B0GWJMYGB8",
+      "link": "https://www.amazon.com.tr/dp/B0GWJMYGB8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
+      "satis": "169,00 TL",
+      "ind": "%11",
+      "eski": "189,00 TL",
+      "asin": "B0F914W6K6",
+      "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Etkili Hitabet ve İletişim Sanatı",
+      "satis": "70,00 TL",
+      "ind": "%14",
+      "eski": "176,70 TL",
+      "asin": "6258799310",
+      "link": "https://www.amazon.com.tr/dp/6258799310?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Orret Home Airfryer Pişirme Kağıdı, Fritöz Yağlı Kağıdı, Yanmaz Kağıt 100 Adet Sıcak",
+      "satis": "90,00 TL",
+      "ind": "%46",
+      "eski": "167,90 TL",
+      "asin": "B0CJYHXNT2",
+      "link": "https://www.amazon.com.tr/dp/B0CJYHXNT2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Orret Home Yün Çamaşır Kurutma Makinesi Topu – 3 Ade…",
+      "satis": "90,00 TL",
+      "ind": "%65",
+      "eski": "256,90 TL",
+      "asin": "B0G1H9XG72",
+      "link": "https://www.amazon.com.tr/dp/B0G1H9XG72?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Deconox Paslanmaz Çelik Çift Kulplu Sepet Süzgeç 22cm*10cm, Salata Süzgeci Meyve",
+      "satis": "95,00 TL",
+      "ind": "%65",
+      "eski": "269,95 TL",
+      "asin": "B00HW3I2OY",
+      "link": "https://www.amazon.com.tr/dp/B00HW3I2OY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Zühre Ana Kozalak Şurubu Servi Kozalağı Ve Kara Mürver Içeren Şurup 500 ml",
+      "satis": "90,00 TL",
+      "ind": "%67",
+      "eski": "269,90 TL",
+      "asin": "B0CG9Z88RB",
+      "link": "https://www.amazon.com.tr/dp/B0CG9Z88RB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Deconox 2'li Çok Amaçlı Bambu Organizer Set - Büyük ve Küçük Boy Banyo, Mutfak ve",
+      "satis": "95,00 TL",
+      "ind": "%73",
+      "eski": "349,95 TL",
+      "asin": "B0GGDZVJ36",
+      "link": "https://www.amazon.com.tr/dp/B0GGDZVJ36?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "AEE® 7'li Büyük Tornavida Seti Çelik 4 Yıldız 3 Düz Tornavida",
+      "satis": "99,00 TL",
+      "ind": "%75",
+      "eski": "399,99 TL",
+      "asin": "B0F6G1BSRG",
+      "link": "https://www.amazon.com.tr/dp/B0F6G1BSRG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "AEE® Polar Astarlı Kapüşonlu Bere Boyunluk, Unisex Kışlık Yüz ve Boyun Koruyucu",
+      "satis": "99,00 TL",
+      "ind": "%75",
+      "eski": "399,99 TL",
+      "asin": "B0HSQQ2N5L",
+      "link": "https://www.amazon.com.tr/dp/B0HSQQ2N5L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Varta Super Heavy Duty 48'li Pil Paketi, 24 Adet Kalem Pil + 24 Adet İnce Pil",
+      "satis": "91,00 TL",
+      "ind": "%78",
+      "eski": "404,91 TL",
+      "asin": "B0GQ3YW1YP",
+      "link": "https://www.amazon.com.tr/dp/B0GQ3YW1YP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Busstier Kışlık Peluş Kedi Evi, Yumuşak ve Konforlu Kedi Yatağı, Kapalı Uyku ve",
+      "satis": "90,00 TL",
+      "ind": "%83",
+      "eski": "530,90 TL",
+      "asin": "B0HRZPMCP9",
+      "link": "https://www.amazon.com.tr/dp/B0HRZPMCP9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
+    {
+      "title": "Goodyear Hyundai Getz Supermute 2002-2009 Hatchback 5 Kapı Muz Tipi Silecek 2'li",
+      "satis": "50,00 TL",
+      "ind": "%86",
+      "eski": "364,50 TL",
+      "asin": "B0DZHMS6LK",
+      "link": "https://www.amazon.com.tr/dp/B0DZHMS6LK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 06:20:05"
+    },
     {
       "title": "APEXEL Profesyonel Makro Fotoğraf Lensi Çift Lens Tek Lens iPhone Piksel Samsung",
       "satis": "1.599,00 TL",
@@ -332,146 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B00H5NKZ46?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 01:53:46"
-    },
-    {
-      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst white/white/white XXL",
-      "satis": "63,00 TL",
-      "ind": "%42",
-      "eski": "1.697,63 TL",
-      "asin": "B0FFZNJ5PJ",
-      "link": "https://www.amazon.com.tr/dp/B0FFZNJ5PJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 01:53:46"
-    },
-    {
-      "title": "Calvin Klein BOLD CK CAMERA BAG Kadın Çapraz Askılı Çanta Black/White OS",
-      "satis": "88,00 TL",
-      "ind": "%97",
-      "eski": "2.632,88 TL",
-      "asin": "B0FDGYZZFY",
-      "link": "https://www.amazon.com.tr/dp/B0FDGYZZFY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 01:53:46"
-    },
-    {
-      "title": "Eti Lifalif Yer Fıstıklı Ve Hurmalı Müsli 350 g",
-      "satis": "87,00 TL",
-      "ind": "%19",
-      "eski": "108,87 TL",
-      "asin": "B08Q55R6NF",
-      "link": "https://www.amazon.com.tr/dp/B08Q55R6NF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 00:48:17"
-    },
-    {
-      "title": "SKECHERS THERMO-SPLASH - HYDRO-FLARE Erkek Çocuk Gs Siyah Işıklı Sandalet, Siyah, 31",
-      "satis": "60,00 TL",
-      "ind": "%19",
-      "eski": "1.599,60 TL",
-      "asin": "B0CC414JZ5",
-      "link": "https://www.amazon.com.tr/dp/B0CC414JZ5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 00:48:17"
-    },
-    {
-      "title": "Skechers 303109L AQMT13 Jumpsters Sandal - Butterfly Brites Işıklı Sandalet",
-      "satis": "60,00 TL",
-      "ind": "%20",
-      "eski": "1.519,60 TL",
-      "asin": "B0D79X77D6",
-      "link": "https://www.amazon.com.tr/dp/B0D79X77D6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 00:48:17"
-    },
-    {
-      "title": "Paşabahçe Elysia Viski Bardağı, 4 Parça, Şeffaf, 210 Cc",
-      "satis": "406,60 TL",
-      "ind": "%48",
-      "eski": "428,00 TL",
-      "asin": "B07DB73NTN",
-      "link": "https://www.amazon.com.tr/dp/B07DB73NTN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 00:48:17"
-    },
-    {
-      "title": "Xiaomi Sound Pocket S28D 5W IP67 Taşınabilir Bluetooth Hoparlör, Yavru Ağzı",
-      "satis": "70,00 TL",
-      "ind": "%92",
-      "eski": "848,70 TL",
-      "asin": "B0FN7XC2J7",
-      "link": "https://www.amazon.com.tr/dp/B0FN7XC2J7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 00:48:17"
-    },
-    {
-      "title": "Tommy Jeans tjw reg s flag hoodie Kadın Sweatshirt black M",
-      "satis": "68,00 TL",
-      "ind": "%98",
-      "eski": "3.013,68 TL",
-      "asin": "B0CVRYWKVZ",
-      "link": "https://www.amazon.com.tr/dp/B0CVRYWKVZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 00:48:17"
-    },
-    {
-      "title": "Camper Kadın Runner K201855-013",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0GFG8YBWG",
-      "link": "https://www.amazon.com.tr/dp/B0GFG8YBWG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 00:48:17"
-    },
-    {
-      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
-      "satis": "51,00 TL",
-      "ind": "%99",
-      "eski": "4.696,51 TL",
-      "asin": "B0DK22WPTL",
-      "link": "https://www.amazon.com.tr/dp/B0DK22WPTL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 00:48:17"
-    },
-    {
-      "title": "MERRELL Speed Strike 2 Trek Kadın Outdoor Ayakkabı, Poplar, 41 | Yürüyüş Ayakkabıları",
-      "satis": "3.695,00 TL",
-      "ind": "%10",
-      "eski": "4.122,64 TL",
-      "asin": "B0FCYQGW5Z",
-      "link": "https://www.amazon.com.tr/dp/B0FCYQGW5Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 23:38:48"
-    },
-    {
-      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı, Triple Black/Black, 42",
-      "satis": "90,00 TL",
-      "ind": "%12",
-      "eski": "3.132,90 TL",
-      "asin": "B0FRB89VR9",
-      "link": "https://www.amazon.com.tr/dp/B0FRB89VR9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 23:38:48"
-    },
-    {
-      "title": "Ducavelli Sidro Hakiki Deri Erkek Klasik Ayakkabı, Loafer Klasik Ayakkabı Siyah, 42",
-      "satis": "66,00 TL",
-      "ind": "%25",
-      "eski": "1.353,66 TL",
-      "asin": "B0BKGZCX2T",
-      "link": "https://www.amazon.com.tr/dp/B0BKGZCX2T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 23:38:48"
-    },
-    {
-      "title": "Sleepy Natural Yenidoğan Islak Bebek Bakım Havlusu 24X90 Adet",
-      "satis": "1.336,00 TL",
-      "ind": "%26",
-      "eski": "1.799,90 TL",
-      "asin": "B09YYPX2GC",
-      "link": "https://www.amazon.com.tr/dp/B09YYPX2GC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 23:38:48"
     }
   ]
 }
