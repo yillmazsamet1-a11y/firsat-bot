@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-10 22:26:35",
-  "toplam_paylasim": 790,
+  "son_tarama": "2026-12-10 23:52:17",
+  "toplam_paylasim": 797,
   "paylasilan_adet": 7,
-  "bulunan_link": 7,
-  "durum": "ok",
-  "hatalar": [],
+  "bulunan_link": 9,
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-10 23:52:17",
+      "mesaj": "Gönderim hatası (625879937X): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 23:52:17",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 22:26:35",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
@@ -150,24 +160,89 @@
       "zaman": "2026-12-09 02:02:05",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 01:00:41",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Philips AC1711, AC1715 ile Uyumlu FY1700/30 Nanoprotect Pro HEPA Hava Temizleyici",
-    "satis": "2.430,00 TL",
-    "ind": "%10",
-    "eski": "2.700,00 TL",
-    "asin": "B0GWN9VL2D",
-    "link": "https://www.amazon.com.tr/dp/B0GWN9VL2D?tag=anlikiindirim-21",
+    "title": "Tapo D205 | Mini Akıllı Görüntülü Kapı Zili | 2K Net Görüntü | 160° Geniş Açı | 180",
+    "satis": "2.999,00 TL",
+    "ind": "%23",
+    "eski": "3.899,00 TL",
+    "asin": "B010C68N7S",
+    "link": "https://www.amazon.com.tr/dp/B010C68N7S?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 22:26:35"
+    "zaman": "2026-12-10 23:52:17"
   },
   "son_paylasimlar": [
+    {
+      "title": "Tapo D205 | Mini Akıllı Görüntülü Kapı Zili | 2K Net Görüntü | 160° Geniş Açı | 180",
+      "satis": "2.999,00 TL",
+      "ind": "%23",
+      "eski": "3.899,00 TL",
+      "asin": "B010C68N7S",
+      "link": "https://www.amazon.com.tr/dp/B010C68N7S?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 23:52:17"
+    },
+    {
+      "title": "Tommy Hilfiger 7P TRUNK WB Erkek Boxer B//Al Gr/Bk/Lt D/Br V/Ch Bl/Fr R/Wt L",
+      "satis": "50,00 TL",
+      "ind": "%23",
+      "eski": "2.903,50 TL",
+      "asin": "B0GF384XVV",
+      "link": "https://www.amazon.com.tr/dp/B0GF384XVV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 23:52:17"
+    },
+    {
+      "title": "Skechers SKECHERS BİONİC TRAİL - FLASH 237104 GYBK Erkek Bilek Hizasında Bot Gri",
+      "satis": "4.935,00 TL",
+      "ind": "%35",
+      "eski": "7.599,20 TL",
+      "asin": "B0B971QX5C",
+      "link": "https://www.amazon.com.tr/dp/B0B971QX5C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 23:52:17"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B0741ZWDSF",
+      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 23:52:17"
+    },
+    {
+      "title": "Camper Runner Four-k100226 erkek spor ayakkabısı, Mavi, 39 EU",
+      "satis": "90,00 TL",
+      "ind": "%98",
+      "eski": "4.465,90 TL",
+      "asin": "B07FQD2VF8",
+      "link": "https://www.amazon.com.tr/dp/B07FQD2VF8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 23:52:17"
+    },
+    {
+      "title": "Lacivert Kapaklı Cepli Büzgü Detaylı Kapitone Mont 50331133 VR033",
+      "satis": "66,00 TL",
+      "ind": "%98",
+      "eski": "3.739,66 TL",
+      "asin": "B0HSBH6QHQ",
+      "link": "https://www.amazon.com.tr/dp/B0HSBH6QHQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 23:52:17"
+    },
+    {
+      "title": "Tommy Hilfiger TH METRO COMPUTER BAG Erkek Bilgisayar Çantası Black OS",
+      "satis": "51,00 TL",
+      "ind": "%99",
+      "eski": "4.546,51 TL",
+      "asin": "B0FVY8941Y",
+      "link": "https://www.amazon.com.tr/dp/B0FVY8941Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 23:52:17"
+    },
     {
       "title": "Philips AC1711, AC1715 ile Uyumlu FY1700/30 Nanoprotect Pro HEPA Hava Temizleyici",
       "satis": "2.430,00 TL",
@@ -397,76 +472,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HJCP6ZBN?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 17:41:57"
-    },
-    {
-      "title": "Transformers CYBERWORLD Scorponok Strike Savaş Seti, Işıklar ve Sesler ile Aksiyon",
-      "satis": "91,00 TL",
-      "ind": "%11",
-      "eski": "3.824,91 TL",
-      "asin": "B0DNNL729T",
-      "link": "https://www.amazon.com.tr/dp/B0DNNL729T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 15:39:25"
-    },
-    {
-      "title": "PUMA Rebound Retro SD Unisex Yetişkin Spor Ayakkabı, Frosted Ivory-N Navy-Toasted, 42",
-      "satis": "2.642,00 TL",
-      "ind": "%17",
-      "eski": "3.171,90 TL",
-      "asin": "B0G318JD4S",
-      "link": "https://www.amazon.com.tr/dp/B0G318JD4S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 15:39:25"
-    },
-    {
-      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 26034",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.820,99 TL",
-      "asin": "B0HNP24V4V",
-      "link": "https://www.amazon.com.tr/dp/B0HNP24V4V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 15:39:25"
-    },
-    {
-      "title": "Tommy Hilfiger TH HI VULC CORE LOW LTH II ESS Erkek Spor Ayakkabı Desert Sky 45",
-      "satis": "92,00 TL",
-      "ind": "%97",
-      "eski": "2.982,92 TL",
-      "asin": "B0DK22RNFW",
-      "link": "https://www.amazon.com.tr/dp/B0DK22RNFW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 15:39:25"
-    },
-    {
-      "title": "Camper Erkek Runner Four Ayakkabı Siyah 41 EU",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0DQWQP9G4",
-      "link": "https://www.amazon.com.tr/dp/B0DQWQP9G4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 15:39:25"
-    },
-    {
-      "title": "Tommy Jeans Erkek SCANTON SLIM AI1264 Jeans Denim Dark 3234",
-      "satis": "70,00 TL",
-      "ind": "%98",
-      "eski": "3.565,70 TL",
-      "asin": "B0D3J5N7HK",
-      "link": "https://www.amazon.com.tr/dp/B0D3J5N7HK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 15:39:25"
-    },
-    {
-      "title": "Camper Kadın Runner K201907-003",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0FFBNRZ1K",
-      "link": "https://www.amazon.com.tr/dp/B0FFBNRZ1K?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 15:39:25"
     }
   ]
 }
