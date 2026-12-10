@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-10 02:54:49",
-  "toplam_paylasim": 699,
-  "paylasilan_adet": 5,
-  "bulunan_link": 11,
-  "durum": "ok",
-  "hatalar": [],
+  "son_tarama": "2026-12-10 04:26:49",
+  "toplam_paylasim": 707,
+  "paylasilan_adet": 8,
+  "bulunan_link": 15,
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-10 04:26:49",
+      "mesaj": "Gönderim hatası (B09NTNMXL8): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 04:26:49",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 02:54:49",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
@@ -150,24 +160,99 @@
       "zaman": "2026-12-08 14:10:47",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 13:07:52",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Belkin USB-C hub, 6'sı 1 arada çoklu bağlantı noktalı adaptör yuvası, 4K HDMI, USB-C",
-    "satis": "86,00 TL",
-    "ind": "%20",
-    "eski": "1.968,86 TL",
-    "asin": "B08PXVLQPM",
-    "link": "https://www.amazon.com.tr/dp/B08PXVLQPM?tag=anlikiindirim-21",
+    "title": "APEXEL Profesyonel Makro Fotoğraf Lensi Çift Lens Tek Lens iPhone Piksel Samsung",
+    "satis": "1.599,00 TL",
+    "ind": "%16",
+    "eski": "1.893,12 TL",
+    "asin": "B07TPLKT7D",
+    "link": "https://www.amazon.com.tr/dp/B07TPLKT7D?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 02:54:49"
+    "zaman": "2026-12-10 04:26:49"
   },
   "son_paylasimlar": [
+    {
+      "title": "APEXEL Profesyonel Makro Fotoğraf Lensi Çift Lens Tek Lens iPhone Piksel Samsung",
+      "satis": "1.599,00 TL",
+      "ind": "%16",
+      "eski": "1.893,12 TL",
+      "asin": "B07TPLKT7D",
+      "link": "https://www.amazon.com.tr/dp/B07TPLKT7D?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 04:26:49"
+    },
+    {
+      "title": "Robeve 2’si 1 Arada Galaksi ve Yıldız Projektörü Gece Lambası – 12 Farklı",
+      "satis": "90,00 TL",
+      "ind": "%20",
+      "eski": "799,90 TL",
+      "asin": "B0HKY417W4",
+      "link": "https://www.amazon.com.tr/dp/B0HKY417W4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 04:26:49"
+    },
+    {
+      "title": "Wefood Fesleğenli Kraker 40 gr 5'li",
+      "satis": "375,00 TL",
+      "ind": "%24",
+      "eski": "495,55 TL",
+      "asin": "B0CLDCT4CM",
+      "link": "https://www.amazon.com.tr/dp/B0CLDCT4CM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 04:26:49"
+    },
+    {
+      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst white/white/white M",
+      "satis": "78,00 TL",
+      "ind": "%33",
+      "eski": "1.821,78 TL",
+      "asin": "B0FFZMHGWC",
+      "link": "https://www.amazon.com.tr/dp/B0FFZMHGWC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 04:26:49"
+    },
+    {
+      "title": "Calvin Klein boxer brief 3pk Erkek İç Giyim Külot 3 black XL",
+      "satis": "92,00 TL",
+      "ind": "%94",
+      "eski": "1.635,92 TL",
+      "asin": "B0FJ8SSBVY",
+      "link": "https://www.amazon.com.tr/dp/B0FJ8SSBVY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 04:26:49"
+    },
+    {
+      "title": "AEE® Terminal Sıkma Pensesi Seti, 0.25-10 mm² Kablo Pensesi, AWG 23-7 Tel Sıkma",
+      "satis": "99,00 TL",
+      "ind": "%94",
+      "eski": "1.799,99 TL",
+      "asin": "B0HF12XPG5",
+      "link": "https://www.amazon.com.tr/dp/B0HF12XPG5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 04:26:49"
+    },
+    {
+      "title": "Robeve Fulltech Prime 12’li Akım Korumalı Kule Priz 3680W - 1050J Koruma, PD20",
+      "satis": "90,00 TL",
+      "ind": "%94",
+      "eski": "1.399,90 TL",
+      "asin": "B0HJDBV1PT",
+      "link": "https://www.amazon.com.tr/dp/B0HJDBV1PT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 04:26:49"
+    },
+    {
+      "title": "Tommy Hilfiger Erkek NEW ALY BELT Kemer Testa Di Moro 85",
+      "satis": "59,00 TL",
+      "ind": "%97",
+      "eski": "1.715,59 TL",
+      "asin": "B09DV11JVW",
+      "link": "https://www.amazon.com.tr/dp/B09DV11JVW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 04:26:49"
+    },
     {
       "title": "Belkin USB-C hub, 6'sı 1 arada çoklu bağlantı noktalı adaptör yuvası, 4K HDMI, USB-C",
       "satis": "86,00 TL",
@@ -387,86 +472,6 @@
       "link": "https://www.amazon.com.tr/dp/B09YYPX2GC?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-09 23:38:48"
-    },
-    {
-      "title": "Men Perfect Schwarzkopf Men Perfect Saç Boyası 70- Koyu Kahve-Kolay Ve Hızlı Beyaz",
-      "satis": "62,00 TL",
-      "ind": "%88",
-      "eski": "498,62 TL",
-      "asin": "B0GPD7Y2XT",
-      "link": "https://www.amazon.com.tr/dp/B0GPD7Y2XT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 23:38:48"
-    },
-    {
-      "title": "MÇS Polipropilen 2'li Valiz Seti Büyük & Makyaj V305 Sky Blue",
-      "satis": "86,00 TL",
-      "ind": "%97",
-      "eski": "3.186,86 TL",
-      "asin": "B0CB77CQY2",
-      "link": "https://www.amazon.com.tr/dp/B0CB77CQY2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 23:38:48"
-    },
-    {
-      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı Bright White/Black 45",
-      "satis": "69,00 TL",
-      "ind": "%98",
-      "eski": "3.132,69 TL",
-      "asin": "B0DT1KFLGQ",
-      "link": "https://www.amazon.com.tr/dp/B0DT1KFLGQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 23:38:48"
-    },
-    {
-      "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri M, L, XL",
-      "satis": "891,00 TL",
-      "ind": "%10",
-      "eski": "990,00 TL",
-      "asin": "B0GYFFNGV9",
-      "link": "https://www.amazon.com.tr/dp/B0GYFFNGV9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 22:14:07"
-    },
-    {
-      "title": "AEE® Kışlık Polar Eldiven Siyah, İnce ve Esnek Polar Kumaş, Lastikli Bilekli Sıcak",
-      "satis": "99,00 TL",
-      "ind": "%45",
-      "eski": "179,99 TL",
-      "asin": "B0HM8BBB4V",
-      "link": "https://www.amazon.com.tr/dp/B0HM8BBB4V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 22:14:07"
-    },
-    {
-      "title": "DİJİTAL Baskül Bluetooth Vücut Analizi -Dijital Akıllı Tartı-Yağ Ölçer Tartı Akıllı",
-      "satis": "80,00 TL",
-      "ind": "%72",
-      "eski": "284,80 TL",
-      "asin": "B0DJDPS77B",
-      "link": "https://www.amazon.com.tr/dp/B0DJDPS77B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 22:14:07"
-    },
-    {
-      "title": "3’lü Valiz Seti Büyük + Orta + Kabin Boy ABS Geniş Hacimli Darbe Dayanıklı 4 Teker",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.269,99 TL",
-      "asin": "B0GVKXSG7V",
-      "link": "https://www.amazon.com.tr/dp/B0GVKXSG7V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 22:14:07"
-    },
-    {
-      "title": "Tommy Jeans Erkek RYAN SLIM STR AI0255 Jeans Denim Dark 3230",
-      "satis": "87,00 TL",
-      "ind": "%97",
-      "eski": "3.395,87 TL",
-      "asin": "B0D3J3LK1Z",
-      "link": "https://www.amazon.com.tr/dp/B0D3J3LK1Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-09 22:14:07"
     }
   ]
 }
