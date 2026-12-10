@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-11 01:08:29",
-  "toplam_paylasim": 807,
-  "paylasilan_adet": 10,
-  "bulunan_link": 12,
+  "son_tarama": "2026-12-11 02:37:25",
+  "toplam_paylasim": 814,
+  "paylasilan_adet": 7,
+  "bulunan_link": 10,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 02:37:25",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 01:08:29",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-09 04:27:29",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 03:04:40",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "2Ad x 2Metre Set, Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, REMORAX Wahoo (2Ad x",
-    "satis": "91,00 TL",
-    "ind": "%10",
-    "eski": "332,91 TL",
-    "asin": "B0H66L3R16",
-    "link": "https://www.amazon.com.tr/dp/B0H66L3R16?tag=anlikiindirim-21",
+    "title": "Nasıl Yırtarız?",
+    "satis": "70,00 TL",
+    "ind": "%14",
+    "eski": "176,70 TL",
+    "asin": "625879937X",
+    "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-11 01:08:29"
+    "zaman": "2026-12-11 02:37:25"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nasıl Yırtarız?",
+      "satis": "70,00 TL",
+      "ind": "%14",
+      "eski": "176,70 TL",
+      "asin": "625879937X",
+      "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 02:37:25"
+    },
+    {
+      "title": "Skechers 308367L LPMT2 Sweetheart Işıklı Terlik, Açık Pembe, Büyük Kız Çocuk, 33.5",
+      "satis": "60,00 TL",
+      "ind": "%20",
+      "eski": "1.159,60 TL",
+      "asin": "B0GNS1N148",
+      "link": "https://www.amazon.com.tr/dp/B0GNS1N148?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 02:37:25"
+    },
+    {
+      "title": "Rahat Kalıp Kaymaz Taban Outdoor Ayakkabı 41 | Nefes Alabilen Yüzey",
+      "satis": "96,00 TL",
+      "ind": "%30",
+      "eski": "1.259,96 TL",
+      "asin": "B0HS44LSQV",
+      "link": "https://www.amazon.com.tr/dp/B0HS44LSQV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 02:37:25"
+    },
+    {
+      "title": "Danger Erkek Kruvaze Kaşe Mont Ceket – Yeni Sezon Regular Fit Astarlı Düğmeli Şık",
+      "satis": "91,00 TL",
+      "ind": "%96",
+      "eski": "2.024,91 TL",
+      "asin": "B0G92SQ3NG",
+      "link": "https://www.amazon.com.tr/dp/B0G92SQ3NG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 02:37:25"
+    },
+    {
+      "title": "Tommy Hilfiger TJW ESS DAILY TOTE Kadın Tote Çanta Dark Night Navy OS",
+      "satis": "66,00 TL",
+      "ind": "%97",
+      "eski": "2.597,66 TL",
+      "asin": "B0FVYD1V7Z",
+      "link": "https://www.amazon.com.tr/dp/B0FVYD1V7Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 02:37:25"
+    },
+    {
+      "title": "Calvin Klein ls cotton filled rlxd shirt jack Erkek Ceket Capers S",
+      "satis": "55,00 TL",
+      "ind": "%98",
+      "eski": "3.083,55 TL",
+      "asin": "B0DK3Z71XK",
+      "link": "https://www.amazon.com.tr/dp/B0DK3Z71XK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 02:37:25"
+    },
+    {
+      "title": "Camper Kadın Runner Four Ayakkabı Siyah 36 EU",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B0DQWJDJDH",
+      "link": "https://www.amazon.com.tr/dp/B0DQWJDJDH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 02:37:25"
+    },
     {
       "title": "2Ad x 2Metre Set, Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, REMORAX Wahoo (2Ad x",
       "satis": "91,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HJCJ4DJC?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 22:26:35"
-    },
-    {
-      "title": "Lacivert Regular Hakim Yaka Düz Yan Cepli Kaban",
-      "satis": "92,00 TL",
-      "ind": "%97",
-      "eski": "3.238,92 TL",
-      "asin": "B0GV9L66QW",
-      "link": "https://www.amazon.com.tr/dp/B0GV9L66QW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 22:26:35"
-    },
-    {
-      "title": "Calvin Klein Erkek Low Rise Trunk 3pk İç çamaşırı 1 Black / 1 Coblt Water / 1 Blue",
-      "satis": "86,00 TL",
-      "ind": "%15",
-      "eski": "1.388,86 TL",
-      "asin": "B07FMBSGW1",
-      "link": "https://www.amazon.com.tr/dp/B07FMBSGW1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 21:02:08"
-    },
-    {
-      "title": "Hawk Gaming HK550 Hall Effect Manyetik Switch Rapid Trigger…",
-      "satis": "2.999,00 TL",
-      "ind": "%25",
-      "eski": "3.999,00 TL",
-      "asin": "B0H7WRD711",
-      "link": "https://www.amazon.com.tr/dp/B0H7WRD711?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 21:02:08"
-    },
-    {
-      "title": "+2 renk/desen",
-      "satis": "95,00 TL",
-      "ind": "%88",
-      "eski": "791,95 TL",
-      "asin": "B0FVJXPGKY",
-      "link": "https://www.amazon.com.tr/dp/B0FVJXPGKY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 21:02:08"
-    },
-    {
-      "title": "Calvin Klein SS CLSC 30s LEFT CHEST LOGO TEE Erkek Baskılı Tişört Black XL",
-      "satis": "53,00 TL",
-      "ind": "%94",
-      "eski": "898,53 TL",
-      "asin": "B0DSXV23WJ",
-      "link": "https://www.amazon.com.tr/dp/B0DSXV23WJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 21:02:08"
-    },
-    {
-      "title": "Moliendo Finest Coffee Colombia Supremo Decaf (Kafeinsiz) Yöresel Kahve (Öğütülmüş",
-      "satis": "90,00 TL",
-      "ind": "%94",
-      "eski": "1.406,90 TL",
-      "asin": "B0B7XN92QW",
-      "link": "https://www.amazon.com.tr/dp/B0B7XN92QW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 21:02:08"
-    },
-    {
-      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
-      "satis": "66,00 TL",
-      "ind": "%94",
-      "eski": "1.168,66 TL",
-      "asin": "B0CS8KQ2ZL",
-      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 21:02:08"
     }
   ]
 }
