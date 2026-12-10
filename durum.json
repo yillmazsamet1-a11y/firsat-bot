@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-10 23:52:17",
-  "toplam_paylasim": 797,
-  "paylasilan_adet": 7,
-  "bulunan_link": 9,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-10 23:52:17",
-      "mesaj": "Gönderim hatası (625879937X): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "son_tarama": "2026-12-11 01:08:29",
+  "toplam_paylasim": 807,
+  "paylasilan_adet": 10,
+  "bulunan_link": 12,
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 01:08:29",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 23:52:17",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -155,24 +155,119 @@
       "zaman": "2026-12-09 03:04:40",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 02:02:05",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Tapo D205 | Mini Akıllı Görüntülü Kapı Zili | 2K Net Görüntü | 160° Geniş Açı | 180",
-    "satis": "2.999,00 TL",
-    "ind": "%23",
-    "eski": "3.899,00 TL",
-    "asin": "B010C68N7S",
-    "link": "https://www.amazon.com.tr/dp/B010C68N7S?tag=anlikiindirim-21",
+    "title": "2Ad x 2Metre Set, Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, REMORAX Wahoo (2Ad x",
+    "satis": "91,00 TL",
+    "ind": "%10",
+    "eski": "332,91 TL",
+    "asin": "B0H66L3R16",
+    "link": "https://www.amazon.com.tr/dp/B0H66L3R16?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 23:52:17"
+    "zaman": "2026-12-11 01:08:29"
   },
   "son_paylasimlar": [
+    {
+      "title": "2Ad x 2Metre Set, Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, REMORAX Wahoo (2Ad x",
+      "satis": "91,00 TL",
+      "ind": "%10",
+      "eski": "332,91 TL",
+      "asin": "B0H66L3R16",
+      "link": "https://www.amazon.com.tr/dp/B0H66L3R16?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
+    {
+      "title": "adidas M ESS SD LT P J Erkek Ceket DKBLUE M",
+      "satis": "70,00 TL",
+      "ind": "%12",
+      "eski": "3.129,70 TL",
+      "asin": "B0FVD5VXKW",
+      "link": "https://www.amazon.com.tr/dp/B0FVD5VXKW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
+    {
+      "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
+      "satis": "2.599,00 TL",
+      "ind": "%12",
+      "eski": "2.969,00 TL",
+      "asin": "B0GF96F91R",
+      "link": "https://www.amazon.com.tr/dp/B0GF96F91R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
+    {
+      "title": "BOBS B-LITE Siyah",
+      "satis": "50,00 TL",
+      "ind": "%23",
+      "eski": "2.499,50 TL",
+      "asin": "B0FB12SKFN",
+      "link": "https://www.amazon.com.tr/dp/B0FB12SKFN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
+    {
+      "title": "Tommy Hilfiger 7P TRUNK WB Erkek Boxer B//Op Bl/Sk Bl/Nc P/A O/Bg/Bk/Bl Sp L",
+      "satis": "87,00 TL",
+      "ind": "%27",
+      "eski": "2.761,87 TL",
+      "asin": "B0GF35DNJL",
+      "link": "https://www.amazon.com.tr/dp/B0GF35DNJL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
+    {
+      "title": "Carl Jung'un Gölge Okulu (İkinci Cilt) – Jungcu Bakış Açısıyla Astroloji, Simya",
+      "satis": "1.399,00 TL",
+      "ind": "%36",
+      "eski": "2.195,00 TL",
+      "asin": "6259307845",
+      "link": "https://www.amazon.com.tr/dp/6259307845?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
+    {
+      "title": "Tchibo Privat Kaffee Latin Grande Öğütülmüş Filtre Kahve 2x250 g",
+      "satis": "90,00 TL",
+      "ind": "%89",
+      "eski": "799,90 TL",
+      "asin": "B004KSMKW4",
+      "link": "https://www.amazon.com.tr/dp/B004KSMKW4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
+    {
+      "title": "AEE® Hasarlı Civata ve Somun Sökme Seti 10 Parça | 1/2” Lokma Uyumlu | Paslanmış",
+      "satis": "99,00 TL",
+      "ind": "%94",
+      "eski": "1.599,99 TL",
+      "asin": "B0GHSQ8C2R",
+      "link": "https://www.amazon.com.tr/dp/B0GHSQ8C2R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
+    {
+      "title": "3’lü Valiz Seti Büyük + Orta + Kabin Boy ABS Geniş Hacimli Darbe Dayanıklı 4 Teker",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.269,99 TL",
+      "asin": "B0GVKWCGT9",
+      "link": "https://www.amazon.com.tr/dp/B0GVKWCGT9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
+    {
+      "title": "Tommy Hilfiger tjw mockneck badge sweater Kadın Kazak Black L",
+      "satis": "92,00 TL",
+      "ind": "%97",
+      "eski": "2.723,92 TL",
+      "asin": "B0FL83V6WW",
+      "link": "https://www.amazon.com.tr/dp/B0FL83V6WW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 01:08:29"
+    },
     {
       "title": "Tapo D205 | Mini Akıllı Görüntülü Kapı Zili | 2K Net Görüntü | 160° Geniş Açı | 180",
       "satis": "2.999,00 TL",
@@ -372,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 21:02:08"
-    },
-    {
-      "title": "SONOFF ZigBee Mini L2 Nötrsüz Akıllı Röle | ZBMINIL2",
-      "satis": "58,00 TL",
-      "ind": "%94",
-      "eski": "1.013,58 TL",
-      "asin": "B0B74H2P6G",
-      "link": "https://www.amazon.com.tr/dp/B0B74H2P6G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 21:02:08"
-    },
-    {
-      "title": "getmeev Sekizgen Kedi Köpek Oyun Parkı ve Doğum Çadırı, Ka…",
-      "satis": "99,00 TL",
-      "ind": "%10",
-      "eski": "1.529,99 TL",
-      "asin": "B0HQ6QJK3N",
-      "link": "https://www.amazon.com.tr/dp/B0HQ6QJK3N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 19:22:19"
-    },
-    {
-      "title": "Tommy Hilfiger TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
-      "satis": "75,00 TL",
-      "ind": "%98",
-      "eski": "4.287,75 TL",
-      "asin": "B0G2BTD711",
-      "link": "https://www.amazon.com.tr/dp/B0G2BTD711?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 19:22:19"
-    },
-    {
-      "title": "Camper Chasis Sport Erkek Bot Kahverengi 40",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B08378RW8P",
-      "link": "https://www.amazon.com.tr/dp/B08378RW8P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 19:22:19"
-    },
-    {
-      "title": "NB North Bayou TV Duvara Montaj Döner TV Braketi 45-75 Düz Ekran TV VESA için Tam",
-      "satis": "2.499,00 TL",
-      "ind": "%10",
-      "eski": "2.790,00 TL",
-      "asin": "B08C9JVFJF",
-      "link": "https://www.amazon.com.tr/dp/B08C9JVFJF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 17:41:57"
-    },
-    {
-      "title": "Waterpulse Pro V580 Beyaz Ağız Duşu",
-      "satis": "1.299,00 TL",
-      "ind": "%13",
-      "eski": "1.499,00 TL",
-      "asin": "B0CDFRXF2Z",
-      "link": "https://www.amazon.com.tr/dp/B0CDFRXF2Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 17:41:57"
-    },
-    {
-      "title": "U.S. Polo Assn. Erkek Siyah Hırka (Triko) 50313702-VR046",
-      "satis": "98,00 TL",
-      "ind": "%15",
-      "eski": "1.007,98 TL",
-      "asin": "B0G6WCYTFN",
-      "link": "https://www.amazon.com.tr/dp/B0G6WCYTFN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 17:41:57"
-    },
-    {
-      "title": "Yayla Sebzeli Tavuk Sote 200 gr Tekli Paket",
-      "satis": "68,00 TL",
-      "ind": "%16",
-      "eski": "104,68 TL",
-      "asin": "B0BQ766D53",
-      "link": "https://www.amazon.com.tr/dp/B0BQ766D53?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 17:41:57"
-    },
-    {
-      "title": "Skechers 205709 GRY8.5 Decklan Günlük Ayakkabı, Gri, Erkek, 41.5",
-      "satis": "50,00 TL",
-      "ind": "%29",
-      "eski": "2.999,50 TL",
-      "asin": "B0GK9WYG1N",
-      "link": "https://www.amazon.com.tr/dp/B0GK9WYG1N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 17:41:57"
-    },
-    {
-      "title": "Busstier 128 Parça Hassas Tornavida Seti, Elektronik Tamir ve Bakım İçin Çok Uçlu",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.160,90 TL",
-      "asin": "B0HJCP6ZBN",
-      "link": "https://www.amazon.com.tr/dp/B0HJCP6ZBN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 17:41:57"
     }
   ]
 }
