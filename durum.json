@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-10 08:12:51",
-  "toplam_paylasim": 730,
-  "paylasilan_adet": 9,
-  "bulunan_link": 14,
+  "son_tarama": "2026-12-10 10:04:01",
+  "toplam_paylasim": 741,
+  "paylasilan_adet": 11,
+  "bulunan_link": 12,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 10:04:01",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 08:12:51",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-08 17:49:56",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 16:45:01",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Dekoratif Dünya Küresi Masaüstü, Dünya Haritası Tasarımlı Şık Dekoratif Dünya",
-    "satis": "50,00 TL",
+    "title": "Schulzz G733 Yedek Kulaklık Pedi Süngeri Padi Siyah",
+    "satis": "99,00 TL",
     "ind": "%10",
-    "eski": "355,50 TL",
-    "asin": "B0GRWBBVVQ",
-    "link": "https://www.amazon.com.tr/dp/B0GRWBBVVQ?tag=anlikiindirim-21",
+    "eski": "674,99 TL",
+    "asin": "B0D6BCC6QT",
+    "link": "https://www.amazon.com.tr/dp/B0D6BCC6QT?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 08:12:51"
+    "zaman": "2026-12-10 10:04:01"
   },
   "son_paylasimlar": [
+    {
+      "title": "Schulzz G733 Yedek Kulaklık Pedi Süngeri Padi Siyah",
+      "satis": "99,00 TL",
+      "ind": "%10",
+      "eski": "674,99 TL",
+      "asin": "B0D6BCC6QT",
+      "link": "https://www.amazon.com.tr/dp/B0D6BCC6QT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "Rubenis Rüzgarda Kırılmayan Ekstra Güçlü Ekstra Dayanıklı Lüx Otomatik Antrasit",
+      "satis": "699,00 TL",
+      "ind": "%13",
+      "eski": "799,00 TL",
+      "asin": "B0HN8G68TS",
+      "link": "https://www.amazon.com.tr/dp/B0HN8G68TS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "Tefal EasyBake Alman Kek Kalıbı - Gri - 22 cm",
+      "satis": "699,00 TL",
+      "ind": "%13",
+      "eski": "799,90 TL",
+      "asin": "B09WVZFRN2",
+      "link": "https://www.amazon.com.tr/dp/B09WVZFRN2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "Wefood Organik Zencefil Tozu 45 gr + Organik Zerdeçal Tozu 55 gr",
+      "satis": "759,00 TL",
+      "ind": "%17",
+      "eski": "911,20 TL",
+      "asin": "B0HTKGPVR7",
+      "link": "https://www.amazon.com.tr/dp/B0HTKGPVR7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
+      "satis": "74,00 TL",
+      "ind": "%26",
+      "eski": "246,74 TL",
+      "asin": "B0HG1VGHQQ",
+      "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "Orret Home 1000 ml Renkli Kapaklı Borosilikat Cam Matara – Sızdırmaz Çevirmeli",
+      "satis": "90,00 TL",
+      "ind": "%77",
+      "eski": "388,90 TL",
+      "asin": "B0DXBX91LN",
+      "link": "https://www.amazon.com.tr/dp/B0DXBX91LN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "Deconox Profesyonel Paslanmaz Çelik Ceviz Kıracağı - Ergonomik Tasarımlı, Etrafa",
+      "satis": "86,00 TL",
+      "ind": "%83",
+      "eski": "511,86 TL",
+      "asin": "B0HDD1WDHB",
+      "link": "https://www.amazon.com.tr/dp/B0HDD1WDHB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "Gezer Kışlık Kadın Islak Zemin Terlik GT5KZM.13577.00, Mor, 38-39",
+      "satis": "50,00 TL",
+      "ind": "%85",
+      "eski": "323,50 TL",
+      "asin": "B0CCDDCKPX",
+      "link": "https://www.amazon.com.tr/dp/B0CCDDCKPX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "İkiz Geyik Kız Kadife Kırmızı Yılbaşı Elbise",
+      "satis": "99,00 TL",
+      "ind": "%89",
+      "eski": "896,99 TL",
+      "asin": "B081RWBXG9",
+      "link": "https://www.amazon.com.tr/dp/B081RWBXG9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "Belkin 2'li Örgülü USB-C - Lightning Kablo, 1,5 m, Yumuşak, Esnek ve Hızlı Şarj",
+      "satis": "99,00 TL",
+      "ind": "%91",
+      "eski": "1.092,99 TL",
+      "asin": "B0F3JNM3KK",
+      "link": "https://www.amazon.com.tr/dp/B0F3JNM3KK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
+    {
+      "title": "Perwoll Hassas Bakım Sıvı Çamaşır Deterjanı 3 x 3L (150 Yıkama) Renkli + Siyah +",
+      "satis": "50,00 TL",
+      "ind": "%93",
+      "eski": "730,50 TL",
+      "asin": "B0CL29MPKL",
+      "link": "https://www.amazon.com.tr/dp/B0CL29MPKL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 10:04:01"
+    },
     {
       "title": "Dekoratif Dünya Küresi Masaüstü, Dünya Haritası Tasarımlı Şık Dekoratif Dünya",
       "satis": "50,00 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0F6G1BSRG?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 06:20:05"
-    },
-    {
-      "title": "AEE® Polar Astarlı Kapüşonlu Bere Boyunluk, Unisex Kışlık Yüz ve Boyun Koruyucu",
-      "satis": "99,00 TL",
-      "ind": "%75",
-      "eski": "399,99 TL",
-      "asin": "B0HSQQ2N5L",
-      "link": "https://www.amazon.com.tr/dp/B0HSQQ2N5L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 06:20:05"
-    },
-    {
-      "title": "Varta Super Heavy Duty 48'li Pil Paketi, 24 Adet Kalem Pil + 24 Adet İnce Pil",
-      "satis": "91,00 TL",
-      "ind": "%78",
-      "eski": "404,91 TL",
-      "asin": "B0GQ3YW1YP",
-      "link": "https://www.amazon.com.tr/dp/B0GQ3YW1YP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 06:20:05"
-    },
-    {
-      "title": "Busstier Kışlık Peluş Kedi Evi, Yumuşak ve Konforlu Kedi Yatağı, Kapalı Uyku ve",
-      "satis": "90,00 TL",
-      "ind": "%83",
-      "eski": "530,90 TL",
-      "asin": "B0HRZPMCP9",
-      "link": "https://www.amazon.com.tr/dp/B0HRZPMCP9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 06:20:05"
-    },
-    {
-      "title": "Goodyear Hyundai Getz Supermute 2002-2009 Hatchback 5 Kapı Muz Tipi Silecek 2'li",
-      "satis": "50,00 TL",
-      "ind": "%86",
-      "eski": "364,50 TL",
-      "asin": "B0DZHMS6LK",
-      "link": "https://www.amazon.com.tr/dp/B0DZHMS6LK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 06:20:05"
-    },
-    {
-      "title": "APEXEL Profesyonel Makro Fotoğraf Lensi Çift Lens Tek Lens iPhone Piksel Samsung",
-      "satis": "1.599,00 TL",
-      "ind": "%16",
-      "eski": "1.893,12 TL",
-      "asin": "B07TPLKT7D",
-      "link": "https://www.amazon.com.tr/dp/B07TPLKT7D?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 04:26:49"
-    },
-    {
-      "title": "Robeve 2’si 1 Arada Galaksi ve Yıldız Projektörü Gece Lambası – 12 Farklı",
-      "satis": "90,00 TL",
-      "ind": "%20",
-      "eski": "799,90 TL",
-      "asin": "B0HKY417W4",
-      "link": "https://www.amazon.com.tr/dp/B0HKY417W4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 04:26:49"
-    },
-    {
-      "title": "Wefood Fesleğenli Kraker 40 gr 5'li",
-      "satis": "375,00 TL",
-      "ind": "%24",
-      "eski": "495,55 TL",
-      "asin": "B0CLDCT4CM",
-      "link": "https://www.amazon.com.tr/dp/B0CLDCT4CM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 04:26:49"
-    },
-    {
-      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst white/white/white M",
-      "satis": "78,00 TL",
-      "ind": "%33",
-      "eski": "1.821,78 TL",
-      "asin": "B0FFZMHGWC",
-      "link": "https://www.amazon.com.tr/dp/B0FFZMHGWC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 04:26:49"
-    },
-    {
-      "title": "Calvin Klein boxer brief 3pk Erkek İç Giyim Külot 3 black XL",
-      "satis": "92,00 TL",
-      "ind": "%94",
-      "eski": "1.635,92 TL",
-      "asin": "B0FJ8SSBVY",
-      "link": "https://www.amazon.com.tr/dp/B0FJ8SSBVY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 04:26:49"
-    },
-    {
-      "title": "AEE® Terminal Sıkma Pensesi Seti, 0.25-10 mm² Kablo Pensesi, AWG 23-7 Tel Sıkma",
-      "satis": "99,00 TL",
-      "ind": "%94",
-      "eski": "1.799,99 TL",
-      "asin": "B0HF12XPG5",
-      "link": "https://www.amazon.com.tr/dp/B0HF12XPG5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 04:26:49"
-    },
-    {
-      "title": "Robeve Fulltech Prime 12’li Akım Korumalı Kule Priz 3680W - 1050J Koruma, PD20",
-      "satis": "90,00 TL",
-      "ind": "%94",
-      "eski": "1.399,90 TL",
-      "asin": "B0HJDBV1PT",
-      "link": "https://www.amazon.com.tr/dp/B0HJDBV1PT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 04:26:49"
     }
   ]
 }
