@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-10 17:41:57",
-  "toplam_paylasim": 773,
-  "paylasilan_adet": 6,
-  "bulunan_link": 8,
+  "son_tarama": "2026-12-10 19:22:19",
+  "toplam_paylasim": 776,
+  "paylasilan_adet": 3,
+  "bulunan_link": 5,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 19:22:19",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (5 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 17:41:57",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-08 23:08:39",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 21:58:38",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "NB North Bayou TV Duvara Montaj Döner TV Braketi 45-75 Düz Ekran TV VESA için Tam",
-    "satis": "2.499,00 TL",
+    "title": "getmeev Sekizgen Kedi Köpek Oyun Parkı ve Doğum Çadırı, Ka…",
+    "satis": "99,00 TL",
     "ind": "%10",
-    "eski": "2.790,00 TL",
-    "asin": "B08C9JVFJF",
-    "link": "https://www.amazon.com.tr/dp/B08C9JVFJF?tag=anlikiindirim-21",
+    "eski": "1.529,99 TL",
+    "asin": "B0HQ6QJK3N",
+    "link": "https://www.amazon.com.tr/dp/B0HQ6QJK3N?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 17:41:57"
+    "zaman": "2026-12-10 19:22:19"
   },
   "son_paylasimlar": [
+    {
+      "title": "getmeev Sekizgen Kedi Köpek Oyun Parkı ve Doğum Çadırı, Ka…",
+      "satis": "99,00 TL",
+      "ind": "%10",
+      "eski": "1.529,99 TL",
+      "asin": "B0HQ6QJK3N",
+      "link": "https://www.amazon.com.tr/dp/B0HQ6QJK3N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 19:22:19"
+    },
+    {
+      "title": "Tommy Hilfiger TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
+      "satis": "75,00 TL",
+      "ind": "%98",
+      "eski": "4.287,75 TL",
+      "asin": "B0G2BTD711",
+      "link": "https://www.amazon.com.tr/dp/B0G2BTD711?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 19:22:19"
+    },
+    {
+      "title": "Camper Chasis Sport Erkek Bot Kahverengi 40",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B08378RW8P",
+      "link": "https://www.amazon.com.tr/dp/B08378RW8P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 19:22:19"
+    },
     {
       "title": "NB North Bayou TV Duvara Montaj Döner TV Braketi 45-75 Düz Ekran TV VESA için Tam",
       "satis": "2.499,00 TL",
@@ -435,36 +465,6 @@
       "eski": "1.968,88 TL",
       "asin": "B0FVYBWKFC",
       "link": "https://www.amazon.com.tr/dp/B0FVYBWKFC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 12:18:38"
-    },
-    {
-      "title": "Deconox Büyük Boy Bazaaltı Kalın Kumaş Hurç | Kazak Yastık Çok Amaçlı Yatakaltı",
-      "satis": "95,00 TL",
-      "ind": "%80",
-      "eski": "468,95 TL",
-      "asin": "B0GK1FP211",
-      "link": "https://www.amazon.com.tr/dp/B0GK1FP211?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 12:18:38"
-    },
-    {
-      "title": "Erkek Çocuk Taba Bot 50295102 VR099",
-      "satis": "98,00 TL",
-      "ind": "%95",
-      "eski": "1.934,98 TL",
-      "asin": "B0HRK6WJ62",
-      "link": "https://www.amazon.com.tr/dp/B0HRK6WJ62?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 12:18:38"
-    },
-    {
-      "title": "2’li Valiz Seti Büyük + Orta Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker Siyah 1081",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.534,99 TL",
-      "asin": "B0DP7Q7LK7",
-      "link": "https://www.amazon.com.tr/dp/B0DP7Q7LK7?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 12:18:38"
     }
