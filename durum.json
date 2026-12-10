@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-10 06:20:05",
-  "toplam_paylasim": 721,
-  "paylasilan_adet": 14,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-10 08:12:51",
+  "toplam_paylasim": 730,
+  "paylasilan_adet": 9,
+  "bulunan_link": 14,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 08:12:51",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 06:20:05",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-08 16:45:01",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 15:18:53",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "pawdaz Matatabi - Fısh (24x11cm) Bol Sesli, Bol Kokulu Kedi Oyuncağı (Golden)",
-    "satis": "477,00 TL",
+    "title": "Dekoratif Dünya Küresi Masaüstü, Dünya Haritası Tasarımlı Şık Dekoratif Dünya",
+    "satis": "50,00 TL",
     "ind": "%10",
-    "eski": "530,00 TL",
-    "asin": "B0C2HKZ8VD",
-    "link": "https://www.amazon.com.tr/dp/B0C2HKZ8VD?tag=anlikiindirim-21",
+    "eski": "355,50 TL",
+    "asin": "B0GRWBBVVQ",
+    "link": "https://www.amazon.com.tr/dp/B0GRWBBVVQ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 06:20:05"
+    "zaman": "2026-12-10 08:12:51"
   },
   "son_paylasimlar": [
+    {
+      "title": "Dekoratif Dünya Küresi Masaüstü, Dünya Haritası Tasarımlı Şık Dekoratif Dünya",
+      "satis": "50,00 TL",
+      "ind": "%10",
+      "eski": "355,50 TL",
+      "asin": "B0GRWBBVVQ",
+      "link": "https://www.amazon.com.tr/dp/B0GRWBBVVQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 08:12:51"
+    },
+    {
+      "title": "AEE® 2 Çift Yarım Parmak Eldiven – Örme Siyah Unisex Eldiven | Kesik Parmak",
+      "satis": "99,00 TL",
+      "ind": "%17",
+      "eski": "119,99 TL",
+      "asin": "B0DJMLLNQB",
+      "link": "https://www.amazon.com.tr/dp/B0DJMLLNQB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 08:12:51"
+    },
+    {
+      "title": "Wefood Organik Nar Ekşisi 350 Gr 8681749104789",
+      "satis": "50,00 TL",
+      "ind": "%17",
+      "eski": "467,50 TL",
+      "asin": "B09VLFJXNC",
+      "link": "https://www.amazon.com.tr/dp/B09VLFJXNC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 08:12:51"
+    },
+    {
+      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
+      "satis": "90,00 TL",
+      "ind": "%24",
+      "eski": "219,90 TL",
+      "asin": "B0HRH9NSVM",
+      "link": "https://www.amazon.com.tr/dp/B0HRH9NSVM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 08:12:51"
+    },
+    {
+      "title": "Cam Demlik Isıya Dayanıklı Borosilikat,Kendinden Süzgeçli,Cam Çaydanlık Paslanmaz",
+      "satis": "80,00 TL",
+      "ind": "%43",
+      "eski": "274,80 TL",
+      "asin": "B0G4FHCC6R",
+      "link": "https://www.amazon.com.tr/dp/B0G4FHCC6R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 08:12:51"
+    },
+    {
+      "title": "Davidoff Espresso Brazil 10Lu Kapsül Kahve – Nespresso Uyumludur",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "199,90 TL",
+      "asin": "B0GYDPWMB6",
+      "link": "https://www.amazon.com.tr/dp/B0GYDPWMB6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 08:12:51"
+    },
+    {
+      "title": "Deconox Saplı Paslanmaz Çelik Süzgeç, Büyük Boy Metal Süzgeç 22 * 10 Cm - Estetik ve",
+      "satis": "86,00 TL",
+      "ind": "%70",
+      "eski": "283,86 TL",
+      "asin": "B0CGNPSDHL",
+      "link": "https://www.amazon.com.tr/dp/B0CGNPSDHL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 08:12:51"
+    },
+    {
+      "title": "Deconox One Click Mop Paleti 4XL Büyük Palet 32cm, 8 Adet Bez Hediyeli, Asansörlü",
+      "satis": "94,00 TL",
+      "ind": "%81",
+      "eski": "493,94 TL",
+      "asin": "B0FDMJVSP4",
+      "link": "https://www.amazon.com.tr/dp/B0FDMJVSP4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 08:12:51"
+    },
+    {
+      "title": "+2 renk/desen",
+      "satis": "73,00 TL",
+      "ind": "%86",
+      "eski": "507,73 TL",
+      "asin": "B0GQHLL2DN",
+      "link": "https://www.amazon.com.tr/dp/B0GQHLL2DN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 08:12:51"
+    },
     {
       "title": "pawdaz Matatabi - Fısh (24x11cm) Bol Sesli, Bol Kokulu Kedi Oyuncağı (Golden)",
       "satis": "477,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HJDBV1PT?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 04:26:49"
-    },
-    {
-      "title": "Tommy Hilfiger Erkek NEW ALY BELT Kemer Testa Di Moro 85",
-      "satis": "59,00 TL",
-      "ind": "%97",
-      "eski": "1.715,59 TL",
-      "asin": "B09DV11JVW",
-      "link": "https://www.amazon.com.tr/dp/B09DV11JVW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 04:26:49"
-    },
-    {
-      "title": "Belkin USB-C hub, 6'sı 1 arada çoklu bağlantı noktalı adaptör yuvası, 4K HDMI, USB-C",
-      "satis": "86,00 TL",
-      "ind": "%20",
-      "eski": "1.968,86 TL",
-      "asin": "B08PXVLQPM",
-      "link": "https://www.amazon.com.tr/dp/B08PXVLQPM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 02:54:49"
-    },
-    {
-      "title": "PUMA POP Crossbody Bag Kadın Omuz Çantası PUMA Black-Leopard AOP Tek Beden",
-      "satis": "1.013,00 TL",
-      "ind": "%21",
-      "eski": "1.278,96 TL",
-      "asin": "B0FY2W8NLC",
-      "link": "https://www.amazon.com.tr/dp/B0FY2W8NLC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 02:54:49"
-    },
-    {
-      "title": "Kaymaz Tabanlı Su Geçirmez Bot 41",
-      "satis": "96,00 TL",
-      "ind": "%30",
-      "eski": "1.119,96 TL",
-      "asin": "B0HJZ52JP3",
-      "link": "https://www.amazon.com.tr/dp/B0HJZ52JP3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 02:54:49"
-    },
-    {
-      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
-      "satis": "50,00 TL",
-      "ind": "%34",
-      "eski": "269,50 TL",
-      "asin": "B00E3FQZK2",
-      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 02:54:49"
-    },
-    {
-      "title": "Anta Journey 3 Erkek Siyah Spor Ayakkabı",
-      "satis": "90,00 TL",
-      "ind": "%95",
-      "eski": "1.798,90 TL",
-      "asin": "B0HJGMX13P",
-      "link": "https://www.amazon.com.tr/dp/B0HJGMX13P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 02:54:49"
-    },
-    {
-      "title": "Belkin BoostCharge 30 W USB-C GaN Şarj Cihazı + 2 m Örgülü USB-C Kablo | Kompakt GaN",
-      "satis": "91,00 TL",
-      "ind": "%11",
-      "eski": "795,91 TL",
-      "asin": "B0HGYWJL6Z",
-      "link": "https://www.amazon.com.tr/dp/B0HGYWJL6Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 01:53:46"
-    },
-    {
-      "title": "Mim and More Advent Calendar – 24 Günlük Yılbaşı Sürpriz Takvimi",
-      "satis": "1.990,00 TL",
-      "ind": "%20",
-      "eski": "2.500,00 TL",
-      "asin": "B0HP1MLRD3",
-      "link": "https://www.amazon.com.tr/dp/B0HP1MLRD3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 01:53:46"
-    },
-    {
-      "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g",
-      "satis": "87,00 TL",
-      "ind": "%22",
-      "eski": "108,87 TL",
-      "asin": "B00H5NKZ46",
-      "link": "https://www.amazon.com.tr/dp/B00H5NKZ46?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 01:53:46"
     }
   ]
 }
