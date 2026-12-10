@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-10 21:02:08",
-  "toplam_paylasim": 783,
+  "son_tarama": "2026-12-10 22:26:35",
+  "toplam_paylasim": 790,
   "paylasilan_adet": 7,
-  "bulunan_link": 11,
+  "bulunan_link": 7,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 22:26:35",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 21:02:08",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-09 01:00:41",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 00:07:57",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Calvin Klein Erkek Low Rise Trunk 3pk İç çamaşırı 1 Black / 1 Coblt Water / 1 Blue",
-    "satis": "86,00 TL",
-    "ind": "%15",
-    "eski": "1.388,86 TL",
-    "asin": "B07FMBSGW1",
-    "link": "https://www.amazon.com.tr/dp/B07FMBSGW1?tag=anlikiindirim-21",
+    "title": "Philips AC1711, AC1715 ile Uyumlu FY1700/30 Nanoprotect Pro HEPA Hava Temizleyici",
+    "satis": "2.430,00 TL",
+    "ind": "%10",
+    "eski": "2.700,00 TL",
+    "asin": "B0GWN9VL2D",
+    "link": "https://www.amazon.com.tr/dp/B0GWN9VL2D?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 21:02:08"
+    "zaman": "2026-12-10 22:26:35"
   },
   "son_paylasimlar": [
+    {
+      "title": "Philips AC1711, AC1715 ile Uyumlu FY1700/30 Nanoprotect Pro HEPA Hava Temizleyici",
+      "satis": "2.430,00 TL",
+      "ind": "%10",
+      "eski": "2.700,00 TL",
+      "asin": "B0GWN9VL2D",
+      "link": "https://www.amazon.com.tr/dp/B0GWN9VL2D?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 22:26:35"
+    },
+    {
+      "title": "60.000 mAh Taşınabilir Powerbank, 100W PD Hızlı Şarj, 5 Çıkışlı, 2 USB-C, 2 USB-A",
+      "satis": "3.490,00 TL",
+      "ind": "%13",
+      "eski": "3.990,00 TL",
+      "asin": "B0HQCM2GJ8",
+      "link": "https://www.amazon.com.tr/dp/B0HQCM2GJ8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 22:26:35"
+    },
+    {
+      "title": "Belkin UltraCharge MagSafe Uyumlu 2’si 1 Arada Qi2 25W Ka…",
+      "satis": "99,00 TL",
+      "ind": "%15",
+      "eski": "2.721,99 TL",
+      "asin": "B0FKHF1S1S",
+      "link": "https://www.amazon.com.tr/dp/B0FKHF1S1S?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 22:26:35"
+    },
+    {
+      "title": "Tommy Hilfiger Erkek ESSENTIAL PU WASHBAG Çanta Black Tek Beden",
+      "satis": "95,00 TL",
+      "ind": "%16",
+      "eski": "1.791,95 TL",
+      "asin": "B0B8CLMYR1",
+      "link": "https://www.amazon.com.tr/dp/B0B8CLMYR1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 22:26:35"
+    },
+    {
+      "title": "Calvin Klein TRUNK 3 PK Erkek Boxer BLACK W/BLACK WB/BLACK W/DARK PUR XL",
+      "satis": "64,00 TL",
+      "ind": "%37",
+      "eski": "1.365,64 TL",
+      "asin": "B0GFN13VYC",
+      "link": "https://www.amazon.com.tr/dp/B0GFN13VYC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 22:26:35"
+    },
+    {
+      "title": "Anta Ebuffer Sp Erkek Gri Spor Ayakkabı",
+      "satis": "90,00 TL",
+      "ind": "%95",
+      "eski": "1.798,90 TL",
+      "asin": "B0HJCJ4DJC",
+      "link": "https://www.amazon.com.tr/dp/B0HJCJ4DJC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 22:26:35"
+    },
+    {
+      "title": "Lacivert Regular Hakim Yaka Düz Yan Cepli Kaban",
+      "satis": "92,00 TL",
+      "ind": "%97",
+      "eski": "3.238,92 TL",
+      "asin": "B0GV9L66QW",
+      "link": "https://www.amazon.com.tr/dp/B0GV9L66QW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 22:26:35"
+    },
     {
       "title": "Calvin Klein Erkek Low Rise Trunk 3pk İç çamaşırı 1 Black / 1 Coblt Water / 1 Blue",
       "satis": "86,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FFBNRZ1K?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 15:39:25"
-    },
-    {
-      "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri (YURT",
-      "satis": "891,00 TL",
-      "ind": "%10",
-      "eski": "990,00 TL",
-      "asin": "B0GYFG8G7Z",
-      "link": "https://www.amazon.com.tr/dp/B0GYFG8G7Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 14:02:49"
-    },
-    {
-      "title": "PUMA Trinity 2 Unisex Yetişkin Spor Ayakkabı PUMA Black-PUMA Silver 42.5",
-      "satis": "2.869,00 TL",
-      "ind": "%14",
-      "eski": "3.320,75 TL",
-      "asin": "B0DSLX257Y",
-      "link": "https://www.amazon.com.tr/dp/B0DSLX257Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 14:02:49"
-    },
-    {
-      "title": "adidas Jogger Set Bl Ft Çocuk Bisiklet Yaka Eşofman Takımı, 6 YAŞ, 01-JW2435-4",
-      "satis": "1.699,00 TL",
-      "ind": "%17",
-      "eski": "2.039,00 TL",
-      "asin": "B0DJFG8KB1",
-      "link": "https://www.amazon.com.tr/dp/B0DJFG8KB1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 14:02:49"
-    },
-    {
-      "title": "Skechers Kadın Ultra Flex 3.0 - Never Netter Eller Serbest Slip-ins, Siyah/Siyah, 7.5",
-      "satis": "60,00 TL",
-      "ind": "%20",
-      "eski": "1.959,60 TL",
-      "asin": "B0CKS6RYPH",
-      "link": "https://www.amazon.com.tr/dp/B0CKS6RYPH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 14:02:49"
-    },
-    {
-      "title": "Moliendo New Year Blend (Öğütülmüş Filtre Kahve) 250 g",
-      "satis": "52,00 TL",
-      "ind": "%21",
-      "eski": "413,52 TL",
-      "asin": "B09NLV316L",
-      "link": "https://www.amazon.com.tr/dp/B09NLV316L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 14:02:49"
-    },
-    {
-      "title": "PUMA Puma Turino II Unisex Yetişkin Spor Ayakkabı Silver Fog-Black-White-Gum 38",
-      "satis": "2.841,00 TL",
-      "ind": "%30",
-      "eski": "4.063,90 TL",
-      "asin": "B0FWKM8JCY",
-      "link": "https://www.amazon.com.tr/dp/B0FWKM8JCY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 14:02:49"
-    },
-    {
-      "title": "Tommy Hilfiger TJM XSLIM 3 PACK TEE EXT Erkek Kısa Kollu Tişört Black/Dark Blue/Ecru",
-      "satis": "97,00 TL",
-      "ind": "%69",
-      "eski": "2.396,97 TL",
-      "asin": "B0DSWK1G3R",
-      "link": "https://www.amazon.com.tr/dp/B0DSWK1G3R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 14:02:49"
     }
   ]
 }
