@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-10 14:02:49",
-  "toplam_paylasim": 760,
-  "paylasilan_adet": 8,
-  "bulunan_link": 12,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-10 14:02:49",
-      "mesaj": "Gönderim hatası (B0HR1S73SB): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "son_tarama": "2026-12-10 15:39:25",
+  "toplam_paylasim": 767,
+  "paylasilan_adet": 7,
+  "bulunan_link": 10,
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-10 15:39:25",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-10 14:02:49",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -155,24 +155,89 @@
       "zaman": "2026-12-08 20:56:43",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-08 20:08:27",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri (YURT",
-    "satis": "891,00 TL",
-    "ind": "%10",
-    "eski": "990,00 TL",
-    "asin": "B0GYFG8G7Z",
-    "link": "https://www.amazon.com.tr/dp/B0GYFG8G7Z?tag=anlikiindirim-21",
+    "title": "Transformers CYBERWORLD Scorponok Strike Savaş Seti, Işıklar ve Sesler ile Aksiyon",
+    "satis": "91,00 TL",
+    "ind": "%11",
+    "eski": "3.824,91 TL",
+    "asin": "B0DNNL729T",
+    "link": "https://www.amazon.com.tr/dp/B0DNNL729T?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-10 14:02:49"
+    "zaman": "2026-12-10 15:39:25"
   },
   "son_paylasimlar": [
+    {
+      "title": "Transformers CYBERWORLD Scorponok Strike Savaş Seti, Işıklar ve Sesler ile Aksiyon",
+      "satis": "91,00 TL",
+      "ind": "%11",
+      "eski": "3.824,91 TL",
+      "asin": "B0DNNL729T",
+      "link": "https://www.amazon.com.tr/dp/B0DNNL729T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 15:39:25"
+    },
+    {
+      "title": "PUMA Rebound Retro SD Unisex Yetişkin Spor Ayakkabı, Frosted Ivory-N Navy-Toasted, 42",
+      "satis": "2.642,00 TL",
+      "ind": "%17",
+      "eski": "3.171,90 TL",
+      "asin": "B0G318JD4S",
+      "link": "https://www.amazon.com.tr/dp/B0G318JD4S?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 15:39:25"
+    },
+    {
+      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 26034",
+      "satis": "99,00 TL",
+      "ind": "%96",
+      "eski": "2.820,99 TL",
+      "asin": "B0HNP24V4V",
+      "link": "https://www.amazon.com.tr/dp/B0HNP24V4V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 15:39:25"
+    },
+    {
+      "title": "Tommy Hilfiger TH HI VULC CORE LOW LTH II ESS Erkek Spor Ayakkabı Desert Sky 45",
+      "satis": "92,00 TL",
+      "ind": "%97",
+      "eski": "2.982,92 TL",
+      "asin": "B0DK22RNFW",
+      "link": "https://www.amazon.com.tr/dp/B0DK22RNFW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 15:39:25"
+    },
+    {
+      "title": "Camper Erkek Runner Four Ayakkabı Siyah 41 EU",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "4.700,98 TL",
+      "asin": "B0DQWQP9G4",
+      "link": "https://www.amazon.com.tr/dp/B0DQWQP9G4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 15:39:25"
+    },
+    {
+      "title": "Tommy Jeans Erkek SCANTON SLIM AI1264 Jeans Denim Dark 3234",
+      "satis": "70,00 TL",
+      "ind": "%98",
+      "eski": "3.565,70 TL",
+      "asin": "B0D3J5N7HK",
+      "link": "https://www.amazon.com.tr/dp/B0D3J5N7HK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 15:39:25"
+    },
+    {
+      "title": "Camper Kadın Runner K201907-003",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "4.700,98 TL",
+      "asin": "B0FFBNRZ1K",
+      "link": "https://www.amazon.com.tr/dp/B0FFBNRZ1K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-10 15:39:25"
+    },
     {
       "title": "Yumşacık Konforlu Dizlik Kendinden Isıtmalı Destek Dizlik Isıtıcı Gri (YURT",
       "satis": "891,00 TL",
@@ -400,76 +465,6 @@
       "eski": "911,20 TL",
       "asin": "B0HTKGPVR7",
       "link": "https://www.amazon.com.tr/dp/B0HTKGPVR7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 10:04:01"
-    },
-    {
-      "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
-      "satis": "74,00 TL",
-      "ind": "%26",
-      "eski": "246,74 TL",
-      "asin": "B0HG1VGHQQ",
-      "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 10:04:01"
-    },
-    {
-      "title": "Orret Home 1000 ml Renkli Kapaklı Borosilikat Cam Matara – Sızdırmaz Çevirmeli",
-      "satis": "90,00 TL",
-      "ind": "%77",
-      "eski": "388,90 TL",
-      "asin": "B0DXBX91LN",
-      "link": "https://www.amazon.com.tr/dp/B0DXBX91LN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 10:04:01"
-    },
-    {
-      "title": "Deconox Profesyonel Paslanmaz Çelik Ceviz Kıracağı - Ergonomik Tasarımlı, Etrafa",
-      "satis": "86,00 TL",
-      "ind": "%83",
-      "eski": "511,86 TL",
-      "asin": "B0HDD1WDHB",
-      "link": "https://www.amazon.com.tr/dp/B0HDD1WDHB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 10:04:01"
-    },
-    {
-      "title": "Gezer Kışlık Kadın Islak Zemin Terlik GT5KZM.13577.00, Mor, 38-39",
-      "satis": "50,00 TL",
-      "ind": "%85",
-      "eski": "323,50 TL",
-      "asin": "B0CCDDCKPX",
-      "link": "https://www.amazon.com.tr/dp/B0CCDDCKPX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 10:04:01"
-    },
-    {
-      "title": "İkiz Geyik Kız Kadife Kırmızı Yılbaşı Elbise",
-      "satis": "99,00 TL",
-      "ind": "%89",
-      "eski": "896,99 TL",
-      "asin": "B081RWBXG9",
-      "link": "https://www.amazon.com.tr/dp/B081RWBXG9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 10:04:01"
-    },
-    {
-      "title": "Belkin 2'li Örgülü USB-C - Lightning Kablo, 1,5 m, Yumuşak, Esnek ve Hızlı Şarj",
-      "satis": "99,00 TL",
-      "ind": "%91",
-      "eski": "1.092,99 TL",
-      "asin": "B0F3JNM3KK",
-      "link": "https://www.amazon.com.tr/dp/B0F3JNM3KK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-10 10:04:01"
-    },
-    {
-      "title": "Perwoll Hassas Bakım Sıvı Çamaşır Deterjanı 3 x 3L (150 Yıkama) Renkli + Siyah +",
-      "satis": "50,00 TL",
-      "ind": "%93",
-      "eski": "730,50 TL",
-      "asin": "B0CL29MPKL",
-      "link": "https://www.amazon.com.tr/dp/B0CL29MPKL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-10 10:04:01"
     }
