@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-11 19:14:57",
-  "toplam_paylasim": 917,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-11 20:51:45",
+  "toplam_paylasim": 924,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 20:51:45",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 19:14:57",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-09 22:14:07",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 21:07:29",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (6 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Skechers Kadın Max Yastıklama Endeavour Canova Sneaker | Max Yastıklama, Hava",
-    "satis": "50,00 TL",
-    "ind": "%29",
-    "eski": "3.399,50 TL",
-    "asin": "B0DHLLD57Z",
-    "link": "https://www.amazon.com.tr/dp/B0DHLLD57Z?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/81BGGZFh2ZL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-11 19:14:57"
+    "title": "PUMA Puma Club II Spor AyakkabıErkek",
+    "satis": "2.249,00 TL",
+    "ind": "%15",
+    "eski": "2.656,00 TL",
+    "asin": "B0F636W5LQ",
+    "link": "https://www.amazon.com.tr/dp/B0F636W5LQ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71IM-T7DEvL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-11 20:51:45"
   },
   "son_paylasimlar": [
+    {
+      "title": "PUMA Puma Club II Spor AyakkabıErkek",
+      "satis": "2.249,00 TL",
+      "ind": "%15",
+      "eski": "2.656,00 TL",
+      "asin": "B0F636W5LQ",
+      "link": "https://www.amazon.com.tr/dp/B0F636W5LQ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71IM-T7DEvL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 20:51:45"
+    },
+    {
+      "title": "Guess Kadın Aktif Çapraz Askılı Çanta",
+      "satis": "2.880,00 TL",
+      "ind": "%40",
+      "eski": "4.800,00 TL",
+      "asin": "B0HBD5212J",
+      "link": "https://www.amazon.com.tr/dp/B0HBD5212J?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/618jTIjqv8L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 20:51:45"
+    },
+    {
+      "title": "Tommy Hilfiger CO Jersey Stitch Boat-NK Sweater Kadın",
+      "satis": "95,00 TL",
+      "ind": "%96",
+      "eski": "2.680,95 TL",
+      "asin": "B0CQX9HRTW",
+      "link": "https://www.amazon.com.tr/dp/B0CQX9HRTW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 20:51:45"
+    },
+    {
+      "title": "Calvin Klein TRUNK 3PK Gövde Erkek",
+      "satis": "78,00 TL",
+      "ind": "%96",
+      "eski": "1.821,78 TL",
+      "asin": "B0CC9KVC6Q",
+      "link": "https://www.amazon.com.tr/dp/B0CC9KVC6Q?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81THRApfkJL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 20:51:45"
+    },
+    {
+      "title": "Tommy Hilfiger Essential Fleece Crewneck Sweatshirt Erkek",
+      "satis": "89,00 TL",
+      "ind": "%97",
+      "eski": "2.829,89 TL",
+      "asin": "B0CSDQMF62",
+      "link": "https://www.amazon.com.tr/dp/B0CSDQMF62?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 20:51:45"
+    },
+    {
+      "title": "Tommy Hilfiger CORE DENTON ESSENTIAL TWILL Pantolon Erkek",
+      "satis": "87,00 TL",
+      "ind": "%97",
+      "eski": "3.395,87 TL",
+      "asin": "B0FCGC631J",
+      "link": "https://www.amazon.com.tr/dp/B0FCGC631J?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61LV7oejpIL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 20:51:45"
+    },
+    {
+      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Beyaz-003, 39 EU",
+      "satis": "62,00 TL",
+      "ind": "%99",
+      "eski": "4.178,62 TL",
+      "asin": "B09ZVM76TD",
+      "link": "https://www.amazon.com.tr/dp/B09ZVM76TD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 20:51:45"
+    },
     {
       "title": "Skechers Kadın Max Yastıklama Endeavour Canova Sneaker | Max Yastıklama, Hava",
       "satis": "50,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B088DDN1YP?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/41f7QeGfnjL._AC_SR480,440_.jpg",
       "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "Carl Jung'un Gölge Okulu (Birinci Cilt) – Analitik Psikolojinin Büyük El Kitabı",
-      "satis": "50,00 TL",
-      "ind": "%30",
-      "eski": "1.599,50 TL",
-      "asin": "6259307837",
-      "link": "https://www.amazon.com.tr/dp/6259307837?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61joxOSzbgL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "Akıllı Isıtmalı Bel Masaj Kemeri, 4 Kademeli 45-60°C Isı Ayarlı, Çift Motorlu",
-      "satis": "1.690,00 TL",
-      "ind": "%32",
-      "eski": "2.499,00 TL",
-      "asin": "B0HSP7VGBX",
-      "link": "https://www.amazon.com.tr/dp/B0HSP7VGBX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "adidas Originals GX4398 NY 90 Shoes 42",
-      "satis": "3.659,00 TL",
-      "ind": "%40",
-      "eski": "6.099,00 TL",
-      "asin": "B0B5F9CPDG",
-      "link": "https://www.amazon.com.tr/dp/B0B5F9CPDG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "2'li Valiz Seti Polikarbon Büyük Boy – Orta Boy Valiz Petrol 1811",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.539,99 TL",
-      "asin": "B0DP4Q4NH1",
-      "link": "https://www.amazon.com.tr/dp/B0DP4Q4NH1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "Camper Kadın Pix K400830-005",
-      "satis": "75,00 TL",
-      "ind": "%99",
-      "eski": "5.510,75 TL",
-      "asin": "B0GFG8YCXM",
-      "link": "https://www.amazon.com.tr/dp/B0GFG8YCXM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "Camper Kadın Brutus K400816-011",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "6.173,52 TL",
-      "asin": "B0GFGN2LFD",
-      "link": "https://www.amazon.com.tr/dp/B0GFGN2LFD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71IFnUIu1vL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "Guess Taylor Kadın Omuz Çantası, Kahverengi",
-      "satis": "4.340,00 TL",
-      "ind": "%30",
-      "eski": "6.200,00 TL",
-      "asin": "B0HBCK7QWM",
-      "link": "https://www.amazon.com.tr/dp/B0HBCK7QWM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 14:17:47"
     }
   ]
 }
