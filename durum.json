@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-11 07:16:49",
-  "toplam_paylasim": 838,
-  "paylasilan_adet": 11,
-  "bulunan_link": 12,
+  "son_tarama": "2026-12-11 09:00:31",
+  "toplam_paylasim": 852,
+  "paylasilan_adet": 14,
+  "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 09:00:31",
+      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 07:16:49",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -150,24 +155,159 @@
       "zaman": "2026-12-09 10:21:19",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 08:41:14",
-      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "DeFacto Standart Fıt Şort I3877AX26SM",
-    "satis": "500,00 TL",
-    "ind": "%17",
-    "eski": "599,99 TL",
-    "asin": "B0HD5PN43P",
-    "link": "https://www.amazon.com.tr/dp/B0HD5PN43P?tag=anlikiindirim-21",
+    "title": "Japon Temalı 3’lü Mini Katana Samurai Zarf Açacağı ve Masaüstü Dekor Seti – Kaideli",
+    "satis": "50,00 TL",
+    "ind": "%13",
+    "eski": "391,50 TL",
+    "asin": "B0GQNZMWBZ",
+    "link": "https://www.amazon.com.tr/dp/B0GQNZMWBZ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-11 07:16:49"
+    "zaman": "2026-12-11 09:00:31"
   },
   "son_paylasimlar": [
+    {
+      "title": "Japon Temalı 3’lü Mini Katana Samurai Zarf Açacağı ve Masaüstü Dekor Seti – Kaideli",
+      "satis": "50,00 TL",
+      "ind": "%13",
+      "eski": "391,50 TL",
+      "asin": "B0GQNZMWBZ",
+      "link": "https://www.amazon.com.tr/dp/B0GQNZMWBZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Etkili Hitabet ve İletişim Sanatı",
+      "satis": "70,00 TL",
+      "ind": "%14",
+      "eski": "176,70 TL",
+      "asin": "6258799310",
+      "link": "https://www.amazon.com.tr/dp/6258799310?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Hardline Hardline Nutrition Tribulus, 100 Kapsül",
+      "satis": "65,00 TL",
+      "ind": "%15",
+      "eski": "568,65 TL",
+      "asin": "B08SV3WC3J",
+      "link": "https://www.amazon.com.tr/dp/B08SV3WC3J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Moliendo Finest Coffee Guatemala Antigua SHB Yöresel Kahve (Çekirdek) 250 g",
+      "satis": "340,00 TL",
+      "ind": "%17",
+      "eski": "410,05 TL",
+      "asin": "B07N8SV4SW",
+      "link": "https://www.amazon.com.tr/dp/B07N8SV4SW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Eti Lifalif Yer Fıstıklı Ve Hurmalı Müsli 350 g",
+      "satis": "87,00 TL",
+      "ind": "%19",
+      "eski": "108,87 TL",
+      "asin": "B08Q55R6NF",
+      "link": "https://www.amazon.com.tr/dp/B08Q55R6NF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Wefood Gökova Tahini 300 g",
+      "satis": "350,00 TL",
+      "ind": "%24",
+      "eski": "462,40 TL",
+      "asin": "B0HTK9YR9R",
+      "link": "https://www.amazon.com.tr/dp/B0HTK9YR9R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Orret Home 10 Adet Parmak Rulo Yedeği,Boya Ve Badana İçin 10 Cm Parmak Rulo",
+      "satis": "90,00 TL",
+      "ind": "%48",
+      "eski": "173,90 TL",
+      "asin": "B0D2RQ8BSN",
+      "link": "https://www.amazon.com.tr/dp/B0D2RQ8BSN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Moliendo Finest Coffee Kapsül No:10 Nespresso Uyumlu Alüminyum Kapsül 10 Adet",
+      "satis": "90,00 TL",
+      "ind": "%52",
+      "eski": "187,90 TL",
+      "asin": "B0BG5CN9J2",
+      "link": "https://www.amazon.com.tr/dp/B0BG5CN9J2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Robeve 10 Metre 100 Ledli Fişli LED Işık RGB Karışık Renk Yılbaşı Led Işık Dekor",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "199,90 TL",
+      "asin": "B0CNLZHYHL",
+      "link": "https://www.amazon.com.tr/dp/B0CNLZHYHL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Mavi Logo Baskılı Lacivert Tişört Loose Fit/Bol Rahat Kesim 0613014-70497",
+      "satis": "99,00 TL",
+      "ind": "%67",
+      "eski": "299,99 TL",
+      "asin": "B0FHZ5LKQ7",
+      "link": "https://www.amazon.com.tr/dp/B0FHZ5LKQ7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "AEE® Tıkanıklık Açma Makinesi Gider Borusu Açma Temizleme Pompası Aparatı Mutfak",
+      "satis": "99,00 TL",
+      "ind": "%72",
+      "eski": "359,99 TL",
+      "asin": "B0F7M13WLT",
+      "link": "https://www.amazon.com.tr/dp/B0F7M13WLT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Deconox 4 Adet Büyük Boy Bazaaltı Kalın Kumaş Hurç | Kazak Yastık Çok Amaçlı",
+      "satis": "95,00 TL",
+      "ind": "%74",
+      "eski": "359,95 TL",
+      "asin": "B0FT4Z64JN",
+      "link": "https://www.amazon.com.tr/dp/B0FT4Z64JN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "AEE® 4 Parça Profesyonel Makas Seti Terzilik Dikiş Kumaş Nakış İplik Karton El İşi",
+      "satis": "99,00 TL",
+      "ind": "%75",
+      "eski": "399,99 TL",
+      "asin": "B0H4P72R2B",
+      "link": "https://www.amazon.com.tr/dp/B0H4P72R2B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
+    {
+      "title": "Deconox Linea Damla Model Ayaklı El Yapımı Üfleme Cam Salata ve Meyve Kasesi, Çerez",
+      "satis": "95,00 TL",
+      "ind": "%76",
+      "eski": "399,95 TL",
+      "asin": "B0HM15RPW3",
+      "link": "https://www.amazon.com.tr/dp/B0HM15RPW3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 09:00:31"
+    },
     {
       "title": "DeFacto Standart Fıt Şort I3877AX26SM",
       "satis": "500,00 TL",
@@ -327,146 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GM99W9Z2?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 05:34:47"
-    },
-    {
-      "title": "Hasuba Akım Korumalı Priz Çoklayıcı - 2500W Grup Priz Uz…",
-      "satis": "80,00 TL",
-      "ind": "%79",
-      "eski": "384,80 TL",
-      "asin": "B0H429S3MF",
-      "link": "https://www.amazon.com.tr/dp/B0H429S3MF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 05:34:47"
-    },
-    {
-      "title": "Jouis Şemsiye Protokol 24 Telli Baston Şemsiye Teflon Kaplama Uv Koruma, Rüzgar",
-      "satis": "80,00 TL",
-      "ind": "%90",
-      "eski": "824,80 TL",
-      "asin": "B0HLTBZ56V",
-      "link": "https://www.amazon.com.tr/dp/B0HLTBZ56V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 05:34:47"
-    },
-    {
-      "title": "Puma King Match Fg/Ag Erkek Çim Zemin Kramponu 10757001 Siyah",
-      "satis": "88,00 TL",
-      "ind": "%94",
-      "eski": "1.502,88 TL",
-      "asin": "B0C2VBXN8B",
-      "link": "https://www.amazon.com.tr/dp/B0C2VBXN8B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 05:34:47"
-    },
-    {
-      "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "627,90 TL",
-      "asin": "B09NZGRMZ7",
-      "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 03:46:40"
-    },
-    {
-      "title": "Kadın Puantiye Desenli Örgü Kazak",
-      "satis": "99,00 TL",
-      "ind": "%15",
-      "eski": "1.563,99 TL",
-      "asin": "B0HN5WYSW9",
-      "link": "https://www.amazon.com.tr/dp/B0HN5WYSW9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 03:46:40"
-    },
-    {
-      "title": "Hasata Basmati Pirinç 1000 g",
-      "satis": "91,00 TL",
-      "ind": "%20",
-      "eski": "166,91 TL",
-      "asin": "B0FSJHKMJ9",
-      "link": "https://www.amazon.com.tr/dp/B0FSJHKMJ9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 03:46:40"
-    },
-    {
-      "title": "Orret Home Kapı ve Pencere Fitili – 2,80 m x 2 (Toplam 5,6 m) Pimapen İzolasyon",
-      "satis": "90,00 TL",
-      "ind": "%50",
-      "eski": "180,90 TL",
-      "asin": "B0FSXQK722",
-      "link": "https://www.amazon.com.tr/dp/B0FSXQK722?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 03:46:40"
-    },
-    {
-      "title": "Calvin Klein CK ZIP BILLFOLD Erkek Cüzdan Black OS",
-      "satis": "61,00 TL",
-      "ind": "%97",
-      "eski": "1.797,61 TL",
-      "asin": "B0FDGVS18G",
-      "link": "https://www.amazon.com.tr/dp/B0FDGVS18G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 03:46:40"
-    },
-    {
-      "title": "Nasıl Yırtarız?",
-      "satis": "70,00 TL",
-      "ind": "%14",
-      "eski": "176,70 TL",
-      "asin": "625879937X",
-      "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 02:37:25"
-    },
-    {
-      "title": "Skechers 308367L LPMT2 Sweetheart Işıklı Terlik, Açık Pembe, Büyük Kız Çocuk, 33.5",
-      "satis": "60,00 TL",
-      "ind": "%20",
-      "eski": "1.159,60 TL",
-      "asin": "B0GNS1N148",
-      "link": "https://www.amazon.com.tr/dp/B0GNS1N148?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 02:37:25"
-    },
-    {
-      "title": "Rahat Kalıp Kaymaz Taban Outdoor Ayakkabı 41 | Nefes Alabilen Yüzey",
-      "satis": "96,00 TL",
-      "ind": "%30",
-      "eski": "1.259,96 TL",
-      "asin": "B0HS44LSQV",
-      "link": "https://www.amazon.com.tr/dp/B0HS44LSQV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 02:37:25"
-    },
-    {
-      "title": "Danger Erkek Kruvaze Kaşe Mont Ceket – Yeni Sezon Regular Fit Astarlı Düğmeli Şık",
-      "satis": "91,00 TL",
-      "ind": "%96",
-      "eski": "2.024,91 TL",
-      "asin": "B0G92SQ3NG",
-      "link": "https://www.amazon.com.tr/dp/B0G92SQ3NG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 02:37:25"
-    },
-    {
-      "title": "Tommy Hilfiger TJW ESS DAILY TOTE Kadın Tote Çanta Dark Night Navy OS",
-      "satis": "66,00 TL",
-      "ind": "%97",
-      "eski": "2.597,66 TL",
-      "asin": "B0FVYD1V7Z",
-      "link": "https://www.amazon.com.tr/dp/B0FVYD1V7Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 02:37:25"
-    },
-    {
-      "title": "Calvin Klein ls cotton filled rlxd shirt jack Erkek Ceket Capers S",
-      "satis": "55,00 TL",
-      "ind": "%98",
-      "eski": "3.083,55 TL",
-      "asin": "B0DK3Z71XK",
-      "link": "https://www.amazon.com.tr/dp/B0DK3Z71XK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 02:37:25"
     }
   ]
 }
