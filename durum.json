@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-11 14:17:47",
-  "toplam_paylasim": 888,
-  "paylasilan_adet": 10,
+  "son_tarama": "2026-12-11 15:49:59",
+  "toplam_paylasim": 899,
+  "paylasilan_adet": 11,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 15:49:59",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 14:17:47",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-09 17:58:59",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 15:57:45",
-      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Guess Taylor Kadın Omuz Çantası, Kahverengi",
-    "satis": "4.340,00 TL",
-    "ind": "%30",
-    "eski": "6.200,00 TL",
-    "asin": "B0HBCK7QWM",
-    "link": "https://www.amazon.com.tr/dp/B0HBCK7QWM?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-11 14:17:47"
+    "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
+    "satis": "4.499,00 TL",
+    "ind": "%15",
+    "eski": "5.299,00 TL",
+    "asin": "B0BD5L1ZJQ",
+    "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61YULkQowXL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-11 15:49:59"
   },
   "son_paylasimlar": [
+    {
+      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
+      "satis": "4.499,00 TL",
+      "ind": "%15",
+      "eski": "5.299,00 TL",
+      "asin": "B0BD5L1ZJQ",
+      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61YULkQowXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "Belkin BoostCharge Kompakt Şarj Cihazı, 20 W, USB-C Güç Dağıtımı ile Hızlı Şarj",
+      "satis": "403,00 TL",
+      "ind": "%19",
+      "eski": "499,00 TL",
+      "asin": "B0F22XM22C",
+      "link": "https://www.amazon.com.tr/dp/B0F22XM22C?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51rKkxMbfBL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "Mim and More Salted Caramel Coffee - Tuzlu Karamel Aromalı Kahve Filtre Kahve, 200 Gr",
+      "satis": "199,00 TL",
+      "ind": "%20",
+      "eski": "249,00 TL",
+      "asin": "B0DKP1ZC9X",
+      "link": "https://www.amazon.com.tr/dp/B0DKP1ZC9X?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/615Nbsy80fL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
+      "satis": "7.599,00 TL",
+      "ind": "%21",
+      "eski": "9.595,84 TL",
+      "asin": "B004V3Q1ZA",
+      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/411O1Z+leML._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "URBAN Care Twisted Curls Hibiscus & Shea Butter Kıvırcık ve Dalgalı Saçlara Özel",
+      "satis": "134,00 TL",
+      "ind": "%25",
+      "eski": "179,00 TL",
+      "asin": "B088DDN1YP",
+      "link": "https://www.amazon.com.tr/dp/B088DDN1YP?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41f7QeGfnjL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "Carl Jung'un Gölge Okulu (Birinci Cilt) – Analitik Psikolojinin Büyük El Kitabı",
+      "satis": "50,00 TL",
+      "ind": "%30",
+      "eski": "1.599,50 TL",
+      "asin": "6259307837",
+      "link": "https://www.amazon.com.tr/dp/6259307837?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61joxOSzbgL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "Akıllı Isıtmalı Bel Masaj Kemeri, 4 Kademeli 45-60°C Isı Ayarlı, Çift Motorlu",
+      "satis": "1.690,00 TL",
+      "ind": "%32",
+      "eski": "2.499,00 TL",
+      "asin": "B0HSP7VGBX",
+      "link": "https://www.amazon.com.tr/dp/B0HSP7VGBX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "adidas Originals GX4398 NY 90 Shoes 42",
+      "satis": "3.659,00 TL",
+      "ind": "%40",
+      "eski": "6.099,00 TL",
+      "asin": "B0B5F9CPDG",
+      "link": "https://www.amazon.com.tr/dp/B0B5F9CPDG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "2'li Valiz Seti Polikarbon Büyük Boy – Orta Boy Valiz Petrol 1811",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.539,99 TL",
+      "asin": "B0DP4Q4NH1",
+      "link": "https://www.amazon.com.tr/dp/B0DP4Q4NH1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "Camper Kadın Pix K400830-005",
+      "satis": "75,00 TL",
+      "ind": "%99",
+      "eski": "5.510,75 TL",
+      "asin": "B0GFG8YCXM",
+      "link": "https://www.amazon.com.tr/dp/B0GFG8YCXM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 15:49:59"
+    },
+    {
+      "title": "Camper Kadın Brutus K400816-011",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "6.173,52 TL",
+      "asin": "B0GFGN2LFD",
+      "link": "https://www.amazon.com.tr/dp/B0GFGN2LFD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71IFnUIu1vL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 15:49:59"
+    },
     {
       "title": "Guess Taylor Kadın Omuz Çantası, Kahverengi",
       "satis": "4.340,00 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HP6VP8BS?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "Benetton Unisex Lacivert Okul Sırt Çantası 70415",
-      "satis": "99,00 TL",
-      "ind": "%91",
-      "eski": "1.079,99 TL",
-      "asin": "B0GW8WNY62",
-      "link": "https://www.amazon.com.tr/dp/B0GW8WNY62?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51nba+fizvL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "Perwoll Hassas Sıvı Çamaşır Deterjanı Yünlü Ve İpekli 32Lü Set: 3.96L X 2, 1485 Ml X",
-      "satis": "52,00 TL",
-      "ind": "%93",
-      "eski": "693,52 TL",
-      "asin": "B0GPDG3THB",
-      "link": "https://www.amazon.com.tr/dp/B0GPDG3THB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61MCz83SSmL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "Calvin Klein Trunk 5pk Alt Giyim Erkek",
-      "satis": "54,00 TL",
-      "ind": "%97",
-      "eski": "2.037,54 TL",
-      "asin": "B0GFN4T538",
-      "link": "https://www.amazon.com.tr/dp/B0GFN4T538?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71COcaF2a9L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "Calitte Typer X TP Oyuncu Koltuğu Terletmeyen Özel Kumaş Gaming Koltuk (Siyah)",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "7.879,90 TL",
-      "asin": "B0GQQK5M82",
-      "link": "https://www.amazon.com.tr/dp/B0GQQK5M82?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51IV0pNVJpL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "TENCEL™ Modal Erkek Boxer (6'lı) | Kayın ağacı liflerinden yapılmıştır.",
-      "satis": "1.296,00 TL",
-      "ind": "%10",
-      "eski": "1.440,00 TL",
-      "asin": "B0HP2W3VZX",
-      "link": "https://www.amazon.com.tr/dp/B0HP2W3VZX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "PUMA Caven 2.0 Block Çocuk Spor Ayakkabı",
-      "satis": "94,00 TL",
-      "ind": "%12",
-      "eski": "1.146,94 TL",
-      "asin": "B0D2KS4PGQ",
-      "link": "https://www.amazon.com.tr/dp/B0D2KS4PGQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "SONGMICS Saklama Alanlı Tabure, Kapaklı Küp, Oturma Sa…",
-      "satis": "96,00 TL",
-      "ind": "%13",
-      "eski": "1.368,96 TL",
-      "asin": "B01G6FSHWK",
-      "link": "https://www.amazon.com.tr/dp/B01G6FSHWK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "Bella Maison Christmas 42'li Yılbaşı Süsü (24x24x6 cm)",
-      "satis": "99,00 TL",
-      "ind": "%20",
-      "eski": "1.124,99 TL",
-      "asin": "B0G1CG8Q63",
-      "link": "https://www.amazon.com.tr/dp/B0G1CG8Q63?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "Skechers 163158 TPETPE11 SUMMITS Kadın Sandalet, Bej, 41.5",
-      "satis": "60,00 TL",
-      "ind": "%20",
-      "eski": "1.799,60 TL",
-      "asin": "B0FQF9SMPP",
-      "link": "https://www.amazon.com.tr/dp/B0FQF9SMPP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
-      "satis": "63,00 TL",
-      "ind": "%21",
-      "eski": "342,63 TL",
-      "asin": "B08YJT5JT6",
-      "link": "https://www.amazon.com.tr/dp/B08YJT5JT6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "KL-D92 Şarjlı LED Çalışma Lambası, 3 Modlu, Mıknatıslı, Type-C",
-      "satis": "449,00 TL",
-      "ind": "%31",
-      "eski": "649,32 TL",
-      "asin": "B0HS8N6W95",
-      "link": "https://www.amazon.com.tr/dp/B0HS8N6W95?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
     }
   ]
 }
