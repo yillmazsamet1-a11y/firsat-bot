@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-11 12:39:55",
-  "toplam_paylasim": 878,
-  "paylasilan_adet": 13,
+  "son_tarama": "2026-12-11 14:17:47",
+  "toplam_paylasim": 888,
+  "paylasilan_adet": 10,
   "bulunan_link": 15,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-11 12:39:55",
-      "mesaj": "Gönderim hatası (B0GSHBJ5RK): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 14:17:47",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 12:39:55",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -155,24 +155,119 @@
       "zaman": "2026-12-09 15:57:45",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 14:20:20",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
-    "satis": "95,00 TL",
-    "ind": "%26",
-    "eski": "1.999,95 TL",
-    "asin": "B0GR7QW1G9",
-    "link": "https://www.amazon.com.tr/dp/B0GR7QW1G9?tag=anlikiindirim-21",
+    "title": "Guess Taylor Kadın Omuz Çantası, Kahverengi",
+    "satis": "4.340,00 TL",
+    "ind": "%30",
+    "eski": "6.200,00 TL",
+    "asin": "B0HBCK7QWM",
+    "link": "https://www.amazon.com.tr/dp/B0HBCK7QWM?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-11 12:39:55"
+    "zaman": "2026-12-11 14:17:47"
   },
   "son_paylasimlar": [
+    {
+      "title": "Guess Taylor Kadın Omuz Çantası, Kahverengi",
+      "satis": "4.340,00 TL",
+      "ind": "%30",
+      "eski": "6.200,00 TL",
+      "asin": "B0HBCK7QWM",
+      "link": "https://www.amazon.com.tr/dp/B0HBCK7QWM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 14:17:47"
+    },
+    {
+      "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g",
+      "satis": "83,97 TL",
+      "ind": "%40",
+      "eski": "97,00 TL",
+      "asin": "B00H5NKZ46",
+      "link": "https://www.amazon.com.tr/dp/B00H5NKZ46?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81KT8rQZpPL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 14:17:47"
+    },
+    {
+      "title": "Mavi Logo Baskılı Bej Eşofman Takımı 6T20005-70144",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "899,99 TL",
+      "asin": "B0HNMG8ZRY",
+      "link": "https://www.amazon.com.tr/dp/B0HNMG8ZRY?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51dXw4TW0UL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 14:17:47"
+    },
+    {
+      "title": "Perwoll Hassas Bakım Sıvı Çamaşır Deterjanı 3 x 3L (150 Yıkama) Renkli + Siyah +",
+      "satis": "50,00 TL",
+      "ind": "%93",
+      "eski": "730,50 TL",
+      "asin": "B0CL29MPKL",
+      "link": "https://www.amazon.com.tr/dp/B0CL29MPKL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 14:17:47"
+    },
+    {
+      "title": "Robeve Fulltech Prime 12’li Akım Korumalı Kule Priz 3680W - 1050J Koruma, PD20",
+      "satis": "90,00 TL",
+      "ind": "%94",
+      "eski": "1.399,90 TL",
+      "asin": "B0HJDBV1PT",
+      "link": "https://www.amazon.com.tr/dp/B0HJDBV1PT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 14:17:47"
+    },
+    {
+      "title": "Calvin Klein trunk 3pk Erkek İç Çamaşırı black/black/black L",
+      "satis": "78,00 TL",
+      "ind": "%96",
+      "eski": "1.821,78 TL",
+      "asin": "B0CC9KVC6Q",
+      "link": "https://www.amazon.com.tr/dp/B0CC9KVC6Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 14:17:47"
+    },
+    {
+      "title": "Calvin Klein TRUNK 3PK Gövde Erkek",
+      "satis": "63,00 TL",
+      "ind": "%96",
+      "eski": "1.697,63 TL",
+      "asin": "B0CC9N81TW",
+      "link": "https://www.amazon.com.tr/dp/B0CC9N81TW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81THRApfkJL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 14:17:47"
+    },
+    {
+      "title": "Tommy Hilfiger CO Jersey Stitch Boat-NK Sweater Kadın",
+      "satis": "87,00 TL",
+      "ind": "%97",
+      "eski": "3.395,87 TL",
+      "asin": "B0CQX8PDRZ",
+      "link": "https://www.amazon.com.tr/dp/B0CQX8PDRZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 14:17:47"
+    },
+    {
+      "title": "Tommy Hilfiger CO JERSEY STITCH BOAT-NK SWEATER Sweater Kadın",
+      "satis": "87,00 TL",
+      "ind": "%97",
+      "eski": "3.395,87 TL",
+      "asin": "B0CQXBGJXZ",
+      "link": "https://www.amazon.com.tr/dp/B0CQXBGJXZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81Q+hGx8mZL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 14:17:47"
+    },
+    {
+      "title": "Camper Kadın Runner K201855-013",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "4.498,50 TL",
+      "asin": "B0GFGF4DYY",
+      "link": "https://www.amazon.com.tr/dp/B0GFGF4DYY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 14:17:47"
+    },
     {
       "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
       "satis": "95,00 TL",
@@ -372,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HS8N6W95?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "Tommy Hilfiger 2P WOVEN BOXER PRINT Erkek Boxer Dark Blue Pink Check/Dark Blue M",
-      "satis": "64,00 TL",
-      "ind": "%36",
-      "eski": "1.365,64 TL",
-      "asin": "B08R58DRY1",
-      "link": "https://www.amazon.com.tr/dp/B08R58DRY1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "Milan Comfort Siyah Jean Pantolon 00810A3320",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "671,99 TL",
-      "asin": "B0GBWYH47B",
-      "link": "https://www.amazon.com.tr/dp/B0GBWYH47B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "Mavi Logo Fermuarlı Siyah Polar Sweatshirt 6S20021-900",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "659,99 TL",
-      "asin": "B0HR3HX3B2",
-      "link": "https://www.amazon.com.tr/dp/B0HR3HX3B2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "Schwarzkopf Men Perfect 90 Siyah Erkek Saç Boyası 3’Lü Set + Tarak Hediyeli",
-      "satis": "88,00 TL",
-      "ind": "%44",
-      "eski": "440,88 TL",
-      "asin": "B0GPDLGV96",
-      "link": "https://www.amazon.com.tr/dp/B0GPDLGV96?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "Davidoff Espresso Brazil 10Lu Kapsül Kahve – Nespresso Uyumludur",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B0GYDPWMB6",
-      "link": "https://www.amazon.com.tr/dp/B0GYDPWMB6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "+1 renk/desen",
-      "satis": "95,00 TL",
-      "ind": "%92",
-      "eski": "1.199,95 TL",
-      "asin": "B0HKGGGF99",
-      "link": "https://www.amazon.com.tr/dp/B0HKGGGF99?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 10:51:33"
-    },
-    {
-      "title": "Japon Temalı 3’lü Mini Katana Samurai Zarf Açacağı ve Masaüstü Dekor Seti – Kaideli",
-      "satis": "50,00 TL",
-      "ind": "%13",
-      "eski": "391,50 TL",
-      "asin": "B0GQNZMWBZ",
-      "link": "https://www.amazon.com.tr/dp/B0GQNZMWBZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Etkili Hitabet ve İletişim Sanatı",
-      "satis": "70,00 TL",
-      "ind": "%14",
-      "eski": "176,70 TL",
-      "asin": "6258799310",
-      "link": "https://www.amazon.com.tr/dp/6258799310?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Hardline Hardline Nutrition Tribulus, 100 Kapsül",
-      "satis": "65,00 TL",
-      "ind": "%15",
-      "eski": "568,65 TL",
-      "asin": "B08SV3WC3J",
-      "link": "https://www.amazon.com.tr/dp/B08SV3WC3J?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Moliendo Finest Coffee Guatemala Antigua SHB Yöresel Kahve (Çekirdek) 250 g",
-      "satis": "340,00 TL",
-      "ind": "%17",
-      "eski": "410,05 TL",
-      "asin": "B07N8SV4SW",
-      "link": "https://www.amazon.com.tr/dp/B07N8SV4SW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
     }
   ]
 }
