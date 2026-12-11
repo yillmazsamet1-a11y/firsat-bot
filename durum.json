@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-11 09:00:31",
-  "toplam_paylasim": 852,
-  "paylasilan_adet": 14,
+  "son_tarama": "2026-12-11 10:51:33",
+  "toplam_paylasim": 865,
+  "paylasilan_adet": 13,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 10:51:33",
+      "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 09:00:31",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,149 @@
       "zaman": "2026-12-09 12:31:53",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 10:21:19",
-      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Japon Temalı 3’lü Mini Katana Samurai Zarf Açacağı ve Masaüstü Dekor Seti – Kaideli",
-    "satis": "50,00 TL",
-    "ind": "%13",
-    "eski": "391,50 TL",
-    "asin": "B0GQNZMWBZ",
-    "link": "https://www.amazon.com.tr/dp/B0GQNZMWBZ?tag=anlikiindirim-21",
+    "title": "TENCEL™ Modal Erkek Boxer (6'lı) | Kayın ağacı liflerinden yapılmıştır.",
+    "satis": "1.296,00 TL",
+    "ind": "%10",
+    "eski": "1.440,00 TL",
+    "asin": "B0HP2W3VZX",
+    "link": "https://www.amazon.com.tr/dp/B0HP2W3VZX?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-11 09:00:31"
+    "zaman": "2026-12-11 10:51:33"
   },
   "son_paylasimlar": [
+    {
+      "title": "TENCEL™ Modal Erkek Boxer (6'lı) | Kayın ağacı liflerinden yapılmıştır.",
+      "satis": "1.296,00 TL",
+      "ind": "%10",
+      "eski": "1.440,00 TL",
+      "asin": "B0HP2W3VZX",
+      "link": "https://www.amazon.com.tr/dp/B0HP2W3VZX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "PUMA Caven 2.0 Block Çocuk Spor Ayakkabı",
+      "satis": "94,00 TL",
+      "ind": "%12",
+      "eski": "1.146,94 TL",
+      "asin": "B0D2KS4PGQ",
+      "link": "https://www.amazon.com.tr/dp/B0D2KS4PGQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "SONGMICS Saklama Alanlı Tabure, Kapaklı Küp, Oturma Sa…",
+      "satis": "96,00 TL",
+      "ind": "%13",
+      "eski": "1.368,96 TL",
+      "asin": "B01G6FSHWK",
+      "link": "https://www.amazon.com.tr/dp/B01G6FSHWK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "Bella Maison Christmas 42'li Yılbaşı Süsü (24x24x6 cm)",
+      "satis": "99,00 TL",
+      "ind": "%20",
+      "eski": "1.124,99 TL",
+      "asin": "B0G1CG8Q63",
+      "link": "https://www.amazon.com.tr/dp/B0G1CG8Q63?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "Skechers 163158 TPETPE11 SUMMITS Kadın Sandalet, Bej, 41.5",
+      "satis": "60,00 TL",
+      "ind": "%20",
+      "eski": "1.799,60 TL",
+      "asin": "B0FQF9SMPP",
+      "link": "https://www.amazon.com.tr/dp/B0FQF9SMPP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
+      "satis": "63,00 TL",
+      "ind": "%21",
+      "eski": "342,63 TL",
+      "asin": "B08YJT5JT6",
+      "link": "https://www.amazon.com.tr/dp/B08YJT5JT6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "KL-D92 Şarjlı LED Çalışma Lambası, 3 Modlu, Mıknatıslı, Type-C",
+      "satis": "449,00 TL",
+      "ind": "%31",
+      "eski": "649,32 TL",
+      "asin": "B0HS8N6W95",
+      "link": "https://www.amazon.com.tr/dp/B0HS8N6W95?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "Tommy Hilfiger 2P WOVEN BOXER PRINT Erkek Boxer Dark Blue Pink Check/Dark Blue M",
+      "satis": "64,00 TL",
+      "ind": "%36",
+      "eski": "1.365,64 TL",
+      "asin": "B08R58DRY1",
+      "link": "https://www.amazon.com.tr/dp/B08R58DRY1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "Milan Comfort Siyah Jean Pantolon 00810A3320",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "671,99 TL",
+      "asin": "B0GBWYH47B",
+      "link": "https://www.amazon.com.tr/dp/B0GBWYH47B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "Mavi Logo Fermuarlı Siyah Polar Sweatshirt 6S20021-900",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "659,99 TL",
+      "asin": "B0HR3HX3B2",
+      "link": "https://www.amazon.com.tr/dp/B0HR3HX3B2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "Schwarzkopf Men Perfect 90 Siyah Erkek Saç Boyası 3’Lü Set + Tarak Hediyeli",
+      "satis": "88,00 TL",
+      "ind": "%44",
+      "eski": "440,88 TL",
+      "asin": "B0GPDLGV96",
+      "link": "https://www.amazon.com.tr/dp/B0GPDLGV96?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "Davidoff Espresso Brazil 10Lu Kapsül Kahve – Nespresso Uyumludur",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "199,90 TL",
+      "asin": "B0GYDPWMB6",
+      "link": "https://www.amazon.com.tr/dp/B0GYDPWMB6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
+    {
+      "title": "+1 renk/desen",
+      "satis": "95,00 TL",
+      "ind": "%92",
+      "eski": "1.199,95 TL",
+      "asin": "B0HKGGGF99",
+      "link": "https://www.amazon.com.tr/dp/B0HKGGGF99?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 10:51:33"
+    },
     {
       "title": "Japon Temalı 3’lü Mini Katana Samurai Zarf Açacağı ve Masaüstü Dekor Seti – Kaideli",
       "satis": "50,00 TL",
@@ -337,136 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0BS69CJ3Z?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "Apple iPhone 17 Pro Max Uyumlu İçi Kadife Lansman Silikon Kılıf Kapak Geniş Kamera",
-      "satis": "90,00 TL",
-      "ind": "%33",
-      "eski": "99,90 TL",
-      "asin": "B0FV8SBF8M",
-      "link": "https://www.amazon.com.tr/dp/B0FV8SBF8M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "2li Uzun Kollu Crop Basic Tişört Fitted/Vücuda Oturan Kesim 1613021-71014",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "659,99 TL",
-      "asin": "B0HN63G97R",
-      "link": "https://www.amazon.com.tr/dp/B0HN63G97R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "Deconox Döküm Limon Sıkacağı 24 cm, Siyah Metal Büyük Boy Manuel Narenciye Presi",
-      "satis": "95,00 TL",
-      "ind": "%44",
-      "eski": "169,95 TL",
-      "asin": "B0B5HMLBMG",
-      "link": "https://www.amazon.com.tr/dp/B0B5HMLBMG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "AEE® Kışlık Polar Eldiven Siyah, İnce ve Esnek Polar Kumaş, Lastikli Bilekli Sıcak",
-      "satis": "99,00 TL",
-      "ind": "%45",
-      "eski": "179,99 TL",
-      "asin": "B0HM8BBB4V",
-      "link": "https://www.amazon.com.tr/dp/B0HM8BBB4V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "SIRMA Doğal Zengin Mineralli Churchill Maden Suyu 24 Adet 250 Mililitre",
-      "satis": "90,00 TL",
-      "ind": "%53",
-      "eski": "323,90 TL",
-      "asin": "B0GHS52DM1",
-      "link": "https://www.amazon.com.tr/dp/B0GHS52DM1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "Zühre Ana Kudret Narı Macunu 240 Gr",
-      "satis": "90,00 TL",
-      "ind": "%67",
-      "eski": "269,90 TL",
-      "asin": "B0CV9MJPF1",
-      "link": "https://www.amazon.com.tr/dp/B0CV9MJPF1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "Deconox Borosilikat Cam Şekerlik, Ahşap Kapaklı ve Akasya Kaşıklı Cam Kavanoz, Kaşık",
-      "satis": "95,00 TL",
-      "ind": "%70",
-      "eski": "313,95 TL",
-      "asin": "B0HMS4KGWG",
-      "link": "https://www.amazon.com.tr/dp/B0HMS4KGWG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "Deconox 2'li Çok Amaçlı Bambu Organizer Set - Büyük ve Küçük Boy Banyo, Mutfak ve",
-      "satis": "95,00 TL",
-      "ind": "%73",
-      "eski": "349,95 TL",
-      "asin": "B0GGDZVJ36",
-      "link": "https://www.amazon.com.tr/dp/B0GGDZVJ36?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, 1Metre, REMORAX Wahoo (1Ad x 1Metre",
-      "satis": "91,00 TL",
-      "ind": "%10",
-      "eski": "170,91 TL",
-      "asin": "B0GVZM6GKX",
-      "link": "https://www.amazon.com.tr/dp/B0GVZM6GKX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 05:34:47"
-    },
-    {
-      "title": "Rahat Kalıp Kaymaz Taban Outdoor Ayakkabı 44 | Nefes Alabilen Yüzey",
-      "satis": "96,00 TL",
-      "ind": "%30",
-      "eski": "1.259,96 TL",
-      "asin": "B0HS43T36Z",
-      "link": "https://www.amazon.com.tr/dp/B0HS43T36Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 05:34:47"
-    },
-    {
-      "title": "Hayat Doğal Mineralli Su 6x1 L",
-      "satis": "101,00 TL",
-      "ind": "%37",
-      "eski": "160,00 TL",
-      "asin": "B09RMXYGBJ",
-      "link": "https://www.amazon.com.tr/dp/B09RMXYGBJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 05:34:47"
-    },
-    {
-      "title": "Mavi Logo Çizgili Bordo Sweatshirt 1S10456-91774",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "959,99 TL",
-      "asin": "B0HN4M72BK",
-      "link": "https://www.amazon.com.tr/dp/B0HN4M72BK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 05:34:47"
-    },
-    {
-      "title": "Deconox 400 ml Siyah Termos Kupa - Çift Katmanlı Paslanmaz…",
-      "satis": "96,00 TL",
-      "ind": "%79",
-      "eski": "449,96 TL",
-      "asin": "B0GM99W9Z2",
-      "link": "https://www.amazon.com.tr/dp/B0GM99W9Z2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 05:34:47"
     }
   ]
 }
