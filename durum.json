@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-11 10:51:33",
-  "toplam_paylasim": 865,
+  "son_tarama": "2026-12-11 12:39:55",
+  "toplam_paylasim": 878,
   "paylasilan_adet": 13,
   "bulunan_link": 15,
-  "durum": "ok",
-  "hatalar": [],
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-11 12:39:55",
+      "mesaj": "Gönderim hatası (B0GSHBJ5RK): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 12:39:55",
+      "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 10:51:33",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +160,149 @@
       "zaman": "2026-12-09 14:20:20",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 12:31:53",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "TENCEL™ Modal Erkek Boxer (6'lı) | Kayın ağacı liflerinden yapılmıştır.",
-    "satis": "1.296,00 TL",
-    "ind": "%10",
-    "eski": "1.440,00 TL",
-    "asin": "B0HP2W3VZX",
-    "link": "https://www.amazon.com.tr/dp/B0HP2W3VZX?tag=anlikiindirim-21",
+    "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
+    "satis": "95,00 TL",
+    "ind": "%26",
+    "eski": "1.999,95 TL",
+    "asin": "B0GR7QW1G9",
+    "link": "https://www.amazon.com.tr/dp/B0GR7QW1G9?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-11 10:51:33"
+    "zaman": "2026-12-11 12:39:55"
   },
   "son_paylasimlar": [
+    {
+      "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
+      "satis": "95,00 TL",
+      "ind": "%26",
+      "eski": "1.999,95 TL",
+      "asin": "B0GR7QW1G9",
+      "link": "https://www.amazon.com.tr/dp/B0GR7QW1G9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "Eti Lifalif Yulaf Ezmesi 950 g",
+      "satis": "87,00 TL",
+      "ind": "%34",
+      "eski": "130,87 TL",
+      "asin": "B0C3RMKZ53",
+      "link": "https://www.amazon.com.tr/dp/B0C3RMKZ53?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71EA6YxpEYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "Dik Yaka Bej Şişme Mont 0110838-70321",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "1.175,99 TL",
+      "asin": "B0HN68Z9HR",
+      "link": "https://www.amazon.com.tr/dp/B0HN68Z9HR?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51l4ew4mdjL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "Tommy Hilfiger HERITAGE OXFORD GINGHAM RF SHIRT SHIRT Erkek",
+      "satis": "88,00 TL",
+      "ind": "%41",
+      "eski": "3.069,88 TL",
+      "asin": "B0FVX5GTDF",
+      "link": "https://www.amazon.com.tr/dp/B0FVX5GTDF?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81u4LY9YtYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "FRIENDS OF ORKA Orijinal Acı Sos – 260g | Fermente Kırmızı Biberli, 9k Scoville",
+      "satis": "90,00 TL",
+      "ind": "%63",
+      "eski": "241,90 TL",
+      "asin": "B0FQC7NS56",
+      "link": "https://www.amazon.com.tr/dp/B0FQC7NS56?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61QFKGMGKCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "Paşabahçe Elysia Viski Bardağı, 4 Parça, Şeffaf, 210 Cc",
+      "satis": "406,60 TL",
+      "ind": "%73",
+      "eski": "428,00 TL",
+      "asin": "B07DB73NTN",
+      "link": "https://www.amazon.com.tr/dp/B07DB73NTN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "OBEV Büyük 500 mL Hava Nemlendirici Ultrasonik Ortam Nemlendirici Oda Nemlendirici",
+      "satis": "90,00 TL",
+      "ind": "%84",
+      "eski": "549,90 TL",
+      "asin": "B0BHJHQ64V",
+      "link": "https://www.amazon.com.tr/dp/B0BHJHQ64V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "Milan Classic Denim Indigo Mavisi Jean Pantolon 00810A1722",
+      "satis": "99,00 TL",
+      "ind": "%85",
+      "eski": "671,99 TL",
+      "asin": "B0GBXCN6ZM",
+      "link": "https://www.amazon.com.tr/dp/B0GBXCN6ZM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61cywMlyRcL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "ROBEVE Fulltech FTR26 Akım Korumalı Priz 5 Topraklı Priz 2 USB-A Ve 2 Type-C Çıkışlı",
+      "satis": "90,00 TL",
+      "ind": "%91",
+      "eski": "1.049,90 TL",
+      "asin": "B0HP6VP8BS",
+      "link": "https://www.amazon.com.tr/dp/B0HP6VP8BS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "Benetton Unisex Lacivert Okul Sırt Çantası 70415",
+      "satis": "99,00 TL",
+      "ind": "%91",
+      "eski": "1.079,99 TL",
+      "asin": "B0GW8WNY62",
+      "link": "https://www.amazon.com.tr/dp/B0GW8WNY62?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51nba+fizvL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "Perwoll Hassas Sıvı Çamaşır Deterjanı Yünlü Ve İpekli 32Lü Set: 3.96L X 2, 1485 Ml X",
+      "satis": "52,00 TL",
+      "ind": "%93",
+      "eski": "693,52 TL",
+      "asin": "B0GPDG3THB",
+      "link": "https://www.amazon.com.tr/dp/B0GPDG3THB?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61MCz83SSmL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "Calvin Klein Trunk 5pk Alt Giyim Erkek",
+      "satis": "54,00 TL",
+      "ind": "%97",
+      "eski": "2.037,54 TL",
+      "asin": "B0GFN4T538",
+      "link": "https://www.amazon.com.tr/dp/B0GFN4T538?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71COcaF2a9L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 12:39:55"
+    },
+    {
+      "title": "Calitte Typer X TP Oyuncu Koltuğu Terletmeyen Özel Kumaş Gaming Koltuk (Siyah)",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "7.879,90 TL",
+      "asin": "B0GQQK5M82",
+      "link": "https://www.amazon.com.tr/dp/B0GQQK5M82?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51IV0pNVJpL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 12:39:55"
+    },
     {
       "title": "TENCEL™ Modal Erkek Boxer (6'lı) | Kayın ağacı liflerinden yapılmıştır.",
       "satis": "1.296,00 TL",
@@ -337,136 +472,6 @@
       "link": "https://www.amazon.com.tr/dp/B07N8SV4SW?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Eti Lifalif Yer Fıstıklı Ve Hurmalı Müsli 350 g",
-      "satis": "87,00 TL",
-      "ind": "%19",
-      "eski": "108,87 TL",
-      "asin": "B08Q55R6NF",
-      "link": "https://www.amazon.com.tr/dp/B08Q55R6NF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Wefood Gökova Tahini 300 g",
-      "satis": "350,00 TL",
-      "ind": "%24",
-      "eski": "462,40 TL",
-      "asin": "B0HTK9YR9R",
-      "link": "https://www.amazon.com.tr/dp/B0HTK9YR9R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Orret Home 10 Adet Parmak Rulo Yedeği,Boya Ve Badana İçin 10 Cm Parmak Rulo",
-      "satis": "90,00 TL",
-      "ind": "%48",
-      "eski": "173,90 TL",
-      "asin": "B0D2RQ8BSN",
-      "link": "https://www.amazon.com.tr/dp/B0D2RQ8BSN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Moliendo Finest Coffee Kapsül No:10 Nespresso Uyumlu Alüminyum Kapsül 10 Adet",
-      "satis": "90,00 TL",
-      "ind": "%52",
-      "eski": "187,90 TL",
-      "asin": "B0BG5CN9J2",
-      "link": "https://www.amazon.com.tr/dp/B0BG5CN9J2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Robeve 10 Metre 100 Ledli Fişli LED Işık RGB Karışık Renk Yılbaşı Led Işık Dekor",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B0CNLZHYHL",
-      "link": "https://www.amazon.com.tr/dp/B0CNLZHYHL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Mavi Logo Baskılı Lacivert Tişört Loose Fit/Bol Rahat Kesim 0613014-70497",
-      "satis": "99,00 TL",
-      "ind": "%67",
-      "eski": "299,99 TL",
-      "asin": "B0FHZ5LKQ7",
-      "link": "https://www.amazon.com.tr/dp/B0FHZ5LKQ7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "AEE® Tıkanıklık Açma Makinesi Gider Borusu Açma Temizleme Pompası Aparatı Mutfak",
-      "satis": "99,00 TL",
-      "ind": "%72",
-      "eski": "359,99 TL",
-      "asin": "B0F7M13WLT",
-      "link": "https://www.amazon.com.tr/dp/B0F7M13WLT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Deconox 4 Adet Büyük Boy Bazaaltı Kalın Kumaş Hurç | Kazak Yastık Çok Amaçlı",
-      "satis": "95,00 TL",
-      "ind": "%74",
-      "eski": "359,95 TL",
-      "asin": "B0FT4Z64JN",
-      "link": "https://www.amazon.com.tr/dp/B0FT4Z64JN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "AEE® 4 Parça Profesyonel Makas Seti Terzilik Dikiş Kumaş Nakış İplik Karton El İşi",
-      "satis": "99,00 TL",
-      "ind": "%75",
-      "eski": "399,99 TL",
-      "asin": "B0H4P72R2B",
-      "link": "https://www.amazon.com.tr/dp/B0H4P72R2B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "Deconox Linea Damla Model Ayaklı El Yapımı Üfleme Cam Salata ve Meyve Kasesi, Çerez",
-      "satis": "95,00 TL",
-      "ind": "%76",
-      "eski": "399,95 TL",
-      "asin": "B0HM15RPW3",
-      "link": "https://www.amazon.com.tr/dp/B0HM15RPW3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 09:00:31"
-    },
-    {
-      "title": "DeFacto Standart Fıt Şort I3877AX26SM",
-      "satis": "500,00 TL",
-      "ind": "%17",
-      "eski": "599,99 TL",
-      "asin": "B0HD5PN43P",
-      "link": "https://www.amazon.com.tr/dp/B0HD5PN43P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g",
-      "satis": "87,00 TL",
-      "ind": "%22",
-      "eski": "108,87 TL",
-      "asin": "B00H5NKZ46",
-      "link": "https://www.amazon.com.tr/dp/B00H5NKZ46?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
-    },
-    {
-      "title": "SONOFF Mini R4 Matter Akıllı Röle | MR4M",
-      "satis": "75,00 TL",
-      "ind": "%30",
-      "eski": "726,75 TL",
-      "asin": "B0BS69CJ3Z",
-      "link": "https://www.amazon.com.tr/dp/B0BS69CJ3Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 07:16:49"
     }
   ]
 }
