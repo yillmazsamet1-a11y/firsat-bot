@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-11 05:34:47",
-  "toplam_paylasim": 827,
-  "paylasilan_adet": 8,
-  "bulunan_link": 10,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-11 05:34:47",
-      "mesaj": "Gönderim hatası (B0HLVM8CCC): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "son_tarama": "2026-12-11 07:16:49",
+  "toplam_paylasim": 838,
+  "paylasilan_adet": 11,
+  "bulunan_link": 12,
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 07:16:49",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 05:34:47",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
@@ -155,24 +155,129 @@
       "zaman": "2026-12-09 08:41:14",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 07:04:59",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (4 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, 1Metre, REMORAX Wahoo (1Ad x 1Metre",
-    "satis": "91,00 TL",
-    "ind": "%10",
-    "eski": "170,91 TL",
-    "asin": "B0GVZM6GKX",
-    "link": "https://www.amazon.com.tr/dp/B0GVZM6GKX?tag=anlikiindirim-21",
+    "title": "DeFacto Standart Fıt Şort I3877AX26SM",
+    "satis": "500,00 TL",
+    "ind": "%17",
+    "eski": "599,99 TL",
+    "asin": "B0HD5PN43P",
+    "link": "https://www.amazon.com.tr/dp/B0HD5PN43P?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-11 05:34:47"
+    "zaman": "2026-12-11 07:16:49"
   },
   "son_paylasimlar": [
+    {
+      "title": "DeFacto Standart Fıt Şort I3877AX26SM",
+      "satis": "500,00 TL",
+      "ind": "%17",
+      "eski": "599,99 TL",
+      "asin": "B0HD5PN43P",
+      "link": "https://www.amazon.com.tr/dp/B0HD5PN43P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g",
+      "satis": "87,00 TL",
+      "ind": "%22",
+      "eski": "108,87 TL",
+      "asin": "B00H5NKZ46",
+      "link": "https://www.amazon.com.tr/dp/B00H5NKZ46?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "SONOFF Mini R4 Matter Akıllı Röle | MR4M",
+      "satis": "75,00 TL",
+      "ind": "%30",
+      "eski": "726,75 TL",
+      "asin": "B0BS69CJ3Z",
+      "link": "https://www.amazon.com.tr/dp/B0BS69CJ3Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "Apple iPhone 17 Pro Max Uyumlu İçi Kadife Lansman Silikon Kılıf Kapak Geniş Kamera",
+      "satis": "90,00 TL",
+      "ind": "%33",
+      "eski": "99,90 TL",
+      "asin": "B0FV8SBF8M",
+      "link": "https://www.amazon.com.tr/dp/B0FV8SBF8M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "2li Uzun Kollu Crop Basic Tişört Fitted/Vücuda Oturan Kesim 1613021-71014",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "659,99 TL",
+      "asin": "B0HN63G97R",
+      "link": "https://www.amazon.com.tr/dp/B0HN63G97R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "Deconox Döküm Limon Sıkacağı 24 cm, Siyah Metal Büyük Boy Manuel Narenciye Presi",
+      "satis": "95,00 TL",
+      "ind": "%44",
+      "eski": "169,95 TL",
+      "asin": "B0B5HMLBMG",
+      "link": "https://www.amazon.com.tr/dp/B0B5HMLBMG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "AEE® Kışlık Polar Eldiven Siyah, İnce ve Esnek Polar Kumaş, Lastikli Bilekli Sıcak",
+      "satis": "99,00 TL",
+      "ind": "%45",
+      "eski": "179,99 TL",
+      "asin": "B0HM8BBB4V",
+      "link": "https://www.amazon.com.tr/dp/B0HM8BBB4V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "SIRMA Doğal Zengin Mineralli Churchill Maden Suyu 24 Adet 250 Mililitre",
+      "satis": "90,00 TL",
+      "ind": "%53",
+      "eski": "323,90 TL",
+      "asin": "B0GHS52DM1",
+      "link": "https://www.amazon.com.tr/dp/B0GHS52DM1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "Zühre Ana Kudret Narı Macunu 240 Gr",
+      "satis": "90,00 TL",
+      "ind": "%67",
+      "eski": "269,90 TL",
+      "asin": "B0CV9MJPF1",
+      "link": "https://www.amazon.com.tr/dp/B0CV9MJPF1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "Deconox Borosilikat Cam Şekerlik, Ahşap Kapaklı ve Akasya Kaşıklı Cam Kavanoz, Kaşık",
+      "satis": "95,00 TL",
+      "ind": "%70",
+      "eski": "313,95 TL",
+      "asin": "B0HMS4KGWG",
+      "link": "https://www.amazon.com.tr/dp/B0HMS4KGWG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
+    {
+      "title": "Deconox 2'li Çok Amaçlı Bambu Organizer Set - Büyük ve Küçük Boy Banyo, Mutfak ve",
+      "satis": "95,00 TL",
+      "ind": "%73",
+      "eski": "349,95 TL",
+      "asin": "B0GGDZVJ36",
+      "link": "https://www.amazon.com.tr/dp/B0GGDZVJ36?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 07:16:49"
+    },
     {
       "title": "Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, 1Metre, REMORAX Wahoo (1Ad x 1Metre",
       "satis": "91,00 TL",
@@ -362,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DK3Z71XK?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 02:37:25"
-    },
-    {
-      "title": "Camper Kadın Runner Four Ayakkabı Siyah 36 EU",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B0DQWJDJDH",
-      "link": "https://www.amazon.com.tr/dp/B0DQWJDJDH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 02:37:25"
-    },
-    {
-      "title": "2Ad x 2Metre Set, Type C-C ÖRGÜLÜ 60Watt PD Hızlı Şarj Kablosu, REMORAX Wahoo (2Ad x",
-      "satis": "91,00 TL",
-      "ind": "%10",
-      "eski": "332,91 TL",
-      "asin": "B0H66L3R16",
-      "link": "https://www.amazon.com.tr/dp/B0H66L3R16?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
-    },
-    {
-      "title": "adidas M ESS SD LT P J Erkek Ceket DKBLUE M",
-      "satis": "70,00 TL",
-      "ind": "%12",
-      "eski": "3.129,70 TL",
-      "asin": "B0FVD5VXKW",
-      "link": "https://www.amazon.com.tr/dp/B0FVD5VXKW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
-    },
-    {
-      "title": "Haustier W2 Otomatik Kedi Su Sebili, Su Pınarı, Radar Sensörlü, Şarj Edilebilir",
-      "satis": "2.599,00 TL",
-      "ind": "%12",
-      "eski": "2.969,00 TL",
-      "asin": "B0GF96F91R",
-      "link": "https://www.amazon.com.tr/dp/B0GF96F91R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
-    },
-    {
-      "title": "BOBS B-LITE Siyah",
-      "satis": "50,00 TL",
-      "ind": "%23",
-      "eski": "2.499,50 TL",
-      "asin": "B0FB12SKFN",
-      "link": "https://www.amazon.com.tr/dp/B0FB12SKFN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
-    },
-    {
-      "title": "Tommy Hilfiger 7P TRUNK WB Erkek Boxer B//Op Bl/Sk Bl/Nc P/A O/Bg/Bk/Bl Sp L",
-      "satis": "87,00 TL",
-      "ind": "%27",
-      "eski": "2.761,87 TL",
-      "asin": "B0GF35DNJL",
-      "link": "https://www.amazon.com.tr/dp/B0GF35DNJL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
-    },
-    {
-      "title": "Carl Jung'un Gölge Okulu (İkinci Cilt) – Jungcu Bakış Açısıyla Astroloji, Simya",
-      "satis": "1.399,00 TL",
-      "ind": "%36",
-      "eski": "2.195,00 TL",
-      "asin": "6259307845",
-      "link": "https://www.amazon.com.tr/dp/6259307845?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
-    },
-    {
-      "title": "Tchibo Privat Kaffee Latin Grande Öğütülmüş Filtre Kahve 2x250 g",
-      "satis": "90,00 TL",
-      "ind": "%89",
-      "eski": "799,90 TL",
-      "asin": "B004KSMKW4",
-      "link": "https://www.amazon.com.tr/dp/B004KSMKW4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
-    },
-    {
-      "title": "AEE® Hasarlı Civata ve Somun Sökme Seti 10 Parça | 1/2” Lokma Uyumlu | Paslanmış",
-      "satis": "99,00 TL",
-      "ind": "%94",
-      "eski": "1.599,99 TL",
-      "asin": "B0GHSQ8C2R",
-      "link": "https://www.amazon.com.tr/dp/B0GHSQ8C2R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
-    },
-    {
-      "title": "3’lü Valiz Seti Büyük + Orta + Kabin Boy ABS Geniş Hacimli Darbe Dayanıklı 4 Teker",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.269,99 TL",
-      "asin": "B0GVKWCGT9",
-      "link": "https://www.amazon.com.tr/dp/B0GVKWCGT9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
-    },
-    {
-      "title": "Tommy Hilfiger tjw mockneck badge sweater Kadın Kazak Black L",
-      "satis": "92,00 TL",
-      "ind": "%97",
-      "eski": "2.723,92 TL",
-      "asin": "B0FL83V6WW",
-      "link": "https://www.amazon.com.tr/dp/B0FL83V6WW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 01:08:29"
     }
   ]
 }
