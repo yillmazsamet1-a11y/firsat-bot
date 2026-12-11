@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-11 15:49:59",
-  "toplam_paylasim": 899,
-  "paylasilan_adet": 11,
+  "son_tarama": "2026-12-11 17:37:59",
+  "toplam_paylasim": 908,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 17:37:59",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 15:49:59",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-09 19:47:28",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 17:58:59",
-      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
-    "satis": "4.499,00 TL",
-    "ind": "%15",
-    "eski": "5.299,00 TL",
-    "asin": "B0BD5L1ZJQ",
-    "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61YULkQowXL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-11 15:49:59"
+    "title": "Tommy Hilfiger 3P TRUNK PRINT Erkek Boxer Rasp Juice/Red/Heart Flag Aop L",
+    "satis": "88,00 TL",
+    "ind": "%41",
+    "eski": "1.537,88 TL",
+    "asin": "B08QTXM6J7",
+    "link": "https://www.amazon.com.tr/dp/B08QTXM6J7?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-11 17:37:59"
   },
   "son_paylasimlar": [
+    {
+      "title": "Tommy Hilfiger 3P TRUNK PRINT Erkek Boxer Rasp Juice/Red/Heart Flag Aop L",
+      "satis": "88,00 TL",
+      "ind": "%41",
+      "eski": "1.537,88 TL",
+      "asin": "B08QTXM6J7",
+      "link": "https://www.amazon.com.tr/dp/B08QTXM6J7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 17:37:59"
+    },
+    {
+      "title": "yayla Tane Tane Pirinç 2 kg (2 paketi)",
+      "satis": "84,00 TL",
+      "ind": "%80",
+      "eski": "420,84 TL",
+      "asin": "B0G4CWSWLL",
+      "link": "https://www.amazon.com.tr/dp/B0G4CWSWLL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81++COl2L3L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 17:37:59"
+    },
+    {
+      "title": "Tchibo Espresso Intense Aroma 30 Adet Kapsül Kahve",
+      "satis": "90,00 TL",
+      "ind": "%85",
+      "eski": "599,90 TL",
+      "asin": "B08NYN31GF",
+      "link": "https://www.amazon.com.tr/dp/B08NYN31GF?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61Eapm1QheL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 17:37:59"
+    },
+    {
+      "title": "AEE® Kablosuz Güçlü Araç Süpürgesi ve Hava Üfleyici | 20000Pa Turbo Vakum Gücü | 3",
+      "satis": "99,00 TL",
+      "ind": "%95",
+      "eski": "1.999,99 TL",
+      "asin": "B0G4HFH6KG",
+      "link": "https://www.amazon.com.tr/dp/B0G4HFH6KG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 17:37:59"
+    },
+    {
+      "title": "4’lü Valiz Seti Büyük + Orta + Kabin Boy + Makyaj ABS Geniş Hacimli Dayanıklı 4",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.704,99 TL",
+      "asin": "B0GVKSR1Y2",
+      "link": "https://www.amazon.com.tr/dp/B0GVKSR1Y2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 17:37:59"
+    },
+    {
+      "title": "3’li Valiz Seti Büyük + Orta + Kabin Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.329,99 TL",
+      "asin": "B0DK7487WC",
+      "link": "https://www.amazon.com.tr/dp/B0DK7487WC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 17:37:59"
+    },
+    {
+      "title": "Camper Kadın Runner K201855-013",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "4.700,98 TL",
+      "asin": "B0GFG8YBWG",
+      "link": "https://www.amazon.com.tr/dp/B0GFG8YBWG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 17:37:59"
+    },
+    {
+      "title": "Tommy Hilfiger TH ICON TOTE Çanta Kadın",
+      "satis": "92,00 TL",
+      "ind": "%98",
+      "eski": "5.195,92 TL",
+      "asin": "B0FVYDH6LZ",
+      "link": "https://www.amazon.com.tr/dp/B0FVYDH6LZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81oMdq-d2qL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 17:37:59"
+    },
+    {
+      "title": "Camper Erkek Peu K101114-001",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B0GFGMJT8N",
+      "link": "https://www.amazon.com.tr/dp/B0GFGMJT8N?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71LRDpw293L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 17:37:59"
+    },
     {
       "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
       "satis": "4.499,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFGF4DYY?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 14:17:47"
-    },
-    {
-      "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
-      "satis": "95,00 TL",
-      "ind": "%26",
-      "eski": "1.999,95 TL",
-      "asin": "B0GR7QW1G9",
-      "link": "https://www.amazon.com.tr/dp/B0GR7QW1G9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "Eti Lifalif Yulaf Ezmesi 950 g",
-      "satis": "87,00 TL",
-      "ind": "%34",
-      "eski": "130,87 TL",
-      "asin": "B0C3RMKZ53",
-      "link": "https://www.amazon.com.tr/dp/B0C3RMKZ53?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71EA6YxpEYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "Dik Yaka Bej Şişme Mont 0110838-70321",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "1.175,99 TL",
-      "asin": "B0HN68Z9HR",
-      "link": "https://www.amazon.com.tr/dp/B0HN68Z9HR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51l4ew4mdjL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "Tommy Hilfiger HERITAGE OXFORD GINGHAM RF SHIRT SHIRT Erkek",
-      "satis": "88,00 TL",
-      "ind": "%41",
-      "eski": "3.069,88 TL",
-      "asin": "B0FVX5GTDF",
-      "link": "https://www.amazon.com.tr/dp/B0FVX5GTDF?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81u4LY9YtYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "FRIENDS OF ORKA Orijinal Acı Sos – 260g | Fermente Kırmızı Biberli, 9k Scoville",
-      "satis": "90,00 TL",
-      "ind": "%63",
-      "eski": "241,90 TL",
-      "asin": "B0FQC7NS56",
-      "link": "https://www.amazon.com.tr/dp/B0FQC7NS56?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61QFKGMGKCL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "Paşabahçe Elysia Viski Bardağı, 4 Parça, Şeffaf, 210 Cc",
-      "satis": "406,60 TL",
-      "ind": "%73",
-      "eski": "428,00 TL",
-      "asin": "B07DB73NTN",
-      "link": "https://www.amazon.com.tr/dp/B07DB73NTN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "OBEV Büyük 500 mL Hava Nemlendirici Ultrasonik Ortam Nemlendirici Oda Nemlendirici",
-      "satis": "90,00 TL",
-      "ind": "%84",
-      "eski": "549,90 TL",
-      "asin": "B0BHJHQ64V",
-      "link": "https://www.amazon.com.tr/dp/B0BHJHQ64V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "Milan Classic Denim Indigo Mavisi Jean Pantolon 00810A1722",
-      "satis": "99,00 TL",
-      "ind": "%85",
-      "eski": "671,99 TL",
-      "asin": "B0GBXCN6ZM",
-      "link": "https://www.amazon.com.tr/dp/B0GBXCN6ZM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61cywMlyRcL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 12:39:55"
-    },
-    {
-      "title": "ROBEVE Fulltech FTR26 Akım Korumalı Priz 5 Topraklı Priz 2 USB-A Ve 2 Type-C Çıkışlı",
-      "satis": "90,00 TL",
-      "ind": "%91",
-      "eski": "1.049,90 TL",
-      "asin": "B0HP6VP8BS",
-      "link": "https://www.amazon.com.tr/dp/B0HP6VP8BS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 12:39:55"
     }
   ]
 }
