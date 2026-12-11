@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-11 22:01:17",
-  "toplam_paylasim": 931,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-11 23:31:44",
+  "toplam_paylasim": 935,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 23:31:44",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 22:01:17",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-10 00:48:17",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 23:38:48",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "SONOFF 4CHR3 4 Kanallı Akıllı Röle | 4CH-R3",
-    "satis": "70,00 TL",
-    "ind": "%30",
-    "eski": "1.422,70 TL",
-    "asin": "B08G55ZKVM",
-    "link": "https://www.amazon.com.tr/dp/B08G55ZKVM?tag=anlikiindirim-21",
+    "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
+    "satis": "90,00 TL",
+    "ind": "%24",
+    "eski": "219,90 TL",
+    "asin": "B0HRH9NSVM",
+    "link": "https://www.amazon.com.tr/dp/B0HRH9NSVM?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-11 22:01:17"
+    "zaman": "2026-12-11 23:31:44"
   },
   "son_paylasimlar": [
+    {
+      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
+      "satis": "90,00 TL",
+      "ind": "%24",
+      "eski": "219,90 TL",
+      "asin": "B0HRH9NSVM",
+      "link": "https://www.amazon.com.tr/dp/B0HRH9NSVM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 23:31:44"
+    },
+    {
+      "title": "North Bayou NB P65 Ergonomic Ultra Ince 55\"–85\" Uyumlu Prof…",
+      "satis": "2.999,00 TL",
+      "ind": "%25",
+      "eski": "3.990,00 TL",
+      "asin": "B0CD2HB42G",
+      "link": "https://www.amazon.com.tr/dp/B0CD2HB42G?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 23:31:44"
+    },
+    {
+      "title": "Derın Bambu Unısex Bornoz Çelik Mavi/Koyu Mavi",
+      "satis": "1.999,00 TL",
+      "ind": "%50",
+      "eski": "3.999,00 TL",
+      "asin": "B0HQ4KVW8R",
+      "link": "https://www.amazon.com.tr/dp/B0HQ4KVW8R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 23:31:44"
+    },
+    {
+      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı Bright White/Black 45",
+      "satis": "69,00 TL",
+      "ind": "%98",
+      "eski": "3.132,69 TL",
+      "asin": "B0DT1KFLGQ",
+      "link": "https://www.amazon.com.tr/dp/B0DT1KFLGQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 23:31:44"
+    },
     {
       "title": "SONOFF 4CHR3 4 Kanallı Akıllı Röle | 4CH-R3",
       "satis": "70,00 TL",
@@ -426,46 +466,6 @@
       "asin": "B08NYN31GF",
       "link": "https://www.amazon.com.tr/dp/B08NYN31GF?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61Eapm1QheL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 17:37:59"
-    },
-    {
-      "title": "AEE® Kablosuz Güçlü Araç Süpürgesi ve Hava Üfleyici | 20000Pa Turbo Vakum Gücü | 3",
-      "satis": "99,00 TL",
-      "ind": "%95",
-      "eski": "1.999,99 TL",
-      "asin": "B0G4HFH6KG",
-      "link": "https://www.amazon.com.tr/dp/B0G4HFH6KG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 17:37:59"
-    },
-    {
-      "title": "4’lü Valiz Seti Büyük + Orta + Kabin Boy + Makyaj ABS Geniş Hacimli Dayanıklı 4",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.704,99 TL",
-      "asin": "B0GVKSR1Y2",
-      "link": "https://www.amazon.com.tr/dp/B0GVKSR1Y2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 17:37:59"
-    },
-    {
-      "title": "3’li Valiz Seti Büyük + Orta + Kabin Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.329,99 TL",
-      "asin": "B0DK7487WC",
-      "link": "https://www.amazon.com.tr/dp/B0DK7487WC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 17:37:59"
-    },
-    {
-      "title": "Camper Kadın Runner K201855-013",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0GFG8YBWG",
-      "link": "https://www.amazon.com.tr/dp/B0GFG8YBWG?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-11 17:37:59"
     }
   ]
