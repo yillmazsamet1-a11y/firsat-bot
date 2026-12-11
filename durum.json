@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 01:48:09",
-  "toplam_paylasim": 945,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-12 02:51:56",
+  "toplam_paylasim": 951,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 02:51:56",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 01:48:09",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-10 04:26:49",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 02:54:49",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Skechers SKECHERS BİONİC TRAİL - FLASH 237104 GYBK Erkek Bilek Hizasında Bot Gri",
-    "satis": "4.935,00 TL",
-    "ind": "%35",
-    "eski": "7.599,20 TL",
-    "asin": "B0B971QX5C",
-    "link": "https://www.amazon.com.tr/dp/B0B971QX5C?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-12 01:48:09"
+    "title": "Dik Yaka Lacivert Şişme Yelek Regular Fit/Normal Kesim 0110837-80872",
+    "satis": "99,00 TL",
+    "ind": "%40",
+    "eski": "965,99 TL",
+    "asin": "B0HN4XYHR5",
+    "link": "https://www.amazon.com.tr/dp/B0HN4XYHR5?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/6124tN6XhgL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 02:51:56"
   },
   "son_paylasimlar": [
+    {
+      "title": "Dik Yaka Lacivert Şişme Yelek Regular Fit/Normal Kesim 0110837-80872",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "965,99 TL",
+      "asin": "B0HN4XYHR5",
+      "link": "https://www.amazon.com.tr/dp/B0HN4XYHR5?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/6124tN6XhgL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 02:51:56"
+    },
+    {
+      "title": "Gece Olan Şeyler",
+      "satis": "58,00 TL",
+      "ind": "%77",
+      "eski": "254,58 TL",
+      "asin": "9750767802",
+      "link": "https://www.amazon.com.tr/dp/9750767802?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81dgmGdGheL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 02:51:56"
+    },
+    {
+      "title": "U.S. Polo Assn. Erkek Taş Kazak/Triko 50314952-VR049",
+      "satis": "98,00 TL",
+      "ind": "%92",
+      "eski": "1.214,98 TL",
+      "asin": "B0GWNVQ4FJ",
+      "link": "https://www.amazon.com.tr/dp/B0GWNVQ4FJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7196Z9244TL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 02:51:56"
+    },
+    {
+      "title": "Calvin Klein THONG Tanga Kadın",
+      "satis": "63,00 TL",
+      "ind": "%92",
+      "eski": "783,63 TL",
+      "asin": "B0H31DFNN2",
+      "link": "https://www.amazon.com.tr/dp/B0H31DFNN2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61l8hLSresL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 02:51:56"
+    },
+    {
+      "title": "Moliendo Colombia Supremo Huila Yöresel Kahve (Çekirdek) 1000 g",
+      "satis": "90,00 TL",
+      "ind": "%93",
+      "eski": "1.285,90 TL",
+      "asin": "B09S6PM7V5",
+      "link": "https://www.amazon.com.tr/dp/B09S6PM7V5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 02:51:56"
+    },
+    {
+      "title": "Calvin Klein BIKINI 3PK Bikini Altı Kadın",
+      "satis": "79,00 TL",
+      "ind": "%94",
+      "eski": "1.277,79 TL",
+      "asin": "B0FDBLVHBP",
+      "link": "https://www.amazon.com.tr/dp/B0FDBLVHBP?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71KM09+8TWL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 02:51:56"
+    },
     {
       "title": "Skechers SKECHERS BİONİC TRAİL - FLASH 237104 GYBK Erkek Bilek Hizasında Bot Gri",
       "satis": "4.935,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CQX9HRTW?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 20:51:45"
-    },
-    {
-      "title": "Calvin Klein TRUNK 3PK Gövde Erkek",
-      "satis": "78,00 TL",
-      "ind": "%96",
-      "eski": "1.821,78 TL",
-      "asin": "B0CC9KVC6Q",
-      "link": "https://www.amazon.com.tr/dp/B0CC9KVC6Q?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81THRApfkJL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 20:51:45"
-    },
-    {
-      "title": "Tommy Hilfiger Essential Fleece Crewneck Sweatshirt Erkek",
-      "satis": "89,00 TL",
-      "ind": "%97",
-      "eski": "2.829,89 TL",
-      "asin": "B0CSDQMF62",
-      "link": "https://www.amazon.com.tr/dp/B0CSDQMF62?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 20:51:45"
-    },
-    {
-      "title": "Tommy Hilfiger CORE DENTON ESSENTIAL TWILL Pantolon Erkek",
-      "satis": "87,00 TL",
-      "ind": "%97",
-      "eski": "3.395,87 TL",
-      "asin": "B0FCGC631J",
-      "link": "https://www.amazon.com.tr/dp/B0FCGC631J?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61LV7oejpIL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 20:51:45"
-    },
-    {
-      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Beyaz-003, 39 EU",
-      "satis": "62,00 TL",
-      "ind": "%99",
-      "eski": "4.178,62 TL",
-      "asin": "B09ZVM76TD",
-      "link": "https://www.amazon.com.tr/dp/B09ZVM76TD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 20:51:45"
-    },
-    {
-      "title": "Skechers Kadın Max Yastıklama Endeavour Canova Sneaker | Max Yastıklama, Hava",
-      "satis": "50,00 TL",
-      "ind": "%29",
-      "eski": "3.399,50 TL",
-      "asin": "B0DHLLD57Z",
-      "link": "https://www.amazon.com.tr/dp/B0DHLLD57Z?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81BGGZFh2ZL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 19:14:57"
-    },
-    {
-      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
-      "satis": "50,00 TL",
-      "ind": "%34",
-      "eski": "269,50 TL",
-      "asin": "B00E3FQZK2",
-      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 19:14:57"
     }
   ]
 }
