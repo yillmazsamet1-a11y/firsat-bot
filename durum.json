@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 00:42:42",
-  "toplam_paylasim": 941,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-12 01:48:09",
+  "toplam_paylasim": 945,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 01:48:09",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 00:42:42",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-10 02:54:49",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 01:53:46",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Tapo D205 | Mini Akıllı Görüntülü Kapı Zili | 2K Net Görüntü | 160° Geniş Açı | 180",
-    "satis": "2.999,00 TL",
-    "ind": "%23",
-    "eski": "3.899,00 TL",
-    "asin": "B010C68N7S",
-    "link": "https://www.amazon.com.tr/dp/B010C68N7S?tag=anlikiindirim-21",
+    "title": "Skechers SKECHERS BİONİC TRAİL - FLASH 237104 GYBK Erkek Bilek Hizasında Bot Gri",
+    "satis": "4.935,00 TL",
+    "ind": "%35",
+    "eski": "7.599,20 TL",
+    "asin": "B0B971QX5C",
+    "link": "https://www.amazon.com.tr/dp/B0B971QX5C?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-12 00:42:42"
+    "zaman": "2026-12-12 01:48:09"
   },
   "son_paylasimlar": [
+    {
+      "title": "Skechers SKECHERS BİONİC TRAİL - FLASH 237104 GYBK Erkek Bilek Hizasında Bot Gri",
+      "satis": "4.935,00 TL",
+      "ind": "%35",
+      "eski": "7.599,20 TL",
+      "asin": "B0B971QX5C",
+      "link": "https://www.amazon.com.tr/dp/B0B971QX5C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 01:48:09"
+    },
+    {
+      "title": "Dik Yaka Kahverengi Şişme Yelek Regular Fit/Normal Kesim 0110837-90892",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "965,99 TL",
+      "asin": "B0HN4VTX47",
+      "link": "https://www.amazon.com.tr/dp/B0HN4VTX47?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 01:48:09"
+    },
+    {
+      "title": "Calvin Klein FOIL LOGO ELONGATED CAMERA BAG Kadın Çapraz Askılı Çanta Black/Toasted",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "3.132,74 TL",
+      "asin": "B0DT1NZJQN",
+      "link": "https://www.amazon.com.tr/dp/B0DT1NZJQN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 01:48:09"
+    },
+    {
+      "title": "Camper Erkek Peu K300287-035",
+      "satis": "73,00 TL",
+      "ind": "%99",
+      "eski": "8.619,73 TL",
+      "asin": "B0GFGG5BJV",
+      "link": "https://www.amazon.com.tr/dp/B0GFGG5BJV?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51NuaUZ8V7L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 01:48:09"
+    },
     {
       "title": "Tapo D205 | Mini Akıllı Görüntülü Kapı Zili | 2K Net Görüntü | 160° Geniş Açı | 180",
       "satis": "2.999,00 TL",
@@ -426,46 +466,6 @@
       "asin": "B00E3FQZK2",
       "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 19:14:57"
-    },
-    {
-      "title": "Persil Çamaşır Deterjanı Sık Yıkananlar 26 Wl X3 Adet",
-      "satis": "92,00 TL",
-      "ind": "%85",
-      "eski": "619,92 TL",
-      "asin": "B0HNJYBRN6",
-      "link": "https://www.amazon.com.tr/dp/B0HNJYBRN6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61iCOlTWPVL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 19:14:57"
-    },
-    {
-      "title": "TOMMY HILFIGER Erkek CORE HARLEM ESSENTIAL TWILL Pantolon Desert Sky W36-L34",
-      "satis": "95,00 TL",
-      "ind": "%96",
-      "eski": "2.680,95 TL",
-      "asin": "B0FCG9JCFG",
-      "link": "https://www.amazon.com.tr/dp/B0FCG9JCFG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 19:14:57"
-    },
-    {
-      "title": "Camper Erkek Runner Four Ayakkabı Siyah 40 EU",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0DQWHP399",
-      "link": "https://www.amazon.com.tr/dp/B0DQWHP399?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 19:14:57"
-    },
-    {
-      "title": "Camper Erkek Runner K101052-015",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0GFGM2YB1",
-      "link": "https://www.amazon.com.tr/dp/B0GFGM2YB1?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-11 19:14:57"
     }
   ]
