@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-11 20:51:45",
-  "toplam_paylasim": 924,
+  "son_tarama": "2026-12-11 22:01:17",
+  "toplam_paylasim": 931,
   "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-11 22:01:17",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-11 20:51:45",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-09 23:38:48",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-09 22:14:07",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "PUMA Puma Club II Spor AyakkabıErkek",
-    "satis": "2.249,00 TL",
-    "ind": "%15",
-    "eski": "2.656,00 TL",
-    "asin": "B0F636W5LQ",
-    "link": "https://www.amazon.com.tr/dp/B0F636W5LQ?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71IM-T7DEvL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-11 20:51:45"
+    "title": "SONOFF 4CHR3 4 Kanallı Akıllı Röle | 4CH-R3",
+    "satis": "70,00 TL",
+    "ind": "%30",
+    "eski": "1.422,70 TL",
+    "asin": "B08G55ZKVM",
+    "link": "https://www.amazon.com.tr/dp/B08G55ZKVM?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-11 22:01:17"
   },
   "son_paylasimlar": [
+    {
+      "title": "SONOFF 4CHR3 4 Kanallı Akıllı Röle | 4CH-R3",
+      "satis": "70,00 TL",
+      "ind": "%30",
+      "eski": "1.422,70 TL",
+      "asin": "B08G55ZKVM",
+      "link": "https://www.amazon.com.tr/dp/B08G55ZKVM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 22:01:17"
+    },
+    {
+      "title": "Guess Lindsey Kadın Omuz Çantası HWSG9749010, Siyah, Tek Ebat",
+      "satis": "6.849,00 TL",
+      "ind": "%30",
+      "eski": "9.800,00 TL",
+      "asin": "B0HH8P24BT",
+      "link": "https://www.amazon.com.tr/dp/B0HH8P24BT?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61MlHMobffL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 22:01:17"
+    },
+    {
+      "title": "Calvin Klein FOIL LOGO FLAP BACKPACK Kadın Sırt Çantası Black/Toasted Coconut OS",
+      "satis": "65,00 TL",
+      "ind": "%48",
+      "eski": "4.004,65 TL",
+      "asin": "B0DT1MNT38",
+      "link": "https://www.amazon.com.tr/dp/B0DT1MNT38?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71fs6ynEJnL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 22:01:17"
+    },
+    {
+      "title": "Auhma Güçlü Vakumlu Şarjlı Dijital Göstergeli El Süpürgesi Çok Fonksiyonlu 3",
+      "satis": "90,00 TL",
+      "ind": "%92",
+      "eski": "1.199,90 TL",
+      "asin": "B0HJCXX2CL",
+      "link": "https://www.amazon.com.tr/dp/B0HJCXX2CL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 22:01:17"
+    },
+    {
+      "title": "Xiaomi Sound Pocket S28D 5W IP67 Taşınabilir Bluetooth Hoparlör, Yavru Ağzı",
+      "satis": "70,00 TL",
+      "ind": "%92",
+      "eski": "848,70 TL",
+      "asin": "B0FN7XC2J7",
+      "link": "https://www.amazon.com.tr/dp/B0FN7XC2J7?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61J8L+FoMpL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 22:01:17"
+    },
+    {
+      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı, Triple Black/Black, 40",
+      "satis": "90,00 TL",
+      "ind": "%97",
+      "eski": "3.132,90 TL",
+      "asin": "B0FRB5YLW8",
+      "link": "https://www.amazon.com.tr/dp/B0FRB5YLW8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-11 22:01:17"
+    },
+    {
+      "title": "Tommy Hilfiger TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
+      "satis": "75,00 TL",
+      "ind": "%98",
+      "eski": "4.287,75 TL",
+      "asin": "B0G2BTD711",
+      "link": "https://www.amazon.com.tr/dp/B0G2BTD711?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71qWsom2b5L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-11 22:01:17"
+    },
     {
       "title": "PUMA Puma Club II Spor AyakkabıErkek",
       "satis": "2.249,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFG8YBWG?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 17:37:59"
-    },
-    {
-      "title": "Tommy Hilfiger TH ICON TOTE Çanta Kadın",
-      "satis": "92,00 TL",
-      "ind": "%98",
-      "eski": "5.195,92 TL",
-      "asin": "B0FVYDH6LZ",
-      "link": "https://www.amazon.com.tr/dp/B0FVYDH6LZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81oMdq-d2qL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 17:37:59"
-    },
-    {
-      "title": "Camper Erkek Peu K101114-001",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B0GFGMJT8N",
-      "link": "https://www.amazon.com.tr/dp/B0GFGMJT8N?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71LRDpw293L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 17:37:59"
-    },
-    {
-      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
-      "satis": "4.499,00 TL",
-      "ind": "%15",
-      "eski": "5.299,00 TL",
-      "asin": "B0BD5L1ZJQ",
-      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61YULkQowXL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "Belkin BoostCharge Kompakt Şarj Cihazı, 20 W, USB-C Güç Dağıtımı ile Hızlı Şarj",
-      "satis": "403,00 TL",
-      "ind": "%19",
-      "eski": "499,00 TL",
-      "asin": "B0F22XM22C",
-      "link": "https://www.amazon.com.tr/dp/B0F22XM22C?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51rKkxMbfBL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "Mim and More Salted Caramel Coffee - Tuzlu Karamel Aromalı Kahve Filtre Kahve, 200 Gr",
-      "satis": "199,00 TL",
-      "ind": "%20",
-      "eski": "249,00 TL",
-      "asin": "B0DKP1ZC9X",
-      "link": "https://www.amazon.com.tr/dp/B0DKP1ZC9X?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/615Nbsy80fL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
-      "satis": "7.599,00 TL",
-      "ind": "%21",
-      "eski": "9.595,84 TL",
-      "asin": "B004V3Q1ZA",
-      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/411O1Z+leML._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 15:49:59"
-    },
-    {
-      "title": "URBAN Care Twisted Curls Hibiscus & Shea Butter Kıvırcık ve Dalgalı Saçlara Özel",
-      "satis": "134,00 TL",
-      "ind": "%25",
-      "eski": "179,00 TL",
-      "asin": "B088DDN1YP",
-      "link": "https://www.amazon.com.tr/dp/B088DDN1YP?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41f7QeGfnjL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 15:49:59"
     }
   ]
 }
