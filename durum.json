@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 02:51:56",
-  "toplam_paylasim": 951,
+  "son_tarama": "2026-12-12 04:06:35",
+  "toplam_paylasim": 957,
   "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 04:06:35",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 02:51:56",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-10 06:20:05",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 04:26:49",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Dik Yaka Lacivert Şişme Yelek Regular Fit/Normal Kesim 0110837-80872",
-    "satis": "99,00 TL",
-    "ind": "%40",
-    "eski": "965,99 TL",
-    "asin": "B0HN4XYHR5",
-    "link": "https://www.amazon.com.tr/dp/B0HN4XYHR5?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/6124tN6XhgL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 02:51:56"
+    "title": "Eti Finger Bisküvi 6 x 150 g",
+    "satis": "81,00 TL",
+    "ind": "%21",
+    "eski": "138,81 TL",
+    "asin": "B01N7YPUAL",
+    "link": "https://www.amazon.com.tr/dp/B01N7YPUAL?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/81SyKhdB0WL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 04:06:35"
   },
   "son_paylasimlar": [
+    {
+      "title": "Eti Finger Bisküvi 6 x 150 g",
+      "satis": "81,00 TL",
+      "ind": "%21",
+      "eski": "138,81 TL",
+      "asin": "B01N7YPUAL",
+      "link": "https://www.amazon.com.tr/dp/B01N7YPUAL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81SyKhdB0WL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 04:06:35"
+    },
+    {
+      "title": "Calvin Klein Low Rise Trunk 3pk Boxer Külot Erkek",
+      "satis": "52,00 TL",
+      "ind": "%22",
+      "eski": "1.345,52 TL",
+      "asin": "B0FDBLXXXM",
+      "link": "https://www.amazon.com.tr/dp/B0FDBLXXXM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71APnX5el0L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 04:06:35"
+    },
+    {
+      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
+      "satis": "90,00 TL",
+      "ind": "%32",
+      "eski": "399,90 TL",
+      "asin": "B0DFHKSLLP",
+      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 04:06:35"
+    },
+    {
+      "title": "2li Basic Kadın Tişört Fitted/Vücuda Oturan Kesim 1611368-620",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "539,99 TL",
+      "asin": "B0CCMHVCKR",
+      "link": "https://www.amazon.com.tr/dp/B0CCMHVCKR?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51yWPEuHGkL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 04:06:35"
+    },
+    {
+      "title": "DeFacto Oversize Kolej Yaka Bomber Nakış Detaylı Fermuarlı Suni Deri İç Cepli Mont",
+      "satis": "99,00 TL",
+      "ind": "%93",
+      "eski": "1.499,99 TL",
+      "asin": "B0HK4XQVPT",
+      "link": "https://www.amazon.com.tr/dp/B0HK4XQVPT?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/717vEkSp70L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 04:06:35"
+    },
+    {
+      "title": "Ducavelli Muster Hakiki Deri Erkek Günlük Ayakkabı, İçi Kürklü Ayakkabı, Kışlık",
+      "satis": "66,00 TL",
+      "ind": "%96",
+      "eski": "1.638,66 TL",
+      "asin": "B0BL141ZYM",
+      "link": "https://www.amazon.com.tr/dp/B0BL141ZYM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 04:06:35"
+    },
     {
       "title": "Dik Yaka Lacivert Şişme Yelek Regular Fit/Normal Kesim 0110837-80872",
       "satis": "99,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HJCXX2CL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-11 22:01:17"
-    },
-    {
-      "title": "Xiaomi Sound Pocket S28D 5W IP67 Taşınabilir Bluetooth Hoparlör, Yavru Ağzı",
-      "satis": "70,00 TL",
-      "ind": "%92",
-      "eski": "848,70 TL",
-      "asin": "B0FN7XC2J7",
-      "link": "https://www.amazon.com.tr/dp/B0FN7XC2J7?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61J8L+FoMpL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 22:01:17"
-    },
-    {
-      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı, Triple Black/Black, 40",
-      "satis": "90,00 TL",
-      "ind": "%97",
-      "eski": "3.132,90 TL",
-      "asin": "B0FRB5YLW8",
-      "link": "https://www.amazon.com.tr/dp/B0FRB5YLW8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 22:01:17"
-    },
-    {
-      "title": "Tommy Hilfiger TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
-      "satis": "75,00 TL",
-      "ind": "%98",
-      "eski": "4.287,75 TL",
-      "asin": "B0G2BTD711",
-      "link": "https://www.amazon.com.tr/dp/B0G2BTD711?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71qWsom2b5L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 22:01:17"
-    },
-    {
-      "title": "PUMA Puma Club II Spor AyakkabıErkek",
-      "satis": "2.249,00 TL",
-      "ind": "%15",
-      "eski": "2.656,00 TL",
-      "asin": "B0F636W5LQ",
-      "link": "https://www.amazon.com.tr/dp/B0F636W5LQ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71IM-T7DEvL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 20:51:45"
-    },
-    {
-      "title": "Guess Kadın Aktif Çapraz Askılı Çanta",
-      "satis": "2.880,00 TL",
-      "ind": "%40",
-      "eski": "4.800,00 TL",
-      "asin": "B0HBD5212J",
-      "link": "https://www.amazon.com.tr/dp/B0HBD5212J?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/618jTIjqv8L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 20:51:45"
-    },
-    {
-      "title": "Tommy Hilfiger CO Jersey Stitch Boat-NK Sweater Kadın",
-      "satis": "95,00 TL",
-      "ind": "%96",
-      "eski": "2.680,95 TL",
-      "asin": "B0CQX9HRTW",
-      "link": "https://www.amazon.com.tr/dp/B0CQX9HRTW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 20:51:45"
     }
   ]
 }
