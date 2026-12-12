@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 07:32:47",
-  "toplam_paylasim": 978,
-  "paylasilan_adet": 10,
+  "son_tarama": "2026-12-12 09:07:12",
+  "toplam_paylasim": 987,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 09:07:12",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 07:32:47",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-10 12:18:38",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 10:04:01",
-      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Skechers 303108L BLMT Işıklı Sandalet, Mavi",
-    "satis": "60,00 TL",
-    "ind": "%20",
-    "eski": "1.599,60 TL",
-    "asin": "B0FDCSNBDN",
-    "link": "https://www.amazon.com.tr/dp/B0FDCSNBDN?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/81BoRJS3XsL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 07:32:47"
+    "title": "Monique Kaçıyor",
+    "satis": "82,00 TL",
+    "ind": "%24",
+    "eski": "107,82 TL",
+    "asin": "9750767195",
+    "link": "https://www.amazon.com.tr/dp/9750767195?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71f93UxluPL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 09:07:12"
   },
   "son_paylasimlar": [
+    {
+      "title": "Monique Kaçıyor",
+      "satis": "82,00 TL",
+      "ind": "%24",
+      "eski": "107,82 TL",
+      "asin": "9750767195",
+      "link": "https://www.amazon.com.tr/dp/9750767195?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71f93UxluPL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 09:07:12"
+    },
+    {
+      "title": "Hasuba Dik Priz Kulesi Vertical Smart Power Socket - Akım Kor…",
+      "satis": "80,00 TL",
+      "ind": "%62",
+      "eski": "742,80 TL",
+      "asin": "B0H41PVPDQ",
+      "link": "https://www.amazon.com.tr/dp/B0H41PVPDQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 09:07:12"
+    },
+    {
+      "title": "+4 renk/desen",
+      "satis": "96,00 TL",
+      "ind": "%66",
+      "eski": "279,96 TL",
+      "asin": "B0HRZCTJSX",
+      "link": "https://www.amazon.com.tr/dp/B0HRZCTJSX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 09:07:12"
+    },
+    {
+      "title": "Hummel Hmlt-Mt Cobra T-Shirt Siyah M",
+      "satis": "75,00 TL",
+      "ind": "%82",
+      "eski": "426,75 TL",
+      "asin": "B0BMP2QBRM",
+      "link": "https://www.amazon.com.tr/dp/B0BMP2QBRM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 09:07:12"
+    },
+    {
+      "title": "Hummel 911606-2001 T-Mt Cobra Erkek T-Shirt",
+      "satis": "75,00 TL",
+      "ind": "%82",
+      "eski": "426,75 TL",
+      "asin": "B0BMPBJHJX",
+      "link": "https://www.amazon.com.tr/dp/B0BMPBJHJX?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51K60TTnA3L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 09:07:12"
+    },
+    {
+      "title": "Calvin Klein THONG Tanga Kadın",
+      "satis": "93,00 TL",
+      "ind": "%85",
+      "eski": "608,93 TL",
+      "asin": "B0D7HTWRX8",
+      "link": "https://www.amazon.com.tr/dp/B0D7HTWRX8?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/710KR9byFAL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 09:07:12"
+    },
+    {
+      "title": "GSStore Galatasaray Puma Şampiyonluk T-Shirt 78823505",
+      "satis": "93,00 TL",
+      "ind": "%86",
+      "eski": "649,93 TL",
+      "asin": "B0FL25JCG1",
+      "link": "https://www.amazon.com.tr/dp/B0FL25JCG1?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71ThRGVXzcL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 09:07:12"
+    },
+    {
+      "title": "Deconox 3 Adet Kayar Raf Elbise Dolap İçi Organizeri, Mutfak, Banyo, Genç Odası",
+      "satis": "95,00 TL",
+      "ind": "%87",
+      "eski": "749,95 TL",
+      "asin": "B0FF3NL1LC",
+      "link": "https://www.amazon.com.tr/dp/B0FF3NL1LC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 09:07:12"
+    },
+    {
+      "title": "Tommy Hilfiger CORE DENTON ESSENTIAL TWILL Pantolon Erkek",
+      "satis": "67,00 TL",
+      "ind": "%98",
+      "eski": "3.519,67 TL",
+      "asin": "B0FCGBW7FW",
+      "link": "https://www.amazon.com.tr/dp/B0FCGBW7FW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61zOcv3mYqL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 09:07:12"
+    },
     {
       "title": "Skechers 303108L BLMT Işıklı Sandalet, Mavi",
       "satis": "60,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0F4NYCX35?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81vBPHF5xGL._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "Eti Finger Bisküvi 6 x 150 g",
-      "satis": "81,00 TL",
-      "ind": "%21",
-      "eski": "138,81 TL",
-      "asin": "B01N7YPUAL",
-      "link": "https://www.amazon.com.tr/dp/B01N7YPUAL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81SyKhdB0WL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 04:06:35"
-    },
-    {
-      "title": "Calvin Klein Low Rise Trunk 3pk Boxer Külot Erkek",
-      "satis": "52,00 TL",
-      "ind": "%22",
-      "eski": "1.345,52 TL",
-      "asin": "B0FDBLXXXM",
-      "link": "https://www.amazon.com.tr/dp/B0FDBLXXXM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71APnX5el0L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 04:06:35"
-    },
-    {
-      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-      "satis": "90,00 TL",
-      "ind": "%32",
-      "eski": "399,90 TL",
-      "asin": "B0DFHKSLLP",
-      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 04:06:35"
-    },
-    {
-      "title": "2li Basic Kadın Tişört Fitted/Vücuda Oturan Kesim 1611368-620",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "539,99 TL",
-      "asin": "B0CCMHVCKR",
-      "link": "https://www.amazon.com.tr/dp/B0CCMHVCKR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51yWPEuHGkL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 04:06:35"
-    },
-    {
-      "title": "DeFacto Oversize Kolej Yaka Bomber Nakış Detaylı Fermuarlı Suni Deri İç Cepli Mont",
-      "satis": "99,00 TL",
-      "ind": "%93",
-      "eski": "1.499,99 TL",
-      "asin": "B0HK4XQVPT",
-      "link": "https://www.amazon.com.tr/dp/B0HK4XQVPT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/717vEkSp70L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 04:06:35"
-    },
-    {
-      "title": "Ducavelli Muster Hakiki Deri Erkek Günlük Ayakkabı, İçi Kürklü Ayakkabı, Kışlık",
-      "satis": "66,00 TL",
-      "ind": "%96",
-      "eski": "1.638,66 TL",
-      "asin": "B0BL141ZYM",
-      "link": "https://www.amazon.com.tr/dp/B0BL141ZYM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 04:06:35"
-    },
-    {
-      "title": "Dik Yaka Lacivert Şişme Yelek Regular Fit/Normal Kesim 0110837-80872",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "965,99 TL",
-      "asin": "B0HN4XYHR5",
-      "link": "https://www.amazon.com.tr/dp/B0HN4XYHR5?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/6124tN6XhgL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 02:51:56"
-    },
-    {
-      "title": "Gece Olan Şeyler",
-      "satis": "58,00 TL",
-      "ind": "%77",
-      "eski": "254,58 TL",
-      "asin": "9750767802",
-      "link": "https://www.amazon.com.tr/dp/9750767802?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81dgmGdGheL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 02:51:56"
-    },
-    {
-      "title": "U.S. Polo Assn. Erkek Taş Kazak/Triko 50314952-VR049",
-      "satis": "98,00 TL",
-      "ind": "%92",
-      "eski": "1.214,98 TL",
-      "asin": "B0GWNVQ4FJ",
-      "link": "https://www.amazon.com.tr/dp/B0GWNVQ4FJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7196Z9244TL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 02:51:56"
     }
   ]
 }
