@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 19:32:16",
-  "toplam_paylasim": 1054,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-12 20:38:40",
+  "toplam_paylasim": 1061,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 20:38:40",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 19:32:16",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-11 02:37:25",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 01:08:29",
-      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Mim and More Salted Caramel Coffee - Tuzlu Karamel Aromalı Kahve Filtre Kahve, 200 Gr",
-    "satis": "199,00 TL",
-    "ind": "%20",
-    "eski": "249,00 TL",
-    "asin": "B0DKP1ZC9X",
-    "link": "https://www.amazon.com.tr/dp/B0DKP1ZC9X?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/615Nbsy80fL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 19:32:16"
+    "title": "Ice Tea Tropik Meyve Soğuk Çay 250ml x 6 Adet",
+    "satis": "74,00 TL",
+    "ind": "%26",
+    "eski": "246,74 TL",
+    "asin": "B0HG1S517Y",
+    "link": "https://www.amazon.com.tr/dp/B0HG1S517Y?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51iD-LGEWoL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 20:38:40"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ice Tea Tropik Meyve Soğuk Çay 250ml x 6 Adet",
+      "satis": "74,00 TL",
+      "ind": "%26",
+      "eski": "246,74 TL",
+      "asin": "B0HG1S517Y",
+      "link": "https://www.amazon.com.tr/dp/B0HG1S517Y?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51iD-LGEWoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 20:38:40"
+    },
+    {
+      "title": "SONOFF Zigbee/Thread USB Dongle | Dongle Plus MG24",
+      "satis": "56,00 TL",
+      "ind": "%30",
+      "eski": "2.091,56 TL",
+      "asin": "B0FMJD288B",
+      "link": "https://www.amazon.com.tr/dp/B0FMJD288B?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41cndlAw3bL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 20:38:40"
+    },
+    {
+      "title": "Lucia Yılbaşı Ağacı 150 cm Transparan",
+      "satis": "4.495,00 TL",
+      "ind": "%36",
+      "eski": "6.990,00 TL",
+      "asin": "B0H4MK6763",
+      "link": "https://www.amazon.com.tr/dp/B0H4MK6763?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 20:38:40"
+    },
+    {
+      "title": "Tommy Hilfiger HERITAGE OXFORD GINGHAM RF SHIRT SHIRT Erkek",
+      "satis": "88,00 TL",
+      "ind": "%41",
+      "eski": "3.069,88 TL",
+      "asin": "B0FVX5GTDF",
+      "link": "https://www.amazon.com.tr/dp/B0FVX5GTDF?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81u4LY9YtYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 20:38:40"
+    },
+    {
+      "title": "Orret Home 2 Adet Amerikan Servis – 44x35 cm Taba Renk S…",
+      "satis": "90,00 TL",
+      "ind": "%50",
+      "eski": "180,90 TL",
+      "asin": "B0G1K5X8R9",
+      "link": "https://www.amazon.com.tr/dp/B0G1K5X8R9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 20:38:40"
+    },
+    {
+      "title": "AEE® 7 Parça Mafsallı Cırcır Anahtar Seti | CR-V Chrome Vanadium Çelik | 72 Diş",
+      "satis": "99,00 TL",
+      "ind": "%94",
+      "eski": "1.799,99 TL",
+      "asin": "B0H1N1614R",
+      "link": "https://www.amazon.com.tr/dp/B0H1N1614R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 20:38:40"
+    },
+    {
+      "title": "Tommy Hilfiger CO JERSEY STITCH BOAT-NK SWEATER Sweater Kadın",
+      "satis": "95,00 TL",
+      "ind": "%96",
+      "eski": "2.680,95 TL",
+      "asin": "B0CQX9HRTW",
+      "link": "https://www.amazon.com.tr/dp/B0CQX9HRTW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81Q+hGx8mZL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 20:38:40"
+    },
     {
       "title": "Mim and More Salted Caramel Coffee - Tuzlu Karamel Aromalı Kahve Filtre Kahve, 200 Gr",
       "satis": "199,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FBX3J91J?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71r5E9yCtkL._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "Camper Karst 2 Ayakkabı Erkek Çok Renkli 45",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "5.033,52 TL",
-      "asin": "B0GV5GNDDW",
-      "link": "https://www.amazon.com.tr/dp/B0GV5GNDDW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "Camper Kadın Brutus K400816-011",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "6.173,52 TL",
-      "asin": "B0GFGL2HSD",
-      "link": "https://www.amazon.com.tr/dp/B0GFGL2HSD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71IFnUIu1vL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "Yataş Bambu Yastık 2 Adet, 50 x 70",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.199,90 TL",
-      "asin": "B0DJK7YPH9",
-      "link": "https://www.amazon.com.tr/dp/B0DJK7YPH9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61sGip2utvL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 15:42:22"
-    },
-    {
-      "title": "Moliendo Finest Coffee Colombia Medellin Supremo Yöresel Kahve (Öğütülmüş Filtre",
-      "satis": "90,00 TL",
-      "ind": "%93",
-      "eski": "1.285,90 TL",
-      "asin": "B0B7XNSS6X",
-      "link": "https://www.amazon.com.tr/dp/B0B7XNSS6X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 15:42:22"
-    },
-    {
-      "title": "Purmed Xiaomi Smart Air Purifier 4 Uyumlu Gri HEPA Filtre | Yüksek Verimli Hava",
-      "satis": "50,00 TL",
-      "ind": "%96",
-      "eski": "1.399,50 TL",
-      "asin": "B0D3M3SYZ4",
-      "link": "https://www.amazon.com.tr/dp/B0D3M3SYZ4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 15:42:22"
-    },
-    {
-      "title": "adidas Pureboost 5 Climawarm Erkek Koşu Ayakkabısı JR2575 Siyah",
-      "satis": "90,00 TL",
-      "ind": "%97",
-      "eski": "3.459,90 TL",
-      "asin": "B0F2G88S5Z",
-      "link": "https://www.amazon.com.tr/dp/B0F2G88S5Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 15:42:22"
-    },
-    {
-      "title": "Calvin Klein RELAXED STRAIGHT DARK CHELSEA Jeans Erkek",
-      "satis": "91,00 TL",
-      "ind": "%97",
-      "eski": "2.730,91 TL",
-      "asin": "B0H6QMSJZK",
-      "link": "https://www.amazon.com.tr/dp/B0H6QMSJZK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81wyd5ps8dL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 15:42:22"
     }
   ]
 }
