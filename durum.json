@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 13:31:35",
-  "toplam_paylasim": 1012,
+  "son_tarama": "2026-12-12 14:43:13",
+  "toplam_paylasim": 1022,
   "paylasilan_adet": 10,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 14:43:13",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 13:31:35",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-10 19:22:19",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (5 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 17:41:57",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Razer Basilisk V3 Pro 35K - Chroma RGB ile Tamamen Özelleştirilebilir Kablosuz",
-    "satis": "5.000,00 TL",
-    "ind": "%18",
-    "eski": "6.080,00 TL",
-    "asin": "B0DDC9PPH6",
-    "link": "https://www.amazon.com.tr/dp/B0DDC9PPH6?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71QGU-U1u9L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 13:31:35"
+    "title": "Moliendo Finest Coffee Ethiopia Yirgacheffe Yöresel Kahve (Çekirdek) 250 g",
+    "satis": "90,00 TL",
+    "ind": "%77",
+    "eski": "399,90 TL",
+    "asin": "B08XZQGT7G",
+    "link": "https://www.amazon.com.tr/dp/B08XZQGT7G?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-12 14:43:13"
   },
   "son_paylasimlar": [
+    {
+      "title": "Moliendo Finest Coffee Ethiopia Yirgacheffe Yöresel Kahve (Çekirdek) 250 g",
+      "satis": "90,00 TL",
+      "ind": "%77",
+      "eski": "399,90 TL",
+      "asin": "B08XZQGT7G",
+      "link": "https://www.amazon.com.tr/dp/B08XZQGT7G?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 14:43:13"
+    },
+    {
+      "title": "Tchibo Caffè Crema Fine Aroma 30 Adet Kapsül Kahve",
+      "satis": "90,00 TL",
+      "ind": "%85",
+      "eski": "599,90 TL",
+      "asin": "B07J1BDNMD",
+      "link": "https://www.amazon.com.tr/dp/B07J1BDNMD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 14:43:13"
+    },
+    {
+      "title": "Jouis Şemsiye Protokol 24 Telli Baston Şemsiye Teflon Kaplama Uv Koruma, Rüzgar",
+      "satis": "80,00 TL",
+      "ind": "%90",
+      "eski": "824,80 TL",
+      "asin": "B0HLTBZ56V",
+      "link": "https://www.amazon.com.tr/dp/B0HLTBZ56V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 14:43:13"
+    },
+    {
+      "title": "Yataş Visco Therapy Boyun Destekli Yastık",
+      "satis": "90,00 TL",
+      "ind": "%95",
+      "eski": "1.799,90 TL",
+      "asin": "B097HQ99ZZ",
+      "link": "https://www.amazon.com.tr/dp/B097HQ99ZZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71AeMQz9DfL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 14:43:13"
+    },
+    {
+      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 26034",
+      "satis": "99,00 TL",
+      "ind": "%96",
+      "eski": "2.820,99 TL",
+      "asin": "B0HGTQWNMY",
+      "link": "https://www.amazon.com.tr/dp/B0HGTQWNMY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 14:43:13"
+    },
+    {
+      "title": "Calvin Klein RELAXED STRAIGHT DARK CHELSEA Erkek Jeans DARK CHELSEA 3436",
+      "satis": "91,00 TL",
+      "ind": "%97",
+      "eski": "2.730,91 TL",
+      "asin": "B0H6QMSJZK",
+      "link": "https://www.amazon.com.tr/dp/B0H6QMSJZK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 14:43:13"
+    },
+    {
+      "title": "Calvin Klein RELAXED STRAIGHT PERRY STONE Erkek Jeans PERRY STONE 3436",
+      "satis": "91,00 TL",
+      "ind": "%97",
+      "eski": "2.730,91 TL",
+      "asin": "B0H6QCNT5M",
+      "link": "https://www.amazon.com.tr/dp/B0H6QCNT5M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 14:43:13"
+    },
+    {
+      "title": "Puma Rebound Retro Unısex Ayakkabı,White Team Royal Rickie Orange 37",
+      "satis": "50,00 TL",
+      "ind": "%98",
+      "eski": "2.849,50 TL",
+      "asin": "B0DLFW6TY6",
+      "link": "https://www.amazon.com.tr/dp/B0DLFW6TY6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 14:43:13"
+    },
+    {
+      "title": "Tommy Jeans TJW REG S FLAG HOODIE Sweatshirt Kadın",
+      "satis": "61,00 TL",
+      "ind": "%98",
+      "eski": "2.889,61 TL",
+      "asin": "B0CVSFSGBD",
+      "link": "https://www.amazon.com.tr/dp/B0CVSFSGBD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71P7UNlMEPL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 14:43:13"
+    },
+    {
+      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
+      "satis": "51,00 TL",
+      "ind": "%99",
+      "eski": "4.696,51 TL",
+      "asin": "B0DK22WPTL",
+      "link": "https://www.amazon.com.tr/dp/B0DK22WPTL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71hwOt5MV7L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 14:43:13"
+    },
     {
       "title": "Razer Basilisk V3 Pro 35K - Chroma RGB ile Tamamen Özelleştirilebilir Kablosuz",
       "satis": "5.000,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HG1ZYQ85?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51eXRSIYEGL._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 10:46:26"
-    },
-    {
-      "title": "Calvin Klein MINIMAL MONOGRAM CAMERA BAG TUM Kadın Çanta, Bej, Tek Beden",
-      "satis": "2.152,00 TL",
-      "ind": "%51",
-      "eski": "4.412,57 TL",
-      "asin": "B0DBLDGWWC",
-      "link": "https://www.amazon.com.tr/dp/B0DBLDGWWC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 10:46:26"
-    },
-    {
-      "title": "Zühre Ana Kozalak Şurubu Servi Kozalağı Ve Kara Mürver Içeren Şurup 500 ml",
-      "satis": "90,00 TL",
-      "ind": "%67",
-      "eski": "269,90 TL",
-      "asin": "B0CG9Z88RB",
-      "link": "https://www.amazon.com.tr/dp/B0CG9Z88RB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61nnqS7230L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 10:46:26"
-    },
-    {
-      "title": "SANDISK Phone Drive, Flash Sürücü 2'si 1 arada, iPhone Bellek 64 GB (iPhone, iPad",
-      "satis": "62,00 TL",
-      "ind": "%96",
-      "eski": "1.746,62 TL",
-      "asin": "B0DDQJLVJW",
-      "link": "https://www.amazon.com.tr/dp/B0DDQJLVJW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/719p-l7XKqL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 10:46:26"
-    },
-    {
-      "title": "adidas Kadın DURAMO SL2 W Ayakkabı - Düşük Taban (Futbol Dışı) FTWWHT/LUCRED/HALSIL",
-      "satis": "58,00 TL",
-      "ind": "%97",
-      "eski": "2.161,58 TL",
-      "asin": "B0CYTBBN1M",
-      "link": "https://www.amazon.com.tr/dp/B0CYTBBN1M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 10:46:26"
-    },
-    {
-      "title": "Camper Erkek Twins K101129-002",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "3.893,52 TL",
-      "asin": "B0GFGMFXKK",
-      "link": "https://www.amazon.com.tr/dp/B0GFGMFXKK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71u3qFXhggL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 10:46:26"
-    },
-    {
-      "title": "Monique Kaçıyor",
-      "satis": "82,00 TL",
-      "ind": "%24",
-      "eski": "107,82 TL",
-      "asin": "9750767195",
-      "link": "https://www.amazon.com.tr/dp/9750767195?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71f93UxluPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 09:07:12"
-    },
-    {
-      "title": "Hasuba Dik Priz Kulesi Vertical Smart Power Socket - Akım Kor…",
-      "satis": "80,00 TL",
-      "ind": "%62",
-      "eski": "742,80 TL",
-      "asin": "B0H41PVPDQ",
-      "link": "https://www.amazon.com.tr/dp/B0H41PVPDQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 09:07:12"
-    },
-    {
-      "title": "+4 renk/desen",
-      "satis": "96,00 TL",
-      "ind": "%66",
-      "eski": "279,96 TL",
-      "asin": "B0HRZCTJSX",
-      "link": "https://www.amazon.com.tr/dp/B0HRZCTJSX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 09:07:12"
-    },
-    {
-      "title": "Hummel Hmlt-Mt Cobra T-Shirt Siyah M",
-      "satis": "75,00 TL",
-      "ind": "%82",
-      "eski": "426,75 TL",
-      "asin": "B0BMP2QBRM",
-      "link": "https://www.amazon.com.tr/dp/B0BMP2QBRM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 09:07:12"
-    },
-    {
-      "title": "Hummel 911606-2001 T-Mt Cobra Erkek T-Shirt",
-      "satis": "75,00 TL",
-      "ind": "%82",
-      "eski": "426,75 TL",
-      "asin": "B0BMPBJHJX",
-      "link": "https://www.amazon.com.tr/dp/B0BMPBJHJX?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51K60TTnA3L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 09:07:12"
     }
   ]
 }
