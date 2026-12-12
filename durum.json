@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 17:09:04",
-  "toplam_paylasim": 1039,
-  "paylasilan_adet": 10,
+  "son_tarama": "2026-12-12 18:18:32",
+  "toplam_paylasim": 1046,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 18:18:32",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 17:09:04",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-10 23:52:17",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 22:26:35",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (7 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g",
-    "satis": "83,97 TL",
-    "ind": "%40",
-    "eski": "97,00 TL",
-    "asin": "B00H5NKZ46",
-    "link": "https://www.amazon.com.tr/dp/B00H5NKZ46?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/81KT8rQZpPL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 17:09:04"
+    "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
+    "satis": "95,00 TL",
+    "ind": "%26",
+    "eski": "1.999,95 TL",
+    "asin": "B0GR7QW1G9",
+    "link": "https://www.amazon.com.tr/dp/B0GR7QW1G9?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-12 18:18:32"
   },
   "son_paylasimlar": [
+    {
+      "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
+      "satis": "95,00 TL",
+      "ind": "%26",
+      "eski": "1.999,95 TL",
+      "asin": "B0GR7QW1G9",
+      "link": "https://www.amazon.com.tr/dp/B0GR7QW1G9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 18:18:32"
+    },
+    {
+      "title": "SKECHERS D'LUX WALKER - PRETTY FIELD Kadın Siyah Sandalet, Siyah, 39",
+      "satis": "60,00 TL",
+      "ind": "%38",
+      "eski": "2.079,60 TL",
+      "asin": "B0F6Y8XMZT",
+      "link": "https://www.amazon.com.tr/dp/B0F6Y8XMZT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 18:18:32"
+    },
+    {
+      "title": "Bisiklet Yaka Lacivert Sweatshirt 0S10423-70490",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "899,99 TL",
+      "asin": "B0FN497PK8",
+      "link": "https://www.amazon.com.tr/dp/B0FN497PK8?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61J-8fxeaaL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 18:18:32"
+    },
+    {
+      "title": "Serenk Modernist 9 parça Rendeli Çelik Karıştırma ve Saklama Kabı Seti | 18/10",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "989,90 TL",
+      "asin": "B0CB4996KN",
+      "link": "https://www.amazon.com.tr/dp/B0CB4996KN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 18:18:32"
+    },
+    {
+      "title": "PUMA Rebound V6 Low TDP Unisex Yetişkin Spor Ayakkabı PUMA White-Cool Light Gray 44",
+      "satis": "90,00 TL",
+      "ind": "%97",
+      "eski": "2.768,90 TL",
+      "asin": "B0GMS9TX5C",
+      "link": "https://www.amazon.com.tr/dp/B0GMS9TX5C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 18:18:32"
+    },
+    {
+      "title": "Calvin Klein RETRO RUNNER SOCK LACEUP MIX Erkek Spor Ayakkabı Ck Black 44",
+      "satis": "58,00 TL",
+      "ind": "%98",
+      "eski": "3.168,58 TL",
+      "asin": "B0F4R8PH2G",
+      "link": "https://www.amazon.com.tr/dp/B0F4R8PH2G?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 18:18:32"
+    },
+    {
+      "title": "Camper Kadın Twins K201311-046",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "5.223,52 TL",
+      "asin": "B0H3LZNPM8",
+      "link": "https://www.amazon.com.tr/dp/B0H3LZNPM8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 18:18:32"
+    },
     {
       "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g",
       "satis": "83,97 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H6QMSJZK?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "Calvin Klein RELAXED STRAIGHT PERRY STONE Erkek Jeans PERRY STONE 3436",
-      "satis": "91,00 TL",
-      "ind": "%97",
-      "eski": "2.730,91 TL",
-      "asin": "B0H6QCNT5M",
-      "link": "https://www.amazon.com.tr/dp/B0H6QCNT5M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "Puma Rebound Retro Unısex Ayakkabı,White Team Royal Rickie Orange 37",
-      "satis": "50,00 TL",
-      "ind": "%98",
-      "eski": "2.849,50 TL",
-      "asin": "B0DLFW6TY6",
-      "link": "https://www.amazon.com.tr/dp/B0DLFW6TY6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "Tommy Jeans TJW REG S FLAG HOODIE Sweatshirt Kadın",
-      "satis": "61,00 TL",
-      "ind": "%98",
-      "eski": "2.889,61 TL",
-      "asin": "B0CVSFSGBD",
-      "link": "https://www.amazon.com.tr/dp/B0CVSFSGBD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71P7UNlMEPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
-      "satis": "51,00 TL",
-      "ind": "%99",
-      "eski": "4.696,51 TL",
-      "asin": "B0DK22WPTL",
-      "link": "https://www.amazon.com.tr/dp/B0DK22WPTL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71hwOt5MV7L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "Razer Basilisk V3 Pro 35K - Chroma RGB ile Tamamen Özelleştirilebilir Kablosuz",
-      "satis": "5.000,00 TL",
-      "ind": "%18",
-      "eski": "6.080,00 TL",
-      "asin": "B0DDC9PPH6",
-      "link": "https://www.amazon.com.tr/dp/B0DDC9PPH6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71QGU-U1u9L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 13:31:35"
-    },
-    {
-      "title": "Eti Popkek Limonlu Kek 60 g x 24 Adet",
-      "satis": "72,00 TL",
-      "ind": "%20",
-      "eski": "342,72 TL",
-      "asin": "B092SZG71W",
-      "link": "https://www.amazon.com.tr/dp/B092SZG71W?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71YaczTkVAL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 13:31:35"
-    },
-    {
-      "title": "McKinley Calbuco II Erkek Siyah Mont",
-      "satis": "50,00 TL",
-      "ind": "%29",
-      "eski": "1.499,50 TL",
-      "asin": "B0DKJRT2TY",
-      "link": "https://www.amazon.com.tr/dp/B0DKJRT2TY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 13:31:35"
     }
   ]
 }
