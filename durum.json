@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 04:06:35",
-  "toplam_paylasim": 957,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-12 05:55:53",
+  "toplam_paylasim": 968,
+  "paylasilan_adet": 11,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 05:55:53",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 04:06:35",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-10 08:12:51",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 06:20:05",
-      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Eti Finger Bisküvi 6 x 150 g",
-    "satis": "81,00 TL",
-    "ind": "%21",
-    "eski": "138,81 TL",
-    "asin": "B01N7YPUAL",
-    "link": "https://www.amazon.com.tr/dp/B01N7YPUAL?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/81SyKhdB0WL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 04:06:35"
+    "title": "SONOFF Mini-D Matter Kuru Kontak Akıllı Röle | MINI-D",
+    "satis": "75,00 TL",
+    "ind": "%29",
+    "eski": "726,75 TL",
+    "asin": "B0DGXMZ9GD",
+    "link": "https://www.amazon.com.tr/dp/B0DGXMZ9GD?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-12 05:55:53"
   },
   "son_paylasimlar": [
+    {
+      "title": "SONOFF Mini-D Matter Kuru Kontak Akıllı Röle | MINI-D",
+      "satis": "75,00 TL",
+      "ind": "%29",
+      "eski": "726,75 TL",
+      "asin": "B0DGXMZ9GD",
+      "link": "https://www.amazon.com.tr/dp/B0DGXMZ9GD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "Rahat Kalıp Kaymaz Taban Outdoor Ayakkabı 42 | Burun Koruma Paneli",
+      "satis": "96,00 TL",
+      "ind": "%30",
+      "eski": "1.259,96 TL",
+      "asin": "B0HS41MN5J",
+      "link": "https://www.amazon.com.tr/dp/B0HS41MN5J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "DeFacto Kadın 5'li Pamuklu Uzun Çorap F5602AXNS",
+      "satis": "63,00 TL",
+      "ind": "%34",
+      "eski": "232,63 TL",
+      "asin": "B0HBXLJXZ3",
+      "link": "https://www.amazon.com.tr/dp/B0HBXLJXZ3?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71rNV8zeBZL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "Fark Tanıtım | Paperto. A3 Kopar At Not Kağıdı, 29,7 × 42 cm (A3), 80 Yaprak, 110 gr",
+      "satis": "90,00 TL",
+      "ind": "%81",
+      "eski": "474,90 TL",
+      "asin": "B0H6TZLLQB",
+      "link": "https://www.amazon.com.tr/dp/B0H6TZLLQB?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51LTuCdKrHL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "AC&Co/Altınyıldız Classics Pamuklu Esnek Desensiz 5'li Boxer Paketi, Renk Karışık",
+      "satis": "86,00 TL",
+      "ind": "%88",
+      "eski": "715,86 TL",
+      "asin": "B0D5DC7Y9H",
+      "link": "https://www.amazon.com.tr/dp/B0D5DC7Y9H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "DeFacto NBA Houston Rockets Oversıze Kalın Kumaş Sweatshirt",
+      "satis": "99,00 TL",
+      "ind": "%91",
+      "eski": "1.049,99 TL",
+      "asin": "B0HNZQLZYF",
+      "link": "https://www.amazon.com.tr/dp/B0HNZQLZYF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "Robeve Yağmur Damlası Hava Nemlendirici - Aromaterapi Difüzör - 7 Renk Rgb",
+      "satis": "90,00 TL",
+      "ind": "%92",
+      "eski": "1.149,90 TL",
+      "asin": "B0GJ5Y569B",
+      "link": "https://www.amazon.com.tr/dp/B0GJ5Y569B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "Calvin Klein THONG Kadın Tanga Vintage Violet M",
+      "satis": "63,00 TL",
+      "ind": "%92",
+      "eski": "783,63 TL",
+      "asin": "B0H2ZWXXZG",
+      "link": "https://www.amazon.com.tr/dp/B0H2ZWXXZG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "Lufian Alex Smart Chino Pantolon Slim Fit, 44, 111190348, Yeşil, Erkek",
+      "satis": "99,00 TL",
+      "ind": "%94",
+      "eski": "1.529,99 TL",
+      "asin": "B0G7WT8GB7",
+      "link": "https://www.amazon.com.tr/dp/B0G7WT8GB7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "Ducavelli Colore Hakiki Deri Erkek Günlük Ayakkabı, Loafer Ayakkabı, Hafif Ayakkabı",
+      "satis": "66,00 TL",
+      "ind": "%95",
+      "eski": "1.353,66 TL",
+      "asin": "B0C4TVGYGW",
+      "link": "https://www.amazon.com.tr/dp/B0C4TVGYGW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 05:55:53"
+    },
+    {
+      "title": "Calvin Klein BOLD CK SADDLE CROSSBODY Kadın Çapraz Askılı Çanta Desert Taupe OS",
+      "satis": "67,00 TL",
+      "ind": "%98",
+      "eski": "2.840,67 TL",
+      "asin": "B0F4NYCX35",
+      "link": "https://www.amazon.com.tr/dp/B0F4NYCX35?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81vBPHF5xGL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 05:55:53"
+    },
     {
       "title": "Eti Finger Bisküvi 6 x 150 g",
       "satis": "81,00 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 00:42:42"
-    },
-    {
-      "title": "Calvin Klein LS EU 350TERRY MONOLOGO CN SWTSH Erkek Sweatshirt Black S",
-      "satis": "67,00 TL",
-      "ind": "%98",
-      "eski": "2.696,67 TL",
-      "asin": "B0FBTRVJYZ",
-      "link": "https://www.amazon.com.tr/dp/B0FBTRVJYZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 00:42:42"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B0741ZWDSF",
-      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 00:42:42"
-    },
-    {
-      "title": "Camper Chasis Erkek Ayakkabı Siyah 40",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B07P6M9J75",
-      "link": "https://www.amazon.com.tr/dp/B07P6M9J75?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 00:42:42"
-    },
-    {
-      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
-      "satis": "90,00 TL",
-      "ind": "%24",
-      "eski": "219,90 TL",
-      "asin": "B0HRH9NSVM",
-      "link": "https://www.amazon.com.tr/dp/B0HRH9NSVM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 23:31:44"
-    },
-    {
-      "title": "North Bayou NB P65 Ergonomic Ultra Ince 55\"–85\" Uyumlu Prof…",
-      "satis": "2.999,00 TL",
-      "ind": "%25",
-      "eski": "3.990,00 TL",
-      "asin": "B0CD2HB42G",
-      "link": "https://www.amazon.com.tr/dp/B0CD2HB42G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 23:31:44"
-    },
-    {
-      "title": "Derın Bambu Unısex Bornoz Çelik Mavi/Koyu Mavi",
-      "satis": "1.999,00 TL",
-      "ind": "%50",
-      "eski": "3.999,00 TL",
-      "asin": "B0HQ4KVW8R",
-      "link": "https://www.amazon.com.tr/dp/B0HQ4KVW8R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 23:31:44"
-    },
-    {
-      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı Bright White/Black 45",
-      "satis": "69,00 TL",
-      "ind": "%98",
-      "eski": "3.132,69 TL",
-      "asin": "B0DT1KFLGQ",
-      "link": "https://www.amazon.com.tr/dp/B0DT1KFLGQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 23:31:44"
-    },
-    {
-      "title": "SONOFF 4CHR3 4 Kanallı Akıllı Röle | 4CH-R3",
-      "satis": "70,00 TL",
-      "ind": "%30",
-      "eski": "1.422,70 TL",
-      "asin": "B08G55ZKVM",
-      "link": "https://www.amazon.com.tr/dp/B08G55ZKVM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 22:01:17"
-    },
-    {
-      "title": "Guess Lindsey Kadın Omuz Çantası HWSG9749010, Siyah, Tek Ebat",
-      "satis": "6.849,00 TL",
-      "ind": "%30",
-      "eski": "9.800,00 TL",
-      "asin": "B0HH8P24BT",
-      "link": "https://www.amazon.com.tr/dp/B0HH8P24BT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61MlHMobffL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 22:01:17"
-    },
-    {
-      "title": "Calvin Klein FOIL LOGO FLAP BACKPACK Kadın Sırt Çantası Black/Toasted Coconut OS",
-      "satis": "65,00 TL",
-      "ind": "%48",
-      "eski": "4.004,65 TL",
-      "asin": "B0DT1MNT38",
-      "link": "https://www.amazon.com.tr/dp/B0DT1MNT38?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71fs6ynEJnL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-11 22:01:17"
-    },
-    {
-      "title": "Auhma Güçlü Vakumlu Şarjlı Dijital Göstergeli El Süpürgesi Çok Fonksiyonlu 3",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.199,90 TL",
-      "asin": "B0HJCXX2CL",
-      "link": "https://www.amazon.com.tr/dp/B0HJCXX2CL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-11 22:01:17"
     }
   ]
 }
