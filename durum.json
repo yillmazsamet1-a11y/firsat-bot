@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 18:18:32",
-  "toplam_paylasim": 1046,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-12 19:32:16",
+  "toplam_paylasim": 1054,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 19:32:16",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 18:18:32",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-11 01:08:29",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 23:52:17",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
-    "satis": "95,00 TL",
-    "ind": "%26",
-    "eski": "1.999,95 TL",
-    "asin": "B0GR7QW1G9",
-    "link": "https://www.amazon.com.tr/dp/B0GR7QW1G9?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-12 18:18:32"
+    "title": "Mim and More Salted Caramel Coffee - Tuzlu Karamel Aromalı Kahve Filtre Kahve, 200 Gr",
+    "satis": "199,00 TL",
+    "ind": "%20",
+    "eski": "249,00 TL",
+    "asin": "B0DKP1ZC9X",
+    "link": "https://www.amazon.com.tr/dp/B0DKP1ZC9X?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/615Nbsy80fL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 19:32:16"
   },
   "son_paylasimlar": [
+    {
+      "title": "Mim and More Salted Caramel Coffee - Tuzlu Karamel Aromalı Kahve Filtre Kahve, 200 Gr",
+      "satis": "199,00 TL",
+      "ind": "%20",
+      "eski": "249,00 TL",
+      "asin": "B0DKP1ZC9X",
+      "link": "https://www.amazon.com.tr/dp/B0DKP1ZC9X?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/615Nbsy80fL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 19:32:16"
+    },
+    {
+      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
+      "satis": "7.599,00 TL",
+      "ind": "%21",
+      "eski": "9.595,84 TL",
+      "asin": "B004V3Q1ZA",
+      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/411O1Z+leML._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 19:32:16"
+    },
+    {
+      "title": "Skechers SKECHERS BİONİC TRAİL - FLASH 237104 BBK Erkek Bilek Hizasında Bot Siyah",
+      "satis": "5.598,00 TL",
+      "ind": "%25",
+      "eski": "7.499,20 TL",
+      "asin": "B0BGPD4VXK",
+      "link": "https://www.amazon.com.tr/dp/B0BGPD4VXK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 19:32:16"
+    },
+    {
+      "title": "Puf20000 Şirinler Mantar Evi Oyun Seti",
+      "satis": "67,00 TL",
+      "ind": "%93",
+      "eski": "964,67 TL",
+      "asin": "B0DTQ1QJQN",
+      "link": "https://www.amazon.com.tr/dp/B0DTQ1QJQN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 19:32:16"
+    },
+    {
+      "title": "3’li Valiz Seti Büyük + Orta + Kabin Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.329,99 TL",
+      "asin": "B0DK7487WC",
+      "link": "https://www.amazon.com.tr/dp/B0DK7487WC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 19:32:16"
+    },
+    {
+      "title": "Calvin Klein LS SOLID OXFORD CLASSIC SHIRT Erkek Diğer Gömlek Oil Green M",
+      "satis": "88,00 TL",
+      "ind": "%97",
+      "eski": "3.069,88 TL",
+      "asin": "B0GF84PK1Q",
+      "link": "https://www.amazon.com.tr/dp/B0GF84PK1Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 19:32:16"
+    },
+    {
+      "title": "United Colors of Benetton 14BNT8001-01-KMV Üniseks Yetişkin Valiz- Valiz Koyu Mavi",
+      "satis": "99,00 TL",
+      "ind": "%98",
+      "eski": "4.510,99 TL",
+      "asin": "B0FJGCNX7L",
+      "link": "https://www.amazon.com.tr/dp/B0FJGCNX7L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 19:32:16"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı, Kahverengi 42",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B074252FPH",
+      "link": "https://www.amazon.com.tr/dp/B074252FPH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 19:32:16"
+    },
     {
       "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
       "satis": "95,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H6QMSJZK?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81wyd5ps8dL._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 15:42:22"
-    },
-    {
-      "title": "Tommy Hilfiger TH ICON CAMERA BAG Kadın Çapraz Askılı Çanta Classic Khaki OS",
-      "satis": "87,00 TL",
-      "ind": "%98",
-      "eski": "3.896,87 TL",
-      "asin": "B0FVYD2WKT",
-      "link": "https://www.amazon.com.tr/dp/B0FVYD2WKT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 15:42:22"
-    },
-    {
-      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı, Triple Black/Black, 41",
-      "satis": "60,00 TL",
-      "ind": "%98",
-      "eski": "3.159,60 TL",
-      "asin": "B0FRB796Q1",
-      "link": "https://www.amazon.com.tr/dp/B0FRB796Q1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 15:42:22"
-    },
-    {
-      "title": "Moliendo Finest Coffee Ethiopia Yirgacheffe Yöresel Kahve (Çekirdek) 250 g",
-      "satis": "90,00 TL",
-      "ind": "%77",
-      "eski": "399,90 TL",
-      "asin": "B08XZQGT7G",
-      "link": "https://www.amazon.com.tr/dp/B08XZQGT7G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "Tchibo Caffè Crema Fine Aroma 30 Adet Kapsül Kahve",
-      "satis": "90,00 TL",
-      "ind": "%85",
-      "eski": "599,90 TL",
-      "asin": "B07J1BDNMD",
-      "link": "https://www.amazon.com.tr/dp/B07J1BDNMD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "Jouis Şemsiye Protokol 24 Telli Baston Şemsiye Teflon Kaplama Uv Koruma, Rüzgar",
-      "satis": "80,00 TL",
-      "ind": "%90",
-      "eski": "824,80 TL",
-      "asin": "B0HLTBZ56V",
-      "link": "https://www.amazon.com.tr/dp/B0HLTBZ56V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "Yataş Visco Therapy Boyun Destekli Yastık",
-      "satis": "90,00 TL",
-      "ind": "%95",
-      "eski": "1.799,90 TL",
-      "asin": "B097HQ99ZZ",
-      "link": "https://www.amazon.com.tr/dp/B097HQ99ZZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71AeMQz9DfL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 26034",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.820,99 TL",
-      "asin": "B0HGTQWNMY",
-      "link": "https://www.amazon.com.tr/dp/B0HGTQWNMY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 14:43:13"
-    },
-    {
-      "title": "Calvin Klein RELAXED STRAIGHT DARK CHELSEA Erkek Jeans DARK CHELSEA 3436",
-      "satis": "91,00 TL",
-      "ind": "%97",
-      "eski": "2.730,91 TL",
-      "asin": "B0H6QMSJZK",
-      "link": "https://www.amazon.com.tr/dp/B0H6QMSJZK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 14:43:13"
     }
   ]
 }
