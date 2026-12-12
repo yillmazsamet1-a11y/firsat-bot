@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 00:01:57",
-  "toplam_paylasim": 1086,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-13 01:17:36",
+  "toplam_paylasim": 1095,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 01:17:36",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 00:01:57",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-11 09:00:31",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 07:16:49",
-      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Dik Yaka Bej Şişme Mont 0110838-70321",
-    "satis": "99,00 TL",
-    "ind": "%40",
-    "eski": "1.175,99 TL",
-    "asin": "B0HN68Z9HR",
-    "link": "https://www.amazon.com.tr/dp/B0HN68Z9HR?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51l4ew4mdjL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 00:01:57"
+    "title": "Derın Bambu Unısex Bornoz Çelik Mavi/Koyu Mavi",
+    "satis": "1.999,00 TL",
+    "ind": "%50",
+    "eski": "3.999,00 TL",
+    "asin": "B0HQ4KVW8R",
+    "link": "https://www.amazon.com.tr/dp/B0HQ4KVW8R?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-13 01:17:36"
   },
   "son_paylasimlar": [
+    {
+      "title": "Derın Bambu Unısex Bornoz Çelik Mavi/Koyu Mavi",
+      "satis": "1.999,00 TL",
+      "ind": "%50",
+      "eski": "3.999,00 TL",
+      "asin": "B0HQ4KVW8R",
+      "link": "https://www.amazon.com.tr/dp/B0HQ4KVW8R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 01:17:36"
+    },
+    {
+      "title": "Inkılap Kitabevi Acımak",
+      "satis": "50,00 TL",
+      "ind": "%75",
+      "eski": "201,50 TL",
+      "asin": "9751047374",
+      "link": "https://www.amazon.com.tr/dp/9751047374?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41PpHHGSBYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 01:17:36"
+    },
+    {
+      "title": "Busstier 128 Parça Hassas Tornavida Seti, Elektronik Tamir ve Bakım İçin Çok Uçlu",
+      "satis": "90,00 TL",
+      "ind": "%92",
+      "eski": "1.160,90 TL",
+      "asin": "B0HJCP6ZBN",
+      "link": "https://www.amazon.com.tr/dp/B0HJCP6ZBN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 01:17:36"
+    },
+    {
+      "title": "Perwoll Hassas Bakım Sıvı Çamaşır Deterjanı 3 x 3L (150 Yıkama) Renkli + Siyah +",
+      "satis": "50,00 TL",
+      "ind": "%93",
+      "eski": "730,50 TL",
+      "asin": "B0CL29MPKL",
+      "link": "https://www.amazon.com.tr/dp/B0CL29MPKL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 01:17:36"
+    },
+    {
+      "title": "Camper Erkek Runner K101052-002",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "4.700,98 TL",
+      "asin": "B0DQWTN29G",
+      "link": "https://www.amazon.com.tr/dp/B0DQWTN29G?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71AwGU5vvoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 01:17:36"
+    },
+    {
+      "title": "Camper Erkek Pelotas K101070-004",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.748,52 TL",
+      "asin": "B0FH7G8FND",
+      "link": "https://www.amazon.com.tr/dp/B0FH7G8FND?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 01:17:36"
+    },
+    {
+      "title": "Camper Erkek Twins K101129-003",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "3.893,52 TL",
+      "asin": "B0GFG7T75V",
+      "link": "https://www.amazon.com.tr/dp/B0GFG7T75V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 01:17:36"
+    },
+    {
+      "title": "Camper Kadın Runner K400858-002",
+      "satis": "73,00 TL",
+      "ind": "%99",
+      "eski": "5.484,73 TL",
+      "asin": "B0GFH1HH91",
+      "link": "https://www.amazon.com.tr/dp/B0GFH1HH91?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71-JiRYAasL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 01:17:36"
+    },
+    {
+      "title": "CAMPER Karst 2 AyakkabıKadın",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "5.698,52 TL",
+      "asin": "B0FN4QTXP2",
+      "link": "https://www.amazon.com.tr/dp/B0FN4QTXP2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71qmkE1h+UL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 01:17:36"
+    },
     {
       "title": "Dik Yaka Bej Şişme Mont 0110838-70321",
       "satis": "99,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0B7XN92QW?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-12 21:36:11"
-    },
-    {
-      "title": "U.S. Polo Assn. Kadın Siyah Çanta 50319201-VR046",
-      "satis": "98,00 TL",
-      "ind": "%96",
-      "eski": "2.591,98 TL",
-      "asin": "B0FYJ4F59C",
-      "link": "https://www.amazon.com.tr/dp/B0FYJ4F59C?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61hhaasVVVL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 21:36:11"
-    },
-    {
-      "title": "Tommy Hilfiger CO JERSEY STITCH BOAT-NK SWEATER Sweater Kadın",
-      "satis": "87,00 TL",
-      "ind": "%97",
-      "eski": "3.395,87 TL",
-      "asin": "B0CQXBGJXZ",
-      "link": "https://www.amazon.com.tr/dp/B0CQXBGJXZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81Q+hGx8mZL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 21:36:11"
-    },
-    {
-      "title": "TOMMY HILFIGER TJW MOCKNECK BADGE SWEATER Kazak Kadın",
-      "satis": "92,00 TL",
-      "ind": "%97",
-      "eski": "2.723,92 TL",
-      "asin": "B0FL83V6WW",
-      "link": "https://www.amazon.com.tr/dp/B0FL83V6WW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/618to83dSML._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 21:36:11"
-    },
-    {
-      "title": "Hardline Nutrition Whey 3Matrix Protein Tozu Çikolata Aromalı, 2300 Gr",
-      "satis": "65,00 TL",
-      "ind": "%99",
-      "eski": "5.566,65 TL",
-      "asin": "B07HSP9BK2",
-      "link": "https://www.amazon.com.tr/dp/B07HSP9BK2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 21:36:11"
-    },
-    {
-      "title": "Ice Tea Tropik Meyve Soğuk Çay 250ml x 6 Adet",
-      "satis": "74,00 TL",
-      "ind": "%26",
-      "eski": "246,74 TL",
-      "asin": "B0HG1S517Y",
-      "link": "https://www.amazon.com.tr/dp/B0HG1S517Y?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51iD-LGEWoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 20:38:40"
-    },
-    {
-      "title": "SONOFF Zigbee/Thread USB Dongle | Dongle Plus MG24",
-      "satis": "56,00 TL",
-      "ind": "%30",
-      "eski": "2.091,56 TL",
-      "asin": "B0FMJD288B",
-      "link": "https://www.amazon.com.tr/dp/B0FMJD288B?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41cndlAw3bL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 20:38:40"
-    },
-    {
-      "title": "Lucia Yılbaşı Ağacı 150 cm Transparan",
-      "satis": "4.495,00 TL",
-      "ind": "%36",
-      "eski": "6.990,00 TL",
-      "asin": "B0H4MK6763",
-      "link": "https://www.amazon.com.tr/dp/B0H4MK6763?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 20:38:40"
-    },
-    {
-      "title": "Tommy Hilfiger HERITAGE OXFORD GINGHAM RF SHIRT SHIRT Erkek",
-      "satis": "88,00 TL",
-      "ind": "%41",
-      "eski": "3.069,88 TL",
-      "asin": "B0FVX5GTDF",
-      "link": "https://www.amazon.com.tr/dp/B0FVX5GTDF?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81u4LY9YtYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 20:38:40"
-    },
-    {
-      "title": "Orret Home 2 Adet Amerikan Servis – 44x35 cm Taba Renk S…",
-      "satis": "90,00 TL",
-      "ind": "%50",
-      "eski": "180,90 TL",
-      "asin": "B0G1K5X8R9",
-      "link": "https://www.amazon.com.tr/dp/B0G1K5X8R9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 20:38:40"
     }
   ]
 }
