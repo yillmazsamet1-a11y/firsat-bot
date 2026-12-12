@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 12:09:01",
-  "toplam_paylasim": 1002,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-12 13:31:35",
+  "toplam_paylasim": 1012,
+  "paylasilan_adet": 10,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 13:31:35",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 12:09:01",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-10 17:41:57",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 15:39:25",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "M-Pets Trusty Extra Chicken Düğümlü Kemik 55Gr/12,7Cm | Uzun Süreli Çiğneme, Ekstra",
-    "satis": "89,00 TL",
-    "ind": "%32",
-    "eski": "130,26 TL",
-    "asin": "B0GF5YKJDY",
-    "link": "https://www.amazon.com.tr/dp/B0GF5YKJDY?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51L7D0UxzZL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 12:09:01"
+    "title": "Razer Basilisk V3 Pro 35K - Chroma RGB ile Tamamen Özelleştirilebilir Kablosuz",
+    "satis": "5.000,00 TL",
+    "ind": "%18",
+    "eski": "6.080,00 TL",
+    "asin": "B0DDC9PPH6",
+    "link": "https://www.amazon.com.tr/dp/B0DDC9PPH6?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71QGU-U1u9L._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 13:31:35"
   },
   "son_paylasimlar": [
+    {
+      "title": "Razer Basilisk V3 Pro 35K - Chroma RGB ile Tamamen Özelleştirilebilir Kablosuz",
+      "satis": "5.000,00 TL",
+      "ind": "%18",
+      "eski": "6.080,00 TL",
+      "asin": "B0DDC9PPH6",
+      "link": "https://www.amazon.com.tr/dp/B0DDC9PPH6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71QGU-U1u9L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 13:31:35"
+    },
+    {
+      "title": "Eti Popkek Limonlu Kek 60 g x 24 Adet",
+      "satis": "72,00 TL",
+      "ind": "%20",
+      "eski": "342,72 TL",
+      "asin": "B092SZG71W",
+      "link": "https://www.amazon.com.tr/dp/B092SZG71W?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71YaczTkVAL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 13:31:35"
+    },
+    {
+      "title": "McKinley Calbuco II Erkek Siyah Mont",
+      "satis": "50,00 TL",
+      "ind": "%29",
+      "eski": "1.499,50 TL",
+      "asin": "B0DKJRT2TY",
+      "link": "https://www.amazon.com.tr/dp/B0DKJRT2TY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 13:31:35"
+    },
+    {
+      "title": "Guess Hallie Kadın Triko W6BR54Z1455, Kırmızı, M",
+      "satis": "3.240,00 TL",
+      "ind": "%40",
+      "eski": "5.400,00 TL",
+      "asin": "B0HBDZLN1D",
+      "link": "https://www.amazon.com.tr/dp/B0HBDZLN1D?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 13:31:35"
+    },
+    {
+      "title": "SIRMA Doğal Zengin Mineralli Churchill Maden Suyu 24 Adet 250 Mililitre",
+      "satis": "90,00 TL",
+      "ind": "%53",
+      "eski": "323,90 TL",
+      "asin": "B0GHS52DM1",
+      "link": "https://www.amazon.com.tr/dp/B0GHS52DM1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 13:31:35"
+    },
+    {
+      "title": "FRIENDS OF ORKA Orijinal Acı Sos – 260g | Fermente Kırmızı Biberli, 9k Scoville",
+      "satis": "90,00 TL",
+      "ind": "%63",
+      "eski": "241,90 TL",
+      "asin": "B0FQC7NS56",
+      "link": "https://www.amazon.com.tr/dp/B0FQC7NS56?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61QFKGMGKCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 13:31:35"
+    },
+    {
+      "title": "Benetton Unisex Lacivert Okul Sırt Çantası 70415",
+      "satis": "99,00 TL",
+      "ind": "%91",
+      "eski": "1.079,99 TL",
+      "asin": "B0GW8WNY62",
+      "link": "https://www.amazon.com.tr/dp/B0GW8WNY62?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51nba+fizvL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 13:31:35"
+    },
+    {
+      "title": "Levi's 555 Relaxed Straight Erkek Jean Pantolon Back On The Block, 40/32",
+      "satis": "90,00 TL",
+      "ind": "%96",
+      "eski": "2.249,90 TL",
+      "asin": "B0HJCQXZ82",
+      "link": "https://www.amazon.com.tr/dp/B0HJCQXZ82?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51RUflGS8qL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 13:31:35"
+    },
+    {
+      "title": "Calitte Typer X TP Oyuncu Koltuğu Terletmeyen Özel Kumaş Gaming Koltuk (Siyah)",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "7.879,90 TL",
+      "asin": "B0GQQK5M82",
+      "link": "https://www.amazon.com.tr/dp/B0GQQK5M82?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51IV0pNVJpL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 13:31:35"
+    },
+    {
+      "title": "Camper Kadın Runner K201855-013",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B0GFGJZNVC",
+      "link": "https://www.amazon.com.tr/dp/B0GFGJZNVC?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71Etz7vhHXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 13:31:35"
+    },
     {
       "title": "M-Pets Trusty Extra Chicken Düğümlü Kemik 55Gr/12,7Cm | Uzun Süreli Çiğneme, Ekstra",
       "satis": "89,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0BMPBJHJX?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51K60TTnA3L._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 09:07:12"
-    },
-    {
-      "title": "Calvin Klein THONG Tanga Kadın",
-      "satis": "93,00 TL",
-      "ind": "%85",
-      "eski": "608,93 TL",
-      "asin": "B0D7HTWRX8",
-      "link": "https://www.amazon.com.tr/dp/B0D7HTWRX8?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/710KR9byFAL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 09:07:12"
-    },
-    {
-      "title": "GSStore Galatasaray Puma Şampiyonluk T-Shirt 78823505",
-      "satis": "93,00 TL",
-      "ind": "%86",
-      "eski": "649,93 TL",
-      "asin": "B0FL25JCG1",
-      "link": "https://www.amazon.com.tr/dp/B0FL25JCG1?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71ThRGVXzcL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 09:07:12"
-    },
-    {
-      "title": "Deconox 3 Adet Kayar Raf Elbise Dolap İçi Organizeri, Mutfak, Banyo, Genç Odası",
-      "satis": "95,00 TL",
-      "ind": "%87",
-      "eski": "749,95 TL",
-      "asin": "B0FF3NL1LC",
-      "link": "https://www.amazon.com.tr/dp/B0FF3NL1LC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 09:07:12"
-    },
-    {
-      "title": "Tommy Hilfiger CORE DENTON ESSENTIAL TWILL Pantolon Erkek",
-      "satis": "67,00 TL",
-      "ind": "%98",
-      "eski": "3.519,67 TL",
-      "asin": "B0FCGBW7FW",
-      "link": "https://www.amazon.com.tr/dp/B0FCGBW7FW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61zOcv3mYqL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 09:07:12"
-    },
-    {
-      "title": "Skechers 303108L BLMT Işıklı Sandalet, Mavi",
-      "satis": "60,00 TL",
-      "ind": "%20",
-      "eski": "1.599,60 TL",
-      "asin": "B0FDCSNBDN",
-      "link": "https://www.amazon.com.tr/dp/B0FDCSNBDN?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81BoRJS3XsL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "MERRELL AGILITY TRAIL GTX Yürüyüş AyakkabısıKadın",
-      "satis": "5.652,00 TL",
-      "ind": "%20",
-      "eski": "7.076,17 TL",
-      "asin": "B0G2DDG7BN",
-      "link": "https://www.amazon.com.tr/dp/B0G2DDG7BN?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61RLb-wVDaL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "URBAN Care No.2 Bond Plex Yıpranma Karşıtı Saç Bakım Şampuanı Sülfatsız 350 ml- Vegan",
-      "satis": "146,00 TL",
-      "ind": "%21",
-      "eski": "185,67 TL",
-      "asin": "B0BZS7PZ5L",
-      "link": "https://www.amazon.com.tr/dp/B0BZS7PZ5L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "AEE® Unisex Polar Boyunluk – Ayarlanabilir Bere & Boyunluk | Çok Fonksiyonlu Kışlık",
-      "satis": "99,00 TL",
-      "ind": "%23",
-      "eski": "128,99 TL",
-      "asin": "B0DLXG1SXY",
-      "link": "https://www.amazon.com.tr/dp/B0DLXG1SXY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "Busstier Kedi Köpek Metal Mama ve Su Kabı – Renkli, Kaymaz ve Dayanıklı Tasarım",
-      "satis": "90,00 TL",
-      "ind": "%28",
-      "eski": "124,90 TL",
-      "asin": "B0F1BSJPNZ",
-      "link": "https://www.amazon.com.tr/dp/B0F1BSJPNZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "NEREZE 925 Ayar Aquamarin Taşlı Yonca Kolye Kadın Gümüş Kolye",
-      "satis": "93,00 TL",
-      "ind": "%83",
-      "eski": "531,93 TL",
-      "asin": "B0CPN9MWBT",
-      "link": "https://www.amazon.com.tr/dp/B0CPN9MWBT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 07:32:47"
     }
   ]
 }
