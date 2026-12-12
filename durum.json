@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 22:58:22",
-  "toplam_paylasim": 1078,
-  "paylasilan_adet": 10,
+  "son_tarama": "2026-12-13 00:01:57",
+  "toplam_paylasim": 1086,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 00:01:57",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 22:58:22",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-11 07:16:49",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 05:34:47",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Fillikutum Büyük Boy Yılbaşı Çam Dalı 270 Cm Garland 200 Dal Süslemeleri Dahil",
-    "satis": "1.299,00 TL",
-    "ind": "%13",
-    "eski": "1.499,00 TL",
-    "asin": "B0DMTH25B4",
-    "link": "https://www.amazon.com.tr/dp/B0DMTH25B4?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/712l9yBQ2TL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 22:58:22"
+    "title": "Dik Yaka Bej Şişme Mont 0110838-70321",
+    "satis": "99,00 TL",
+    "ind": "%40",
+    "eski": "1.175,99 TL",
+    "asin": "B0HN68Z9HR",
+    "link": "https://www.amazon.com.tr/dp/B0HN68Z9HR?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51l4ew4mdjL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 00:01:57"
   },
   "son_paylasimlar": [
+    {
+      "title": "Dik Yaka Bej Şişme Mont 0110838-70321",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "1.175,99 TL",
+      "asin": "B0HN68Z9HR",
+      "link": "https://www.amazon.com.tr/dp/B0HN68Z9HR?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51l4ew4mdjL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 00:01:57"
+    },
+    {
+      "title": "ROBEVE Kar Tanesi Led Işık Yılbaşı Aydınlatma Dekorasyon Işık Dekorasyon Aydınlatma",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "199,90 TL",
+      "asin": "B0CNKT44JT",
+      "link": "https://www.amazon.com.tr/dp/B0CNKT44JT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 00:01:57"
+    },
+    {
+      "title": "Robeve 10 Metre 100 Ledli Fişli LED Işık RGB Karışık Renk Yılbaşı Led Işık Dekor",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "199,90 TL",
+      "asin": "B0CNLZHYHL",
+      "link": "https://www.amazon.com.tr/dp/B0CNLZHYHL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 00:01:57"
+    },
+    {
+      "title": "OBEV 8 Fonksiyonlu Dekoratif Saçak Led Sarkıt Perde Led Eklenebilir Süsleme Led Peri",
+      "satis": "90,00 TL",
+      "ind": "%67",
+      "eski": "269,90 TL",
+      "asin": "B09L54LPQH",
+      "link": "https://www.amazon.com.tr/dp/B09L54LPQH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 00:01:57"
+    },
+    {
+      "title": "Varta Super Heavy Duty 48'li Pil Paketi, 24 Adet Kalem Pil + 24 Adet İnce Pil",
+      "satis": "91,00 TL",
+      "ind": "%78",
+      "eski": "404,91 TL",
+      "asin": "B0GQ3YW1YP",
+      "link": "https://www.amazon.com.tr/dp/B0GQ3YW1YP?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71uLj72yASL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 00:01:57"
+    },
+    {
+      "title": "Yataş Bedding Dacron 95 Çift Kişilik XL Yorgan",
+      "satis": "90,00 TL",
+      "ind": "%97",
+      "eski": "2.999,90 TL",
+      "asin": "B097MJSKRC",
+      "link": "https://www.amazon.com.tr/dp/B097MJSKRC?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61AofV1o7sL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 00:01:57"
+    },
+    {
+      "title": "Camper Kadın Pix K400830-005",
+      "satis": "75,00 TL",
+      "ind": "%99",
+      "eski": "5.510,75 TL",
+      "asin": "B0GFFY8D59",
+      "link": "https://www.amazon.com.tr/dp/B0GFFY8D59?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 00:01:57"
+    },
+    {
+      "title": "Camper Erkek Twins K101129-003",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "4.098,50 TL",
+      "asin": "B0GFGHQLXW",
+      "link": "https://www.amazon.com.tr/dp/B0GFGHQLXW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61rMRKEW8KL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 00:01:57"
+    },
     {
       "title": "Fillikutum Büyük Boy Yılbaşı Çam Dalı 270 Cm Garland 200 Dal Süslemeleri Dahil",
       "satis": "1.299,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0G1K5X8R9?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-12 20:38:40"
-    },
-    {
-      "title": "AEE® 7 Parça Mafsallı Cırcır Anahtar Seti | CR-V Chrome Vanadium Çelik | 72 Diş",
-      "satis": "99,00 TL",
-      "ind": "%94",
-      "eski": "1.799,99 TL",
-      "asin": "B0H1N1614R",
-      "link": "https://www.amazon.com.tr/dp/B0H1N1614R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 20:38:40"
-    },
-    {
-      "title": "Tommy Hilfiger CO JERSEY STITCH BOAT-NK SWEATER Sweater Kadın",
-      "satis": "95,00 TL",
-      "ind": "%96",
-      "eski": "2.680,95 TL",
-      "asin": "B0CQX9HRTW",
-      "link": "https://www.amazon.com.tr/dp/B0CQX9HRTW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81Q+hGx8mZL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 20:38:40"
-    },
-    {
-      "title": "Mim and More Salted Caramel Coffee - Tuzlu Karamel Aromalı Kahve Filtre Kahve, 200 Gr",
-      "satis": "199,00 TL",
-      "ind": "%20",
-      "eski": "249,00 TL",
-      "asin": "B0DKP1ZC9X",
-      "link": "https://www.amazon.com.tr/dp/B0DKP1ZC9X?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/615Nbsy80fL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 19:32:16"
-    },
-    {
-      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
-      "satis": "7.599,00 TL",
-      "ind": "%21",
-      "eski": "9.595,84 TL",
-      "asin": "B004V3Q1ZA",
-      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/411O1Z+leML._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 19:32:16"
-    },
-    {
-      "title": "Skechers SKECHERS BİONİC TRAİL - FLASH 237104 BBK Erkek Bilek Hizasında Bot Siyah",
-      "satis": "5.598,00 TL",
-      "ind": "%25",
-      "eski": "7.499,20 TL",
-      "asin": "B0BGPD4VXK",
-      "link": "https://www.amazon.com.tr/dp/B0BGPD4VXK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 19:32:16"
-    },
-    {
-      "title": "Puf20000 Şirinler Mantar Evi Oyun Seti",
-      "satis": "67,00 TL",
-      "ind": "%93",
-      "eski": "964,67 TL",
-      "asin": "B0DTQ1QJQN",
-      "link": "https://www.amazon.com.tr/dp/B0DTQ1QJQN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 19:32:16"
-    },
-    {
-      "title": "3’li Valiz Seti Büyük + Orta + Kabin Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.329,99 TL",
-      "asin": "B0DK7487WC",
-      "link": "https://www.amazon.com.tr/dp/B0DK7487WC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 19:32:16"
-    },
-    {
-      "title": "Calvin Klein LS SOLID OXFORD CLASSIC SHIRT Erkek Diğer Gömlek Oil Green M",
-      "satis": "88,00 TL",
-      "ind": "%97",
-      "eski": "3.069,88 TL",
-      "asin": "B0GF84PK1Q",
-      "link": "https://www.amazon.com.tr/dp/B0GF84PK1Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 19:32:16"
     }
   ]
 }
