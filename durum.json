@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 21:36:11",
-  "toplam_paylasim": 1068,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-12 22:58:22",
+  "toplam_paylasim": 1078,
+  "paylasilan_adet": 10,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 22:58:22",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 21:36:11",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-11 05:34:47",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 03:46:40",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "adidas Lightblaze Evo SL Erkek Koşu Ayakkabısı",
-    "satis": "5.751,00 TL",
+    "title": "Fillikutum Büyük Boy Yılbaşı Çam Dalı 270 Cm Garland 200 Dal Süslemeleri Dahil",
+    "satis": "1.299,00 TL",
     "ind": "%13",
-    "eski": "6.635,75 TL",
-    "asin": "B0GX7CLNKX",
-    "link": "https://www.amazon.com.tr/dp/B0GX7CLNKX?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71XNCGvwgWL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 21:36:11"
+    "eski": "1.499,00 TL",
+    "asin": "B0DMTH25B4",
+    "link": "https://www.amazon.com.tr/dp/B0DMTH25B4?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/712l9yBQ2TL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 22:58:22"
   },
   "son_paylasimlar": [
+    {
+      "title": "Fillikutum Büyük Boy Yılbaşı Çam Dalı 270 Cm Garland 200 Dal Süslemeleri Dahil",
+      "satis": "1.299,00 TL",
+      "ind": "%13",
+      "eski": "1.499,00 TL",
+      "asin": "B0DMTH25B4",
+      "link": "https://www.amazon.com.tr/dp/B0DMTH25B4?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/712l9yBQ2TL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 22:58:22"
+    },
+    {
+      "title": "Under Armour Erkek CURRY Splash 25 Spor Ayakkabı Siyah 41 EU",
+      "satis": "3.855,00 TL",
+      "ind": "%14",
+      "eski": "4.495,00 TL",
+      "asin": "B0DVB9NDQC",
+      "link": "https://www.amazon.com.tr/dp/B0DVB9NDQC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 22:58:22"
+    },
+    {
+      "title": "Nasıl Yırtarız?",
+      "satis": "70,00 TL",
+      "ind": "%14",
+      "eski": "176,70 TL",
+      "asin": "625879937X",
+      "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/810jgFQaAtL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 22:58:22"
+    },
+    {
+      "title": "DeFacto Relax Fit Pile Detaylı Pantolon H5006AX26AU",
+      "satis": "650,00 TL",
+      "ind": "%17",
+      "eski": "779,99 TL",
+      "asin": "B0HLQWFB4X",
+      "link": "https://www.amazon.com.tr/dp/B0HLQWFB4X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 22:58:22"
+    },
+    {
+      "title": "URBAN Care Twisted Curls Hibiscus & Shea Butter Kıvırcık ve Dalgalı Saçlara Özel",
+      "satis": "134,00 TL",
+      "ind": "%25",
+      "eski": "179,00 TL",
+      "asin": "B088DDN1YP",
+      "link": "https://www.amazon.com.tr/dp/B088DDN1YP?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41f7QeGfnjL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 22:58:22"
+    },
+    {
+      "title": "Calvin Klein TRUNK 3PK Gövde Erkek",
+      "satis": "63,00 TL",
+      "ind": "%96",
+      "eski": "1.697,63 TL",
+      "asin": "B0CC9N81TW",
+      "link": "https://www.amazon.com.tr/dp/B0CC9N81TW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81THRApfkJL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 22:58:22"
+    },
+    {
+      "title": "Tommy Hilfiger tjw mockneck badge sweater Kadın Kazak Black L",
+      "satis": "92,00 TL",
+      "ind": "%97",
+      "eski": "2.723,92 TL",
+      "asin": "B0FL83V6WW",
+      "link": "https://www.amazon.com.tr/dp/B0FL83V6WW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 22:58:22"
+    },
+    {
+      "title": "Yataş Vilnawashed Yün Dolgulu Alez 160 x 200",
+      "satis": "90,00 TL",
+      "ind": "%97",
+      "eski": "2.599,90 TL",
+      "asin": "B0DHSXQSMY",
+      "link": "https://www.amazon.com.tr/dp/B0DHSXQSMY?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71Z52lcB2SL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 22:58:22"
+    },
+    {
+      "title": "Tommy Hilfiger TH GLAM SATCHEL Kadın El Çantası Black OS",
+      "satis": "91,00 TL",
+      "ind": "%98",
+      "eski": "4.859,91 TL",
+      "asin": "B0G1Z6TR18",
+      "link": "https://www.amazon.com.tr/dp/B0G1Z6TR18?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 22:58:22"
+    },
+    {
+      "title": "Camper Kadın Runner K201855-013",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "4.700,98 TL",
+      "asin": "B0GFG8YBWG",
+      "link": "https://www.amazon.com.tr/dp/B0GFG8YBWG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 22:58:22"
+    },
     {
       "title": "adidas Lightblaze Evo SL Erkek Koşu Ayakkabısı",
       "satis": "5.751,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GF84PK1Q?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-12 19:32:16"
-    },
-    {
-      "title": "United Colors of Benetton 14BNT8001-01-KMV Üniseks Yetişkin Valiz- Valiz Koyu Mavi",
-      "satis": "99,00 TL",
-      "ind": "%98",
-      "eski": "4.510,99 TL",
-      "asin": "B0FJGCNX7L",
-      "link": "https://www.amazon.com.tr/dp/B0FJGCNX7L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 19:32:16"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı, Kahverengi 42",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B074252FPH",
-      "link": "https://www.amazon.com.tr/dp/B074252FPH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 19:32:16"
-    },
-    {
-      "title": "Papilla Nirvana 7 Parça Tencere ve Tava Seti - Tuscany Pembe Kırçıl Renkli Yanmaz",
-      "satis": "95,00 TL",
-      "ind": "%26",
-      "eski": "1.999,95 TL",
-      "asin": "B0GR7QW1G9",
-      "link": "https://www.amazon.com.tr/dp/B0GR7QW1G9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 18:18:32"
-    },
-    {
-      "title": "SKECHERS D'LUX WALKER - PRETTY FIELD Kadın Siyah Sandalet, Siyah, 39",
-      "satis": "60,00 TL",
-      "ind": "%38",
-      "eski": "2.079,60 TL",
-      "asin": "B0F6Y8XMZT",
-      "link": "https://www.amazon.com.tr/dp/B0F6Y8XMZT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 18:18:32"
-    },
-    {
-      "title": "Bisiklet Yaka Lacivert Sweatshirt 0S10423-70490",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "899,99 TL",
-      "asin": "B0FN497PK8",
-      "link": "https://www.amazon.com.tr/dp/B0FN497PK8?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61J-8fxeaaL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 18:18:32"
-    },
-    {
-      "title": "Serenk Modernist 9 parça Rendeli Çelik Karıştırma ve Saklama Kabı Seti | 18/10",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "989,90 TL",
-      "asin": "B0CB4996KN",
-      "link": "https://www.amazon.com.tr/dp/B0CB4996KN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 18:18:32"
-    },
-    {
-      "title": "PUMA Rebound V6 Low TDP Unisex Yetişkin Spor Ayakkabı PUMA White-Cool Light Gray 44",
-      "satis": "90,00 TL",
-      "ind": "%97",
-      "eski": "2.768,90 TL",
-      "asin": "B0GMS9TX5C",
-      "link": "https://www.amazon.com.tr/dp/B0GMS9TX5C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 18:18:32"
-    },
-    {
-      "title": "Calvin Klein RETRO RUNNER SOCK LACEUP MIX Erkek Spor Ayakkabı Ck Black 44",
-      "satis": "58,00 TL",
-      "ind": "%98",
-      "eski": "3.168,58 TL",
-      "asin": "B0F4R8PH2G",
-      "link": "https://www.amazon.com.tr/dp/B0F4R8PH2G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 18:18:32"
-    },
-    {
-      "title": "Camper Kadın Twins K201311-046",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "5.223,52 TL",
-      "asin": "B0H3LZNPM8",
-      "link": "https://www.amazon.com.tr/dp/B0H3LZNPM8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 18:18:32"
-    },
-    {
-      "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g",
-      "satis": "83,97 TL",
-      "ind": "%40",
-      "eski": "97,00 TL",
-      "asin": "B00H5NKZ46",
-      "link": "https://www.amazon.com.tr/dp/B00H5NKZ46?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81KT8rQZpPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 17:09:04"
     }
   ]
 }
