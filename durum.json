@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 14:43:13",
-  "toplam_paylasim": 1022,
-  "paylasilan_adet": 10,
+  "son_tarama": "2026-12-12 15:42:22",
+  "toplam_paylasim": 1029,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 15:42:22",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 14:43:13",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-10 21:02:08",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (11 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 19:22:19",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (5 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Moliendo Finest Coffee Ethiopia Yirgacheffe Yöresel Kahve (Çekirdek) 250 g",
+    "title": "Yataş Bambu Yastık 2 Adet, 50 x 70",
     "satis": "90,00 TL",
-    "ind": "%77",
-    "eski": "399,90 TL",
-    "asin": "B08XZQGT7G",
-    "link": "https://www.amazon.com.tr/dp/B08XZQGT7G?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-12 14:43:13"
+    "ind": "%92",
+    "eski": "1.199,90 TL",
+    "asin": "B0DJK7YPH9",
+    "link": "https://www.amazon.com.tr/dp/B0DJK7YPH9?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61sGip2utvL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 15:42:22"
   },
   "son_paylasimlar": [
+    {
+      "title": "Yataş Bambu Yastık 2 Adet, 50 x 70",
+      "satis": "90,00 TL",
+      "ind": "%92",
+      "eski": "1.199,90 TL",
+      "asin": "B0DJK7YPH9",
+      "link": "https://www.amazon.com.tr/dp/B0DJK7YPH9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61sGip2utvL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 15:42:22"
+    },
+    {
+      "title": "Moliendo Finest Coffee Colombia Medellin Supremo Yöresel Kahve (Öğütülmüş Filtre",
+      "satis": "90,00 TL",
+      "ind": "%93",
+      "eski": "1.285,90 TL",
+      "asin": "B0B7XNSS6X",
+      "link": "https://www.amazon.com.tr/dp/B0B7XNSS6X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 15:42:22"
+    },
+    {
+      "title": "Purmed Xiaomi Smart Air Purifier 4 Uyumlu Gri HEPA Filtre | Yüksek Verimli Hava",
+      "satis": "50,00 TL",
+      "ind": "%96",
+      "eski": "1.399,50 TL",
+      "asin": "B0D3M3SYZ4",
+      "link": "https://www.amazon.com.tr/dp/B0D3M3SYZ4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 15:42:22"
+    },
+    {
+      "title": "adidas Pureboost 5 Climawarm Erkek Koşu Ayakkabısı JR2575 Siyah",
+      "satis": "90,00 TL",
+      "ind": "%97",
+      "eski": "3.459,90 TL",
+      "asin": "B0F2G88S5Z",
+      "link": "https://www.amazon.com.tr/dp/B0F2G88S5Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 15:42:22"
+    },
+    {
+      "title": "Calvin Klein RELAXED STRAIGHT DARK CHELSEA Jeans Erkek",
+      "satis": "91,00 TL",
+      "ind": "%97",
+      "eski": "2.730,91 TL",
+      "asin": "B0H6QMSJZK",
+      "link": "https://www.amazon.com.tr/dp/B0H6QMSJZK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81wyd5ps8dL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 15:42:22"
+    },
+    {
+      "title": "Tommy Hilfiger TH ICON CAMERA BAG Kadın Çapraz Askılı Çanta Classic Khaki OS",
+      "satis": "87,00 TL",
+      "ind": "%98",
+      "eski": "3.896,87 TL",
+      "asin": "B0FVYD2WKT",
+      "link": "https://www.amazon.com.tr/dp/B0FVYD2WKT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 15:42:22"
+    },
+    {
+      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı, Triple Black/Black, 41",
+      "satis": "60,00 TL",
+      "ind": "%98",
+      "eski": "3.159,60 TL",
+      "asin": "B0FRB796Q1",
+      "link": "https://www.amazon.com.tr/dp/B0FRB796Q1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 15:42:22"
+    },
     {
       "title": "Moliendo Finest Coffee Ethiopia Yirgacheffe Yöresel Kahve (Çekirdek) 250 g",
       "satis": "90,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HBDZLN1D?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71qY6vVbHyL._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 12:09:01"
-    },
-    {
-      "title": "McKinley Tessi 3'ü 1 Arada II Erkek Krem Outdoor Mont",
-      "satis": "50,00 TL",
-      "ind": "%65",
-      "eski": "2.449,50 TL",
-      "asin": "B0FGQ6DB6X",
-      "link": "https://www.amazon.com.tr/dp/B0FGQ6DB6X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 12:09:01"
-    },
-    {
-      "title": "Exception 15,6 inç Postacı Çantası (384 siyah siyah)",
-      "satis": "81,00 TL",
-      "ind": "%90",
-      "eski": "801,81 TL",
-      "asin": "B0D9TV68ZV",
-      "link": "https://www.amazon.com.tr/dp/B0D9TV68ZV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 12:09:01"
-    },
-    {
-      "title": "Camper Kadın Kor K201799-009",
-      "satis": "73,00 TL",
-      "ind": "%98",
-      "eski": "4.439,73 TL",
-      "asin": "B0GFG973BD",
-      "link": "https://www.amazon.com.tr/dp/B0GFG973BD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 12:09:01"
-    },
-    {
-      "title": "Lufian Erkek Mont Marty",
-      "satis": "99,00 TL",
-      "ind": "%99",
-      "eski": "7.649,99 TL",
-      "asin": "B0H2M7HBHB",
-      "link": "https://www.amazon.com.tr/dp/B0H2M7HBHB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51IufI5gFdL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 12:09:01"
-    },
-    {
-      "title": "Camper Erkek Twins K100743-047",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "5.223,52 TL",
-      "asin": "B0H3M4YTJG",
-      "link": "https://www.amazon.com.tr/dp/B0H3M4YTJG?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71YSgVdZXtL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 12:09:01"
-    },
-    {
-      "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
-      "satis": "74,00 TL",
-      "ind": "%26",
-      "eski": "246,74 TL",
-      "asin": "B0HG1VGHQQ",
-      "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51ehTzl6obL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 10:46:26"
-    },
-    {
-      "title": "Ice Tea Limon Soğuk Çay 250ml x 6 Adet",
-      "satis": "74,00 TL",
-      "ind": "%26",
-      "eski": "246,74 TL",
-      "asin": "B0HG1ZYQ85",
-      "link": "https://www.amazon.com.tr/dp/B0HG1ZYQ85?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51eXRSIYEGL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 10:46:26"
     }
   ]
 }
