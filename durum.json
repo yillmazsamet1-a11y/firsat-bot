@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 20:38:40",
-  "toplam_paylasim": 1061,
+  "son_tarama": "2026-12-12 21:36:11",
+  "toplam_paylasim": 1068,
   "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 21:36:11",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 20:38:40",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-11 03:46:40",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 02:37:25",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Ice Tea Tropik Meyve Soğuk Çay 250ml x 6 Adet",
-    "satis": "74,00 TL",
-    "ind": "%26",
-    "eski": "246,74 TL",
-    "asin": "B0HG1S517Y",
-    "link": "https://www.amazon.com.tr/dp/B0HG1S517Y?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51iD-LGEWoL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 20:38:40"
+    "title": "adidas Lightblaze Evo SL Erkek Koşu Ayakkabısı",
+    "satis": "5.751,00 TL",
+    "ind": "%13",
+    "eski": "6.635,75 TL",
+    "asin": "B0GX7CLNKX",
+    "link": "https://www.amazon.com.tr/dp/B0GX7CLNKX?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71XNCGvwgWL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 21:36:11"
   },
   "son_paylasimlar": [
+    {
+      "title": "adidas Lightblaze Evo SL Erkek Koşu Ayakkabısı",
+      "satis": "5.751,00 TL",
+      "ind": "%13",
+      "eski": "6.635,75 TL",
+      "asin": "B0GX7CLNKX",
+      "link": "https://www.amazon.com.tr/dp/B0GX7CLNKX?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71XNCGvwgWL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 21:36:11"
+    },
+    {
+      "title": "McKinley Dexter Erkek Renkli Kayak Montu",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "4.999,50 TL",
+      "asin": "B0FQ696D5F",
+      "link": "https://www.amazon.com.tr/dp/B0FQ696D5F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 21:36:11"
+    },
+    {
+      "title": "Moliendo Finest Coffee Colombia Supremo Decaf (Kafeinsiz) Yöresel Kahve (Öğütülmüş",
+      "satis": "90,00 TL",
+      "ind": "%94",
+      "eski": "1.406,90 TL",
+      "asin": "B0B7XN92QW",
+      "link": "https://www.amazon.com.tr/dp/B0B7XN92QW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 21:36:11"
+    },
+    {
+      "title": "U.S. Polo Assn. Kadın Siyah Çanta 50319201-VR046",
+      "satis": "98,00 TL",
+      "ind": "%96",
+      "eski": "2.591,98 TL",
+      "asin": "B0FYJ4F59C",
+      "link": "https://www.amazon.com.tr/dp/B0FYJ4F59C?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61hhaasVVVL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 21:36:11"
+    },
+    {
+      "title": "Tommy Hilfiger CO JERSEY STITCH BOAT-NK SWEATER Sweater Kadın",
+      "satis": "87,00 TL",
+      "ind": "%97",
+      "eski": "3.395,87 TL",
+      "asin": "B0CQXBGJXZ",
+      "link": "https://www.amazon.com.tr/dp/B0CQXBGJXZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81Q+hGx8mZL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 21:36:11"
+    },
+    {
+      "title": "TOMMY HILFIGER TJW MOCKNECK BADGE SWEATER Kazak Kadın",
+      "satis": "92,00 TL",
+      "ind": "%97",
+      "eski": "2.723,92 TL",
+      "asin": "B0FL83V6WW",
+      "link": "https://www.amazon.com.tr/dp/B0FL83V6WW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/618to83dSML._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 21:36:11"
+    },
+    {
+      "title": "Hardline Nutrition Whey 3Matrix Protein Tozu Çikolata Aromalı, 2300 Gr",
+      "satis": "65,00 TL",
+      "ind": "%99",
+      "eski": "5.566,65 TL",
+      "asin": "B07HSP9BK2",
+      "link": "https://www.amazon.com.tr/dp/B07HSP9BK2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 21:36:11"
+    },
     {
       "title": "Ice Tea Tropik Meyve Soğuk Çay 250ml x 6 Adet",
       "satis": "74,00 TL",
@@ -396,76 +466,6 @@
       "asin": "B00H5NKZ46",
       "link": "https://www.amazon.com.tr/dp/B00H5NKZ46?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81KT8rQZpPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "Tommy Hilfiger TJM SLIM OXFORD SHIRT Erkek Uzun Kollu Gömlek Ecru S",
-      "satis": "77,00 TL",
-      "ind": "%41",
-      "eski": "2.386,77 TL",
-      "asin": "B0GFFXS2N3",
-      "link": "https://www.amazon.com.tr/dp/B0GFFXS2N3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "Orret Home Kapı ve Pencere Fitili – 2,80 m x 2 (Toplam 5,6 m) Pimapen İzolasyon",
-      "satis": "90,00 TL",
-      "ind": "%50",
-      "eski": "180,90 TL",
-      "asin": "B0FSXT4K6B",
-      "link": "https://www.amazon.com.tr/dp/B0FSXT4K6B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "McKinley Horton II Erkek Bej Kayak Montu",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "1.999,50 TL",
-      "asin": "B0FJ7QCSB8",
-      "link": "https://www.amazon.com.tr/dp/B0FJ7QCSB8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "Robeve Stant Çelik Standı Ergonomik Bilgisayar Yükseltici…",
-      "satis": "90,00 TL",
-      "ind": "%86",
-      "eski": "649,90 TL",
-      "asin": "B0HKSVXF1L",
-      "link": "https://www.amazon.com.tr/dp/B0HKSVXF1L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "Adidas 3S DUF S Unisex Yetişkin Çanta BLACK Standart",
-      "satis": "91,00 TL",
-      "ind": "%95",
-      "eski": "1.709,91 TL",
-      "asin": "B0FY2ZSHYV",
-      "link": "https://www.amazon.com.tr/dp/B0FY2ZSHYV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "Calvin Klein SS 30S WOVEN LABEL TEE 2PK Shirt Erkek",
-      "satis": "63,00 TL",
-      "ind": "%97",
-      "eski": "1.879,63 TL",
-      "asin": "B0GF72JLFC",
-      "link": "https://www.amazon.com.tr/dp/B0GF72JLFC?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51cXKzCZVlL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 17:09:04"
-    },
-    {
-      "title": "Tommy Hilfiger Erkek TH PREM LEA CC AND COIN Cüzdan Black Tek Beden",
-      "satis": "87,00 TL",
-      "ind": "%97",
-      "eski": "2.868,87 TL",
-      "asin": "B0FBX3J91J",
-      "link": "https://www.amazon.com.tr/dp/B0FBX3J91J?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71r5E9yCtkL._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 17:09:04"
     }
   ]
