@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 05:55:53",
-  "toplam_paylasim": 968,
-  "paylasilan_adet": 11,
+  "son_tarama": "2026-12-12 07:32:47",
+  "toplam_paylasim": 978,
+  "paylasilan_adet": 10,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 07:32:47",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 05:55:53",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-10 10:04:01",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 08:12:51",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "SONOFF Mini-D Matter Kuru Kontak Akıllı Röle | MINI-D",
-    "satis": "75,00 TL",
-    "ind": "%29",
-    "eski": "726,75 TL",
-    "asin": "B0DGXMZ9GD",
-    "link": "https://www.amazon.com.tr/dp/B0DGXMZ9GD?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-12 05:55:53"
+    "title": "Skechers 303108L BLMT Işıklı Sandalet, Mavi",
+    "satis": "60,00 TL",
+    "ind": "%20",
+    "eski": "1.599,60 TL",
+    "asin": "B0FDCSNBDN",
+    "link": "https://www.amazon.com.tr/dp/B0FDCSNBDN?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/81BoRJS3XsL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 07:32:47"
   },
   "son_paylasimlar": [
+    {
+      "title": "Skechers 303108L BLMT Işıklı Sandalet, Mavi",
+      "satis": "60,00 TL",
+      "ind": "%20",
+      "eski": "1.599,60 TL",
+      "asin": "B0FDCSNBDN",
+      "link": "https://www.amazon.com.tr/dp/B0FDCSNBDN?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81BoRJS3XsL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 07:32:47"
+    },
+    {
+      "title": "MERRELL AGILITY TRAIL GTX Yürüyüş AyakkabısıKadın",
+      "satis": "5.652,00 TL",
+      "ind": "%20",
+      "eski": "7.076,17 TL",
+      "asin": "B0G2DDG7BN",
+      "link": "https://www.amazon.com.tr/dp/B0G2DDG7BN?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61RLb-wVDaL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 07:32:47"
+    },
+    {
+      "title": "URBAN Care No.2 Bond Plex Yıpranma Karşıtı Saç Bakım Şampuanı Sülfatsız 350 ml- Vegan",
+      "satis": "146,00 TL",
+      "ind": "%21",
+      "eski": "185,67 TL",
+      "asin": "B0BZS7PZ5L",
+      "link": "https://www.amazon.com.tr/dp/B0BZS7PZ5L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 07:32:47"
+    },
+    {
+      "title": "AEE® Unisex Polar Boyunluk – Ayarlanabilir Bere & Boyunluk | Çok Fonksiyonlu Kışlık",
+      "satis": "99,00 TL",
+      "ind": "%23",
+      "eski": "128,99 TL",
+      "asin": "B0DLXG1SXY",
+      "link": "https://www.amazon.com.tr/dp/B0DLXG1SXY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 07:32:47"
+    },
+    {
+      "title": "Busstier Kedi Köpek Metal Mama ve Su Kabı – Renkli, Kaymaz ve Dayanıklı Tasarım",
+      "satis": "90,00 TL",
+      "ind": "%28",
+      "eski": "124,90 TL",
+      "asin": "B0F1BSJPNZ",
+      "link": "https://www.amazon.com.tr/dp/B0F1BSJPNZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 07:32:47"
+    },
+    {
+      "title": "NEREZE 925 Ayar Aquamarin Taşlı Yonca Kolye Kadın Gümüş Kolye",
+      "satis": "93,00 TL",
+      "ind": "%83",
+      "eski": "531,93 TL",
+      "asin": "B0CPN9MWBT",
+      "link": "https://www.amazon.com.tr/dp/B0CPN9MWBT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 07:32:47"
+    },
+    {
+      "title": "Deconox 3'lü Kapaklı Saklama Kutusu Seti, Her Biri 15 Litre, 35 x 25 x 22 cm, Çift",
+      "satis": "95,00 TL",
+      "ind": "%85",
+      "eski": "649,95 TL",
+      "asin": "B0HR1S73SB",
+      "link": "https://www.amazon.com.tr/dp/B0HR1S73SB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 07:32:47"
+    },
+    {
+      "title": "Moliendo Finest Coffee Guatemala Antigua SHB Yöresel Kahve (Öğütülmüş Filtre Kahve)",
+      "satis": "50,00 TL",
+      "ind": "%86",
+      "eski": "347,50 TL",
+      "asin": "B08WJRL3WV",
+      "link": "https://www.amazon.com.tr/dp/B08WJRL3WV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 07:32:47"
+    },
+    {
+      "title": "Tommy Hilfiger TH MARINA HOBO/TOTE NYLON Çanta Kadın",
+      "satis": "64,00 TL",
+      "ind": "%99",
+      "eski": "4.546,64 TL",
+      "asin": "B0GT2RG425",
+      "link": "https://www.amazon.com.tr/dp/B0GT2RG425?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61Cot4MlrqL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 07:32:47"
+    },
+    {
+      "title": "Camper Bayan Runner K21-k201311 spor ayakkabı",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.368,52 TL",
+      "asin": "B0FJY7Q7T7",
+      "link": "https://www.amazon.com.tr/dp/B0FJY7Q7T7?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61zV7AIa0eL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 07:32:47"
+    },
     {
       "title": "SONOFF Mini-D Matter Kuru Kontak Akıllı Röle | MINI-D",
       "satis": "75,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GWNVQ4FJ?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/7196Z9244TL._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 02:51:56"
-    },
-    {
-      "title": "Calvin Klein THONG Tanga Kadın",
-      "satis": "63,00 TL",
-      "ind": "%92",
-      "eski": "783,63 TL",
-      "asin": "B0H31DFNN2",
-      "link": "https://www.amazon.com.tr/dp/B0H31DFNN2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61l8hLSresL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 02:51:56"
-    },
-    {
-      "title": "Moliendo Colombia Supremo Huila Yöresel Kahve (Çekirdek) 1000 g",
-      "satis": "90,00 TL",
-      "ind": "%93",
-      "eski": "1.285,90 TL",
-      "asin": "B09S6PM7V5",
-      "link": "https://www.amazon.com.tr/dp/B09S6PM7V5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 02:51:56"
-    },
-    {
-      "title": "Calvin Klein BIKINI 3PK Bikini Altı Kadın",
-      "satis": "79,00 TL",
-      "ind": "%94",
-      "eski": "1.277,79 TL",
-      "asin": "B0FDBLVHBP",
-      "link": "https://www.amazon.com.tr/dp/B0FDBLVHBP?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71KM09+8TWL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 02:51:56"
-    },
-    {
-      "title": "Skechers SKECHERS BİONİC TRAİL - FLASH 237104 GYBK Erkek Bilek Hizasında Bot Gri",
-      "satis": "4.935,00 TL",
-      "ind": "%35",
-      "eski": "7.599,20 TL",
-      "asin": "B0B971QX5C",
-      "link": "https://www.amazon.com.tr/dp/B0B971QX5C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 01:48:09"
-    },
-    {
-      "title": "Dik Yaka Kahverengi Şişme Yelek Regular Fit/Normal Kesim 0110837-90892",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "965,99 TL",
-      "asin": "B0HN4VTX47",
-      "link": "https://www.amazon.com.tr/dp/B0HN4VTX47?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 01:48:09"
-    },
-    {
-      "title": "Calvin Klein FOIL LOGO ELONGATED CAMERA BAG Kadın Çapraz Askılı Çanta Black/Toasted",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "3.132,74 TL",
-      "asin": "B0DT1NZJQN",
-      "link": "https://www.amazon.com.tr/dp/B0DT1NZJQN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 01:48:09"
-    },
-    {
-      "title": "Camper Erkek Peu K300287-035",
-      "satis": "73,00 TL",
-      "ind": "%99",
-      "eski": "8.619,73 TL",
-      "asin": "B0GFGG5BJV",
-      "link": "https://www.amazon.com.tr/dp/B0GFGG5BJV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51NuaUZ8V7L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 01:48:09"
-    },
-    {
-      "title": "Tapo D205 | Mini Akıllı Görüntülü Kapı Zili | 2K Net Görüntü | 160° Geniş Açı | 180",
-      "satis": "2.999,00 TL",
-      "ind": "%23",
-      "eski": "3.899,00 TL",
-      "asin": "B010C68N7S",
-      "link": "https://www.amazon.com.tr/dp/B010C68N7S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 00:42:42"
-    },
-    {
-      "title": "Skechers D'LUX WALKER - PRETTY FIELD Women Siyah Sandalet Yürüyüş AyakkabısıKadın",
-      "satis": "60,00 TL",
-      "ind": "%38",
-      "eski": "2.079,60 TL",
-      "asin": "B0F6Y8FB5Z",
-      "link": "https://www.amazon.com.tr/dp/B0F6Y8FB5Z?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61uyxfBtkFL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 00:42:42"
-    },
-    {
-      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
-      "satis": "66,00 TL",
-      "ind": "%94",
-      "eski": "1.168,66 TL",
-      "asin": "B0CS8KQ2ZL",
-      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 00:42:42"
     }
   ]
 }
