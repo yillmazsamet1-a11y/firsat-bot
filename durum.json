@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 10:46:26",
-  "toplam_paylasim": 994,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-12 12:09:01",
+  "toplam_paylasim": 1002,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 12:09:01",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 10:46:26",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-10 15:39:25",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 14:02:49",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
-    "satis": "74,00 TL",
-    "ind": "%26",
-    "eski": "246,74 TL",
-    "asin": "B0HG1VGHQQ",
-    "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51ehTzl6obL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 10:46:26"
+    "title": "M-Pets Trusty Extra Chicken Düğümlü Kemik 55Gr/12,7Cm | Uzun Süreli Çiğneme, Ekstra",
+    "satis": "89,00 TL",
+    "ind": "%32",
+    "eski": "130,26 TL",
+    "asin": "B0GF5YKJDY",
+    "link": "https://www.amazon.com.tr/dp/B0GF5YKJDY?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51L7D0UxzZL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 12:09:01"
   },
   "son_paylasimlar": [
+    {
+      "title": "M-Pets Trusty Extra Chicken Düğümlü Kemik 55Gr/12,7Cm | Uzun Süreli Çiğneme, Ekstra",
+      "satis": "89,00 TL",
+      "ind": "%32",
+      "eski": "130,26 TL",
+      "asin": "B0GF5YKJDY",
+      "link": "https://www.amazon.com.tr/dp/B0GF5YKJDY?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51L7D0UxzZL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 12:09:01"
+    },
+    {
+      "title": "Carl Jung'un Gölge Okulu (İkinci Cilt) – Jungcu Bakış Açısıyla Astroloji, Simya",
+      "satis": "1.399,00 TL",
+      "ind": "%36",
+      "eski": "2.195,00 TL",
+      "asin": "6259307845",
+      "link": "https://www.amazon.com.tr/dp/6259307845?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61Z6eBSXZdL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 12:09:01"
+    },
+    {
+      "title": "Guess Kadın Triko",
+      "satis": "3.240,00 TL",
+      "ind": "%40",
+      "eski": "5.400,00 TL",
+      "asin": "B0HBDZLN1D",
+      "link": "https://www.amazon.com.tr/dp/B0HBDZLN1D?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71qY6vVbHyL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 12:09:01"
+    },
+    {
+      "title": "McKinley Tessi 3'ü 1 Arada II Erkek Krem Outdoor Mont",
+      "satis": "50,00 TL",
+      "ind": "%65",
+      "eski": "2.449,50 TL",
+      "asin": "B0FGQ6DB6X",
+      "link": "https://www.amazon.com.tr/dp/B0FGQ6DB6X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 12:09:01"
+    },
+    {
+      "title": "Exception 15,6 inç Postacı Çantası (384 siyah siyah)",
+      "satis": "81,00 TL",
+      "ind": "%90",
+      "eski": "801,81 TL",
+      "asin": "B0D9TV68ZV",
+      "link": "https://www.amazon.com.tr/dp/B0D9TV68ZV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 12:09:01"
+    },
+    {
+      "title": "Camper Kadın Kor K201799-009",
+      "satis": "73,00 TL",
+      "ind": "%98",
+      "eski": "4.439,73 TL",
+      "asin": "B0GFG973BD",
+      "link": "https://www.amazon.com.tr/dp/B0GFG973BD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 12:09:01"
+    },
+    {
+      "title": "Lufian Erkek Mont Marty",
+      "satis": "99,00 TL",
+      "ind": "%99",
+      "eski": "7.649,99 TL",
+      "asin": "B0H2M7HBHB",
+      "link": "https://www.amazon.com.tr/dp/B0H2M7HBHB?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51IufI5gFdL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 12:09:01"
+    },
+    {
+      "title": "Camper Erkek Twins K100743-047",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "5.223,52 TL",
+      "asin": "B0H3M4YTJG",
+      "link": "https://www.amazon.com.tr/dp/B0H3M4YTJG?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71YSgVdZXtL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 12:09:01"
+    },
     {
       "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
       "satis": "74,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CPN9MWBT?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "Deconox 3'lü Kapaklı Saklama Kutusu Seti, Her Biri 15 Litre, 35 x 25 x 22 cm, Çift",
-      "satis": "95,00 TL",
-      "ind": "%85",
-      "eski": "649,95 TL",
-      "asin": "B0HR1S73SB",
-      "link": "https://www.amazon.com.tr/dp/B0HR1S73SB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "Moliendo Finest Coffee Guatemala Antigua SHB Yöresel Kahve (Öğütülmüş Filtre Kahve)",
-      "satis": "50,00 TL",
-      "ind": "%86",
-      "eski": "347,50 TL",
-      "asin": "B08WJRL3WV",
-      "link": "https://www.amazon.com.tr/dp/B08WJRL3WV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "Tommy Hilfiger TH MARINA HOBO/TOTE NYLON Çanta Kadın",
-      "satis": "64,00 TL",
-      "ind": "%99",
-      "eski": "4.546,64 TL",
-      "asin": "B0GT2RG425",
-      "link": "https://www.amazon.com.tr/dp/B0GT2RG425?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61Cot4MlrqL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "Camper Bayan Runner K21-k201311 spor ayakkabı",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.368,52 TL",
-      "asin": "B0FJY7Q7T7",
-      "link": "https://www.amazon.com.tr/dp/B0FJY7Q7T7?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61zV7AIa0eL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 07:32:47"
-    },
-    {
-      "title": "SONOFF Mini-D Matter Kuru Kontak Akıllı Röle | MINI-D",
-      "satis": "75,00 TL",
-      "ind": "%29",
-      "eski": "726,75 TL",
-      "asin": "B0DGXMZ9GD",
-      "link": "https://www.amazon.com.tr/dp/B0DGXMZ9GD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "Rahat Kalıp Kaymaz Taban Outdoor Ayakkabı 42 | Burun Koruma Paneli",
-      "satis": "96,00 TL",
-      "ind": "%30",
-      "eski": "1.259,96 TL",
-      "asin": "B0HS41MN5J",
-      "link": "https://www.amazon.com.tr/dp/B0HS41MN5J?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "DeFacto Kadın 5'li Pamuklu Uzun Çorap F5602AXNS",
-      "satis": "63,00 TL",
-      "ind": "%34",
-      "eski": "232,63 TL",
-      "asin": "B0HBXLJXZ3",
-      "link": "https://www.amazon.com.tr/dp/B0HBXLJXZ3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71rNV8zeBZL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "Fark Tanıtım | Paperto. A3 Kopar At Not Kağıdı, 29,7 × 42 cm (A3), 80 Yaprak, 110 gr",
-      "satis": "90,00 TL",
-      "ind": "%81",
-      "eski": "474,90 TL",
-      "asin": "B0H6TZLLQB",
-      "link": "https://www.amazon.com.tr/dp/B0H6TZLLQB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51LTuCdKrHL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 05:55:53"
     }
   ]
 }
