@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-12 09:07:12",
-  "toplam_paylasim": 987,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-12 10:46:26",
+  "toplam_paylasim": 994,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-12 10:46:26",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-12 09:07:12",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-10 14:02:49",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-10 12:18:38",
-      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Monique Kaçıyor",
-    "satis": "82,00 TL",
-    "ind": "%24",
-    "eski": "107,82 TL",
-    "asin": "9750767195",
-    "link": "https://www.amazon.com.tr/dp/9750767195?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71f93UxluPL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-12 09:07:12"
+    "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
+    "satis": "74,00 TL",
+    "ind": "%26",
+    "eski": "246,74 TL",
+    "asin": "B0HG1VGHQQ",
+    "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51ehTzl6obL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-12 10:46:26"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
+      "satis": "74,00 TL",
+      "ind": "%26",
+      "eski": "246,74 TL",
+      "asin": "B0HG1VGHQQ",
+      "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51ehTzl6obL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 10:46:26"
+    },
+    {
+      "title": "Ice Tea Limon Soğuk Çay 250ml x 6 Adet",
+      "satis": "74,00 TL",
+      "ind": "%26",
+      "eski": "246,74 TL",
+      "asin": "B0HG1ZYQ85",
+      "link": "https://www.amazon.com.tr/dp/B0HG1ZYQ85?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51eXRSIYEGL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 10:46:26"
+    },
+    {
+      "title": "Calvin Klein MINIMAL MONOGRAM CAMERA BAG TUM Kadın Çanta, Bej, Tek Beden",
+      "satis": "2.152,00 TL",
+      "ind": "%51",
+      "eski": "4.412,57 TL",
+      "asin": "B0DBLDGWWC",
+      "link": "https://www.amazon.com.tr/dp/B0DBLDGWWC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 10:46:26"
+    },
+    {
+      "title": "Zühre Ana Kozalak Şurubu Servi Kozalağı Ve Kara Mürver Içeren Şurup 500 ml",
+      "satis": "90,00 TL",
+      "ind": "%67",
+      "eski": "269,90 TL",
+      "asin": "B0CG9Z88RB",
+      "link": "https://www.amazon.com.tr/dp/B0CG9Z88RB?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61nnqS7230L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 10:46:26"
+    },
+    {
+      "title": "SANDISK Phone Drive, Flash Sürücü 2'si 1 arada, iPhone Bellek 64 GB (iPhone, iPad",
+      "satis": "62,00 TL",
+      "ind": "%96",
+      "eski": "1.746,62 TL",
+      "asin": "B0DDQJLVJW",
+      "link": "https://www.amazon.com.tr/dp/B0DDQJLVJW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/719p-l7XKqL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 10:46:26"
+    },
+    {
+      "title": "adidas Kadın DURAMO SL2 W Ayakkabı - Düşük Taban (Futbol Dışı) FTWWHT/LUCRED/HALSIL",
+      "satis": "58,00 TL",
+      "ind": "%97",
+      "eski": "2.161,58 TL",
+      "asin": "B0CYTBBN1M",
+      "link": "https://www.amazon.com.tr/dp/B0CYTBBN1M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-12 10:46:26"
+    },
+    {
+      "title": "Camper Erkek Twins K101129-002",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "3.893,52 TL",
+      "asin": "B0GFGMFXKK",
+      "link": "https://www.amazon.com.tr/dp/B0GFGMFXKK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71u3qFXhggL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-12 10:46:26"
+    },
     {
       "title": "Monique Kaçıyor",
       "satis": "82,00 TL",
@@ -396,76 +466,6 @@
       "asin": "B0H6TZLLQB",
       "link": "https://www.amazon.com.tr/dp/B0H6TZLLQB?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51LTuCdKrHL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "AC&Co/Altınyıldız Classics Pamuklu Esnek Desensiz 5'li Boxer Paketi, Renk Karışık",
-      "satis": "86,00 TL",
-      "ind": "%88",
-      "eski": "715,86 TL",
-      "asin": "B0D5DC7Y9H",
-      "link": "https://www.amazon.com.tr/dp/B0D5DC7Y9H?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "DeFacto NBA Houston Rockets Oversıze Kalın Kumaş Sweatshirt",
-      "satis": "99,00 TL",
-      "ind": "%91",
-      "eski": "1.049,99 TL",
-      "asin": "B0HNZQLZYF",
-      "link": "https://www.amazon.com.tr/dp/B0HNZQLZYF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "Robeve Yağmur Damlası Hava Nemlendirici - Aromaterapi Difüzör - 7 Renk Rgb",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.149,90 TL",
-      "asin": "B0GJ5Y569B",
-      "link": "https://www.amazon.com.tr/dp/B0GJ5Y569B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "Calvin Klein THONG Kadın Tanga Vintage Violet M",
-      "satis": "63,00 TL",
-      "ind": "%92",
-      "eski": "783,63 TL",
-      "asin": "B0H2ZWXXZG",
-      "link": "https://www.amazon.com.tr/dp/B0H2ZWXXZG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "Lufian Alex Smart Chino Pantolon Slim Fit, 44, 111190348, Yeşil, Erkek",
-      "satis": "99,00 TL",
-      "ind": "%94",
-      "eski": "1.529,99 TL",
-      "asin": "B0G7WT8GB7",
-      "link": "https://www.amazon.com.tr/dp/B0G7WT8GB7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "Ducavelli Colore Hakiki Deri Erkek Günlük Ayakkabı, Loafer Ayakkabı, Hafif Ayakkabı",
-      "satis": "66,00 TL",
-      "ind": "%95",
-      "eski": "1.353,66 TL",
-      "asin": "B0C4TVGYGW",
-      "link": "https://www.amazon.com.tr/dp/B0C4TVGYGW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 05:55:53"
-    },
-    {
-      "title": "Calvin Klein BOLD CK SADDLE CROSSBODY Kadın Çapraz Askılı Çanta Desert Taupe OS",
-      "satis": "67,00 TL",
-      "ind": "%98",
-      "eski": "2.840,67 TL",
-      "asin": "B0F4NYCX35",
-      "link": "https://www.amazon.com.tr/dp/B0F4NYCX35?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81vBPHF5xGL._AC_SR480,440_.jpg",
       "zaman": "2026-12-12 05:55:53"
     }
   ]
