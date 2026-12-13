@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 05:22:30",
-  "toplam_paylasim": 1115,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-13 07:12:00",
+  "toplam_paylasim": 1125,
+  "paylasilan_adet": 10,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 07:12:00",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 05:22:30",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-11 15:49:59",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 14:17:47",
-      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "2'li Lockie Lock Saklama Kabı 1030 cc Mavi",
-    "satis": "50,00 TL",
-    "ind": "%50",
-    "eski": "487,50 TL",
-    "asin": "B0HNVZLZNG",
-    "link": "https://www.amazon.com.tr/dp/B0HNVZLZNG?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51eF1fgk0RL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 05:22:30"
+    "title": "303107N LVMT UNICORN DREAMS SANDAL-DREAMY UNICORNS BEBEK SPOR AYAKKABI",
+    "satis": "60,00 TL",
+    "ind": "%20",
+    "eski": "1.479,60 TL",
+    "asin": "B0DJ1V4833",
+    "link": "https://www.amazon.com.tr/dp/B0DJ1V4833?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71ILVsYt-1L._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 07:12:00"
   },
   "son_paylasimlar": [
+    {
+      "title": "303107N LVMT UNICORN DREAMS SANDAL-DREAMY UNICORNS BEBEK SPOR AYAKKABI",
+      "satis": "60,00 TL",
+      "ind": "%20",
+      "eski": "1.479,60 TL",
+      "asin": "B0DJ1V4833",
+      "link": "https://www.amazon.com.tr/dp/B0DJ1V4833?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71ILVsYt-1L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 07:12:00"
+    },
+    {
+      "title": "Ultra 6 Play+ Fg/Ag Erkek Mavi Futbol Krampon 10854801",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "2.849,50 TL",
+      "asin": "B0FB667NWX",
+      "link": "https://www.amazon.com.tr/dp/B0FB667NWX?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71k2KsGC2UL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 07:12:00"
+    },
+    {
+      "title": "PUMA King is Ayak Bileği Dizliği",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "649,50 TL",
+      "asin": "B0DDY8Q5T9",
+      "link": "https://www.amazon.com.tr/dp/B0DDY8Q5T9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81SsfXAQuwL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 07:12:00"
+    },
+    {
+      "title": "ROBEVE Tablet Standı 360 Derece Dönebilen Tablet Stand…",
+      "satis": "90,00 TL",
+      "ind": "%62",
+      "eski": "235,90 TL",
+      "asin": "B0H1S3ZHD3",
+      "link": "https://www.amazon.com.tr/dp/B0H1S3ZHD3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 07:12:00"
+    },
+    {
+      "title": "Busstier Motosiklet Kilidi 22 x 1500 mm Zincirli Anahtarlı Çelik Kablo Oxford",
+      "satis": "90,00 TL",
+      "ind": "%80",
+      "eski": "448,90 TL",
+      "asin": "B0FMP557D2",
+      "link": "https://www.amazon.com.tr/dp/B0FMP557D2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 07:12:00"
+    },
+    {
+      "title": "AEE® 2 Adet Tek Kişilik Pamuklu Lastikli Çarşaf Ve Yastık Kılıfı Seti Nevresim",
+      "satis": "99,00 TL",
+      "ind": "%80",
+      "eski": "499,99 TL",
+      "asin": "B0DV5L2JN7",
+      "link": "https://www.amazon.com.tr/dp/B0DV5L2JN7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 07:12:00"
+    },
+    {
+      "title": "PROZİNC COLOR 1.0 BLACK - Amonyaksız Bitkisel Kalıcı Saç Boyası",
+      "satis": "80,00 TL",
+      "ind": "%82",
+      "eski": "440,80 TL",
+      "asin": "B09TQ34PP2",
+      "link": "https://www.amazon.com.tr/dp/B09TQ34PP2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 07:12:00"
+    },
+    {
+      "title": "Banyo, Mutfak Dolap içi 11 Litre Metal Çöp Kovası – Krom, Tüm Dolaplara Uyumlu",
+      "satis": "73,00 TL",
+      "ind": "%90",
+      "eski": "719,73 TL",
+      "asin": "B0FL7C9VP8",
+      "link": "https://www.amazon.com.tr/dp/B0FL7C9VP8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 07:12:00"
+    },
+    {
+      "title": "adidas Lightblaze Evo SL Erkek Koşu Ayakkabısı",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "8.406,55 TL",
+      "asin": "B0HFM4PS4G",
+      "link": "https://www.amazon.com.tr/dp/B0HFM4PS4G?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71XNCGvwgWL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 07:12:00"
+    },
+    {
+      "title": "Camper Kadın Brutus K400816-010",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "6.173,52 TL",
+      "asin": "B0GFGN9C71",
+      "link": "https://www.amazon.com.tr/dp/B0GFGN9C71?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71LJmXRzouL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 07:12:00"
+    },
     {
       "title": "2'li Lockie Lock Saklama Kabı 1030 cc Mavi",
       "satis": "50,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07NZCS7T5?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-13 02:23:16"
-    },
-    {
-      "title": "Derın Bambu Unısex Bornoz Çelik Mavi/Koyu Mavi",
-      "satis": "1.999,00 TL",
-      "ind": "%50",
-      "eski": "3.999,00 TL",
-      "asin": "B0HQ4KVW8R",
-      "link": "https://www.amazon.com.tr/dp/B0HQ4KVW8R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 01:17:36"
-    },
-    {
-      "title": "Inkılap Kitabevi Acımak",
-      "satis": "50,00 TL",
-      "ind": "%75",
-      "eski": "201,50 TL",
-      "asin": "9751047374",
-      "link": "https://www.amazon.com.tr/dp/9751047374?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41PpHHGSBYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 01:17:36"
-    },
-    {
-      "title": "Busstier 128 Parça Hassas Tornavida Seti, Elektronik Tamir ve Bakım İçin Çok Uçlu",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.160,90 TL",
-      "asin": "B0HJCP6ZBN",
-      "link": "https://www.amazon.com.tr/dp/B0HJCP6ZBN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 01:17:36"
-    },
-    {
-      "title": "Perwoll Hassas Bakım Sıvı Çamaşır Deterjanı 3 x 3L (150 Yıkama) Renkli + Siyah +",
-      "satis": "50,00 TL",
-      "ind": "%93",
-      "eski": "730,50 TL",
-      "asin": "B0CL29MPKL",
-      "link": "https://www.amazon.com.tr/dp/B0CL29MPKL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 01:17:36"
-    },
-    {
-      "title": "Camper Erkek Runner K101052-002",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0DQWTN29G",
-      "link": "https://www.amazon.com.tr/dp/B0DQWTN29G?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71AwGU5vvoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 01:17:36"
-    },
-    {
-      "title": "Camper Erkek Pelotas K101070-004",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.748,52 TL",
-      "asin": "B0FH7G8FND",
-      "link": "https://www.amazon.com.tr/dp/B0FH7G8FND?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 01:17:36"
-    },
-    {
-      "title": "Camper Erkek Twins K101129-003",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "3.893,52 TL",
-      "asin": "B0GFG7T75V",
-      "link": "https://www.amazon.com.tr/dp/B0GFG7T75V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 01:17:36"
-    },
-    {
-      "title": "Camper Kadın Runner K400858-002",
-      "satis": "73,00 TL",
-      "ind": "%99",
-      "eski": "5.484,73 TL",
-      "asin": "B0GFH1HH91",
-      "link": "https://www.amazon.com.tr/dp/B0GFH1HH91?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71-JiRYAasL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 01:17:36"
-    },
-    {
-      "title": "CAMPER Karst 2 AyakkabıKadın",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "5.698,52 TL",
-      "asin": "B0FN4QTXP2",
-      "link": "https://www.amazon.com.tr/dp/B0FN4QTXP2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71qmkE1h+UL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 01:17:36"
-    },
-    {
-      "title": "Dik Yaka Bej Şişme Mont 0110838-70321",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "1.175,99 TL",
-      "asin": "B0HN68Z9HR",
-      "link": "https://www.amazon.com.tr/dp/B0HN68Z9HR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51l4ew4mdjL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 00:01:57"
     }
   ]
 }
