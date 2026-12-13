@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 03:32:52",
-  "toplam_paylasim": 1109,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-13 05:22:30",
+  "toplam_paylasim": 1115,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 05:22:30",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 03:32:52",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-11 14:17:47",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 12:39:55",
-      "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Sylvanian Families - 3 Parça Suite Furn (4464) Oyuncak",
-    "satis": "91,00 TL",
-    "ind": "%93",
-    "eski": "1.274,91 TL",
-    "asin": "B00HRRC8K4",
-    "link": "https://www.amazon.com.tr/dp/B00HRRC8K4?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51lrAioqBpL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 03:32:52"
+    "title": "2'li Lockie Lock Saklama Kabı 1030 cc Mavi",
+    "satis": "50,00 TL",
+    "ind": "%50",
+    "eski": "487,50 TL",
+    "asin": "B0HNVZLZNG",
+    "link": "https://www.amazon.com.tr/dp/B0HNVZLZNG?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51eF1fgk0RL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 05:22:30"
   },
   "son_paylasimlar": [
+    {
+      "title": "2'li Lockie Lock Saklama Kabı 1030 cc Mavi",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "487,50 TL",
+      "asin": "B0HNVZLZNG",
+      "link": "https://www.amazon.com.tr/dp/B0HNVZLZNG?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51eF1fgk0RL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 05:22:30"
+    },
+    {
+      "title": "Fark Tanıtım Özel Tasarım Siyah Kraft Kapaklı A4 Defter - 180 De…",
+      "satis": "90,00 TL",
+      "ind": "%76",
+      "eski": "379,90 TL",
+      "asin": "B0F1DJZCP2",
+      "link": "https://www.amazon.com.tr/dp/B0F1DJZCP2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 05:22:30"
+    },
+    {
+      "title": "Rüzgâr Adımı Biliyor",
+      "satis": "58,00 TL",
+      "ind": "%77",
+      "eski": "251,58 TL",
+      "asin": "9750767497",
+      "link": "https://www.amazon.com.tr/dp/9750767497?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/91rjamM0cAL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 05:22:30"
+    },
+    {
+      "title": "DeFacto Erkek Suni Deri Eldiven",
+      "satis": "51,00 TL",
+      "ind": "%85",
+      "eski": "343,51 TL",
+      "asin": "B0HP8X5783",
+      "link": "https://www.amazon.com.tr/dp/B0HP8X5783?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 05:22:30"
+    },
+    {
+      "title": "Bella Maison Sunshine Paspas Takımı Hardal",
+      "satis": "99,00 TL",
+      "ind": "%91",
+      "eski": "1.094,99 TL",
+      "asin": "B0F22MJ7GT",
+      "link": "https://www.amazon.com.tr/dp/B0F22MJ7GT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 05:22:30"
+    },
+    {
+      "title": "Camper Kadın Peu K400739-004",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "7.748,50 TL",
+      "asin": "B0H3M96995",
+      "link": "https://www.amazon.com.tr/dp/B0H3M96995?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41brjdfFYJL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 05:22:30"
+    },
     {
       "title": "Sylvanian Families - 3 Parça Suite Furn (4464) Oyuncak",
       "satis": "91,00 TL",
@@ -406,66 +466,6 @@
       "asin": "B0HN68Z9HR",
       "link": "https://www.amazon.com.tr/dp/B0HN68Z9HR?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51l4ew4mdjL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 00:01:57"
-    },
-    {
-      "title": "ROBEVE Kar Tanesi Led Işık Yılbaşı Aydınlatma Dekorasyon Işık Dekorasyon Aydınlatma",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B0CNKT44JT",
-      "link": "https://www.amazon.com.tr/dp/B0CNKT44JT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 00:01:57"
-    },
-    {
-      "title": "Robeve 10 Metre 100 Ledli Fişli LED Işık RGB Karışık Renk Yılbaşı Led Işık Dekor",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B0CNLZHYHL",
-      "link": "https://www.amazon.com.tr/dp/B0CNLZHYHL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 00:01:57"
-    },
-    {
-      "title": "OBEV 8 Fonksiyonlu Dekoratif Saçak Led Sarkıt Perde Led Eklenebilir Süsleme Led Peri",
-      "satis": "90,00 TL",
-      "ind": "%67",
-      "eski": "269,90 TL",
-      "asin": "B09L54LPQH",
-      "link": "https://www.amazon.com.tr/dp/B09L54LPQH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 00:01:57"
-    },
-    {
-      "title": "Varta Super Heavy Duty 48'li Pil Paketi, 24 Adet Kalem Pil + 24 Adet İnce Pil",
-      "satis": "91,00 TL",
-      "ind": "%78",
-      "eski": "404,91 TL",
-      "asin": "B0GQ3YW1YP",
-      "link": "https://www.amazon.com.tr/dp/B0GQ3YW1YP?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71uLj72yASL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 00:01:57"
-    },
-    {
-      "title": "Yataş Bedding Dacron 95 Çift Kişilik XL Yorgan",
-      "satis": "90,00 TL",
-      "ind": "%97",
-      "eski": "2.999,90 TL",
-      "asin": "B097MJSKRC",
-      "link": "https://www.amazon.com.tr/dp/B097MJSKRC?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61AofV1o7sL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 00:01:57"
-    },
-    {
-      "title": "Camper Kadın Pix K400830-005",
-      "satis": "75,00 TL",
-      "ind": "%99",
-      "eski": "5.510,75 TL",
-      "asin": "B0GFFY8D59",
-      "link": "https://www.amazon.com.tr/dp/B0GFFY8D59?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-13 00:01:57"
     }
   ]
