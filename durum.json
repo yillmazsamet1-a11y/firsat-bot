@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 11:32:07",
-  "toplam_paylasim": 1142,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-13 13:02:29",
+  "toplam_paylasim": 1149,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 13:02:29",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 11:32:07",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-11 20:51:45",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 19:14:57",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "RANUD Works Oversize Sherpa Halfzip (İndigo, M) | Yumuşak Sherpa Suni Yün",
-    "satis": "1.090,00 TL",
-    "ind": "%27",
-    "eski": "1.490,00 TL",
-    "asin": "B0HSQVD874",
-    "link": "https://www.amazon.com.tr/dp/B0HSQVD874?tag=anlikiindirim-21",
+    "title": "Bigghome Çift Taraflı Kilim 120 * 180 cm SA26EK",
+    "satis": "90,00 TL",
+    "ind": "%42",
+    "eski": "753,90 TL",
+    "asin": "B0HL8J4NQ7",
+    "link": "https://www.amazon.com.tr/dp/B0HL8J4NQ7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-13 11:32:07"
+    "zaman": "2026-12-13 13:02:29"
   },
   "son_paylasimlar": [
+    {
+      "title": "Bigghome Çift Taraflı Kilim 120 * 180 cm SA26EK",
+      "satis": "90,00 TL",
+      "ind": "%42",
+      "eski": "753,90 TL",
+      "asin": "B0HL8J4NQ7",
+      "link": "https://www.amazon.com.tr/dp/B0HL8J4NQ7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 13:02:29"
+    },
+    {
+      "title": "Moliendo Finest Coffee Kapsül No:10 Nespresso Uyumlu Alüminyum Kapsül 10 Adet",
+      "satis": "90,00 TL",
+      "ind": "%52",
+      "eski": "187,90 TL",
+      "asin": "B0BG5CN9J2",
+      "link": "https://www.amazon.com.tr/dp/B0BG5CN9J2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 13:02:29"
+    },
+    {
+      "title": "Orret Home 5 Bıçaklı Paslanmaz Çelik Sebze Makası – Mutfak Makası, Maydanoz, Soğan",
+      "satis": "90,00 TL",
+      "ind": "%65",
+      "eski": "258,90 TL",
+      "asin": "B0GKP5ZM2S",
+      "link": "https://www.amazon.com.tr/dp/B0GKP5ZM2S?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 13:02:29"
+    },
+    {
+      "title": "Tchibo Espresso Intense Aroma 30 Adet Kapsül Kahve",
+      "satis": "90,00 TL",
+      "ind": "%85",
+      "eski": "599,90 TL",
+      "asin": "B08NYN31GF",
+      "link": "https://www.amazon.com.tr/dp/B08NYN31GF?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61Eapm1QheL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 13:02:29"
+    },
+    {
+      "title": "Robeve Fulltech PRIME 8’li Akım Korumalı Kule Priz 3680W - PD 20W, 1050J Koruma, 2",
+      "satis": "90,00 TL",
+      "ind": "%92",
+      "eski": "1.199,90 TL",
+      "asin": "B0HJFT42NC",
+      "link": "https://www.amazon.com.tr/dp/B0HJFT42NC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 13:02:29"
+    },
+    {
+      "title": "Xiaomi Sound Pocket S28D 5W IP67 Taşınabilir Bluetooth Hoparlör, Yavru Ağzı",
+      "satis": "70,00 TL",
+      "ind": "%92",
+      "eski": "848,70 TL",
+      "asin": "B0FN7XC2J7",
+      "link": "https://www.amazon.com.tr/dp/B0FN7XC2J7?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61J8L+FoMpL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 13:02:29"
+    },
+    {
+      "title": "Kahverengi Kapüşonlu Kapitone Mont 50297299 VR015",
+      "satis": "66,00 TL",
+      "ind": "%97",
+      "eski": "2.549,66 TL",
+      "asin": "B0HCPV7CX9",
+      "link": "https://www.amazon.com.tr/dp/B0HCPV7CX9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 13:02:29"
+    },
     {
       "title": "RANUD Works Oversize Sherpa Halfzip (İndigo, M) | Yumuşak Sherpa Suni Yün",
       "satis": "1.090,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DV5L2JN7?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "PROZİNC COLOR 1.0 BLACK - Amonyaksız Bitkisel Kalıcı Saç Boyası",
-      "satis": "80,00 TL",
-      "ind": "%82",
-      "eski": "440,80 TL",
-      "asin": "B09TQ34PP2",
-      "link": "https://www.amazon.com.tr/dp/B09TQ34PP2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "Banyo, Mutfak Dolap içi 11 Litre Metal Çöp Kovası – Krom, Tüm Dolaplara Uyumlu",
-      "satis": "73,00 TL",
-      "ind": "%90",
-      "eski": "719,73 TL",
-      "asin": "B0FL7C9VP8",
-      "link": "https://www.amazon.com.tr/dp/B0FL7C9VP8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "adidas Lightblaze Evo SL Erkek Koşu Ayakkabısı",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "8.406,55 TL",
-      "asin": "B0HFM4PS4G",
-      "link": "https://www.amazon.com.tr/dp/B0HFM4PS4G?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71XNCGvwgWL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "Camper Kadın Brutus K400816-010",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "6.173,52 TL",
-      "asin": "B0GFGN9C71",
-      "link": "https://www.amazon.com.tr/dp/B0GFGN9C71?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71LJmXRzouL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "2'li Lockie Lock Saklama Kabı 1030 cc Mavi",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "487,50 TL",
-      "asin": "B0HNVZLZNG",
-      "link": "https://www.amazon.com.tr/dp/B0HNVZLZNG?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51eF1fgk0RL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 05:22:30"
-    },
-    {
-      "title": "Fark Tanıtım Özel Tasarım Siyah Kraft Kapaklı A4 Defter - 180 De…",
-      "satis": "90,00 TL",
-      "ind": "%76",
-      "eski": "379,90 TL",
-      "asin": "B0F1DJZCP2",
-      "link": "https://www.amazon.com.tr/dp/B0F1DJZCP2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 05:22:30"
-    },
-    {
-      "title": "Rüzgâr Adımı Biliyor",
-      "satis": "58,00 TL",
-      "ind": "%77",
-      "eski": "251,58 TL",
-      "asin": "9750767497",
-      "link": "https://www.amazon.com.tr/dp/9750767497?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/91rjamM0cAL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 05:22:30"
     }
   ]
 }
