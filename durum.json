@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-13 18:11:39",
-  "toplam_paylasim": 1181,
+  "son_tarama": "2026-12-13 19:23:12",
+  "toplam_paylasim": 1190,
   "paylasilan_adet": 9,
   "bulunan_link": 15,
-  "durum": "ok",
-  "hatalar": [],
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-13 19:23:12",
+      "mesaj": "Gönderim hatası (B0FH7HDM6M): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 19:23:12",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 18:11:39",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +160,109 @@
       "zaman": "2026-12-12 02:51:56",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 01:48:09",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "FRIENDS OF ORKA Orijinal Acı Sos – 260g | Fermente Kırmızı Biberli, 9k Scoville",
+    "title": "Orret Home Kapı ve Pencere Fitili – 2,80 m x 2 (Toplam 5,6 m) Pimapen İzolasyon",
     "satis": "90,00 TL",
-    "ind": "%63",
-    "eski": "241,90 TL",
-    "asin": "B0FQC7NS56",
-    "link": "https://www.amazon.com.tr/dp/B0FQC7NS56?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61QFKGMGKCL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 18:11:39"
+    "ind": "%50",
+    "eski": "180,90 TL",
+    "asin": "B0FSXQK722",
+    "link": "https://www.amazon.com.tr/dp/B0FSXQK722?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-13 19:23:12"
   },
   "son_paylasimlar": [
+    {
+      "title": "Orret Home Kapı ve Pencere Fitili – 2,80 m x 2 (Toplam 5,6 m) Pimapen İzolasyon",
+      "satis": "90,00 TL",
+      "ind": "%50",
+      "eski": "180,90 TL",
+      "asin": "B0FSXQK722",
+      "link": "https://www.amazon.com.tr/dp/B0FSXQK722?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 19:23:12"
+    },
+    {
+      "title": "Serenk Modernist 9 parça Rendeli Çelik Karıştırma ve Saklama Kabı Seti | 18/10",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "989,90 TL",
+      "asin": "B0CB4996KN",
+      "link": "https://www.amazon.com.tr/dp/B0CB4996KN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 19:23:12"
+    },
+    {
+      "title": "Schwarzkopf Creme Supreme Full Kit 7-7 Sıcak Bakır X 2 Adet",
+      "satis": "92,00 TL",
+      "ind": "%85",
+      "eski": "623,92 TL",
+      "asin": "B0GPDLGC4F",
+      "link": "https://www.amazon.com.tr/dp/B0GPDLGC4F?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61O-3pEweZL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 19:23:12"
+    },
+    {
+      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
+      "satis": "66,00 TL",
+      "ind": "%94",
+      "eski": "1.168,66 TL",
+      "asin": "B0CS8KQ2ZL",
+      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 19:23:12"
+    },
+    {
+      "title": "Levi's 512 Slim Taper Erkek Jean Pantolon - Sta-Dark",
+      "satis": "90,00 TL",
+      "ind": "%96",
+      "eski": "2.349,90 TL",
+      "asin": "B0HCCWLCPD",
+      "link": "https://www.amazon.com.tr/dp/B0HCCWLCPD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51YnyXbiT3L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 19:23:12"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B0741ZWDSF",
+      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 19:23:12"
+    },
+    {
+      "title": "Camper Erkek Pelotas Soller Ayakkabı Beyaz 44 EU",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "3.798,52 TL",
+      "asin": "B0FH7HVTWJ",
+      "link": "https://www.amazon.com.tr/dp/B0FH7HVTWJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 19:23:12"
+    },
+    {
+      "title": "PAW Patrol Rescue Wheels - Superloop Tower, fırlatma ram…",
+      "satis": "91,00 TL",
+      "ind": "%99",
+      "eski": "6.459,91 TL",
+      "asin": "B0CSPKPTQ2",
+      "link": "https://www.amazon.com.tr/dp/B0CSPKPTQ2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 19:23:12"
+    },
+    {
+      "title": "Camper Erkek Pel K100937-023",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "3.798,52 TL",
+      "asin": "B0FH7J1W3H",
+      "link": "https://www.amazon.com.tr/dp/B0FH7J1W3H?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71Z+Z1rBG1L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 19:23:12"
+    },
     {
       "title": "FRIENDS OF ORKA Orijinal Acı Sos – 260g | Fermente Kırmızı Biberli, 9k Scoville",
       "satis": "90,00 TL",
@@ -377,96 +472,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H7WRD711?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-13 15:35:05"
-    },
-    {
-      "title": "Next Cine800S GoogleTV Projeksiyon",
-      "satis": "13.999,00 TL",
-      "ind": "%13",
-      "eski": "15.999,00 TL",
-      "asin": "B0GVXX7QLH",
-      "link": "https://www.amazon.com.tr/dp/B0GVXX7QLH?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wTlpqWNJL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Mavi Logo Baskılı Siyah Eşofman Takımı 6T10009-900",
-      "satis": "99,00 TL",
-      "ind": "%14",
-      "eski": "959,99 TL",
-      "asin": "B0HN4QVHK7",
-      "link": "https://www.amazon.com.tr/dp/B0HN4QVHK7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Razer Basilisk V3 Pro 35K - Chroma RGB ile Tamamen Özelleştirilebilir Kablosuz",
-      "satis": "5.000,00 TL",
-      "ind": "%18",
-      "eski": "6.080,00 TL",
-      "asin": "B0DDC9PPH6",
-      "link": "https://www.amazon.com.tr/dp/B0DDC9PPH6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71QGU-U1u9L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Eti Popkek Limonlu Kek 60 g x 24 Adet",
-      "satis": "72,00 TL",
-      "ind": "%20",
-      "eski": "342,72 TL",
-      "asin": "B092SZG71W",
-      "link": "https://www.amazon.com.tr/dp/B092SZG71W?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71YaczTkVAL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Carl Jung'un Gölge Okulu (İkinci Cilt) – Jungcu Bakış Açısıyla Astroloji, Simya",
-      "satis": "1.399,00 TL",
-      "ind": "%36",
-      "eski": "2.195,00 TL",
-      "asin": "6259307845",
-      "link": "https://www.amazon.com.tr/dp/6259307845?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61Z6eBSXZdL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Guess Kadın Sneaker, Beyaz",
-      "satis": "4.440,00 TL",
-      "ind": "%40",
-      "eski": "7.400,00 TL",
-      "asin": "B0HBFMN1QJ",
-      "link": "https://www.amazon.com.tr/dp/B0HBFMN1QJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/514MPOD2LrL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Splenda SPLENDA 300 Tablets 1 Paket(1 x 1 Stück)",
-      "satis": "75,00 TL",
-      "ind": "%82",
-      "eski": "425,75 TL",
-      "asin": "B08P66HHM1",
-      "link": "https://www.amazon.com.tr/dp/B08P66HHM1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Benetton Unisex Lacivert Okul Sırt Çantası 70415",
-      "satis": "99,00 TL",
-      "ind": "%91",
-      "eski": "1.079,99 TL",
-      "asin": "B0GW8WNY62",
-      "link": "https://www.amazon.com.tr/dp/B0GW8WNY62?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51nba+fizvL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Adidas TERREX ANYLANDER CF C Unisex Çocuk Spor Ayakkabı Düşük Bilekli (Futbol Dışı)",
-      "satis": "55,00 TL",
-      "ind": "%98",
-      "eski": "2.896,55 TL",
-      "asin": "B0FT2WY6H9",
-      "link": "https://www.amazon.com.tr/dp/B0FT2WY6H9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 14:25:32"
     }
   ]
 }
