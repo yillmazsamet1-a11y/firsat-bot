@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-13 19:23:12",
-  "toplam_paylasim": 1190,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-13 20:32:35",
+  "toplam_paylasim": 1196,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-13 19:23:12",
-      "mesaj": "Gönderim hatası (B0FH7HDM6M): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 20:32:35",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 19:23:12",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -155,24 +155,79 @@
       "zaman": "2026-12-12 04:06:35",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 02:51:56",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Orret Home Kapı ve Pencere Fitili – 2,80 m x 2 (Toplam 5,6 m) Pimapen İzolasyon",
-    "satis": "90,00 TL",
-    "ind": "%50",
-    "eski": "180,90 TL",
-    "asin": "B0FSXQK722",
-    "link": "https://www.amazon.com.tr/dp/B0FSXQK722?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-13 19:23:12"
+    "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
+    "satis": "74,00 TL",
+    "ind": "%26",
+    "eski": "246,74 TL",
+    "asin": "B0HG1VGHQQ",
+    "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51ehTzl6obL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 20:32:35"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
+      "satis": "74,00 TL",
+      "ind": "%26",
+      "eski": "246,74 TL",
+      "asin": "B0HG1VGHQQ",
+      "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51ehTzl6obL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 20:32:35"
+    },
+    {
+      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
+      "satis": "50,00 TL",
+      "ind": "%34",
+      "eski": "269,50 TL",
+      "asin": "B00E3FQZK2",
+      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 20:32:35"
+    },
+    {
+      "title": "Levi's 555 Relaxed Straight Erkek Jean Pantolon - Timeless Blues,Mavi 34/32",
+      "satis": "90,00 TL",
+      "ind": "%50",
+      "eski": "2.349,90 TL",
+      "asin": "B0HCCN1FTP",
+      "link": "https://www.amazon.com.tr/dp/B0HCCN1FTP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 20:32:35"
+    },
+    {
+      "title": "Bade Natural Aromaterapi Buhurdanlık No: 2 Altın",
+      "satis": "90,00 TL",
+      "ind": "%81",
+      "eski": "474,90 TL",
+      "asin": "B0CV19M2M6",
+      "link": "https://www.amazon.com.tr/dp/B0CV19M2M6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 20:32:35"
+    },
+    {
+      "title": "Yataş Taren Ranforce Çift Kişilik Nevresim Takımı - Gri 200 x 220",
+      "satis": "90,00 TL",
+      "ind": "%94",
+      "eski": "1.499,90 TL",
+      "asin": "B093R2VM4T",
+      "link": "https://www.amazon.com.tr/dp/B093R2VM4T?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81CyMy+RXoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 20:32:35"
+    },
+    {
+      "title": "Camper Kadın Brutus K400816-011",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "6.173,52 TL",
+      "asin": "B0GFGL2HSD",
+      "link": "https://www.amazon.com.tr/dp/B0GFGL2HSD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71IFnUIu1vL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 20:32:35"
+    },
     {
       "title": "Orret Home Kapı ve Pencere Fitili – 2,80 m x 2 (Toplam 5,6 m) Pimapen İzolasyon",
       "satis": "90,00 TL",
@@ -412,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HNNVKRX4?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/511-fvZB0lL._AC_SR480,440_.jpg",
       "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "Camper Erkek Runner Four Ayakkabı Siyah 41 EU",
-      "satis": "98,00 TL",
-      "ind": "%98",
-      "eski": "4.700,98 TL",
-      "asin": "B0DQWQP9G4",
-      "link": "https://www.amazon.com.tr/dp/B0DQWQP9G4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "Pierre Cardin Erkek Mont 50310161-VR255",
-      "satis": "66,00 TL",
-      "ind": "%98",
-      "eski": "3.399,66 TL",
-      "asin": "B0HDCGJMGW",
-      "link": "https://www.amazon.com.tr/dp/B0HDCGJMGW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71i3Op01r5L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "Camper Chasis Sport Erkek Bot Kahverengi 40",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B08378RW8P",
-      "link": "https://www.amazon.com.tr/dp/B08378RW8P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "Puma Velophasis GlamAthletics Sneaker, 400451-01",
-      "satis": "50,00 TL",
-      "ind": "%99",
-      "eski": "3.999,50 TL",
-      "asin": "B0H75YW8SJ",
-      "link": "https://www.amazon.com.tr/dp/B0H75YW8SJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61vJJHi2-jL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "Skechers 150572 GYPK Spor Ayakkabı, Gri",
-      "satis": "50,00 TL",
-      "ind": "%23",
-      "eski": "2.499,50 TL",
-      "asin": "B0GNQTSY1D",
-      "link": "https://www.amazon.com.tr/dp/B0GNQTSY1D?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61jrbPkWR-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 15:35:05"
-    },
-    {
-      "title": "Hawk Gaming HK550 Hall Effect Manyetik Switch Rapid Trigger…",
-      "satis": "2.999,00 TL",
-      "ind": "%25",
-      "eski": "3.999,00 TL",
-      "asin": "B0H7WRD711",
-      "link": "https://www.amazon.com.tr/dp/B0H7WRD711?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 15:35:05"
     }
   ]
 }
