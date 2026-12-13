@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 17:03:03",
-  "toplam_paylasim": 1172,
-  "paylasilan_adet": 10,
+  "son_tarama": "2026-12-13 18:11:39",
+  "toplam_paylasim": 1181,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 18:11:39",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 17:03:03",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-12 01:48:09",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 00:42:42",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Puma Rs Surge Vibrant Unisex Yetişkin Sneaker, 44, 40432801, Yeşil, Unisex Yetişkin",
-    "satis": "50,00 TL",
-    "ind": "%23",
-    "eski": "4.699,50 TL",
-    "asin": "B0HCZ3ZJML",
-    "link": "https://www.amazon.com.tr/dp/B0HCZ3ZJML?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-13 17:03:03"
+    "title": "FRIENDS OF ORKA Orijinal Acı Sos – 260g | Fermente Kırmızı Biberli, 9k Scoville",
+    "satis": "90,00 TL",
+    "ind": "%63",
+    "eski": "241,90 TL",
+    "asin": "B0FQC7NS56",
+    "link": "https://www.amazon.com.tr/dp/B0FQC7NS56?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61QFKGMGKCL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 18:11:39"
   },
   "son_paylasimlar": [
+    {
+      "title": "FRIENDS OF ORKA Orijinal Acı Sos – 260g | Fermente Kırmızı Biberli, 9k Scoville",
+      "satis": "90,00 TL",
+      "ind": "%63",
+      "eski": "241,90 TL",
+      "asin": "B0FQC7NS56",
+      "link": "https://www.amazon.com.tr/dp/B0FQC7NS56?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61QFKGMGKCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 18:11:39"
+    },
+    {
+      "title": "Moliendo Colombia Supremo Huila Yöresel Kahve (Çekirdek) 1000 g",
+      "satis": "90,00 TL",
+      "ind": "%93",
+      "eski": "1.285,90 TL",
+      "asin": "B09S6PM7V5",
+      "link": "https://www.amazon.com.tr/dp/B09S6PM7V5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 18:11:39"
+    },
+    {
+      "title": "Puma Morphic Retro Erkek Sneaker Ayakkabı, Beyaz, 37,5 Beden",
+      "satis": "76,00 TL",
+      "ind": "%98",
+      "eski": "3.242,76 TL",
+      "asin": "B0HCP8S1HS",
+      "link": "https://www.amazon.com.tr/dp/B0HCP8S1HS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 18:11:39"
+    },
+    {
+      "title": "Camper Kadın Kor K201799-009",
+      "satis": "73,00 TL",
+      "ind": "%98",
+      "eski": "4.439,73 TL",
+      "asin": "B0GFG973BD",
+      "link": "https://www.amazon.com.tr/dp/B0GFG973BD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 18:11:39"
+    },
+    {
+      "title": "Camper Kadın Iman K200685-034",
+      "satis": "62,00 TL",
+      "ind": "%98",
+      "eski": "3.418,62 TL",
+      "asin": "B0FJW4WCKY",
+      "link": "https://www.amazon.com.tr/dp/B0FJW4WCKY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 18:11:39"
+    },
+    {
+      "title": "Camper Kadın Peu K400870-002",
+      "satis": "73,00 TL",
+      "ind": "%99",
+      "eski": "6.529,73 TL",
+      "asin": "B0GFGCVHS2",
+      "link": "https://www.amazon.com.tr/dp/B0GFGCVHS2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 18:11:39"
+    },
+    {
+      "title": "Camper C-Runner K21 Ayakkabı Erkek Gri 41",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "5.223,52 TL",
+      "asin": "B0029U2G24",
+      "link": "https://www.amazon.com.tr/dp/B0029U2G24?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 18:11:39"
+    },
+    {
+      "title": "Shure SM58 Pro XLR Dynamic Microphone - Professional Studio & Live Performance",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "8.435,90 TL",
+      "asin": "B0D3SCZWFJ",
+      "link": "https://www.amazon.com.tr/dp/B0D3SCZWFJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61t2iQbS8-L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 18:11:39"
+    },
+    {
+      "title": "Salomon X Ultra 5 Gtx® Yürüyüş AyakkabısıKadın | Yürüyüş Ayakkabıları",
+      "satis": "99,00 TL",
+      "ind": "%99",
+      "eski": "10.148,99 TL",
+      "asin": "B0D8263PXD",
+      "link": "https://www.amazon.com.tr/dp/B0D8263PXD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71dC3cNK9bL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 18:11:39"
+    },
     {
       "title": "Puma Rs Surge Vibrant Unisex Yetişkin Sneaker, 44, 40432801, Yeşil, Unisex Yetişkin",
       "satis": "50,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FT2WY6H9?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Camper Chasis Erkek Ayakkabı Siyah 40",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B07P6M9J75",
-      "link": "https://www.amazon.com.tr/dp/B07P6M9J75?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Calitte Typer X TP Oyuncu Koltuğu Terletmeyen Özel Kumaş Gaming Koltuk (Siyah)",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "7.879,90 TL",
-      "asin": "B0GQQK5M82",
-      "link": "https://www.amazon.com.tr/dp/B0GQQK5M82?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51IV0pNVJpL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 14:25:32"
-    },
-    {
-      "title": "Bigghome Çift Taraflı Kilim 120 * 180 cm SA26EK",
-      "satis": "90,00 TL",
-      "ind": "%42",
-      "eski": "753,90 TL",
-      "asin": "B0HL8J4NQ7",
-      "link": "https://www.amazon.com.tr/dp/B0HL8J4NQ7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 13:02:29"
-    },
-    {
-      "title": "Moliendo Finest Coffee Kapsül No:10 Nespresso Uyumlu Alüminyum Kapsül 10 Adet",
-      "satis": "90,00 TL",
-      "ind": "%52",
-      "eski": "187,90 TL",
-      "asin": "B0BG5CN9J2",
-      "link": "https://www.amazon.com.tr/dp/B0BG5CN9J2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 13:02:29"
-    },
-    {
-      "title": "Orret Home 5 Bıçaklı Paslanmaz Çelik Sebze Makası – Mutfak Makası, Maydanoz, Soğan",
-      "satis": "90,00 TL",
-      "ind": "%65",
-      "eski": "258,90 TL",
-      "asin": "B0GKP5ZM2S",
-      "link": "https://www.amazon.com.tr/dp/B0GKP5ZM2S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 13:02:29"
-    },
-    {
-      "title": "Tchibo Espresso Intense Aroma 30 Adet Kapsül Kahve",
-      "satis": "90,00 TL",
-      "ind": "%85",
-      "eski": "599,90 TL",
-      "asin": "B08NYN31GF",
-      "link": "https://www.amazon.com.tr/dp/B08NYN31GF?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61Eapm1QheL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 13:02:29"
-    },
-    {
-      "title": "Robeve Fulltech PRIME 8’li Akım Korumalı Kule Priz 3680W - PD 20W, 1050J Koruma, 2",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.199,90 TL",
-      "asin": "B0HJFT42NC",
-      "link": "https://www.amazon.com.tr/dp/B0HJFT42NC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 13:02:29"
-    },
-    {
-      "title": "Xiaomi Sound Pocket S28D 5W IP67 Taşınabilir Bluetooth Hoparlör, Yavru Ağzı",
-      "satis": "70,00 TL",
-      "ind": "%92",
-      "eski": "848,70 TL",
-      "asin": "B0FN7XC2J7",
-      "link": "https://www.amazon.com.tr/dp/B0FN7XC2J7?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61J8L+FoMpL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 13:02:29"
-    },
-    {
-      "title": "Kahverengi Kapüşonlu Kapitone Mont 50297299 VR015",
-      "satis": "66,00 TL",
-      "ind": "%97",
-      "eski": "2.549,66 TL",
-      "asin": "B0HCPV7CX9",
-      "link": "https://www.amazon.com.tr/dp/B0HCPV7CX9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 13:02:29"
     }
   ]
 }
