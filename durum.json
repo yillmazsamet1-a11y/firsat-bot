@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 20:32:35",
-  "toplam_paylasim": 1196,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-13 21:29:50",
+  "toplam_paylasim": 1203,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 21:29:50",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 20:32:35",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-12 05:55:53",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 04:06:35",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
-    "satis": "74,00 TL",
-    "ind": "%26",
-    "eski": "246,74 TL",
-    "asin": "B0HG1VGHQQ",
-    "link": "https://www.amazon.com.tr/dp/B0HG1VGHQQ?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51ehTzl6obL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 20:32:35"
+    "title": "Anker Şarj Cihazı, 100W Maksimum Güç, Kompakt, 3 Bağlantı Noktalı, GaN USB-C Şarj",
+    "satis": "3.674,00 TL",
+    "ind": "%18",
+    "eski": "4.499,00 TL",
+    "asin": "B0FG77P8RR",
+    "link": "https://www.amazon.com.tr/dp/B0FG77P8RR?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71Em4cJEZEL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 21:29:50"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anker Şarj Cihazı, 100W Maksimum Güç, Kompakt, 3 Bağlantı Noktalı, GaN USB-C Şarj",
+      "satis": "3.674,00 TL",
+      "ind": "%18",
+      "eski": "4.499,00 TL",
+      "asin": "B0FG77P8RR",
+      "link": "https://www.amazon.com.tr/dp/B0FG77P8RR?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71Em4cJEZEL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 21:29:50"
+    },
+    {
+      "title": "Mim and More Salted Caramel Coffee - Tuzlu Karamel Aromalı Kahve Filtre Kahve, 200 Gr",
+      "satis": "199,00 TL",
+      "ind": "%20",
+      "eski": "249,00 TL",
+      "asin": "B0DKP1ZC9X",
+      "link": "https://www.amazon.com.tr/dp/B0DKP1ZC9X?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/615Nbsy80fL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 21:29:50"
+    },
+    {
+      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
+      "satis": "7.599,00 TL",
+      "ind": "%21",
+      "eski": "9.595,84 TL",
+      "asin": "B004V3Q1ZA",
+      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/411O1Z+leML._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 21:29:50"
+    },
+    {
+      "title": "Guess Fellini Kadın Bot FLFFEIELE10, 37",
+      "satis": "6.120,00 TL",
+      "ind": "%35",
+      "eski": "9.400,00 TL",
+      "asin": "B0HBCCP2RG",
+      "link": "https://www.amazon.com.tr/dp/B0HBCCP2RG?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61BKMgkAihL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 21:29:50"
+    },
+    {
+      "title": "4’lü Valiz Seti Büyük + Orta + Kabin Boy + Makyaj ABS Geniş Hacimli Dayanıklı 4",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "3.704,99 TL",
+      "asin": "B0GVKSS6PR",
+      "link": "https://www.amazon.com.tr/dp/B0GVKSS6PR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 21:29:50"
+    },
+    {
+      "title": "CAMPER Kadın Runner K21 Ayakkabı,Beyaz, 36",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "5.223,52 TL",
+      "asin": "B09ZVKC67K",
+      "link": "https://www.amazon.com.tr/dp/B09ZVKC67K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 21:29:50"
+    },
+    {
+      "title": "CAMPER Kadın TWS Sandalet",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "5.498,50 TL",
+      "asin": "B0FH7J8NP4",
+      "link": "https://www.amazon.com.tr/dp/B0FH7J8NP4?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71UaVfbw-WL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 21:29:50"
+    },
     {
       "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
       "satis": "74,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0D3SCZWFJ?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61t2iQbS8-L._AC_SR480,440_.jpg",
       "zaman": "2026-12-13 18:11:39"
-    },
-    {
-      "title": "Salomon X Ultra 5 Gtx® Yürüyüş AyakkabısıKadın | Yürüyüş Ayakkabıları",
-      "satis": "99,00 TL",
-      "ind": "%99",
-      "eski": "10.148,99 TL",
-      "asin": "B0D8263PXD",
-      "link": "https://www.amazon.com.tr/dp/B0D8263PXD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71dC3cNK9bL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 18:11:39"
-    },
-    {
-      "title": "Puma Rs Surge Vibrant Unisex Yetişkin Sneaker, 44, 40432801, Yeşil, Unisex Yetişkin",
-      "satis": "50,00 TL",
-      "ind": "%23",
-      "eski": "4.699,50 TL",
-      "asin": "B0HCZ3ZJML",
-      "link": "https://www.amazon.com.tr/dp/B0HCZ3ZJML?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "Bref Power Aktiv Okyanus Kokulu Tuvalet Bloğu 10 Adet İkili Paket",
-      "satis": "53,00 TL",
-      "ind": "%33",
-      "eski": "709,53 TL",
-      "asin": "B0GPDK32MV",
-      "link": "https://www.amazon.com.tr/dp/B0GPDK32MV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "yayla Koçbaşı Nohut, 2 kg",
-      "satis": "81,00 TL",
-      "ind": "%43",
-      "eski": "230,81 TL",
-      "asin": "B07SRM4FMX",
-      "link": "https://www.amazon.com.tr/dp/B07SRM4FMX?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51A1I6ZJZeL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "Puma Velophasis GlamAthletics Sneaker, 39, 400451-01, Gri, Kadın",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "3.999,50 TL",
-      "asin": "B0H75SD655",
-      "link": "https://www.amazon.com.tr/dp/B0H75SD655?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "OBEV Taşınabilir Laptop Stant Bilgisayar Stant Notebook Stan…",
-      "satis": "90,00 TL",
-      "ind": "%59",
-      "eski": "219,90 TL",
-      "asin": "B0BHHTZD6R",
-      "link": "https://www.amazon.com.tr/dp/B0BHHTZD6R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 17:03:03"
-    },
-    {
-      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 8077",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.820,99 TL",
-      "asin": "B0HNNVKRX4",
-      "link": "https://www.amazon.com.tr/dp/B0HNNVKRX4?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/511-fvZB0lL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 17:03:03"
     }
   ]
 }
