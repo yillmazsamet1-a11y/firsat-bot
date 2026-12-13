@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 21:29:50",
-  "toplam_paylasim": 1203,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-13 22:51:54",
+  "toplam_paylasim": 1207,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 22:51:54",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 21:29:50",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-12 07:32:47",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 05:55:53",
-      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Anker Şarj Cihazı, 100W Maksimum Güç, Kompakt, 3 Bağlantı Noktalı, GaN USB-C Şarj",
-    "satis": "3.674,00 TL",
-    "ind": "%18",
-    "eski": "4.499,00 TL",
-    "asin": "B0FG77P8RR",
-    "link": "https://www.amazon.com.tr/dp/B0FG77P8RR?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71Em4cJEZEL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 21:29:50"
+    "title": "Adidas Adıdas Swıtch Move U Unisex Yetişkin Spor Ayakkabı, Mavi, 41.3333333333333",
+    "satis": "1.899,00 TL",
+    "ind": "%50",
+    "eski": "3.799,00 TL",
+    "asin": "B0C3WKTLL7",
+    "link": "https://www.amazon.com.tr/dp/B0C3WKTLL7?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-13 22:51:54"
   },
   "son_paylasimlar": [
+    {
+      "title": "Adidas Adıdas Swıtch Move U Unisex Yetişkin Spor Ayakkabı, Mavi, 41.3333333333333",
+      "satis": "1.899,00 TL",
+      "ind": "%50",
+      "eski": "3.799,00 TL",
+      "asin": "B0C3WKTLL7",
+      "link": "https://www.amazon.com.tr/dp/B0C3WKTLL7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 22:51:54"
+    },
+    {
+      "title": "VICHYIE 20'si 1 Arada Klavye ve Kulaklık Temizleme Seti - AirPods 1/2/3/Pro, PC",
+      "satis": "90,00 TL",
+      "ind": "%77",
+      "eski": "388,90 TL",
+      "asin": "B0CH9ZQ459",
+      "link": "https://www.amazon.com.tr/dp/B0CH9ZQ459?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 22:51:54"
+    },
+    {
+      "title": "Camper Kadın TWS Ayakkabı Beyaz 36 EU",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "5.223,52 TL",
+      "asin": "B0FH7G4PRS",
+      "link": "https://www.amazon.com.tr/dp/B0FH7G4PRS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 22:51:54"
+    },
+    {
+      "title": "Camper Erkek Peu K101114-001",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B0GFGMJT8N",
+      "link": "https://www.amazon.com.tr/dp/B0GFGMJT8N?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71LRDpw293L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 22:51:54"
+    },
     {
       "title": "Anker Şarj Cihazı, 100W Maksimum Güç, Kompakt, 3 Bağlantı Noktalı, GaN USB-C Şarj",
       "satis": "3.674,00 TL",
@@ -426,46 +466,6 @@
       "asin": "B0GFG973BD",
       "link": "https://www.amazon.com.tr/dp/B0GFG973BD?tag=anlikiindirim-21",
       "img": "",
-      "zaman": "2026-12-13 18:11:39"
-    },
-    {
-      "title": "Camper Kadın Iman K200685-034",
-      "satis": "62,00 TL",
-      "ind": "%98",
-      "eski": "3.418,62 TL",
-      "asin": "B0FJW4WCKY",
-      "link": "https://www.amazon.com.tr/dp/B0FJW4WCKY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 18:11:39"
-    },
-    {
-      "title": "Camper Kadın Peu K400870-002",
-      "satis": "73,00 TL",
-      "ind": "%99",
-      "eski": "6.529,73 TL",
-      "asin": "B0GFGCVHS2",
-      "link": "https://www.amazon.com.tr/dp/B0GFGCVHS2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 18:11:39"
-    },
-    {
-      "title": "Camper C-Runner K21 Ayakkabı Erkek Gri 41",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "5.223,52 TL",
-      "asin": "B0029U2G24",
-      "link": "https://www.amazon.com.tr/dp/B0029U2G24?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 18:11:39"
-    },
-    {
-      "title": "Shure SM58 Pro XLR Dynamic Microphone - Professional Studio & Live Performance",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "8.435,90 TL",
-      "asin": "B0D3SCZWFJ",
-      "link": "https://www.amazon.com.tr/dp/B0D3SCZWFJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61t2iQbS8-L._AC_SR480,440_.jpg",
       "zaman": "2026-12-13 18:11:39"
     }
   ]
