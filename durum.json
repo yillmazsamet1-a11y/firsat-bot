@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 13:02:29",
-  "toplam_paylasim": 1149,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-13 14:25:32",
+  "toplam_paylasim": 1160,
+  "paylasilan_adet": 11,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 14:25:32",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 13:02:29",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-11 22:01:17",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 20:51:45",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bigghome Çift Taraflı Kilim 120 * 180 cm SA26EK",
-    "satis": "90,00 TL",
-    "ind": "%42",
-    "eski": "753,90 TL",
-    "asin": "B0HL8J4NQ7",
-    "link": "https://www.amazon.com.tr/dp/B0HL8J4NQ7?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-13 13:02:29"
+    "title": "Next Cine800S GoogleTV Projeksiyon",
+    "satis": "13.999,00 TL",
+    "ind": "%13",
+    "eski": "15.999,00 TL",
+    "asin": "B0GVXX7QLH",
+    "link": "https://www.amazon.com.tr/dp/B0GVXX7QLH?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51wTlpqWNJL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 14:25:32"
   },
   "son_paylasimlar": [
+    {
+      "title": "Next Cine800S GoogleTV Projeksiyon",
+      "satis": "13.999,00 TL",
+      "ind": "%13",
+      "eski": "15.999,00 TL",
+      "asin": "B0GVXX7QLH",
+      "link": "https://www.amazon.com.tr/dp/B0GVXX7QLH?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51wTlpqWNJL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Mavi Logo Baskılı Siyah Eşofman Takımı 6T10009-900",
+      "satis": "99,00 TL",
+      "ind": "%14",
+      "eski": "959,99 TL",
+      "asin": "B0HN4QVHK7",
+      "link": "https://www.amazon.com.tr/dp/B0HN4QVHK7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Razer Basilisk V3 Pro 35K - Chroma RGB ile Tamamen Özelleştirilebilir Kablosuz",
+      "satis": "5.000,00 TL",
+      "ind": "%18",
+      "eski": "6.080,00 TL",
+      "asin": "B0DDC9PPH6",
+      "link": "https://www.amazon.com.tr/dp/B0DDC9PPH6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71QGU-U1u9L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Eti Popkek Limonlu Kek 60 g x 24 Adet",
+      "satis": "72,00 TL",
+      "ind": "%20",
+      "eski": "342,72 TL",
+      "asin": "B092SZG71W",
+      "link": "https://www.amazon.com.tr/dp/B092SZG71W?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71YaczTkVAL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Carl Jung'un Gölge Okulu (İkinci Cilt) – Jungcu Bakış Açısıyla Astroloji, Simya",
+      "satis": "1.399,00 TL",
+      "ind": "%36",
+      "eski": "2.195,00 TL",
+      "asin": "6259307845",
+      "link": "https://www.amazon.com.tr/dp/6259307845?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61Z6eBSXZdL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Guess Kadın Sneaker, Beyaz",
+      "satis": "4.440,00 TL",
+      "ind": "%40",
+      "eski": "7.400,00 TL",
+      "asin": "B0HBFMN1QJ",
+      "link": "https://www.amazon.com.tr/dp/B0HBFMN1QJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/514MPOD2LrL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Splenda SPLENDA 300 Tablets 1 Paket(1 x 1 Stück)",
+      "satis": "75,00 TL",
+      "ind": "%82",
+      "eski": "425,75 TL",
+      "asin": "B08P66HHM1",
+      "link": "https://www.amazon.com.tr/dp/B08P66HHM1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Benetton Unisex Lacivert Okul Sırt Çantası 70415",
+      "satis": "99,00 TL",
+      "ind": "%91",
+      "eski": "1.079,99 TL",
+      "asin": "B0GW8WNY62",
+      "link": "https://www.amazon.com.tr/dp/B0GW8WNY62?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51nba+fizvL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Adidas TERREX ANYLANDER CF C Unisex Çocuk Spor Ayakkabı Düşük Bilekli (Futbol Dışı)",
+      "satis": "55,00 TL",
+      "ind": "%98",
+      "eski": "2.896,55 TL",
+      "asin": "B0FT2WY6H9",
+      "link": "https://www.amazon.com.tr/dp/B0FT2WY6H9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Camper Chasis Erkek Ayakkabı Siyah 40",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B07P6M9J75",
+      "link": "https://www.amazon.com.tr/dp/B07P6M9J75?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 14:25:32"
+    },
+    {
+      "title": "Calitte Typer X TP Oyuncu Koltuğu Terletmeyen Özel Kumaş Gaming Koltuk (Siyah)",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "7.879,90 TL",
+      "asin": "B0GQQK5M82",
+      "link": "https://www.amazon.com.tr/dp/B0GQQK5M82?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51IV0pNVJpL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 14:25:32"
+    },
     {
       "title": "Bigghome Çift Taraflı Kilim 120 * 180 cm SA26EK",
       "satis": "90,00 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HBW86BHG?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-13 09:22:15"
-    },
-    {
-      "title": "Proline Aktif Karbon Granüllü & Aktif Karbon Formüllü Bentonit Kedi Kumu 6 Litre",
-      "satis": "67,00 TL",
-      "ind": "%68",
-      "eski": "206,67 TL",
-      "asin": "B0HCBG2QM1",
-      "link": "https://www.amazon.com.tr/dp/B0HCBG2QM1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 09:22:15"
-    },
-    {
-      "title": "Busstier Güneş Enerjili Sensörlü Solar LED Lamba 72 LED Hareket Algılayıcılı Dış",
-      "satis": "90,00 TL",
-      "ind": "%75",
-      "eski": "358,90 TL",
-      "asin": "B0F88TJ5PD",
-      "link": "https://www.amazon.com.tr/dp/B0F88TJ5PD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 09:22:15"
-    },
-    {
-      "title": "DeFacto Triko Uzun Kollu Tulum Kız Bebek Yenidoğan F3225A525WN",
-      "satis": "64,00 TL",
-      "ind": "%81",
-      "eski": "330,64 TL",
-      "asin": "B0HBXNYPNP",
-      "link": "https://www.amazon.com.tr/dp/B0HBXNYPNP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 09:22:15"
-    },
-    {
-      "title": "NEREZE 925 Ayar Aquamarin Taşlı Çiçek Kadın Gümüş Kolye",
-      "satis": "93,00 TL",
-      "ind": "%84",
-      "eski": "580,93 TL",
-      "asin": "B0CM3JV8KW",
-      "link": "https://www.amazon.com.tr/dp/B0CM3JV8KW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 09:22:15"
-    },
-    {
-      "title": "Pixel Neon LED 5 Metre Şerit Seti, USB 5V Akıllı RGB Pixel Şerit Led, Mobil Uygulama",
-      "satis": "75,00 TL",
-      "ind": "%90",
-      "eski": "760,75 TL",
-      "asin": "B0GP1D2L2P",
-      "link": "https://www.amazon.com.tr/dp/B0GP1D2L2P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 09:22:15"
-    },
-    {
-      "title": "303107N LVMT UNICORN DREAMS SANDAL-DREAMY UNICORNS BEBEK SPOR AYAKKABI",
-      "satis": "60,00 TL",
-      "ind": "%20",
-      "eski": "1.479,60 TL",
-      "asin": "B0DJ1V4833",
-      "link": "https://www.amazon.com.tr/dp/B0DJ1V4833?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71ILVsYt-1L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "Ultra 6 Play+ Fg/Ag Erkek Mavi Futbol Krampon 10854801",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "2.849,50 TL",
-      "asin": "B0FB667NWX",
-      "link": "https://www.amazon.com.tr/dp/B0FB667NWX?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71k2KsGC2UL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "PUMA King is Ayak Bileği Dizliği",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "649,50 TL",
-      "asin": "B0DDY8Q5T9",
-      "link": "https://www.amazon.com.tr/dp/B0DDY8Q5T9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81SsfXAQuwL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "ROBEVE Tablet Standı 360 Derece Dönebilen Tablet Stand…",
-      "satis": "90,00 TL",
-      "ind": "%62",
-      "eski": "235,90 TL",
-      "asin": "B0H1S3ZHD3",
-      "link": "https://www.amazon.com.tr/dp/B0H1S3ZHD3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "Busstier Motosiklet Kilidi 22 x 1500 mm Zincirli Anahtarlı Çelik Kablo Oxford",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "448,90 TL",
-      "asin": "B0FMP557D2",
-      "link": "https://www.amazon.com.tr/dp/B0FMP557D2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 07:12:00"
-    },
-    {
-      "title": "AEE® 2 Adet Tek Kişilik Pamuklu Lastikli Çarşaf Ve Yastık Kılıfı Seti Nevresim",
-      "satis": "99,00 TL",
-      "ind": "%80",
-      "eski": "499,99 TL",
-      "asin": "B0DV5L2JN7",
-      "link": "https://www.amazon.com.tr/dp/B0DV5L2JN7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 07:12:00"
     }
   ]
 }
