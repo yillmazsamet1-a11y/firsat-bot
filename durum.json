@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 07:12:00",
-  "toplam_paylasim": 1125,
-  "paylasilan_adet": 10,
+  "son_tarama": "2026-12-13 09:22:15",
+  "toplam_paylasim": 1133,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 09:22:15",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 07:12:00",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-11 17:37:59",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 15:49:59",
-      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "303107N LVMT UNICORN DREAMS SANDAL-DREAMY UNICORNS BEBEK SPOR AYAKKABI",
-    "satis": "60,00 TL",
-    "ind": "%20",
-    "eski": "1.479,60 TL",
-    "asin": "B0DJ1V4833",
-    "link": "https://www.amazon.com.tr/dp/B0DJ1V4833?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71ILVsYt-1L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 07:12:00"
+    "title": "Anker 140W USB-C Şarj Cihazı, 4 Bağlantı Noktalı, Çoklu Cihaz Hızlı Şarj Gücü",
+    "satis": "3.899,00 TL",
+    "ind": "%22",
+    "eski": "4.999,00 TL",
+    "asin": "B0DK5FTVPK",
+    "link": "https://www.amazon.com.tr/dp/B0DK5FTVPK?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61e5h9++8wL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 09:22:15"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anker 140W USB-C Şarj Cihazı, 4 Bağlantı Noktalı, Çoklu Cihaz Hızlı Şarj Gücü",
+      "satis": "3.899,00 TL",
+      "ind": "%22",
+      "eski": "4.999,00 TL",
+      "asin": "B0DK5FTVPK",
+      "link": "https://www.amazon.com.tr/dp/B0DK5FTVPK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61e5h9++8wL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 09:22:15"
+    },
+    {
+      "title": "DeFacto Kadın 5'li Pamuklu Uzun Çorap F5602AXNS",
+      "satis": "63,00 TL",
+      "ind": "%34",
+      "eski": "232,63 TL",
+      "asin": "B0HBXLJXZ3",
+      "link": "https://www.amazon.com.tr/dp/B0HBXLJXZ3?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71rNV8zeBZL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 09:22:15"
+    },
+    {
+      "title": "AhSen Apple iPhone 11 Pro Max/XS Max İle Uyumlu Hayalet…",
+      "satis": "91,00 TL",
+      "ind": "%49",
+      "eski": "179,91 TL",
+      "asin": "B0HBW86BHG",
+      "link": "https://www.amazon.com.tr/dp/B0HBW86BHG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 09:22:15"
+    },
+    {
+      "title": "Proline Aktif Karbon Granüllü & Aktif Karbon Formüllü Bentonit Kedi Kumu 6 Litre",
+      "satis": "67,00 TL",
+      "ind": "%68",
+      "eski": "206,67 TL",
+      "asin": "B0HCBG2QM1",
+      "link": "https://www.amazon.com.tr/dp/B0HCBG2QM1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 09:22:15"
+    },
+    {
+      "title": "Busstier Güneş Enerjili Sensörlü Solar LED Lamba 72 LED Hareket Algılayıcılı Dış",
+      "satis": "90,00 TL",
+      "ind": "%75",
+      "eski": "358,90 TL",
+      "asin": "B0F88TJ5PD",
+      "link": "https://www.amazon.com.tr/dp/B0F88TJ5PD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 09:22:15"
+    },
+    {
+      "title": "DeFacto Triko Uzun Kollu Tulum Kız Bebek Yenidoğan F3225A525WN",
+      "satis": "64,00 TL",
+      "ind": "%81",
+      "eski": "330,64 TL",
+      "asin": "B0HBXNYPNP",
+      "link": "https://www.amazon.com.tr/dp/B0HBXNYPNP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 09:22:15"
+    },
+    {
+      "title": "NEREZE 925 Ayar Aquamarin Taşlı Çiçek Kadın Gümüş Kolye",
+      "satis": "93,00 TL",
+      "ind": "%84",
+      "eski": "580,93 TL",
+      "asin": "B0CM3JV8KW",
+      "link": "https://www.amazon.com.tr/dp/B0CM3JV8KW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 09:22:15"
+    },
+    {
+      "title": "Pixel Neon LED 5 Metre Şerit Seti, USB 5V Akıllı RGB Pixel Şerit Led, Mobil Uygulama",
+      "satis": "75,00 TL",
+      "ind": "%90",
+      "eski": "760,75 TL",
+      "asin": "B0GP1D2L2P",
+      "link": "https://www.amazon.com.tr/dp/B0GP1D2L2P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 09:22:15"
+    },
     {
       "title": "303107N LVMT UNICORN DREAMS SANDAL-DREAMY UNICORNS BEBEK SPOR AYAKKABI",
       "satis": "60,00 TL",
@@ -386,86 +466,6 @@
       "asin": "B0F66LNB8D",
       "link": "https://www.amazon.com.tr/dp/B0F66LNB8D?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61Z1Qfxu-hL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 02:23:16"
-    },
-    {
-      "title": "Milan Classic Denim Indigo Mavisi Jean Pantolon 00810A1722",
-      "satis": "99,00 TL",
-      "ind": "%85",
-      "eski": "671,99 TL",
-      "asin": "B0GBXCN6ZM",
-      "link": "https://www.amazon.com.tr/dp/B0GBXCN6ZM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61cywMlyRcL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 02:23:16"
-    },
-    {
-      "title": "2’li Valiz Seti Büyük + Orta Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker Siyah 1081",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.534,99 TL",
-      "asin": "B0DP7Q7LK7",
-      "link": "https://www.amazon.com.tr/dp/B0DP7Q7LK7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 02:23:16"
-    },
-    {
-      "title": "Hardline Pro Gainer Karbonhidrat Tozu - Muz Aromalı, 5000 Gr",
-      "satis": "65,00 TL",
-      "ind": "%98",
-      "eski": "3.373,65 TL",
-      "asin": "B07JDDV5Y8",
-      "link": "https://www.amazon.com.tr/dp/B07JDDV5Y8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 02:23:16"
-    },
-    {
-      "title": "Lumberjack Lead 3 PR Kadın Bot Siyah 36",
-      "satis": "73,00 TL",
-      "ind": "%98",
-      "eski": "3.135,73 TL",
-      "asin": "B0CH8PRLHP",
-      "link": "https://www.amazon.com.tr/dp/B0CH8PRLHP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 02:23:16"
-    },
-    {
-      "title": "PUMA Ca Luxe Fuzzy Unisex Gri Spor Ayakkabı,01-Gri 36",
-      "satis": "60,00 TL",
-      "ind": "%98",
-      "eski": "3.199,60 TL",
-      "asin": "B0GXVWYGNL",
-      "link": "https://www.amazon.com.tr/dp/B0GXVWYGNL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 02:23:16"
-    },
-    {
-      "title": "PUMA Ca Luxe Fuzzy Unisex Kahverengi Spor Ayakkabı",
-      "satis": "60,00 TL",
-      "ind": "%98",
-      "eski": "3.199,60 TL",
-      "asin": "B0GXWCYGYV",
-      "link": "https://www.amazon.com.tr/dp/B0GXWCYGYV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61403jlajTL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 02:23:16"
-    },
-    {
-      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Beyaz-003, 43 EU",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "5.223,52 TL",
-      "asin": "B09ZVJXC8H",
-      "link": "https://www.amazon.com.tr/dp/B09ZVJXC8H?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 02:23:16"
-    },
-    {
-      "title": "CAMPER Erkek Chasis Sport Deri Bilekli Bot, Siyah, 41",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.748,52 TL",
-      "asin": "B07NZCS7T5",
-      "link": "https://www.amazon.com.tr/dp/B07NZCS7T5?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-13 02:23:16"
     }
   ]
