@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-13 15:35:05",
-  "toplam_paylasim": 1162,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-13 17:03:03",
+  "toplam_paylasim": 1172,
+  "paylasilan_adet": 10,
   "bulunan_link": 15,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-13 15:35:05",
-      "mesaj": "Gönderim hatası (B0GVKSS6PR): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 17:03:03",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 15:35:05",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -155,24 +155,119 @@
       "zaman": "2026-12-12 00:42:42",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 23:31:44",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Skechers 150572 GYPK Spor Ayakkabı, Gri",
+    "title": "Puma Rs Surge Vibrant Unisex Yetişkin Sneaker, 44, 40432801, Yeşil, Unisex Yetişkin",
     "satis": "50,00 TL",
     "ind": "%23",
-    "eski": "2.499,50 TL",
-    "asin": "B0GNQTSY1D",
-    "link": "https://www.amazon.com.tr/dp/B0GNQTSY1D?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61jrbPkWR-L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 15:35:05"
+    "eski": "4.699,50 TL",
+    "asin": "B0HCZ3ZJML",
+    "link": "https://www.amazon.com.tr/dp/B0HCZ3ZJML?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-13 17:03:03"
   },
   "son_paylasimlar": [
+    {
+      "title": "Puma Rs Surge Vibrant Unisex Yetişkin Sneaker, 44, 40432801, Yeşil, Unisex Yetişkin",
+      "satis": "50,00 TL",
+      "ind": "%23",
+      "eski": "4.699,50 TL",
+      "asin": "B0HCZ3ZJML",
+      "link": "https://www.amazon.com.tr/dp/B0HCZ3ZJML?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 17:03:03"
+    },
+    {
+      "title": "Bref Power Aktiv Okyanus Kokulu Tuvalet Bloğu 10 Adet İkili Paket",
+      "satis": "53,00 TL",
+      "ind": "%33",
+      "eski": "709,53 TL",
+      "asin": "B0GPDK32MV",
+      "link": "https://www.amazon.com.tr/dp/B0GPDK32MV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 17:03:03"
+    },
+    {
+      "title": "yayla Koçbaşı Nohut, 2 kg",
+      "satis": "81,00 TL",
+      "ind": "%43",
+      "eski": "230,81 TL",
+      "asin": "B07SRM4FMX",
+      "link": "https://www.amazon.com.tr/dp/B07SRM4FMX?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51A1I6ZJZeL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 17:03:03"
+    },
+    {
+      "title": "Puma Velophasis GlamAthletics Sneaker, 39, 400451-01, Gri, Kadın",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "3.999,50 TL",
+      "asin": "B0H75SD655",
+      "link": "https://www.amazon.com.tr/dp/B0H75SD655?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 17:03:03"
+    },
+    {
+      "title": "OBEV Taşınabilir Laptop Stant Bilgisayar Stant Notebook Stan…",
+      "satis": "90,00 TL",
+      "ind": "%59",
+      "eski": "219,90 TL",
+      "asin": "B0BHHTZD6R",
+      "link": "https://www.amazon.com.tr/dp/B0BHHTZD6R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 17:03:03"
+    },
+    {
+      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 8077",
+      "satis": "99,00 TL",
+      "ind": "%96",
+      "eski": "2.820,99 TL",
+      "asin": "B0HNNVKRX4",
+      "link": "https://www.amazon.com.tr/dp/B0HNNVKRX4?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/511-fvZB0lL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 17:03:03"
+    },
+    {
+      "title": "Camper Erkek Runner Four Ayakkabı Siyah 41 EU",
+      "satis": "98,00 TL",
+      "ind": "%98",
+      "eski": "4.700,98 TL",
+      "asin": "B0DQWQP9G4",
+      "link": "https://www.amazon.com.tr/dp/B0DQWQP9G4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 17:03:03"
+    },
+    {
+      "title": "Pierre Cardin Erkek Mont 50310161-VR255",
+      "satis": "66,00 TL",
+      "ind": "%98",
+      "eski": "3.399,66 TL",
+      "asin": "B0HDCGJMGW",
+      "link": "https://www.amazon.com.tr/dp/B0HDCGJMGW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71i3Op01r5L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 17:03:03"
+    },
+    {
+      "title": "Camper Chasis Sport Erkek Bot Kahverengi 40",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B08378RW8P",
+      "link": "https://www.amazon.com.tr/dp/B08378RW8P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 17:03:03"
+    },
+    {
+      "title": "Puma Velophasis GlamAthletics Sneaker, 400451-01",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "3.999,50 TL",
+      "asin": "B0H75YW8SJ",
+      "link": "https://www.amazon.com.tr/dp/B0H75YW8SJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61vJJHi2-jL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 17:03:03"
+    },
     {
       "title": "Skechers 150572 GYPK Spor Ayakkabı, Gri",
       "satis": "50,00 TL",
@@ -372,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HCPV7CX9?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-13 13:02:29"
-    },
-    {
-      "title": "RANUD Works Oversize Sherpa Halfzip (İndigo, M) | Yumuşak Sherpa Suni Yün",
-      "satis": "1.090,00 TL",
-      "ind": "%27",
-      "eski": "1.490,00 TL",
-      "asin": "B0HSQVD874",
-      "link": "https://www.amazon.com.tr/dp/B0HSQVD874?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 11:32:07"
-    },
-    {
-      "title": "Anker Nano Seyahat Adaptörü, 5 Bağlantı Noktalı Güç Adaptörü (1 AC, 2 USB-A ve 2",
-      "satis": "1.539,00 TL",
-      "ind": "%30",
-      "eski": "2.199,00 TL",
-      "asin": "B0DHVNW1CN",
-      "link": "https://www.amazon.com.tr/dp/B0DHVNW1CN?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61p4TG5Yz1L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 11:32:07"
-    },
-    {
-      "title": "Lacivert Basic Eşofman Altı 0010650-70497",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "659,99 TL",
-      "asin": "B0HN4VVFBG",
-      "link": "https://www.amazon.com.tr/dp/B0HN4VVFBG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 11:32:07"
-    },
-    {
-      "title": "Dik Yaka Siyah Şişme Mont 0110838-71379",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "1.175,99 TL",
-      "asin": "B0HN653LDT",
-      "link": "https://www.amazon.com.tr/dp/B0HN653LDT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 11:32:07"
-    },
-    {
-      "title": "Mavi Logo Baskılı Mor Eşofman Takımı 7T10005-70523",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "839,99 TL",
-      "asin": "B0HN4XZ6JL",
-      "link": "https://www.amazon.com.tr/dp/B0HN4XZ6JL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51RH3cLALdL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 11:32:07"
-    },
-    {
-      "title": "Davidoff Espresso Brazil 10Lu Kapsül Kahve – Nespresso Uyumludur",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B0GYDPWMB6",
-      "link": "https://www.amazon.com.tr/dp/B0GYDPWMB6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 11:32:07"
-    },
-    {
-      "title": "Robeve Fulltech FTR40 Teleskopik Çoklu Priz Aşırı Gerilim Korumalı Uzatma Prizi",
-      "satis": "90,00 TL",
-      "ind": "%91",
-      "eski": "1.049,90 TL",
-      "asin": "B0HPCRW5QF",
-      "link": "https://www.amazon.com.tr/dp/B0HPCRW5QF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 11:32:07"
-    },
-    {
-      "title": "SANDISK Phone Drive, Flash Sürücü 2'si 1 arada, iPhone Bellek 64 GB (iPhone, iPad",
-      "satis": "62,00 TL",
-      "ind": "%96",
-      "eski": "1.746,62 TL",
-      "asin": "B0DDQJLVJW",
-      "link": "https://www.amazon.com.tr/dp/B0DDQJLVJW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/719p-l7XKqL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 11:32:07"
-    },
-    {
-      "title": "Levi's 555 Relaxed Straight Erkek Jean Pantolon - Timeless Blues",
-      "satis": "90,00 TL",
-      "ind": "%96",
-      "eski": "2.349,90 TL",
-      "asin": "B0HCCZ4TG3",
-      "link": "https://www.amazon.com.tr/dp/B0HCCZ4TG3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51fekB16l-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 11:32:07"
-    },
-    {
-      "title": "Anker 140W USB-C Şarj Cihazı, 4 Bağlantı Noktalı, Çoklu Cihaz Hızlı Şarj Gücü",
-      "satis": "3.899,00 TL",
-      "ind": "%22",
-      "eski": "4.999,00 TL",
-      "asin": "B0DK5FTVPK",
-      "link": "https://www.amazon.com.tr/dp/B0DK5FTVPK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61e5h9++8wL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 09:22:15"
     }
   ]
 }
