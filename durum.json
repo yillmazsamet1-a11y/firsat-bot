@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 02:23:16",
-  "toplam_paylasim": 1104,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-13 03:32:52",
+  "toplam_paylasim": 1109,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 03:32:52",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 02:23:16",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-11 12:39:55",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 10:51:33",
-      "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Anker Prime 26.250mAh Power Bank, Taşınabilir Şarj Cihazı, 300W, 3 Bağlantı Noktası",
-    "satis": "9.299,00 TL",
-    "ind": "%25",
-    "eski": "12.399,00 TL",
-    "asin": "B0F66LNB8D",
-    "link": "https://www.amazon.com.tr/dp/B0F66LNB8D?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61Z1Qfxu-hL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 02:23:16"
+    "title": "Sylvanian Families - 3 Parça Suite Furn (4464) Oyuncak",
+    "satis": "91,00 TL",
+    "ind": "%93",
+    "eski": "1.274,91 TL",
+    "asin": "B00HRRC8K4",
+    "link": "https://www.amazon.com.tr/dp/B00HRRC8K4?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51lrAioqBpL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 03:32:52"
   },
   "son_paylasimlar": [
+    {
+      "title": "Sylvanian Families - 3 Parça Suite Furn (4464) Oyuncak",
+      "satis": "91,00 TL",
+      "ind": "%93",
+      "eski": "1.274,91 TL",
+      "asin": "B00HRRC8K4",
+      "link": "https://www.amazon.com.tr/dp/B00HRRC8K4?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51lrAioqBpL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 03:32:52"
+    },
+    {
+      "title": "IGOR Triton Erkek Terlik",
+      "satis": "63,00 TL",
+      "ind": "%94",
+      "eski": "1.015,63 TL",
+      "asin": "B0H6BXDB13",
+      "link": "https://www.amazon.com.tr/dp/B0H6BXDB13?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41OU4jPvQHL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 03:32:52"
+    },
+    {
+      "title": "SONOFF TX Ultimate Akıllı Dokunmatik Duvar Anahtarları | T5-4C-86",
+      "satis": "83,00 TL",
+      "ind": "%95",
+      "eski": "1.758,83 TL",
+      "asin": "B0BPGZCR4Z",
+      "link": "https://www.amazon.com.tr/dp/B0BPGZCR4Z?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51Xr-WsAiBL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 03:32:52"
+    },
+    {
+      "title": "Moliendo Finest Coffee Dark Blend (Çekirdek) 1000 g",
+      "satis": "50,00 TL",
+      "ind": "%96",
+      "eski": "1.282,50 TL",
+      "asin": "B08XZPXHPV",
+      "link": "https://www.amazon.com.tr/dp/B08XZPXHPV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 03:32:52"
+    },
+    {
+      "title": "Camper Erkek Peu K300287-035",
+      "satis": "73,00 TL",
+      "ind": "%99",
+      "eski": "8.619,73 TL",
+      "asin": "B0GFG793S7",
+      "link": "https://www.amazon.com.tr/dp/B0GFG793S7?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51NuaUZ8V7L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 03:32:52"
+    },
     {
       "title": "Anker Prime 26.250mAh Power Bank, Taşınabilir Şarj Cihazı, 300W, 3 Bağlantı Noktası",
       "satis": "9.299,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFFY8D59?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-13 00:01:57"
-    },
-    {
-      "title": "Camper Erkek Twins K101129-003",
-      "satis": "50,00 TL",
-      "ind": "%99",
-      "eski": "4.098,50 TL",
-      "asin": "B0GFGHQLXW",
-      "link": "https://www.amazon.com.tr/dp/B0GFGHQLXW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61rMRKEW8KL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 00:01:57"
-    },
-    {
-      "title": "Fillikutum Büyük Boy Yılbaşı Çam Dalı 270 Cm Garland 200 Dal Süslemeleri Dahil",
-      "satis": "1.299,00 TL",
-      "ind": "%13",
-      "eski": "1.499,00 TL",
-      "asin": "B0DMTH25B4",
-      "link": "https://www.amazon.com.tr/dp/B0DMTH25B4?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/712l9yBQ2TL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 22:58:22"
-    },
-    {
-      "title": "Under Armour Erkek CURRY Splash 25 Spor Ayakkabı Siyah 41 EU",
-      "satis": "3.855,00 TL",
-      "ind": "%14",
-      "eski": "4.495,00 TL",
-      "asin": "B0DVB9NDQC",
-      "link": "https://www.amazon.com.tr/dp/B0DVB9NDQC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 22:58:22"
-    },
-    {
-      "title": "Nasıl Yırtarız?",
-      "satis": "70,00 TL",
-      "ind": "%14",
-      "eski": "176,70 TL",
-      "asin": "625879937X",
-      "link": "https://www.amazon.com.tr/dp/625879937X?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/810jgFQaAtL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-12 22:58:22"
-    },
-    {
-      "title": "DeFacto Relax Fit Pile Detaylı Pantolon H5006AX26AU",
-      "satis": "650,00 TL",
-      "ind": "%17",
-      "eski": "779,99 TL",
-      "asin": "B0HLQWFB4X",
-      "link": "https://www.amazon.com.tr/dp/B0HLQWFB4X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-12 22:58:22"
     }
   ]
 }
