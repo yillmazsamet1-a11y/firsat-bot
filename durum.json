@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 01:52:26",
-  "toplam_paylasim": 1228,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-14 02:53:21",
+  "toplam_paylasim": 1231,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 02:53:21",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 01:52:26",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-12 13:31:35",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 12:09:01",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight",
-    "satis": "72,00 TL",
-    "ind": "%18",
-    "eski": "811,72 TL",
-    "asin": "B0DC12J2KH",
-    "link": "https://www.amazon.com.tr/dp/B0DC12J2KH?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61Gu5CmQujL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-14 01:52:26"
+    "title": "Anthony Jackson Ultra Hafif ABS Valiz HERITAGE (Koyu Haki, Orta Boy)",
+    "satis": "92,00 TL",
+    "ind": "%20",
+    "eski": "1.679,92 TL",
+    "asin": "B0HS336NR9",
+    "link": "https://www.amazon.com.tr/dp/B0HS336NR9?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61NMGg3QUQL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-14 02:53:21"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz HERITAGE (Koyu Haki, Orta Boy)",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "1.679,92 TL",
+      "asin": "B0HS336NR9",
+      "link": "https://www.amazon.com.tr/dp/B0HS336NR9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61NMGg3QUQL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 02:53:21"
+    },
+    {
+      "title": "Kahve Dünyası Filtre Kahve 250gr",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "200,90 TL",
+      "asin": "B07XLD4Y8Q",
+      "link": "https://www.amazon.com.tr/dp/B07XLD4Y8Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 02:53:21"
+    },
+    {
+      "title": "TRUTHEAR ﻿ Zero Mavi Dual Dynamic Drivers In-Ear Headphone | Sahne, Stüdyo veya",
+      "satis": "90,00 TL",
+      "ind": "%98",
+      "eski": "3.991,90 TL",
+      "asin": "B0CM3H8JFK",
+      "link": "https://www.amazon.com.tr/dp/B0CM3H8JFK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51NSopMSCSL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 02:53:21"
+    },
     {
       "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight",
       "satis": "72,00 TL",
@@ -436,36 +466,6 @@
       "asin": "B0DKP1ZC9X",
       "link": "https://www.amazon.com.tr/dp/B0DKP1ZC9X?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/615Nbsy80fL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 21:29:50"
-    },
-    {
-      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
-      "satis": "7.599,00 TL",
-      "ind": "%21",
-      "eski": "9.595,84 TL",
-      "asin": "B004V3Q1ZA",
-      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/411O1Z+leML._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 21:29:50"
-    },
-    {
-      "title": "Guess Fellini Kadın Bot FLFFEIELE10, 37",
-      "satis": "6.120,00 TL",
-      "ind": "%35",
-      "eski": "9.400,00 TL",
-      "asin": "B0HBCCP2RG",
-      "link": "https://www.amazon.com.tr/dp/B0HBCCP2RG?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61BKMgkAihL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 21:29:50"
-    },
-    {
-      "title": "4’lü Valiz Seti Büyük + Orta + Kabin Boy + Makyaj ABS Geniş Hacimli Dayanıklı 4",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.704,99 TL",
-      "asin": "B0GVKSS6PR",
-      "link": "https://www.amazon.com.tr/dp/B0GVKSS6PR?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-13 21:29:50"
     }
   ]
