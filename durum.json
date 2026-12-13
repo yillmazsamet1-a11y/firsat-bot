@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 22:51:54",
-  "toplam_paylasim": 1207,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-13 23:45:22",
+  "toplam_paylasim": 1213,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 23:45:22",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 22:51:54",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-12 09:07:12",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 07:32:47",
-      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Adidas Adıdas Swıtch Move U Unisex Yetişkin Spor Ayakkabı, Mavi, 41.3333333333333",
-    "satis": "1.899,00 TL",
-    "ind": "%50",
-    "eski": "3.799,00 TL",
-    "asin": "B0C3WKTLL7",
-    "link": "https://www.amazon.com.tr/dp/B0C3WKTLL7?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-13 22:51:54"
+    "title": "Guess Duena Kadın Deri Sneaker",
+    "satis": "5.640,00 TL",
+    "ind": "%40",
+    "eski": "9.400,00 TL",
+    "asin": "B0HBFQRFWN",
+    "link": "https://www.amazon.com.tr/dp/B0HBFQRFWN?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71cRl5gKwYL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 23:45:22"
   },
   "son_paylasimlar": [
+    {
+      "title": "Guess Duena Kadın Deri Sneaker",
+      "satis": "5.640,00 TL",
+      "ind": "%40",
+      "eski": "9.400,00 TL",
+      "asin": "B0HBFQRFWN",
+      "link": "https://www.amazon.com.tr/dp/B0HBFQRFWN?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71cRl5gKwYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 23:45:22"
+    },
+    {
+      "title": "Yataş Malin Çift Kişilik Uyku Seti Mavi",
+      "satis": "90,00 TL",
+      "ind": "%97",
+      "eski": "2.699,90 TL",
+      "asin": "B0D4M4416H",
+      "link": "https://www.amazon.com.tr/dp/B0D4M4416H?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81UPsK484EL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 23:45:22"
+    },
+    {
+      "title": "Camper Pelotas Xlite Erkek Ayakkabı Lacivert 41",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "3.798,52 TL",
+      "asin": "B005BC71KE",
+      "link": "https://www.amazon.com.tr/dp/B005BC71KE?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 23:45:22"
+    },
+    {
+      "title": "Camper Erkek Adx K100231-029",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.083,52 TL",
+      "asin": "B0FJY8LMTY",
+      "link": "https://www.amazon.com.tr/dp/B0FJY8LMTY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 23:45:22"
+    },
+    {
+      "title": "Camper Peu Pista Gm Erkek K300285 050 Dark Green,Yeşil 41",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "7.748,50 TL",
+      "asin": "B0GFGDPMC1",
+      "link": "https://www.amazon.com.tr/dp/B0GFGDPMC1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 23:45:22"
+    },
+    {
+      "title": "CAMPER Erkek Peu Touring Spor ayakkabı, Siyah, 41",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "4.273,52 TL",
+      "asin": "B0BM53LG1G",
+      "link": "https://www.amazon.com.tr/dp/B0BM53LG1G?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 23:45:22"
+    },
     {
       "title": "Adidas Adıdas Swıtch Move U Unisex Yetişkin Spor Ayakkabı, Mavi, 41.3333333333333",
       "satis": "1.899,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FH7HVTWJ?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-13 19:23:12"
-    },
-    {
-      "title": "PAW Patrol Rescue Wheels - Superloop Tower, fırlatma ram…",
-      "satis": "91,00 TL",
-      "ind": "%99",
-      "eski": "6.459,91 TL",
-      "asin": "B0CSPKPTQ2",
-      "link": "https://www.amazon.com.tr/dp/B0CSPKPTQ2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 19:23:12"
-    },
-    {
-      "title": "Camper Erkek Pel K100937-023",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "3.798,52 TL",
-      "asin": "B0FH7J1W3H",
-      "link": "https://www.amazon.com.tr/dp/B0FH7J1W3H?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71Z+Z1rBG1L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 19:23:12"
-    },
-    {
-      "title": "FRIENDS OF ORKA Orijinal Acı Sos – 260g | Fermente Kırmızı Biberli, 9k Scoville",
-      "satis": "90,00 TL",
-      "ind": "%63",
-      "eski": "241,90 TL",
-      "asin": "B0FQC7NS56",
-      "link": "https://www.amazon.com.tr/dp/B0FQC7NS56?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61QFKGMGKCL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 18:11:39"
-    },
-    {
-      "title": "Moliendo Colombia Supremo Huila Yöresel Kahve (Çekirdek) 1000 g",
-      "satis": "90,00 TL",
-      "ind": "%93",
-      "eski": "1.285,90 TL",
-      "asin": "B09S6PM7V5",
-      "link": "https://www.amazon.com.tr/dp/B09S6PM7V5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 18:11:39"
-    },
-    {
-      "title": "Puma Morphic Retro Erkek Sneaker Ayakkabı, Beyaz, 37,5 Beden",
-      "satis": "76,00 TL",
-      "ind": "%98",
-      "eski": "3.242,76 TL",
-      "asin": "B0HCP8S1HS",
-      "link": "https://www.amazon.com.tr/dp/B0HCP8S1HS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 18:11:39"
-    },
-    {
-      "title": "Camper Kadın Kor K201799-009",
-      "satis": "73,00 TL",
-      "ind": "%98",
-      "eski": "4.439,73 TL",
-      "asin": "B0GFG973BD",
-      "link": "https://www.amazon.com.tr/dp/B0GFG973BD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 18:11:39"
     }
   ]
 }
