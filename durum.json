@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-13 14:25:32",
-  "toplam_paylasim": 1160,
-  "paylasilan_adet": 11,
+  "son_tarama": "2026-12-13 15:35:05",
+  "toplam_paylasim": 1162,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
-  "durum": "ok",
-  "hatalar": [],
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-13 15:35:05",
+      "mesaj": "Gönderim hatası (B0GVKSS6PR): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-13 15:35:05",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 14:25:32",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +160,39 @@
       "zaman": "2026-12-11 23:31:44",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-11 22:01:17",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Next Cine800S GoogleTV Projeksiyon",
-    "satis": "13.999,00 TL",
-    "ind": "%13",
-    "eski": "15.999,00 TL",
-    "asin": "B0GVXX7QLH",
-    "link": "https://www.amazon.com.tr/dp/B0GVXX7QLH?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51wTlpqWNJL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 14:25:32"
+    "title": "Skechers 150572 GYPK Spor Ayakkabı, Gri",
+    "satis": "50,00 TL",
+    "ind": "%23",
+    "eski": "2.499,50 TL",
+    "asin": "B0GNQTSY1D",
+    "link": "https://www.amazon.com.tr/dp/B0GNQTSY1D?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61jrbPkWR-L._AC_SR480,440_.jpg",
+    "zaman": "2026-12-13 15:35:05"
   },
   "son_paylasimlar": [
+    {
+      "title": "Skechers 150572 GYPK Spor Ayakkabı, Gri",
+      "satis": "50,00 TL",
+      "ind": "%23",
+      "eski": "2.499,50 TL",
+      "asin": "B0GNQTSY1D",
+      "link": "https://www.amazon.com.tr/dp/B0GNQTSY1D?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61jrbPkWR-L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-13 15:35:05"
+    },
+    {
+      "title": "Hawk Gaming HK550 Hall Effect Manyetik Switch Rapid Trigger…",
+      "satis": "2.999,00 TL",
+      "ind": "%25",
+      "eski": "3.999,00 TL",
+      "asin": "B0H7WRD711",
+      "link": "https://www.amazon.com.tr/dp/B0H7WRD711?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-13 15:35:05"
+    },
     {
       "title": "Next Cine800S GoogleTV Projeksiyon",
       "satis": "13.999,00 TL",
@@ -446,26 +471,6 @@
       "asin": "B0DK5FTVPK",
       "link": "https://www.amazon.com.tr/dp/B0DK5FTVPK?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61e5h9++8wL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 09:22:15"
-    },
-    {
-      "title": "DeFacto Kadın 5'li Pamuklu Uzun Çorap F5602AXNS",
-      "satis": "63,00 TL",
-      "ind": "%34",
-      "eski": "232,63 TL",
-      "asin": "B0HBXLJXZ3",
-      "link": "https://www.amazon.com.tr/dp/B0HBXLJXZ3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71rNV8zeBZL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 09:22:15"
-    },
-    {
-      "title": "AhSen Apple iPhone 11 Pro Max/XS Max İle Uyumlu Hayalet…",
-      "satis": "91,00 TL",
-      "ind": "%49",
-      "eski": "179,91 TL",
-      "asin": "B0HBW86BHG",
-      "link": "https://www.amazon.com.tr/dp/B0HBW86BHG?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-13 09:22:15"
     }
   ]
