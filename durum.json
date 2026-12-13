@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-13 23:45:22",
-  "toplam_paylasim": 1213,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-14 00:48:57",
+  "toplam_paylasim": 1221,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 00:48:57",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-13 23:45:22",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-12 10:46:26",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 09:07:12",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Guess Duena Kadın Deri Sneaker",
-    "satis": "5.640,00 TL",
-    "ind": "%40",
-    "eski": "9.400,00 TL",
-    "asin": "B0HBFQRFWN",
-    "link": "https://www.amazon.com.tr/dp/B0HBFQRFWN?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71cRl5gKwYL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-13 23:45:22"
+    "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Klasik Erkek Çorap",
+    "satis": "92,00 TL",
+    "ind": "%18",
+    "eski": "491,92 TL",
+    "asin": "B0F4NGPZTJ",
+    "link": "https://www.amazon.com.tr/dp/B0F4NGPZTJ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/81I4oT-5TaL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-14 00:48:57"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Klasik Erkek Çorap",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "491,92 TL",
+      "asin": "B0F4NGPZTJ",
+      "link": "https://www.amazon.com.tr/dp/B0F4NGPZTJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81I4oT-5TaL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 00:48:57"
+    },
+    {
+      "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "778,92 TL",
+      "asin": "B0CXQ4NK6V",
+      "link": "https://www.amazon.com.tr/dp/B0CXQ4NK6V?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71IfO6kJ2JL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 00:48:57"
+    },
+    {
+      "title": "6'lı Kutu Premium Likralı Erkek Boxer",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "696,92 TL",
+      "asin": "B0CCW963RW",
+      "link": "https://www.amazon.com.tr/dp/B0CCW963RW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81yFsO6-bkL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 00:48:57"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz, Titanium Rengi, Dayanıklı Seyahat Bavulu",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "3.639,92 TL",
+      "asin": "B0H5LLF5QC",
+      "link": "https://www.amazon.com.tr/dp/B0H5LLF5QC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 00:48:57"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Gri, Orta Boy)",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "1.519,92 TL",
+      "asin": "B0HD89R84P",
+      "link": "https://www.amazon.com.tr/dp/B0HD89R84P?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71vW-DZDywL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 00:48:57"
+    },
+    {
+      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
+      "satis": "90,00 TL",
+      "ind": "%32",
+      "eski": "399,90 TL",
+      "asin": "B0DFHKSLLP",
+      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 00:48:57"
+    },
+    {
+      "title": "Robeve 10 Metre 100 Ledli Fişli LED Işık RGB Karışık Renk Yılbaşı Led Işık Dekor",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "199,90 TL",
+      "asin": "B0CNLZHYHL",
+      "link": "https://www.amazon.com.tr/dp/B0CNLZHYHL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 00:48:57"
+    },
+    {
+      "title": "Camper Kadın Brutus K400816-012",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "6.173,52 TL",
+      "asin": "B0GFG7V8Y3",
+      "link": "https://www.amazon.com.tr/dp/B0GFG7V8Y3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 00:48:57"
+    },
     {
       "title": "Guess Duena Kadın Deri Sneaker",
       "satis": "5.640,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B093R2VM4T?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81CyMy+RXoL._AC_SR480,440_.jpg",
       "zaman": "2026-12-13 20:32:35"
-    },
-    {
-      "title": "Camper Kadın Brutus K400816-011",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "6.173,52 TL",
-      "asin": "B0GFGL2HSD",
-      "link": "https://www.amazon.com.tr/dp/B0GFGL2HSD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71IFnUIu1vL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 20:32:35"
-    },
-    {
-      "title": "Orret Home Kapı ve Pencere Fitili – 2,80 m x 2 (Toplam 5,6 m) Pimapen İzolasyon",
-      "satis": "90,00 TL",
-      "ind": "%50",
-      "eski": "180,90 TL",
-      "asin": "B0FSXQK722",
-      "link": "https://www.amazon.com.tr/dp/B0FSXQK722?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 19:23:12"
-    },
-    {
-      "title": "Serenk Modernist 9 parça Rendeli Çelik Karıştırma ve Saklama Kabı Seti | 18/10",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "989,90 TL",
-      "asin": "B0CB4996KN",
-      "link": "https://www.amazon.com.tr/dp/B0CB4996KN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 19:23:12"
-    },
-    {
-      "title": "Schwarzkopf Creme Supreme Full Kit 7-7 Sıcak Bakır X 2 Adet",
-      "satis": "92,00 TL",
-      "ind": "%85",
-      "eski": "623,92 TL",
-      "asin": "B0GPDLGC4F",
-      "link": "https://www.amazon.com.tr/dp/B0GPDLGC4F?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61O-3pEweZL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 19:23:12"
-    },
-    {
-      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
-      "satis": "66,00 TL",
-      "ind": "%94",
-      "eski": "1.168,66 TL",
-      "asin": "B0CS8KQ2ZL",
-      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 19:23:12"
-    },
-    {
-      "title": "Levi's 512 Slim Taper Erkek Jean Pantolon - Sta-Dark",
-      "satis": "90,00 TL",
-      "ind": "%96",
-      "eski": "2.349,90 TL",
-      "asin": "B0HCCWLCPD",
-      "link": "https://www.amazon.com.tr/dp/B0HCCWLCPD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51YnyXbiT3L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 19:23:12"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B0741ZWDSF",
-      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 19:23:12"
-    },
-    {
-      "title": "Camper Erkek Pelotas Soller Ayakkabı Beyaz 44 EU",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "3.798,52 TL",
-      "asin": "B0FH7HVTWJ",
-      "link": "https://www.amazon.com.tr/dp/B0FH7HVTWJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 19:23:12"
     }
   ]
 }
