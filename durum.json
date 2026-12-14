@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 10:02:24",
-  "toplam_paylasim": 1268,
-  "paylasilan_adet": 13,
+  "son_tarama": "2026-12-14 12:42:09",
+  "toplam_paylasim": 1276,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 12:42:09",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 10:02:24",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-12 19:32:16",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 18:18:32",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
-    "satis": "6.599,00 TL",
-    "ind": "%15",
-    "eski": "7.739,00 TL",
-    "asin": "B0DHY29PSM",
-    "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-14 10:02:24"
+    "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
+    "satis": "12.620,00 TL",
+    "ind": "%17",
+    "eski": "15.119,91 TL",
+    "asin": "B0D841YSZC",
+    "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-14 12:42:09"
   },
   "son_paylasimlar": [
+    {
+      "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
+      "satis": "12.620,00 TL",
+      "ind": "%17",
+      "eski": "15.119,91 TL",
+      "asin": "B0D841YSZC",
+      "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 12:42:09"
+    },
+    {
+      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
+      "satis": "149,00 TL",
+      "ind": "%17",
+      "eski": "179,00 TL",
+      "asin": "B0DX4CWV32",
+      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 12:42:09"
+    },
+    {
+      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
+      "satis": "39.999,00 TL",
+      "ind": "%17",
+      "eski": "47.989,00 TL",
+      "asin": "B0HCYVGLS3",
+      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 12:42:09"
+    },
+    {
+      "title": "HiFiMAN Sundara Kulak Üstü/Over Ear Full-Size Open-Back/Arkası Açık Planar Magnetik",
+      "satis": "90,00 TL",
+      "ind": "%22",
+      "eski": "11.999,90 TL",
+      "asin": "B07BY82GLL",
+      "link": "https://www.amazon.com.tr/dp/B07BY82GLL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 12:42:09"
+    },
+    {
+      "title": "Bosch 42 Parça Hassas Vidalama Ucu Seti",
+      "satis": "629,00 TL",
+      "ind": "%26",
+      "eski": "852,06 TL",
+      "asin": "B083DMG513",
+      "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 12:42:09"
+    },
+    {
+      "title": "Philips Hue HDMI Sync Box 8K, 4 HDMI Bağlantısı, Akıllı Aydınlatma, Gen2 | 10 Hue",
+      "satis": "17.916,00 TL",
+      "ind": "%28",
+      "eski": "24.999,00 TL",
+      "asin": "B0DGQSY3ZT",
+      "link": "https://www.amazon.com.tr/dp/B0DGQSY3ZT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 12:42:09"
+    },
+    {
+      "title": "Hiksemi SILK(P) 128GB M.2 2280 PCIe 3.0 NVMe SSD 1200MB/s Okuma 950MB/s Yazma",
+      "satis": "1.699,00 TL",
+      "ind": "%29",
+      "eski": "2.399,00 TL",
+      "asin": "B0HKSBBQWX",
+      "link": "https://www.amazon.com.tr/dp/B0HKSBBQWX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 12:42:09"
+    },
+    {
+      "title": "Head&Shoulders Buzlu Menthol Ferahlığı Şampuan 800 Mililitre",
+      "satis": "299,00 TL",
+      "ind": "%50",
+      "eski": "599,00 TL",
+      "asin": "B0H11VNSF6",
+      "link": "https://www.amazon.com.tr/dp/B0H11VNSF6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 12:42:09"
+    },
     {
       "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
       "satis": "6.599,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GBXP1335?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51bs4Za2YdL._AC_SR480,440_.jpg",
       "zaman": "2026-12-14 06:05:09"
-    },
-    {
-      "title": "Under Armour Erkek Storm Blitzing Ayarlanabilir Şapka",
-      "satis": "75,00 TL",
-      "ind": "%29",
-      "eski": "814,75 TL",
-      "asin": "B09JJY6MQ6",
-      "link": "https://www.amazon.com.tr/dp/B09JJY6MQ6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51ryuUwY7yL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 06:05:09"
-    },
-    {
-      "title": "Kıwı Ksm-2442 Yapışmaz Plakalı Paslanmaz Çelik Waffle Makinesi Gümüş",
-      "satis": "70,00 TL",
-      "ind": "%30",
-      "eski": "1.052,70 TL",
-      "asin": "B0FY3RQHNQ",
-      "link": "https://www.amazon.com.tr/dp/B0FY3RQHNQ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71pIZ6Fi-KL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 06:05:09"
-    },
-    {
-      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
-      "satis": "101,00 TL",
-      "ind": "%33",
-      "eski": "150,00 TL",
-      "asin": "B09RMSLVS8",
-      "link": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 06:05:09"
-    },
-    {
-      "title": "Puma Galatasaray S.K. 24/25 Erkek Forma Siyah M",
-      "satis": "99,00 TL",
-      "ind": "%33",
-      "eski": "1.799,99 TL",
-      "asin": "B0DWT4M3QG",
-      "link": "https://www.amazon.com.tr/dp/B0DWT4M3QG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 06:05:09"
-    },
-    {
-      "title": "Lacivert Kapitone Yelek 50332774 VR033",
-      "satis": "66,00 TL",
-      "ind": "%66",
-      "eski": "1.529,66 TL",
-      "asin": "B0HR559X5K",
-      "link": "https://www.amazon.com.tr/dp/B0HR559X5K?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 06:05:09"
-    },
-    {
-      "title": "HML POINT JR. ORANGE 27",
-      "satis": "92,00 TL",
-      "ind": "%78",
-      "eski": "416,92 TL",
-      "asin": "B0BPMPLRYL",
-      "link": "https://www.amazon.com.tr/dp/B0BPMPLRYL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51PrDhNb4xL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 06:05:09"
-    },
-    {
-      "title": "BOSCH C70 12V & 24V Akü Şarj Cihazı | Araç aküsü şarj cihazı 12 V / 24 V kurşun",
-      "satis": "50,00 TL",
-      "ind": "%20",
-      "eski": "4.056,50 TL",
-      "asin": "B0CGHZZBC7",
-      "link": "https://www.amazon.com.tr/dp/B0CGHZZBC7?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81NpaocX3TL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 04:16:26"
-    },
-    {
-      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak İçi Kulaklık, Kablolu, 37 dB Ses, Bass",
-      "satis": "7.599,00 TL",
-      "ind": "%20",
-      "eski": "9.557,61 TL",
-      "asin": "B0051PM3VS",
-      "link": "https://www.amazon.com.tr/dp/B0051PM3VS?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71g1QZXsGhL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 04:16:26"
     }
   ]
 }
