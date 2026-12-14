@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 14:40:45",
-  "toplam_paylasim": 1285,
+  "son_tarama": "2026-12-14 16:25:34",
+  "toplam_paylasim": 1294,
   "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 16:25:34",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 14:40:45",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-12 21:36:11",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 20:38:40",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
-    "satis": "10.999,00 TL",
-    "ind": "%18",
-    "eski": "13.487,69 TL",
-    "asin": "B09CD393H7",
-    "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-14 14:40:45"
+    "title": "2'li Avantaj Paketi Ekstra Hijyenik İnce Taneli Topaksız Tozsuz Marsilya Sabunlu",
+    "satis": "309,00 TL",
+    "ind": "%21",
+    "eski": "389,00 TL",
+    "asin": "B0GCQD8JLZ",
+    "link": "https://www.amazon.com.tr/dp/B0GCQD8JLZ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61UlPh5dC-L._AC_SR480,440_.jpg",
+    "zaman": "2026-12-14 16:25:34"
   },
   "son_paylasimlar": [
+    {
+      "title": "2'li Avantaj Paketi Ekstra Hijyenik İnce Taneli Topaksız Tozsuz Marsilya Sabunlu",
+      "satis": "309,00 TL",
+      "ind": "%21",
+      "eski": "389,00 TL",
+      "asin": "B0GCQD8JLZ",
+      "link": "https://www.amazon.com.tr/dp/B0GCQD8JLZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UlPh5dC-L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 16:25:34"
+    },
+    {
+      "title": "Atelier Rebul Amber Ev Hediye Seti - Sınırlı Sayıda",
+      "satis": "4.080,00 TL",
+      "ind": "%22",
+      "eski": "5.200,00 TL",
+      "asin": "B0HSXC46D2",
+      "link": "https://www.amazon.com.tr/dp/B0HSXC46D2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71CS9GAoG2L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 16:25:34"
+    },
+    {
+      "title": "Wella Professionals Fusion Yoğun Onarıcı Şampuan 250 ml - Yıpranmış ve Güçsüz Saçlar",
+      "satis": "90,00 TL",
+      "ind": "%30",
+      "eski": "909,90 TL",
+      "asin": "B0CD99B7LZ",
+      "link": "https://www.amazon.com.tr/dp/B0CD99B7LZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51YDvP-ZpdL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 16:25:34"
+    },
+    {
+      "title": "Urban Care Expert Biotin Ve Kafein Dökülme Karşıtı Tonik Seti 2X200Ml-Vegan",
+      "satis": "399,00 TL",
+      "ind": "%33",
+      "eski": "599,00 TL",
+      "asin": "B0FLF5XZV4",
+      "link": "https://www.amazon.com.tr/dp/B0FLF5XZV4?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51IdPSTnDDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 16:25:34"
+    },
+    {
+      "title": "Net 20KG Kahverengi Bentonit, Topaklanan, Tozsuz, Bebek Pudralı Ekonomik Kedi Kumu",
+      "satis": "269,00 TL",
+      "ind": "%44",
+      "eski": "479,00 TL",
+      "asin": "B0FKMFCBJJ",
+      "link": "https://www.amazon.com.tr/dp/B0FKMFCBJJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61WGSORTVxL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 16:25:34"
+    },
+    {
+      "title": "Klasik Sebzeli Lezzet Arttırıcı Çeşni 200 g 2 Adet",
+      "satis": "90,00 TL",
+      "ind": "%46",
+      "eski": "269,90 TL",
+      "asin": "B0HK8LW3LQ",
+      "link": "https://www.amazon.com.tr/dp/B0HK8LW3LQ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61vR8WTLpUL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 16:25:34"
+    },
+    {
+      "title": "Möller's Omega 3 Kapsül 60 Adet; IFOS Onaylı, EPA 640 mg, DHA 480 mg, saf balık",
+      "satis": "99,00 TL",
+      "ind": "%91",
+      "eski": "1.044,99 TL",
+      "asin": "B07HRYD3NK",
+      "link": "https://www.amazon.com.tr/dp/B07HRYD3NK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61sxElC9v2L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 16:25:34"
+    },
+    {
+      "title": "Topping Audio D90 III DISCRETE DAC, Silver, Balanced Discrete DAC Bluetooth 5.1",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "54.864,90 TL",
+      "asin": "B0DG8HHLR8",
+      "link": "https://www.amazon.com.tr/dp/B0DG8HHLR8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 16:25:34"
+    },
+    {
+      "title": "XPG ADATA Lancer Blade 16GB DDR5 6000MHz RAM – CL48, Düşük Profil, Siyah",
+      "satis": "54,00 TL",
+      "ind": "%100",
+      "eski": "14.957,54 TL",
+      "asin": "B0CN8X6FZ9",
+      "link": "https://www.amazon.com.tr/dp/B0CN8X6FZ9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 16:25:34"
+    },
     {
       "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
       "satis": "10.999,00 TL",
@@ -375,96 +465,6 @@
       "eski": "6.080,00 TL",
       "asin": "B0DDC9PPH6",
       "link": "https://www.amazon.com.tr/dp/B0DDC9PPH6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "BY COMEOR Erkek Düz Paça Rahat Kesim Eşofman Altı Premium Kumaş",
-      "satis": "59,00 TL",
-      "ind": "%20",
-      "eski": "513,59 TL",
-      "asin": "B0D9Y9H58Q",
-      "link": "https://www.amazon.com.tr/dp/B0D9Y9H58Q?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61sTPURbLbL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Guess Taylor Kadın Omuz Çantası, Kahverengi",
-      "satis": "4.340,00 TL",
-      "ind": "%30",
-      "eski": "6.200,00 TL",
-      "asin": "B0HBCK7QWM",
-      "link": "https://www.amazon.com.tr/dp/B0HBCK7QWM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "M-Pets Trusty Extra Chicken Düğümlü Kemik 55Gr/12,7Cm | Uzun Süreli Çiğneme, Ekstra",
-      "satis": "89,00 TL",
-      "ind": "%32",
-      "eski": "130,26 TL",
-      "asin": "B0GF5YKJDY",
-      "link": "https://www.amazon.com.tr/dp/B0GF5YKJDY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51L7D0UxzZL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Dr. EA Laboratories Zantis Kükürt Salisilik Asit Glikolik Asit…",
-      "satis": "125,00 TL",
-      "ind": "%65",
-      "eski": "356,59 TL",
-      "asin": "B08JKXHR74",
-      "link": "https://www.amazon.com.tr/dp/B08JKXHR74?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Jacobs 3'ü 1 Arada Kahve Karışımı 16 g x 40 Adet",
-      "satis": "90,00 TL",
-      "ind": "%69",
-      "eski": "287,90 TL",
-      "asin": "B08265QSDX",
-      "link": "https://www.amazon.com.tr/dp/B08265QSDX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "445,90 TL",
-      "asin": "B0H6VLP7YS",
-      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "AEE® 5’i 1 Arada Otomatik Kablo Soyucu, Kesici, Kıvırıcı ve Pabuç Sıkma Pensesi",
-      "satis": "99,00 TL",
-      "ind": "%83",
-      "eski": "599,99 TL",
-      "asin": "B0FWD5LGXD",
-      "link": "https://www.amazon.com.tr/dp/B0FWD5LGXD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71O1Sbv-UDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Hot Wheels F&F Tokyo Drift Bundle, JFL99",
-      "satis": "76,00 TL",
-      "ind": "%95",
-      "eski": "1.575,76 TL",
-      "asin": "B0DLGW5TJZ",
-      "link": "https://www.amazon.com.tr/dp/B0DLGW5TJZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Moliendo Finest Coffee Dark Blend (Çekirdek) 1000 g",
-      "satis": "50,00 TL",
-      "ind": "%96",
-      "eski": "1.282,50 TL",
-      "asin": "B08XZPXHPV",
-      "link": "https://www.amazon.com.tr/dp/B08XZPXHPV?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-14 10:02:24"
     }
