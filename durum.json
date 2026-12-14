@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 06:05:09",
-  "toplam_paylasim": 1249,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-14 07:55:15",
+  "toplam_paylasim": 1255,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 07:55:15",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 06:05:09",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-12 17:09:04",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 15:42:22",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Lian Li UNI FAN CL WİRELESS REVERSE 120 Beyaz Kasa Fanı (G99.12RCL1W1W.00)",
-    "satis": "999,00 TL",
-    "ind": "%22",
-    "eski": "1.286,01 TL",
-    "asin": "B0FD496JKJ",
-    "link": "https://www.amazon.com.tr/dp/B0FD496JKJ?tag=anlikiindirim-21",
+    "title": "Lotus 158s Airbrush",
+    "satis": "1.679,00 TL",
+    "ind": "%16",
+    "eski": "2.003,78 TL",
+    "asin": "B07XKCN9YP",
+    "link": "https://www.amazon.com.tr/dp/B07XKCN9YP?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-14 06:05:09"
+    "zaman": "2026-12-14 07:55:15"
   },
   "son_paylasimlar": [
+    {
+      "title": "Lotus 158s Airbrush",
+      "satis": "1.679,00 TL",
+      "ind": "%16",
+      "eski": "2.003,78 TL",
+      "asin": "B07XKCN9YP",
+      "link": "https://www.amazon.com.tr/dp/B07XKCN9YP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 07:55:15"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Petrol, Orta Boy)",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "1.519,92 TL",
+      "asin": "B0FZM9HZ5V",
+      "link": "https://www.amazon.com.tr/dp/B0FZM9HZ5V?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81dQHFnEKVL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 07:55:15"
+    },
+    {
+      "title": "Mavi Logo Baskılı Yarı Fermuarlı Lacivert Sweatshirt 0S10678-70490",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "899,99 TL",
+      "asin": "B0HN29XRMG",
+      "link": "https://www.amazon.com.tr/dp/B0HN29XRMG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 07:55:15"
+    },
+    {
+      "title": "Mavi Logo Baskılı Yeşil Tişört Loose Fit/Bol Rahat Kesim 0613014-71598",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "299,99 TL",
+      "asin": "B0FHYJCM61",
+      "link": "https://www.amazon.com.tr/dp/B0FHYJCM61?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 07:55:15"
+    },
+    {
+      "title": "NEREZE 925 Ayar Gümüş Gold Kaplama Beyaz Zirkon Taşlı Kır çiçeği Kolye",
+      "satis": "93,00 TL",
+      "ind": "%87",
+      "eski": "713,93 TL",
+      "asin": "B0D6GDPG4T",
+      "link": "https://www.amazon.com.tr/dp/B0D6GDPG4T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 07:55:15"
+    },
+    {
+      "title": "NEREZE 925 Ayar Gümüş Mix Taşlı Kamelya Çiçeği Kolye",
+      "satis": "93,00 TL",
+      "ind": "%87",
+      "eski": "713,93 TL",
+      "asin": "B0CM3JJ6C9",
+      "link": "https://www.amazon.com.tr/dp/B0CM3JJ6C9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 07:55:15"
+    },
     {
       "title": "Lian Li UNI FAN CL WİRELESS REVERSE 120 Beyaz Kasa Fanı (G99.12RCL1W1W.00)",
       "satis": "999,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FKH87KFG?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/91aHz2htIyL._AC_SR480,440_.jpg",
       "zaman": "2026-12-14 01:52:26"
-    },
-    {
-      "title": "Adidas TERREX ROCKADIA W Unisex Outdoor Ayakkabısı KZ9170 Siyah",
-      "satis": "94,00 TL",
-      "ind": "%32",
-      "eski": "3.016,94 TL",
-      "asin": "B0HNWS85KN",
-      "link": "https://www.amazon.com.tr/dp/B0HNWS85KN?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41EiF6n-EML._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 01:52:26"
-    },
-    {
-      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B09MXBHQHL",
-      "link": "https://www.amazon.com.tr/dp/B09MXBHQHL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 01:52:26"
-    },
-    {
-      "title": "Milan Comfort Siyah Jean Pantolon 00810A3320",
-      "satis": "99,00 TL",
-      "ind": "%85",
-      "eski": "671,99 TL",
-      "asin": "B0GBW511QM",
-      "link": "https://www.amazon.com.tr/dp/B0GBW511QM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 01:52:26"
-    },
-    {
-      "title": "Kiwi 2 Yıl Ultrasonik Hava Nemlendirici Kah-6643 Çok Renkli Renkli",
-      "satis": "55,00 TL",
-      "ind": "%94",
-      "eski": "996,55 TL",
-      "asin": "B0G33HHBKQ",
-      "link": "https://www.amazon.com.tr/dp/B0G33HHBKQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 01:52:26"
-    },
-    {
-      "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Klasik Erkek Çorap",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "491,92 TL",
-      "asin": "B0F4NGPZTJ",
-      "link": "https://www.amazon.com.tr/dp/B0F4NGPZTJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81I4oT-5TaL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 00:48:57"
-    },
-    {
-      "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "778,92 TL",
-      "asin": "B0CXQ4NK6V",
-      "link": "https://www.amazon.com.tr/dp/B0CXQ4NK6V?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71IfO6kJ2JL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 00:48:57"
     }
   ]
 }
