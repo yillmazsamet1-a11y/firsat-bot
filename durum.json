@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 16:25:34",
-  "toplam_paylasim": 1294,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-14 18:29:53",
+  "toplam_paylasim": 1299,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 18:29:53",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 16:25:34",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-12 22:58:22",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 21:36:11",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "2'li Avantaj Paketi Ekstra Hijyenik İnce Taneli Topaksız Tozsuz Marsilya Sabunlu",
-    "satis": "309,00 TL",
-    "ind": "%21",
-    "eski": "389,00 TL",
-    "asin": "B0GCQD8JLZ",
-    "link": "https://www.amazon.com.tr/dp/B0GCQD8JLZ?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61UlPh5dC-L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-14 16:25:34"
+    "title": "Meaco Dry Arete One 12l Nem Alma Ve Hava Temizleme Cihazı | Orta büyüklükteki evler",
+    "satis": "99,00 TL",
+    "ind": "%20",
+    "eski": "16.799,99 TL",
+    "asin": "B09W36HZC7",
+    "link": "https://www.amazon.com.tr/dp/B09W36HZC7?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-14 18:29:53"
   },
   "son_paylasimlar": [
+    {
+      "title": "Meaco Dry Arete One 12l Nem Alma Ve Hava Temizleme Cihazı | Orta büyüklükteki evler",
+      "satis": "99,00 TL",
+      "ind": "%20",
+      "eski": "16.799,99 TL",
+      "asin": "B09W36HZC7",
+      "link": "https://www.amazon.com.tr/dp/B09W36HZC7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 18:29:53"
+    },
+    {
+      "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
+      "satis": "99,00 TL",
+      "ind": "%20",
+      "eski": "21.599,99 TL",
+      "asin": "B0D2Q8DF1M",
+      "link": "https://www.amazon.com.tr/dp/B0D2Q8DF1M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 18:29:53"
+    },
+    {
+      "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
+      "satis": "51,00 TL",
+      "ind": "%23",
+      "eski": "333,51 TL",
+      "asin": "B08YJT5JT6",
+      "link": "https://www.amazon.com.tr/dp/B08YJT5JT6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 18:29:53"
+    },
+    {
+      "title": "American Tourister AIRCONIC-SPINNER 55/20 TSA MIDNIGHT NAVY Valiz,55 cm",
+      "satis": "74,00 TL",
+      "ind": "%57",
+      "eski": "4.975,74 TL",
+      "asin": "B07ZTK7C5M",
+      "link": "https://www.amazon.com.tr/dp/B07ZTK7C5M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 18:29:53"
+    },
+    {
+      "title": "Mattel K POP Demon Hunters Ana Karakter Mira",
+      "satis": "95,00 TL",
+      "ind": "%95",
+      "eski": "1.771,95 TL",
+      "asin": "B0GC8W5HHN",
+      "link": "https://www.amazon.com.tr/dp/B0GC8W5HHN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 18:29:53"
+    },
     {
       "title": "2'li Avantaj Paketi Ekstra Hijyenik İnce Taneli Topaksız Tozsuz Marsilya Sabunlu",
       "satis": "309,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HKSBBQWX?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-14 12:42:09"
-    },
-    {
-      "title": "Head&Shoulders Buzlu Menthol Ferahlığı Şampuan 800 Mililitre",
-      "satis": "299,00 TL",
-      "ind": "%50",
-      "eski": "599,00 TL",
-      "asin": "B0H11VNSF6",
-      "link": "https://www.amazon.com.tr/dp/B0H11VNSF6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 12:42:09"
-    },
-    {
-      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
-      "satis": "6.599,00 TL",
-      "ind": "%15",
-      "eski": "7.739,00 TL",
-      "asin": "B0DHY29PSM",
-      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, 2 Parça Set, Ağız Bakımı",
-      "satis": "79,00 TL",
-      "ind": "%15",
-      "eski": "144,79 TL",
-      "asin": "B0G3PRDDW5",
-      "link": "https://www.amazon.com.tr/dp/B0G3PRDDW5?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/514PS0MKvJL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Levi's Original Housemark Tee Erkek Tişört Neutrals (0075) S",
-      "satis": "88,00 TL",
-      "ind": "%16",
-      "eski": "726,88 TL",
-      "asin": "B08G1SD2C5",
-      "link": "https://www.amazon.com.tr/dp/B08G1SD2C5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Razer Basilisk V3 Pro 35K - Chroma RGB ile Tamamen Özelleştirilebilir Kablosuz",
-      "satis": "4.999,00 TL",
-      "ind": "%18",
-      "eski": "6.080,00 TL",
-      "asin": "B0DDC9PPH6",
-      "link": "https://www.amazon.com.tr/dp/B0DDC9PPH6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 10:02:24"
     }
   ]
 }
