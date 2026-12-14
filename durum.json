@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 04:16:26",
-  "toplam_paylasim": 1240,
+  "son_tarama": "2026-12-14 06:05:09",
+  "toplam_paylasim": 1249,
   "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 06:05:09",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 04:16:26",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-12 15:42:22",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 14:43:13",
-      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "BOSCH C70 12V & 24V Akü Şarj Cihazı | Araç aküsü şarj cihazı 12 V / 24 V kurşun",
-    "satis": "50,00 TL",
-    "ind": "%20",
-    "eski": "4.056,50 TL",
-    "asin": "B0CGHZZBC7",
-    "link": "https://www.amazon.com.tr/dp/B0CGHZZBC7?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/81NpaocX3TL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-14 04:16:26"
+    "title": "Lian Li UNI FAN CL WİRELESS REVERSE 120 Beyaz Kasa Fanı (G99.12RCL1W1W.00)",
+    "satis": "999,00 TL",
+    "ind": "%22",
+    "eski": "1.286,01 TL",
+    "asin": "B0FD496JKJ",
+    "link": "https://www.amazon.com.tr/dp/B0FD496JKJ?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-14 06:05:09"
   },
   "son_paylasimlar": [
+    {
+      "title": "Lian Li UNI FAN CL WİRELESS REVERSE 120 Beyaz Kasa Fanı (G99.12RCL1W1W.00)",
+      "satis": "999,00 TL",
+      "ind": "%22",
+      "eski": "1.286,01 TL",
+      "asin": "B0FD496JKJ",
+      "link": "https://www.amazon.com.tr/dp/B0FD496JKJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 06:05:09"
+    },
+    {
+      "title": "Klasse CrossHair Ultra Kablosuz Gaming Mouse – PAW3950, 42000 DPI, 8000Hz, Omron",
+      "satis": "90,00 TL",
+      "ind": "%25",
+      "eski": "2.999,90 TL",
+      "asin": "B0G5H461NS",
+      "link": "https://www.amazon.com.tr/dp/B0G5H461NS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 06:05:09"
+    },
+    {
+      "title": "TOMMY LIFE TOMMYLIFE Gri Melanj Pamuklu Kalın Yumuşak Dokulu Comfort Fit Basic",
+      "satis": "50,00 TL",
+      "ind": "%27",
+      "eski": "1.640,50 TL",
+      "asin": "B0GBXP1335",
+      "link": "https://www.amazon.com.tr/dp/B0GBXP1335?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51bs4Za2YdL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 06:05:09"
+    },
+    {
+      "title": "Under Armour Erkek Storm Blitzing Ayarlanabilir Şapka",
+      "satis": "75,00 TL",
+      "ind": "%29",
+      "eski": "814,75 TL",
+      "asin": "B09JJY6MQ6",
+      "link": "https://www.amazon.com.tr/dp/B09JJY6MQ6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51ryuUwY7yL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 06:05:09"
+    },
+    {
+      "title": "Kıwı Ksm-2442 Yapışmaz Plakalı Paslanmaz Çelik Waffle Makinesi Gümüş",
+      "satis": "70,00 TL",
+      "ind": "%30",
+      "eski": "1.052,70 TL",
+      "asin": "B0FY3RQHNQ",
+      "link": "https://www.amazon.com.tr/dp/B0FY3RQHNQ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71pIZ6Fi-KL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 06:05:09"
+    },
+    {
+      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
+      "satis": "101,00 TL",
+      "ind": "%33",
+      "eski": "150,00 TL",
+      "asin": "B09RMSLVS8",
+      "link": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 06:05:09"
+    },
+    {
+      "title": "Puma Galatasaray S.K. 24/25 Erkek Forma Siyah M",
+      "satis": "99,00 TL",
+      "ind": "%33",
+      "eski": "1.799,99 TL",
+      "asin": "B0DWT4M3QG",
+      "link": "https://www.amazon.com.tr/dp/B0DWT4M3QG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 06:05:09"
+    },
+    {
+      "title": "Lacivert Kapitone Yelek 50332774 VR033",
+      "satis": "66,00 TL",
+      "ind": "%66",
+      "eski": "1.529,66 TL",
+      "asin": "B0HR559X5K",
+      "link": "https://www.amazon.com.tr/dp/B0HR559X5K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 06:05:09"
+    },
+    {
+      "title": "HML POINT JR. ORANGE 27",
+      "satis": "92,00 TL",
+      "ind": "%78",
+      "eski": "416,92 TL",
+      "asin": "B0BPMPLRYL",
+      "link": "https://www.amazon.com.tr/dp/B0BPMPLRYL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51PrDhNb4xL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 06:05:09"
+    },
     {
       "title": "BOSCH C70 12V & 24V Akü Şarj Cihazı | Araç aküsü şarj cihazı 12 V / 24 V kurşun",
       "satis": "50,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CXQ4NK6V?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71IfO6kJ2JL._AC_SR480,440_.jpg",
       "zaman": "2026-12-14 00:48:57"
-    },
-    {
-      "title": "6'lı Kutu Premium Likralı Erkek Boxer",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "696,92 TL",
-      "asin": "B0CCW963RW",
-      "link": "https://www.amazon.com.tr/dp/B0CCW963RW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81yFsO6-bkL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 00:48:57"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz, Titanium Rengi, Dayanıklı Seyahat Bavulu",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "3.639,92 TL",
-      "asin": "B0H5LLF5QC",
-      "link": "https://www.amazon.com.tr/dp/B0H5LLF5QC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 00:48:57"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Gri, Orta Boy)",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "1.519,92 TL",
-      "asin": "B0HD89R84P",
-      "link": "https://www.amazon.com.tr/dp/B0HD89R84P?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71vW-DZDywL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 00:48:57"
-    },
-    {
-      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-      "satis": "90,00 TL",
-      "ind": "%32",
-      "eski": "399,90 TL",
-      "asin": "B0DFHKSLLP",
-      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 00:48:57"
-    },
-    {
-      "title": "Robeve 10 Metre 100 Ledli Fişli LED Işık RGB Karışık Renk Yılbaşı Led Işık Dekor",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B0CNLZHYHL",
-      "link": "https://www.amazon.com.tr/dp/B0CNLZHYHL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 00:48:57"
-    },
-    {
-      "title": "Camper Kadın Brutus K400816-012",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "6.173,52 TL",
-      "asin": "B0GFG7V8Y3",
-      "link": "https://www.amazon.com.tr/dp/B0GFG7V8Y3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 00:48:57"
-    },
-    {
-      "title": "Guess Duena Kadın Deri Sneaker",
-      "satis": "5.640,00 TL",
-      "ind": "%40",
-      "eski": "9.400,00 TL",
-      "asin": "B0HBFQRFWN",
-      "link": "https://www.amazon.com.tr/dp/B0HBFQRFWN?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71cRl5gKwYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 23:45:22"
-    },
-    {
-      "title": "Yataş Malin Çift Kişilik Uyku Seti Mavi",
-      "satis": "90,00 TL",
-      "ind": "%97",
-      "eski": "2.699,90 TL",
-      "asin": "B0D4M4416H",
-      "link": "https://www.amazon.com.tr/dp/B0D4M4416H?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81UPsK484EL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 23:45:22"
-    },
-    {
-      "title": "Camper Pelotas Xlite Erkek Ayakkabı Lacivert 41",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "3.798,52 TL",
-      "asin": "B005BC71KE",
-      "link": "https://www.amazon.com.tr/dp/B005BC71KE?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 23:45:22"
     }
   ]
 }
