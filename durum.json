@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 01:39:06",
-  "toplam_paylasim": 1319,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-15 02:52:55",
+  "toplam_paylasim": 1321,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 02:52:55",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 01:39:06",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-13 07:12:00",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 05:22:30",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "American Tourister DASHPOP-SPINNER 67/24 EXP TSA Valiz,67 cm",
-    "satis": "6.729,00 TL",
-    "ind": "%17",
-    "eski": "8.126,12 TL",
-    "asin": "B0F9TF9TC8",
-    "link": "https://www.amazon.com.tr/dp/B0F9TF9TC8?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-15 01:39:06"
+    "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
+    "satis": "169,00 TL",
+    "ind": "%11",
+    "eski": "189,00 TL",
+    "asin": "B0F914W6K6",
+    "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-15 02:52:55"
   },
   "son_paylasimlar": [
+    {
+      "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
+      "satis": "169,00 TL",
+      "ind": "%11",
+      "eski": "189,00 TL",
+      "asin": "B0F914W6K6",
+      "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 02:52:55"
+    },
+    {
+      "title": "Anthony Jackson 3'lü Kutu Premium Erkek T-Shirt Starlight (AJ-303 B, L)",
+      "satis": "72,00 TL",
+      "ind": "%18",
+      "eski": "811,72 TL",
+      "asin": "B0DC14521W",
+      "link": "https://www.amazon.com.tr/dp/B0DC14521W?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 02:52:55"
+    },
     {
       "title": "American Tourister DASHPOP-SPINNER 67/24 EXP TSA Valiz,67 cm",
       "satis": "6.729,00 TL",
@@ -446,26 +466,6 @@
       "asin": "B0CD99B7LZ",
       "link": "https://www.amazon.com.tr/dp/B0CD99B7LZ?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51YDvP-ZpdL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 16:25:34"
-    },
-    {
-      "title": "Urban Care Expert Biotin Ve Kafein Dökülme Karşıtı Tonik Seti 2X200Ml-Vegan",
-      "satis": "399,00 TL",
-      "ind": "%33",
-      "eski": "599,00 TL",
-      "asin": "B0FLF5XZV4",
-      "link": "https://www.amazon.com.tr/dp/B0FLF5XZV4?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51IdPSTnDDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 16:25:34"
-    },
-    {
-      "title": "Net 20KG Kahverengi Bentonit, Topaklanan, Tozsuz, Bebek Pudralı Ekonomik Kedi Kumu",
-      "satis": "269,00 TL",
-      "ind": "%44",
-      "eski": "479,00 TL",
-      "asin": "B0FKMFCBJJ",
-      "link": "https://www.amazon.com.tr/dp/B0FKMFCBJJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61WGSORTVxL._AC_SR480,440_.jpg",
       "zaman": "2026-12-14 16:25:34"
     }
   ]
