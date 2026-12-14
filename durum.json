@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 23:00:37",
-  "toplam_paylasim": 1307,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-15 00:17:12",
+  "toplam_paylasim": 1314,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 00:17:12",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 23:00:37",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-13 03:32:52",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 02:23:16",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Durex Maraton Geciktiricili 30'Lu Prezervatif Kokusuz, Lateks",
-    "satis": "67,00 TL",
-    "ind": "%17",
-    "eski": "342,67 TL",
-    "asin": "B0D22XHXQN",
-    "link": "https://www.amazon.com.tr/dp/B0D22XHXQN?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-14 23:00:37"
+    "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
+    "satis": "629,00 TL",
+    "ind": "%11",
+    "eski": "710,00 TL",
+    "asin": "B0BLSRKN35",
+    "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-15 00:17:12"
   },
   "son_paylasimlar": [
+    {
+      "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
+      "satis": "629,00 TL",
+      "ind": "%11",
+      "eski": "710,00 TL",
+      "asin": "B0BLSRKN35",
+      "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 00:17:12"
+    },
+    {
+      "title": "Bissell Proheat 2X Revolution | Halı- Koltuk Yıkama Makinesi | 800W | 1858N",
+      "satis": "15.999,00 TL",
+      "ind": "%13",
+      "eski": "18.394,00 TL",
+      "asin": "B073WY1XVL",
+      "link": "https://www.amazon.com.tr/dp/B073WY1XVL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 00:17:12"
+    },
+    {
+      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+      "satis": "575,00 TL",
+      "ind": "%13",
+      "eski": "659,00 TL",
+      "asin": "B0CGLZM9TK",
+      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 00:17:12"
+    },
+    {
+      "title": "HI-LEVEL 256GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
+      "satis": "1.799,00 TL",
+      "ind": "%14",
+      "eski": "2.098,00 TL",
+      "asin": "B085QHSZY5",
+      "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 00:17:12"
+    },
+    {
+      "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
+      "satis": "69,00 TL",
+      "ind": "%15",
+      "eski": "1.065,69 TL",
+      "asin": "B0DVGBT1SV",
+      "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 00:17:12"
+    },
+    {
+      "title": "American Tourister DASHPOP-SPINNER 67/24 EXP TSA Valiz,67 cm",
+      "satis": "6.771,00 TL",
+      "ind": "%20",
+      "eski": "8.416,20 TL",
+      "asin": "B0DWX6ZQKR",
+      "link": "https://www.amazon.com.tr/dp/B0DWX6ZQKR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 00:17:12"
+    },
+    {
+      "title": "Gillette Venus ComfortGlide Sugarberry Kokulu Miami Kadın 3'lü Yedek Bıçak",
+      "satis": "489,00 TL",
+      "ind": "%24",
+      "eski": "645,00 TL",
+      "asin": "B08VKCPY32",
+      "link": "https://www.amazon.com.tr/dp/B08VKCPY32?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 00:17:12"
+    },
     {
       "title": "Durex Maraton Geciktiricili 30'Lu Prezervatif Kokusuz, Lateks",
       "satis": "67,00 TL",
@@ -395,76 +465,6 @@
       "eski": "13.487,69 TL",
       "asin": "B09CD393H7",
       "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 14:40:45"
-    },
-    {
-      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
-      "satis": "99,00 TL",
-      "ind": "%18",
-      "eski": "22.832,99 TL",
-      "asin": "B0GCZGMSDT",
-      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 14:40:45"
-    },
-    {
-      "title": "Bosch 11kW Power Charge 7000i Elektrikli Araç Şarj İstasyonu, Type2 Kablolu, Wifi",
-      "satis": "39.999,00 TL",
-      "ind": "%20",
-      "eski": "49.999,00 TL",
-      "asin": "B0BRQP9M2T",
-      "link": "https://www.amazon.com.tr/dp/B0BRQP9M2T?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61PqZ7A0eoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 14:40:45"
-    },
-    {
-      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
-      "satis": "4.699,00 TL",
-      "ind": "%33",
-      "eski": "6.999,00 TL",
-      "asin": "B0DDKST7YV",
-      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 14:40:45"
-    },
-    {
-      "title": "SCHONER® 7.5kw Taşınabilir Elektrikli Araç Şarj Istasyonu -Tak ve Şarj Et",
-      "satis": "9.999,00 TL",
-      "ind": "%35",
-      "eski": "15.499,00 TL",
-      "asin": "B0H4NB753C",
-      "link": "https://www.amazon.com.tr/dp/B0H4NB753C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 14:40:45"
-    },
-    {
-      "title": "Sırma C+ Tuzlu Yeşil Erik Aromalı Maden Suyu (24x200 ml)",
-      "satis": "90,00 TL",
-      "ind": "%56",
-      "eski": "192,90 TL",
-      "asin": "B0HT3V2FDD",
-      "link": "https://www.amazon.com.tr/dp/B0HT3V2FDD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 14:40:45"
-    },
-    {
-      "title": "Mattel Brick Shop™ Hot Wheels Elite Seri Audi S | 10 yaş ve üzeri",
-      "satis": "51,00 TL",
-      "ind": "%98",
-      "eski": "2.865,51 TL",
-      "asin": "B0G3PB62W9",
-      "link": "https://www.amazon.com.tr/dp/B0G3PB62W9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81jk2axFZPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 14:40:45"
-    },
-    {
-      "title": "Bosch Thermotechnik Air 4000 Hava Temizleyici, Beyaz | 3'ü 1 arada Hava Filtresi",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "9.799,90 TL",
-      "asin": "B0B5D7H7VP",
-      "link": "https://www.amazon.com.tr/dp/B0B5D7H7VP?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-14 14:40:45"
     }
