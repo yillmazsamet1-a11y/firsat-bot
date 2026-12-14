@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 20:12:13",
-  "toplam_paylasim": 1302,
+  "son_tarama": "2026-12-14 21:42:07",
+  "toplam_paylasim": 1305,
   "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 21:42:07",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 20:12:13",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-13 01:17:36",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 00:01:57",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "STANLEY Adventure To-Go 1 L Termos 1 Litre - Yeşil (Hammertone Green) | Paslanmaz",
+    "title": "STANLEY All Day Slim 20oz Soğuk Su Termosu 0.60 Litre - Krem | Paslanmaz Çelik",
     "satis": "99,00 TL",
-    "ind": "%29",
-    "eski": "1.840,99 TL",
-    "asin": "B0FLF8B3GG",
-    "link": "https://www.amazon.com.tr/dp/B0FLF8B3GG?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61y4s9oN9GL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-14 20:12:13"
+    "ind": "%16",
+    "eski": "1.259,99 TL",
+    "asin": "B0CNTRF9QJ",
+    "link": "https://www.amazon.com.tr/dp/B0CNTRF9QJ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51ZSzZHGFIL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-14 21:42:07"
   },
   "son_paylasimlar": [
+    {
+      "title": "STANLEY All Day Slim 20oz Soğuk Su Termosu 0.60 Litre - Krem | Paslanmaz Çelik",
+      "satis": "99,00 TL",
+      "ind": "%16",
+      "eski": "1.259,99 TL",
+      "asin": "B0CNTRF9QJ",
+      "link": "https://www.amazon.com.tr/dp/B0CNTRF9QJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51ZSzZHGFIL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 21:42:07"
+    },
+    {
+      "title": "TePe Supreme Diş Fırçası, Yumuşak, Karışık Renkler, 1 Adet | İki seviyeli kıllarla",
+      "satis": "340,00 TL",
+      "ind": "%20",
+      "eski": "425,00 TL",
+      "asin": "B09RMXG7LJ",
+      "link": "https://www.amazon.com.tr/dp/B09RMXG7LJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61uZEB1xFTL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 21:42:07"
+    },
+    {
+      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
+      "satis": "50,00 TL",
+      "ind": "%34",
+      "eski": "269,50 TL",
+      "asin": "B00E3FQZK2",
+      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 21:42:07"
+    },
     {
       "title": "STANLEY Adventure To-Go 1 L Termos 1 Litre - Yeşil (Hammertone Green) | Paslanmaz",
       "satis": "99,00 TL",
@@ -435,36 +465,6 @@
       "eski": "15.119,91 TL",
       "asin": "B0D841YSZC",
       "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 12:42:09"
-    },
-    {
-      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
-      "satis": "149,00 TL",
-      "ind": "%17",
-      "eski": "179,00 TL",
-      "asin": "B0DX4CWV32",
-      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 12:42:09"
-    },
-    {
-      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
-      "satis": "39.999,00 TL",
-      "ind": "%17",
-      "eski": "47.989,00 TL",
-      "asin": "B0HCYVGLS3",
-      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 12:42:09"
-    },
-    {
-      "title": "HiFiMAN Sundara Kulak Üstü/Over Ear Full-Size Open-Back/Arkası Açık Planar Magnetik",
-      "satis": "90,00 TL",
-      "ind": "%22",
-      "eski": "11.999,90 TL",
-      "asin": "B07BY82GLL",
-      "link": "https://www.amazon.com.tr/dp/B07BY82GLL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-14 12:42:09"
     }
