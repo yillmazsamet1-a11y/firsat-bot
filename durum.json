@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 21:42:07",
-  "toplam_paylasim": 1305,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-14 23:00:37",
+  "toplam_paylasim": 1307,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 23:00:37",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 21:42:07",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-13 02:23:16",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 01:17:36",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "STANLEY All Day Slim 20oz Soğuk Su Termosu 0.60 Litre - Krem | Paslanmaz Çelik",
-    "satis": "99,00 TL",
-    "ind": "%16",
-    "eski": "1.259,99 TL",
-    "asin": "B0CNTRF9QJ",
-    "link": "https://www.amazon.com.tr/dp/B0CNTRF9QJ?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51ZSzZHGFIL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-14 21:42:07"
+    "title": "Durex Maraton Geciktiricili 30'Lu Prezervatif Kokusuz, Lateks",
+    "satis": "67,00 TL",
+    "ind": "%17",
+    "eski": "342,67 TL",
+    "asin": "B0D22XHXQN",
+    "link": "https://www.amazon.com.tr/dp/B0D22XHXQN?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-14 23:00:37"
   },
   "son_paylasimlar": [
+    {
+      "title": "Durex Maraton Geciktiricili 30'Lu Prezervatif Kokusuz, Lateks",
+      "satis": "67,00 TL",
+      "ind": "%17",
+      "eski": "342,67 TL",
+      "asin": "B0D22XHXQN",
+      "link": "https://www.amazon.com.tr/dp/B0D22XHXQN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 23:00:37"
+    },
+    {
+      "title": "Camper Erkek Peu K300285-049",
+      "satis": "67,00 TL",
+      "ind": "%31",
+      "eski": "7.473,67 TL",
+      "asin": "B0GFGNRPTX",
+      "link": "https://www.amazon.com.tr/dp/B0GFGNRPTX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 23:00:37"
+    },
     {
       "title": "STANLEY All Day Slim 20oz Soğuk Su Termosu 0.60 Litre - Krem | Paslanmaz Çelik",
       "satis": "99,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0B5D7H7VP?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-14 14:40:45"
-    },
-    {
-      "title": "BenQ MA270U 27'' 4K UHD IPS 2XHDMI USB C HDR 400 MacBook Pro Ve MacBook Air Destekli",
-      "satis": "82,00 TL",
-      "ind": "%100",
-      "eski": "30.731,82 TL",
-      "asin": "B0DFB26FD8",
-      "link": "https://www.amazon.com.tr/dp/B0DFB26FD8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 14:40:45"
-    },
-    {
-      "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
-      "satis": "12.620,00 TL",
-      "ind": "%17",
-      "eski": "15.119,91 TL",
-      "asin": "B0D841YSZC",
-      "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 12:42:09"
     }
   ]
 }
