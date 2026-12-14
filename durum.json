@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 00:17:12",
-  "toplam_paylasim": 1314,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-15 01:39:06",
+  "toplam_paylasim": 1319,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 01:39:06",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 00:17:12",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-13 05:22:30",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 03:32:52",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
-    "satis": "629,00 TL",
-    "ind": "%11",
-    "eski": "710,00 TL",
-    "asin": "B0BLSRKN35",
-    "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-15 00:17:12"
+    "title": "American Tourister DASHPOP-SPINNER 67/24 EXP TSA Valiz,67 cm",
+    "satis": "6.729,00 TL",
+    "ind": "%17",
+    "eski": "8.126,12 TL",
+    "asin": "B0F9TF9TC8",
+    "link": "https://www.amazon.com.tr/dp/B0F9TF9TC8?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-15 01:39:06"
   },
   "son_paylasimlar": [
+    {
+      "title": "American Tourister DASHPOP-SPINNER 67/24 EXP TSA Valiz,67 cm",
+      "satis": "6.729,00 TL",
+      "ind": "%17",
+      "eski": "8.126,12 TL",
+      "asin": "B0F9TF9TC8",
+      "link": "https://www.amazon.com.tr/dp/B0F9TF9TC8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 01:39:06"
+    },
+    {
+      "title": "Anthony Jackson 3'lü Kutu Premium Erkek T-Shirt Starlight (AJ-303 D, XL)",
+      "satis": "72,00 TL",
+      "ind": "%18",
+      "eski": "811,72 TL",
+      "asin": "B0DC11ZH7C",
+      "link": "https://www.amazon.com.tr/dp/B0DC11ZH7C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 01:39:06"
+    },
+    {
+      "title": "Bosch Professional GTC 400 C Termal Kamera (Çalışma aralığı: -10 °C ila +400 °C",
+      "satis": "31.544,00 TL",
+      "ind": "%23",
+      "eski": "40.994,00 TL",
+      "asin": "B07RCXNMDF",
+      "link": "https://www.amazon.com.tr/dp/B07RCXNMDF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 01:39:06"
+    },
+    {
+      "title": "Aptamil 4 Prebiyotikli Çocuk Devam Sütü 800 Gr",
+      "satis": "90,00 TL",
+      "ind": "%23",
+      "eski": "724,90 TL",
+      "asin": "B08CDLYLS1",
+      "link": "https://www.amazon.com.tr/dp/B08CDLYLS1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 01:39:06"
+    },
+    {
+      "title": "Dik Yaka Siyah Şişme Mont 0110838-71379",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "1.175,99 TL",
+      "asin": "B0HN653LDT",
+      "link": "https://www.amazon.com.tr/dp/B0HN653LDT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 01:39:06"
+    },
     {
       "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
       "satis": "629,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FKMFCBJJ?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61WGSORTVxL._AC_SR480,440_.jpg",
       "zaman": "2026-12-14 16:25:34"
-    },
-    {
-      "title": "Klasik Sebzeli Lezzet Arttırıcı Çeşni 200 g 2 Adet",
-      "satis": "90,00 TL",
-      "ind": "%46",
-      "eski": "269,90 TL",
-      "asin": "B0HK8LW3LQ",
-      "link": "https://www.amazon.com.tr/dp/B0HK8LW3LQ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61vR8WTLpUL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 16:25:34"
-    },
-    {
-      "title": "Möller's Omega 3 Kapsül 60 Adet; IFOS Onaylı, EPA 640 mg, DHA 480 mg, saf balık",
-      "satis": "99,00 TL",
-      "ind": "%91",
-      "eski": "1.044,99 TL",
-      "asin": "B07HRYD3NK",
-      "link": "https://www.amazon.com.tr/dp/B07HRYD3NK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61sxElC9v2L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 16:25:34"
-    },
-    {
-      "title": "Topping Audio D90 III DISCRETE DAC, Silver, Balanced Discrete DAC Bluetooth 5.1",
-      "satis": "90,00 TL",
-      "ind": "%100",
-      "eski": "54.864,90 TL",
-      "asin": "B0DG8HHLR8",
-      "link": "https://www.amazon.com.tr/dp/B0DG8HHLR8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 16:25:34"
-    },
-    {
-      "title": "XPG ADATA Lancer Blade 16GB DDR5 6000MHz RAM – CL48, Düşük Profil, Siyah",
-      "satis": "54,00 TL",
-      "ind": "%100",
-      "eski": "14.957,54 TL",
-      "asin": "B0CN8X6FZ9",
-      "link": "https://www.amazon.com.tr/dp/B0CN8X6FZ9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 16:25:34"
-    },
-    {
-      "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
-      "satis": "10.999,00 TL",
-      "ind": "%18",
-      "eski": "13.487,69 TL",
-      "asin": "B09CD393H7",
-      "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 14:40:45"
     }
   ]
 }
