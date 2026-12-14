@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 18:29:53",
-  "toplam_paylasim": 1299,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-14 20:12:13",
+  "toplam_paylasim": 1302,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 20:12:13",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 18:29:53",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-13 00:01:57",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 22:58:22",
-      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Meaco Dry Arete One 12l Nem Alma Ve Hava Temizleme Cihazı | Orta büyüklükteki evler",
+    "title": "STANLEY Adventure To-Go 1 L Termos 1 Litre - Yeşil (Hammertone Green) | Paslanmaz",
     "satis": "99,00 TL",
-    "ind": "%20",
-    "eski": "16.799,99 TL",
-    "asin": "B09W36HZC7",
-    "link": "https://www.amazon.com.tr/dp/B09W36HZC7?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-14 18:29:53"
+    "ind": "%29",
+    "eski": "1.840,99 TL",
+    "asin": "B0FLF8B3GG",
+    "link": "https://www.amazon.com.tr/dp/B0FLF8B3GG?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61y4s9oN9GL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-14 20:12:13"
   },
   "son_paylasimlar": [
+    {
+      "title": "STANLEY Adventure To-Go 1 L Termos 1 Litre - Yeşil (Hammertone Green) | Paslanmaz",
+      "satis": "99,00 TL",
+      "ind": "%29",
+      "eski": "1.840,99 TL",
+      "asin": "B0FLF8B3GG",
+      "link": "https://www.amazon.com.tr/dp/B0FLF8B3GG?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61y4s9oN9GL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 20:12:13"
+    },
+    {
+      "title": "Ravensburger RPB178261 Yetişkin Yapboz, Hatıralar",
+      "satis": "94,00 TL",
+      "ind": "%38",
+      "eski": "24.489,94 TL",
+      "asin": "B01D24PK96",
+      "link": "https://www.amazon.com.tr/dp/B01D24PK96?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/615DSG1JDIL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 20:12:13"
+    },
+    {
+      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
+      "satis": "66,00 TL",
+      "ind": "%94",
+      "eski": "1.168,66 TL",
+      "asin": "B0CS8KQ2ZL",
+      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 20:12:13"
+    },
     {
       "title": "Meaco Dry Arete One 12l Nem Alma Ve Hava Temizleme Cihazı | Orta büyüklükteki evler",
       "satis": "99,00 TL",
@@ -435,36 +465,6 @@
       "eski": "11.999,90 TL",
       "asin": "B07BY82GLL",
       "link": "https://www.amazon.com.tr/dp/B07BY82GLL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 12:42:09"
-    },
-    {
-      "title": "Bosch 42 Parça Hassas Vidalama Ucu Seti",
-      "satis": "629,00 TL",
-      "ind": "%26",
-      "eski": "852,06 TL",
-      "asin": "B083DMG513",
-      "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 12:42:09"
-    },
-    {
-      "title": "Philips Hue HDMI Sync Box 8K, 4 HDMI Bağlantısı, Akıllı Aydınlatma, Gen2 | 10 Hue",
-      "satis": "17.916,00 TL",
-      "ind": "%28",
-      "eski": "24.999,00 TL",
-      "asin": "B0DGQSY3ZT",
-      "link": "https://www.amazon.com.tr/dp/B0DGQSY3ZT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 12:42:09"
-    },
-    {
-      "title": "Hiksemi SILK(P) 128GB M.2 2280 PCIe 3.0 NVMe SSD 1200MB/s Okuma 950MB/s Yazma",
-      "satis": "1.699,00 TL",
-      "ind": "%29",
-      "eski": "2.399,00 TL",
-      "asin": "B0HKSBBQWX",
-      "link": "https://www.amazon.com.tr/dp/B0HKSBBQWX?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-14 12:42:09"
     }
