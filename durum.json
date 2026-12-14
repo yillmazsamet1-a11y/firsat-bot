@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 02:53:21",
-  "toplam_paylasim": 1231,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-14 04:16:26",
+  "toplam_paylasim": 1240,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 04:16:26",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 02:53:21",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-12 14:43:13",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 13:31:35",
-      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Anthony Jackson Ultra Hafif ABS Valiz HERITAGE (Koyu Haki, Orta Boy)",
-    "satis": "92,00 TL",
+    "title": "BOSCH C70 12V & 24V Akü Şarj Cihazı | Araç aküsü şarj cihazı 12 V / 24 V kurşun",
+    "satis": "50,00 TL",
     "ind": "%20",
-    "eski": "1.679,92 TL",
-    "asin": "B0HS336NR9",
-    "link": "https://www.amazon.com.tr/dp/B0HS336NR9?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61NMGg3QUQL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-14 02:53:21"
+    "eski": "4.056,50 TL",
+    "asin": "B0CGHZZBC7",
+    "link": "https://www.amazon.com.tr/dp/B0CGHZZBC7?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/81NpaocX3TL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-14 04:16:26"
   },
   "son_paylasimlar": [
+    {
+      "title": "BOSCH C70 12V & 24V Akü Şarj Cihazı | Araç aküsü şarj cihazı 12 V / 24 V kurşun",
+      "satis": "50,00 TL",
+      "ind": "%20",
+      "eski": "4.056,50 TL",
+      "asin": "B0CGHZZBC7",
+      "link": "https://www.amazon.com.tr/dp/B0CGHZZBC7?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81NpaocX3TL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 04:16:26"
+    },
+    {
+      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak İçi Kulaklık, Kablolu, 37 dB Ses, Bass",
+      "satis": "7.599,00 TL",
+      "ind": "%20",
+      "eski": "9.557,61 TL",
+      "asin": "B0051PM3VS",
+      "link": "https://www.amazon.com.tr/dp/B0051PM3VS?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71g1QZXsGhL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 04:16:26"
+    },
+    {
+      "title": "BOSCH Aerotwin Silecek Seti Renault Megane IV (2015 ve sonrası), Renault Talisman",
+      "satis": "50,00 TL",
+      "ind": "%21",
+      "eski": "845,50 TL",
+      "asin": "B073GCKF7Y",
+      "link": "https://www.amazon.com.tr/dp/B073GCKF7Y?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71prfqPNluL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 04:16:26"
+    },
+    {
+      "title": "Arzum Okka Arzum OK0010 OKKA Minio Pro Türk Kahvesi Makinesi, 4 Fincan, 480W",
+      "satis": "3.329,00 TL",
+      "ind": "%25",
+      "eski": "4.450,00 TL",
+      "asin": "B0844LSWD3",
+      "link": "https://www.amazon.com.tr/dp/B0844LSWD3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 04:16:26"
+    },
+    {
+      "title": "ROBEVE 3x3 Metre Peri Led Kumandalı Perde Asma Kancalı Peri Led Yılbaşı Led Gün",
+      "satis": "90,00 TL",
+      "ind": "%68",
+      "eski": "279,90 TL",
+      "asin": "B0C6QSSL3Q",
+      "link": "https://www.amazon.com.tr/dp/B0C6QSSL3Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 04:16:26"
+    },
+    {
+      "title": "Ducavelli Gela Hakiki Deri Erkek Günlük Ayakkabı Loafer Ayakkabı",
+      "satis": "91,00 TL",
+      "ind": "%94",
+      "eski": "1.424,91 TL",
+      "asin": "B0D7ZW752N",
+      "link": "https://www.amazon.com.tr/dp/B0D7ZW752N?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/617U6T5FioL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 04:16:26"
+    },
+    {
+      "title": "Kapüşonlu Siyah Mont 0110840-71379",
+      "satis": "99,00 TL",
+      "ind": "%95",
+      "eski": "2.099,99 TL",
+      "asin": "B0HN57NY8J",
+      "link": "https://www.amazon.com.tr/dp/B0HN57NY8J?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61ox-7C896L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 04:16:26"
+    },
+    {
+      "title": "Camper Kadın Kor K201799-008",
+      "satis": "73,00 TL",
+      "ind": "%98",
+      "eski": "4.439,73 TL",
+      "asin": "B0GFG9K4FK",
+      "link": "https://www.amazon.com.tr/dp/B0GFG9K4FK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 04:16:26"
+    },
+    {
+      "title": "Hardline Whey 3matrix 2300 gr Çilek",
+      "satis": "65,00 TL",
+      "ind": "%99",
+      "eski": "5.566,65 TL",
+      "asin": "B07HSNY164",
+      "link": "https://www.amazon.com.tr/dp/B07HSNY164?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 04:16:26"
+    },
     {
       "title": "Anthony Jackson Ultra Hafif ABS Valiz HERITAGE (Koyu Haki, Orta Boy)",
       "satis": "92,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B005BC71KE?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-13 23:45:22"
-    },
-    {
-      "title": "Camper Erkek Adx K100231-029",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.083,52 TL",
-      "asin": "B0FJY8LMTY",
-      "link": "https://www.amazon.com.tr/dp/B0FJY8LMTY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 23:45:22"
-    },
-    {
-      "title": "Camper Peu Pista Gm Erkek K300285 050 Dark Green,Yeşil 41",
-      "satis": "50,00 TL",
-      "ind": "%99",
-      "eski": "7.748,50 TL",
-      "asin": "B0GFGDPMC1",
-      "link": "https://www.amazon.com.tr/dp/B0GFGDPMC1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 23:45:22"
-    },
-    {
-      "title": "CAMPER Erkek Peu Touring Spor ayakkabı, Siyah, 41",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B0BM53LG1G",
-      "link": "https://www.amazon.com.tr/dp/B0BM53LG1G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 23:45:22"
-    },
-    {
-      "title": "Adidas Adıdas Swıtch Move U Unisex Yetişkin Spor Ayakkabı, Mavi, 41.3333333333333",
-      "satis": "1.899,00 TL",
-      "ind": "%50",
-      "eski": "3.799,00 TL",
-      "asin": "B0C3WKTLL7",
-      "link": "https://www.amazon.com.tr/dp/B0C3WKTLL7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 22:51:54"
-    },
-    {
-      "title": "VICHYIE 20'si 1 Arada Klavye ve Kulaklık Temizleme Seti - AirPods 1/2/3/Pro, PC",
-      "satis": "90,00 TL",
-      "ind": "%77",
-      "eski": "388,90 TL",
-      "asin": "B0CH9ZQ459",
-      "link": "https://www.amazon.com.tr/dp/B0CH9ZQ459?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 22:51:54"
-    },
-    {
-      "title": "Camper Kadın TWS Ayakkabı Beyaz 36 EU",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "5.223,52 TL",
-      "asin": "B0FH7G4PRS",
-      "link": "https://www.amazon.com.tr/dp/B0FH7G4PRS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-13 22:51:54"
-    },
-    {
-      "title": "Camper Erkek Peu K101114-001",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "4.273,52 TL",
-      "asin": "B0GFGMJT8N",
-      "link": "https://www.amazon.com.tr/dp/B0GFGMJT8N?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71LRDpw293L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 22:51:54"
-    },
-    {
-      "title": "Anker Şarj Cihazı, 100W Maksimum Güç, Kompakt, 3 Bağlantı Noktalı, GaN USB-C Şarj",
-      "satis": "3.674,00 TL",
-      "ind": "%18",
-      "eski": "4.499,00 TL",
-      "asin": "B0FG77P8RR",
-      "link": "https://www.amazon.com.tr/dp/B0FG77P8RR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71Em4cJEZEL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 21:29:50"
-    },
-    {
-      "title": "Mim and More Salted Caramel Coffee - Tuzlu Karamel Aromalı Kahve Filtre Kahve, 200 Gr",
-      "satis": "199,00 TL",
-      "ind": "%20",
-      "eski": "249,00 TL",
-      "asin": "B0DKP1ZC9X",
-      "link": "https://www.amazon.com.tr/dp/B0DKP1ZC9X?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/615Nbsy80fL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-13 21:29:50"
     }
   ]
 }
