@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-14 12:42:09",
-  "toplam_paylasim": 1276,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-14 14:40:45",
+  "toplam_paylasim": 1285,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-14 14:40:45",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-14 12:42:09",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-12 20:38:40",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-12 19:32:16",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
-    "satis": "12.620,00 TL",
-    "ind": "%17",
-    "eski": "15.119,91 TL",
-    "asin": "B0D841YSZC",
-    "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
+    "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
+    "satis": "10.999,00 TL",
+    "ind": "%18",
+    "eski": "13.487,69 TL",
+    "asin": "B09CD393H7",
+    "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-14 12:42:09"
+    "zaman": "2026-12-14 14:40:45"
   },
   "son_paylasimlar": [
+    {
+      "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
+      "satis": "10.999,00 TL",
+      "ind": "%18",
+      "eski": "13.487,69 TL",
+      "asin": "B09CD393H7",
+      "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 14:40:45"
+    },
+    {
+      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
+      "satis": "99,00 TL",
+      "ind": "%18",
+      "eski": "22.832,99 TL",
+      "asin": "B0GCZGMSDT",
+      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 14:40:45"
+    },
+    {
+      "title": "Bosch 11kW Power Charge 7000i Elektrikli Araç Şarj İstasyonu, Type2 Kablolu, Wifi",
+      "satis": "39.999,00 TL",
+      "ind": "%20",
+      "eski": "49.999,00 TL",
+      "asin": "B0BRQP9M2T",
+      "link": "https://www.amazon.com.tr/dp/B0BRQP9M2T?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61PqZ7A0eoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 14:40:45"
+    },
+    {
+      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
+      "satis": "4.699,00 TL",
+      "ind": "%33",
+      "eski": "6.999,00 TL",
+      "asin": "B0DDKST7YV",
+      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 14:40:45"
+    },
+    {
+      "title": "SCHONER® 7.5kw Taşınabilir Elektrikli Araç Şarj Istasyonu -Tak ve Şarj Et",
+      "satis": "9.999,00 TL",
+      "ind": "%35",
+      "eski": "15.499,00 TL",
+      "asin": "B0H4NB753C",
+      "link": "https://www.amazon.com.tr/dp/B0H4NB753C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 14:40:45"
+    },
+    {
+      "title": "Sırma C+ Tuzlu Yeşil Erik Aromalı Maden Suyu (24x200 ml)",
+      "satis": "90,00 TL",
+      "ind": "%56",
+      "eski": "192,90 TL",
+      "asin": "B0HT3V2FDD",
+      "link": "https://www.amazon.com.tr/dp/B0HT3V2FDD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 14:40:45"
+    },
+    {
+      "title": "Mattel Brick Shop™ Hot Wheels Elite Seri Audi S | 10 yaş ve üzeri",
+      "satis": "51,00 TL",
+      "ind": "%98",
+      "eski": "2.865,51 TL",
+      "asin": "B0G3PB62W9",
+      "link": "https://www.amazon.com.tr/dp/B0G3PB62W9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81jk2axFZPL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-14 14:40:45"
+    },
+    {
+      "title": "Bosch Thermotechnik Air 4000 Hava Temizleyici, Beyaz | 3'ü 1 arada Hava Filtresi",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "9.799,90 TL",
+      "asin": "B0B5D7H7VP",
+      "link": "https://www.amazon.com.tr/dp/B0B5D7H7VP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 14:40:45"
+    },
+    {
+      "title": "BenQ MA270U 27'' 4K UHD IPS 2XHDMI USB C HDR 400 MacBook Pro Ve MacBook Air Destekli",
+      "satis": "82,00 TL",
+      "ind": "%100",
+      "eski": "30.731,82 TL",
+      "asin": "B0DFB26FD8",
+      "link": "https://www.amazon.com.tr/dp/B0DFB26FD8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-14 14:40:45"
+    },
     {
       "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
       "satis": "12.620,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08XZPXHPV?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-14 10:02:24"
-    },
-    {
-      "title": "Lotus 158s Airbrush",
-      "satis": "1.679,00 TL",
-      "ind": "%16",
-      "eski": "2.003,78 TL",
-      "asin": "B07XKCN9YP",
-      "link": "https://www.amazon.com.tr/dp/B07XKCN9YP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 07:55:15"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Petrol, Orta Boy)",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "1.519,92 TL",
-      "asin": "B0FZM9HZ5V",
-      "link": "https://www.amazon.com.tr/dp/B0FZM9HZ5V?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81dQHFnEKVL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 07:55:15"
-    },
-    {
-      "title": "Mavi Logo Baskılı Yarı Fermuarlı Lacivert Sweatshirt 0S10678-70490",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "899,99 TL",
-      "asin": "B0HN29XRMG",
-      "link": "https://www.amazon.com.tr/dp/B0HN29XRMG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 07:55:15"
-    },
-    {
-      "title": "Mavi Logo Baskılı Yeşil Tişört Loose Fit/Bol Rahat Kesim 0613014-71598",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "299,99 TL",
-      "asin": "B0FHYJCM61",
-      "link": "https://www.amazon.com.tr/dp/B0FHYJCM61?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 07:55:15"
-    },
-    {
-      "title": "NEREZE 925 Ayar Gümüş Gold Kaplama Beyaz Zirkon Taşlı Kır çiçeği Kolye",
-      "satis": "93,00 TL",
-      "ind": "%87",
-      "eski": "713,93 TL",
-      "asin": "B0D6GDPG4T",
-      "link": "https://www.amazon.com.tr/dp/B0D6GDPG4T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 07:55:15"
-    },
-    {
-      "title": "NEREZE 925 Ayar Gümüş Mix Taşlı Kamelya Çiçeği Kolye",
-      "satis": "93,00 TL",
-      "ind": "%87",
-      "eski": "713,93 TL",
-      "asin": "B0CM3JJ6C9",
-      "link": "https://www.amazon.com.tr/dp/B0CM3JJ6C9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 07:55:15"
-    },
-    {
-      "title": "Lian Li UNI FAN CL WİRELESS REVERSE 120 Beyaz Kasa Fanı (G99.12RCL1W1W.00)",
-      "satis": "999,00 TL",
-      "ind": "%22",
-      "eski": "1.286,01 TL",
-      "asin": "B0FD496JKJ",
-      "link": "https://www.amazon.com.tr/dp/B0FD496JKJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 06:05:09"
-    },
-    {
-      "title": "Klasse CrossHair Ultra Kablosuz Gaming Mouse – PAW3950, 42000 DPI, 8000Hz, Omron",
-      "satis": "90,00 TL",
-      "ind": "%25",
-      "eski": "2.999,90 TL",
-      "asin": "B0G5H461NS",
-      "link": "https://www.amazon.com.tr/dp/B0G5H461NS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 06:05:09"
-    },
-    {
-      "title": "TOMMY LIFE TOMMYLIFE Gri Melanj Pamuklu Kalın Yumuşak Dokulu Comfort Fit Basic",
-      "satis": "50,00 TL",
-      "ind": "%27",
-      "eski": "1.640,50 TL",
-      "asin": "B0GBXP1335",
-      "link": "https://www.amazon.com.tr/dp/B0GBXP1335?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51bs4Za2YdL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 06:05:09"
     }
   ]
 }
