@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 04:16:57",
-  "toplam_paylasim": 1325,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-15 06:03:52",
+  "toplam_paylasim": 1333,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 06:03:52",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 04:16:57",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-13 11:32:07",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 09:22:15",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Michelin MC33597 500ml 2’ Si 1 Arada PRO Serisi Avokado Özlü Deri Temizleme/Bakım ve",
-    "satis": "550,00 TL",
-    "ind": "%35",
-    "eski": "845,08 TL",
-    "asin": "B0BT4XD984",
-    "link": "https://www.amazon.com.tr/dp/B0BT4XD984?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/41-+ufGKe8L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-15 04:16:57"
+    "title": "Camper Erkek Peu K300285-049",
+    "satis": "55,00 TL",
+    "ind": "%17",
+    "eski": "8.792,55 TL",
+    "asin": "B0GFG4MMXV",
+    "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-15 06:03:52"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Peu K300285-049",
+      "satis": "55,00 TL",
+      "ind": "%17",
+      "eski": "8.792,55 TL",
+      "asin": "B0GFG4MMXV",
+      "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 06:03:52"
+    },
+    {
+      "title": "Marvel Legends Serisi X-Men '97 Cyclops Premium Rol Yapma Siperliği, Yetişkinler",
+      "satis": "6.599,00 TL",
+      "ind": "%20",
+      "eski": "8.249,00 TL",
+      "asin": "B0FDF2ZBQ4",
+      "link": "https://www.amazon.com.tr/dp/B0FDF2ZBQ4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 06:03:52"
+    },
+    {
+      "title": "Anker Prime 20.100 mAh Power Bank, Taşınabilir Şarj Cihazı, 220W, 3 Bağlantı",
+      "satis": "7.999,00 TL",
+      "ind": "%20",
+      "eski": "9.999,00 TL",
+      "asin": "B0F66NH2ZX",
+      "link": "https://www.amazon.com.tr/dp/B0F66NH2ZX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 06:03:52"
+    },
+    {
+      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
+      "satis": "7.599,00 TL",
+      "ind": "%21",
+      "eski": "9.595,84 TL",
+      "asin": "B004V3Q1ZA",
+      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 06:03:52"
+    },
+    {
+      "title": "Biofeline Kediler İçin Plus B Damla 50ml ve Tüy Dökülmesini Engelleyici Biotinli Tüy",
+      "satis": "216,00 TL",
+      "ind": "%25",
+      "eski": "289,00 TL",
+      "asin": "B0DPB767N9",
+      "link": "https://www.amazon.com.tr/dp/B0DPB767N9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61XgEhFLeoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 06:03:52"
+    },
+    {
+      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
+      "satis": "1.999,00 TL",
+      "ind": "%26",
+      "eski": "2.699,00 TL",
+      "asin": "B0D1TRFJL2",
+      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 06:03:52"
+    },
+    {
+      "title": "Balparmak Yüksek Yayla Çiçek Balı (Özel Seçim) 850 Gr",
+      "satis": "96,00 TL",
+      "ind": "%29",
+      "eski": "593,96 TL",
+      "asin": "B07MLLPVSD",
+      "link": "https://www.amazon.com.tr/dp/B07MLLPVSD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 06:03:52"
+    },
+    {
+      "title": "IKEA STRANDMON Serisi, depolamalı puf, Tibbleby sarı Tibbleby sarı #ffdb00",
+      "satis": "74,00 TL",
+      "ind": "%99",
+      "eski": "6.693,74 TL",
+      "asin": "B0HG9CT7Q8",
+      "link": "https://www.amazon.com.tr/dp/B0HG9CT7Q8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 06:03:52"
+    },
     {
       "title": "Michelin MC33597 500ml 2’ Si 1 Arada PRO Serisi Avokado Özlü Deri Temizleme/Bakım ve",
       "satis": "550,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B09RMXG7LJ?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61uZEB1xFTL._AC_SR480,440_.jpg",
       "zaman": "2026-12-14 21:42:07"
-    },
-    {
-      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
-      "satis": "50,00 TL",
-      "ind": "%34",
-      "eski": "269,50 TL",
-      "asin": "B00E3FQZK2",
-      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 21:42:07"
-    },
-    {
-      "title": "STANLEY Adventure To-Go 1 L Termos 1 Litre - Yeşil (Hammertone Green) | Paslanmaz",
-      "satis": "99,00 TL",
-      "ind": "%29",
-      "eski": "1.840,99 TL",
-      "asin": "B0FLF8B3GG",
-      "link": "https://www.amazon.com.tr/dp/B0FLF8B3GG?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61y4s9oN9GL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 20:12:13"
-    },
-    {
-      "title": "Ravensburger RPB178261 Yetişkin Yapboz, Hatıralar",
-      "satis": "94,00 TL",
-      "ind": "%38",
-      "eski": "24.489,94 TL",
-      "asin": "B01D24PK96",
-      "link": "https://www.amazon.com.tr/dp/B01D24PK96?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/615DSG1JDIL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 20:12:13"
-    },
-    {
-      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
-      "satis": "66,00 TL",
-      "ind": "%94",
-      "eski": "1.168,66 TL",
-      "asin": "B0CS8KQ2ZL",
-      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 20:12:13"
-    },
-    {
-      "title": "Meaco Dry Arete One 12l Nem Alma Ve Hava Temizleme Cihazı | Orta büyüklükteki evler",
-      "satis": "99,00 TL",
-      "ind": "%20",
-      "eski": "16.799,99 TL",
-      "asin": "B09W36HZC7",
-      "link": "https://www.amazon.com.tr/dp/B09W36HZC7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 18:29:53"
-    },
-    {
-      "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
-      "satis": "99,00 TL",
-      "ind": "%20",
-      "eski": "21.599,99 TL",
-      "asin": "B0D2Q8DF1M",
-      "link": "https://www.amazon.com.tr/dp/B0D2Q8DF1M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 18:29:53"
-    },
-    {
-      "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
-      "satis": "51,00 TL",
-      "ind": "%23",
-      "eski": "333,51 TL",
-      "asin": "B08YJT5JT6",
-      "link": "https://www.amazon.com.tr/dp/B08YJT5JT6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 18:29:53"
-    },
-    {
-      "title": "American Tourister AIRCONIC-SPINNER 55/20 TSA MIDNIGHT NAVY Valiz,55 cm",
-      "satis": "74,00 TL",
-      "ind": "%57",
-      "eski": "4.975,74 TL",
-      "asin": "B07ZTK7C5M",
-      "link": "https://www.amazon.com.tr/dp/B07ZTK7C5M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 18:29:53"
     }
   ]
 }
