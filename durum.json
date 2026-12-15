@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 16:44:00",
-  "toplam_paylasim": 1369,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-15 18:22:11",
+  "toplam_paylasim": 1372,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 18:22:11",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 16:44:00",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-13 20:32:35",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 19:23:12",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Staub B Döküm Tencere 26 cm Siyah",
-    "satis": "9.999,00 TL",
+    "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
+    "satis": "12.620,00 TL",
     "ind": "%17",
-    "eski": "11.999,99 TL",
-    "asin": "B0DRW2P831",
-    "link": "https://www.amazon.com.tr/dp/B0DRW2P831?tag=anlikiindirim-21",
+    "eski": "15.119,91 TL",
+    "asin": "B0D841YSZC",
+    "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-15 16:44:00"
+    "zaman": "2026-12-15 18:22:11"
   },
   "son_paylasimlar": [
+    {
+      "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
+      "satis": "12.620,00 TL",
+      "ind": "%17",
+      "eski": "15.119,91 TL",
+      "asin": "B0D841YSZC",
+      "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 18:22:11"
+    },
+    {
+      "title": "Anthony Jackson 3'lü Kutu Premium Erkek T-Shirt Starlight (AJ-303 B, 4XL)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "901,92 TL",
+      "asin": "B0DC15VPHF",
+      "link": "https://www.amazon.com.tr/dp/B0DC15VPHF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 18:22:11"
+    },
+    {
+      "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
+      "satis": "1.599,00 TL",
+      "ind": "%27",
+      "eski": "2.190,00 TL",
+      "asin": "B08VDP4Y3S",
+      "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 18:22:11"
+    },
     {
       "title": "Staub B Döküm Tencere 26 cm Siyah",
       "satis": "9.999,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GWLMMDVC?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-15 09:26:40"
-    },
-    {
-      "title": "Beyerdynamic DT 770 Pro X Limited Edition 48 Ohm Stüdyo Referans Kulaklığı",
-      "satis": "15.759,00 TL",
-      "ind": "%15",
-      "eski": "18.440,43 TL",
-      "asin": "B0HH9KZCC4",
-      "link": "https://www.amazon.com.tr/dp/B0HH9KZCC4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 09:26:40"
-    },
-    {
-      "title": "North Bayou NB F80 17-32\" LCD/LED Monitor Mount Ergonomic Gas Spring Desk Mount 2-9",
-      "satis": "999,00 TL",
-      "ind": "%16",
-      "eski": "1.189,00 TL",
-      "asin": "B01AI2YGK4",
-      "link": "https://www.amazon.com.tr/dp/B01AI2YGK4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 09:26:40"
-    },
-    {
-      "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
-      "satis": "1.896,00 TL",
-      "ind": "%13",
-      "eski": "2.190,00 TL",
-      "asin": "B08VDP4Y3S",
-      "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 07:42:46"
     }
   ]
 }
