@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 06:03:52",
-  "toplam_paylasim": 1333,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-15 07:42:46",
+  "toplam_paylasim": 1340,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 07:42:46",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 06:03:52",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-13 13:02:29",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 11:32:07",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Peu K300285-049",
-    "satis": "55,00 TL",
-    "ind": "%17",
-    "eski": "8.792,55 TL",
-    "asin": "B0GFG4MMXV",
-    "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-15 06:03:52"
+    "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
+    "satis": "1.896,00 TL",
+    "ind": "%13",
+    "eski": "2.190,00 TL",
+    "asin": "B08VDP4Y3S",
+    "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-15 07:42:46"
   },
   "son_paylasimlar": [
+    {
+      "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
+      "satis": "1.896,00 TL",
+      "ind": "%13",
+      "eski": "2.190,00 TL",
+      "asin": "B08VDP4Y3S",
+      "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 07:42:46"
+    },
+    {
+      "title": "Aptamil Prosyneo 3 Prebiyotikli Probiyotikli Devam Sütü 400 Gr x 3",
+      "satis": "90,00 TL",
+      "ind": "%17",
+      "eski": "1.494,90 TL",
+      "asin": "B08CCK8BYY",
+      "link": "https://www.amazon.com.tr/dp/B08CCK8BYY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 07:42:46"
+    },
+    {
+      "title": "Logitech, Mx Keys Mini Minimalist Kablosuz Aydınlatmalı Klavye, Kompakt, Bluetooth",
+      "satis": "3.970,00 TL",
+      "ind": "%18",
+      "eski": "",
+      "asin": "B07W4DGZ56",
+      "link": "https://www.amazon.com.tr/dp/B07W4DGZ56?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 07:42:46"
+    },
+    {
+      "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
+      "satis": "329,00 TL",
+      "ind": "%18",
+      "eski": "399,00 TL",
+      "asin": "B0DFX1N74Z",
+      "link": "https://www.amazon.com.tr/dp/B0DFX1N74Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 07:42:46"
+    },
+    {
+      "title": "SALOMON X ULTRA 360 Erkek Outdoor Ayakkabısı L45395000 Pembe",
+      "satis": "96,00 TL",
+      "ind": "%20",
+      "eski": "5.410,96 TL",
+      "asin": "B0HMWYWCHX",
+      "link": "https://www.amazon.com.tr/dp/B0HMWYWCHX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 07:42:46"
+    },
+    {
+      "title": "American Tourister Unisex Yetişkin Tekerlekli Valiz, Dark Forest, Yeşil, 67 cm",
+      "satis": "65,00 TL",
+      "ind": "%52",
+      "eski": "6.317,65 TL",
+      "asin": "B0CNXQQJLN",
+      "link": "https://www.amazon.com.tr/dp/B0CNXQQJLN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 07:42:46"
+    },
+    {
+      "title": "Furby Mercan Renkli İnteraktif Pelüş Oyuncak - Türkçe versiyonu",
+      "satis": "99,00 TL",
+      "ind": "%98",
+      "eski": "4.627,99 TL",
+      "asin": "B0D9Q8GMJF",
+      "link": "https://www.amazon.com.tr/dp/B0D9Q8GMJF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 07:42:46"
+    },
     {
       "title": "Camper Erkek Peu K300285-049",
       "satis": "55,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-15 00:17:12"
-    },
-    {
-      "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
-      "satis": "69,00 TL",
-      "ind": "%15",
-      "eski": "1.065,69 TL",
-      "asin": "B0DVGBT1SV",
-      "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 00:17:12"
-    },
-    {
-      "title": "American Tourister DASHPOP-SPINNER 67/24 EXP TSA Valiz,67 cm",
-      "satis": "6.771,00 TL",
-      "ind": "%20",
-      "eski": "8.416,20 TL",
-      "asin": "B0DWX6ZQKR",
-      "link": "https://www.amazon.com.tr/dp/B0DWX6ZQKR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 00:17:12"
-    },
-    {
-      "title": "Gillette Venus ComfortGlide Sugarberry Kokulu Miami Kadın 3'lü Yedek Bıçak",
-      "satis": "489,00 TL",
-      "ind": "%24",
-      "eski": "645,00 TL",
-      "asin": "B08VKCPY32",
-      "link": "https://www.amazon.com.tr/dp/B08VKCPY32?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 00:17:12"
-    },
-    {
-      "title": "Durex Maraton Geciktiricili 30'Lu Prezervatif Kokusuz, Lateks",
-      "satis": "67,00 TL",
-      "ind": "%17",
-      "eski": "342,67 TL",
-      "asin": "B0D22XHXQN",
-      "link": "https://www.amazon.com.tr/dp/B0D22XHXQN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 23:00:37"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-049",
-      "satis": "67,00 TL",
-      "ind": "%31",
-      "eski": "7.473,67 TL",
-      "asin": "B0GFGNRPTX",
-      "link": "https://www.amazon.com.tr/dp/B0GFGNRPTX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 23:00:37"
-    },
-    {
-      "title": "STANLEY All Day Slim 20oz Soğuk Su Termosu 0.60 Litre - Krem | Paslanmaz Çelik",
-      "satis": "99,00 TL",
-      "ind": "%16",
-      "eski": "1.259,99 TL",
-      "asin": "B0CNTRF9QJ",
-      "link": "https://www.amazon.com.tr/dp/B0CNTRF9QJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51ZSzZHGFIL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 21:42:07"
-    },
-    {
-      "title": "TePe Supreme Diş Fırçası, Yumuşak, Karışık Renkler, 1 Adet | İki seviyeli kıllarla",
-      "satis": "340,00 TL",
-      "ind": "%20",
-      "eski": "425,00 TL",
-      "asin": "B09RMXG7LJ",
-      "link": "https://www.amazon.com.tr/dp/B09RMXG7LJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61uZEB1xFTL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 21:42:07"
     }
   ]
 }
