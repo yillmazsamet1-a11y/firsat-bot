@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 22:54:39",
-  "toplam_paylasim": 1382,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-16 00:01:13",
+  "toplam_paylasim": 1387,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 00:01:13",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 22:54:39",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-14 00:48:57",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 23:45:22",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Nespresso Essenza Mini D30 Matt Black Kahve Makinesi",
-    "satis": "6.999,00 TL",
+    "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak İçi Kulaklık, Kablolu, 37 dB Ses, Bass",
+    "satis": "7.599,00 TL",
     "ind": "%20",
-    "eski": "8.749,00 TL",
-    "asin": "B0GSRLLB7C",
-    "link": "https://www.amazon.com.tr/dp/B0GSRLLB7C?tag=anlikiindirim-21",
+    "eski": "9.557,61 TL",
+    "asin": "B0051PM3VS",
+    "link": "https://www.amazon.com.tr/dp/B0051PM3VS?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-15 22:54:39"
+    "zaman": "2026-12-16 00:01:13"
   },
   "son_paylasimlar": [
+    {
+      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak İçi Kulaklık, Kablolu, 37 dB Ses, Bass",
+      "satis": "7.599,00 TL",
+      "ind": "%20",
+      "eski": "9.557,61 TL",
+      "asin": "B0051PM3VS",
+      "link": "https://www.amazon.com.tr/dp/B0051PM3VS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 00:01:13"
+    },
+    {
+      "title": "SCHONER® 7.5kw Taşınabilir Elektrikli Araç Şarj Istasyonu -Tak ve Şarj Et",
+      "satis": "9.999,00 TL",
+      "ind": "%35",
+      "eski": "15.499,00 TL",
+      "asin": "B0H4NB753C",
+      "link": "https://www.amazon.com.tr/dp/B0H4NB753C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 00:01:13"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 43",
+      "satis": "55,00 TL",
+      "ind": "%55",
+      "eski": "4.499,55 TL",
+      "asin": "B07GCM294K",
+      "link": "https://www.amazon.com.tr/dp/B07GCM294K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 00:01:13"
+    },
+    {
+      "title": "Kahve Dünyası Espresso Çekirdek 1 Kg",
+      "satis": "90,00 TL",
+      "ind": "%90",
+      "eski": "882,90 TL",
+      "asin": "B08XZGDBV7",
+      "link": "https://www.amazon.com.tr/dp/B08XZGDBV7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 00:01:13"
+    },
+    {
+      "title": "Canon PowerShot SX740 Kompakt Kamera 40x Optik Su…",
+      "satis": "72,00 TL",
+      "ind": "%100",
+      "eski": "35.896,72 TL",
+      "asin": "B0DPLBRVNN",
+      "link": "https://www.amazon.com.tr/dp/B0DPLBRVNN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 00:01:13"
+    },
     {
       "title": "Nespresso Essenza Mini D30 Matt Black Kahve Makinesi",
       "satis": "6.999,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HPL788ZW?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-15 15:02:35"
-    },
-    {
-      "title": "Kahve Dünyası Filtre Kahve 250gr",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "200,90 TL",
-      "asin": "B07XLD4Y8Q",
-      "link": "https://www.amazon.com.tr/dp/B07XLD4Y8Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 15:02:35"
-    },
-    {
-      "title": "Hot Wheels F&F Tokyo Drift Bundle, JFL99",
-      "satis": "76,00 TL",
-      "ind": "%95",
-      "eski": "1.575,76 TL",
-      "asin": "B0DLGW5TJZ",
-      "link": "https://www.amazon.com.tr/dp/B0DLGW5TJZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 15:02:35"
-    },
-    {
-      "title": "Mattel Brick Shop™ Hot Wheels Elite Seri Audi S | 10 yaş ve üzeri",
-      "satis": "51,00 TL",
-      "ind": "%98",
-      "eski": "2.865,51 TL",
-      "asin": "B0G3PB62W9",
-      "link": "https://www.amazon.com.tr/dp/B0G3PB62W9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81jk2axFZPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 15:02:35"
-    },
-    {
-      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
-      "satis": "99,00 TL",
-      "ind": "%100",
-      "eski": "22.832,99 TL",
-      "asin": "B0GCZGMSDT",
-      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 15:02:35"
-    },
-    {
-      "title": "Asus ROG STRIX X870E-E GAMING WIFI AMD X870E Soket AM5 DDR5 8400+(OC) MHz ATX Gaming",
-      "satis": "27.388,00 TL",
-      "ind": "%13",
-      "eski": "31.319,00 TL",
-      "asin": "B0DGQ7NHT2",
-      "link": "https://www.amazon.com.tr/dp/B0DGQ7NHT2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 13:25:29"
     }
   ]
 }
