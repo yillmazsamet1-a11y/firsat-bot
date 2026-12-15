@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 01:19:00",
-  "toplam_paylasim": 1391,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-16 02:42:58",
+  "toplam_paylasim": 1392,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 02:42:58",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 01:19:00",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-14 02:53:21",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 01:52:26",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-    "satis": "575,00 TL",
-    "ind": "%13",
-    "eski": "659,00 TL",
-    "asin": "B0CGLZM9TK",
-    "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-16 01:19:00"
+    "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
+    "satis": "629,00 TL",
+    "ind": "%11",
+    "eski": "710,00 TL",
+    "asin": "B0BLSRKN35",
+    "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-16 02:42:58"
   },
   "son_paylasimlar": [
+    {
+      "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
+      "satis": "629,00 TL",
+      "ind": "%11",
+      "eski": "710,00 TL",
+      "asin": "B0BLSRKN35",
+      "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 02:42:58"
+    },
     {
       "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
       "satis": "575,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0CJ9NPPVG",
       "link": "https://www.amazon.com.tr/dp/B0CJ9NPPVG?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51BORCNiOjL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 16:44:00"
-    },
-    {
-      "title": "Asus ProArt PA329CRV 31.5'' 5ms 60Hz 4K IPS Pivot Monitör…",
-      "satis": "43.599,00 TL",
-      "ind": "%98",
-      "eski": "",
-      "asin": "B0C2Z16LB2",
-      "link": "https://www.amazon.com.tr/dp/B0C2Z16LB2?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-15 16:44:00"
     }
   ]
