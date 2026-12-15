@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 15:02:35",
-  "toplam_paylasim": 1360,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-15 16:44:00",
+  "toplam_paylasim": 1369,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 16:44:00",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 15:02:35",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-13 19:23:12",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 18:11:39",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "USR BX21C Boks Adamı",
-    "satis": "72,00 TL",
-    "ind": "%13",
-    "eski": "36.692,72 TL",
-    "asin": "B0C3RL3D13",
-    "link": "https://www.amazon.com.tr/dp/B0C3RL3D13?tag=anlikiindirim-21",
+    "title": "Staub B Döküm Tencere 26 cm Siyah",
+    "satis": "9.999,00 TL",
+    "ind": "%17",
+    "eski": "11.999,99 TL",
+    "asin": "B0DRW2P831",
+    "link": "https://www.amazon.com.tr/dp/B0DRW2P831?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-15 15:02:35"
+    "zaman": "2026-12-15 16:44:00"
   },
   "son_paylasimlar": [
+    {
+      "title": "Staub B Döküm Tencere 26 cm Siyah",
+      "satis": "9.999,00 TL",
+      "ind": "%17",
+      "eski": "11.999,99 TL",
+      "asin": "B0DRW2P831",
+      "link": "https://www.amazon.com.tr/dp/B0DRW2P831?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 16:44:00"
+    },
+    {
+      "title": "Baseus Bowie MC1 OL Açık Kulak TWS Bluetooth Kablosuz Kulaklık Siyah",
+      "satis": "2.499,00 TL",
+      "ind": "%17",
+      "eski": "2.999,00 TL",
+      "asin": "B0DZ6Q2D43",
+      "link": "https://www.amazon.com.tr/dp/B0DZ6Q2D43?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 16:44:00"
+    },
+    {
+      "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
+      "satis": "10.999,00 TL",
+      "ind": "%18",
+      "eski": "13.487,69 TL",
+      "asin": "B09CD393H7",
+      "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 16:44:00"
+    },
+    {
+      "title": "CORSAIR Vengeance RGB DDR5 32GB (1x32GB) 6000MHz CL38 1.35V AMD Expo Intel XMP 3.0",
+      "satis": "31.999,00 TL",
+      "ind": "%20",
+      "eski": "39.999,00 TL",
+      "asin": "B0F2B26SMC",
+      "link": "https://www.amazon.com.tr/dp/B0F2B26SMC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 16:44:00"
+    },
+    {
+      "title": "2'li Avantaj Paketi Hassas Kediler için Tozsuz,Topaklanan, Kokusuz Bentonit Kedi",
+      "satis": "309,00 TL",
+      "ind": "%20",
+      "eski": "385,00 TL",
+      "asin": "B0FSDX6Y4Q",
+      "link": "https://www.amazon.com.tr/dp/B0FSDX6Y4Q?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/719LqxgmNaL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 16:44:00"
+    },
+    {
+      "title": "FAQ 202 Akıllı Yaşlanma Karşıtı NIR + 7 LED Işıklı Yüz Maskesi + Mikro İğneleme Göz",
+      "satis": "29.999,00 TL",
+      "ind": "%38",
+      "eski": "47.999,00 TL",
+      "asin": "B0CLRQNWDQ",
+      "link": "https://www.amazon.com.tr/dp/B0CLRQNWDQ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61z+K2IUueL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 16:44:00"
+    },
+    {
+      "title": "COMEOR Jogginghose Damen Classic Tulum Kadın",
+      "satis": "399,00 TL",
+      "ind": "%39",
+      "eski": "649,00 TL",
+      "asin": "B0CJ9NPPVG",
+      "link": "https://www.amazon.com.tr/dp/B0CJ9NPPVG?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51BORCNiOjL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 16:44:00"
+    },
+    {
+      "title": "Asus ProArt PA329CRV 31.5'' 5ms 60Hz 4K IPS Pivot Monitör…",
+      "satis": "43.599,00 TL",
+      "ind": "%98",
+      "eski": "",
+      "asin": "B0C2Z16LB2",
+      "link": "https://www.amazon.com.tr/dp/B0C2Z16LB2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 16:44:00"
+    },
+    {
+      "title": "Bosch Professional GSR 18V-45 Akülü Vidalama & GWS 18V-8 Akülü Taşlama & GBH 185",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "22.118,90 TL",
+      "asin": "B0FRSH6DGW",
+      "link": "https://www.amazon.com.tr/dp/B0FRSH6DGW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 16:44:00"
+    },
     {
       "title": "USR BX21C Boks Adamı",
       "satis": "72,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
       "zaman": "2026-12-15 07:42:46"
-    },
-    {
-      "title": "Aptamil Prosyneo 3 Prebiyotikli Probiyotikli Devam Sütü 400 Gr x 3",
-      "satis": "90,00 TL",
-      "ind": "%17",
-      "eski": "1.494,90 TL",
-      "asin": "B08CCK8BYY",
-      "link": "https://www.amazon.com.tr/dp/B08CCK8BYY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 07:42:46"
-    },
-    {
-      "title": "Logitech, Mx Keys Mini Minimalist Kablosuz Aydınlatmalı Klavye, Kompakt, Bluetooth",
-      "satis": "3.970,00 TL",
-      "ind": "%18",
-      "eski": "",
-      "asin": "B07W4DGZ56",
-      "link": "https://www.amazon.com.tr/dp/B07W4DGZ56?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 07:42:46"
-    },
-    {
-      "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
-      "satis": "329,00 TL",
-      "ind": "%18",
-      "eski": "399,00 TL",
-      "asin": "B0DFX1N74Z",
-      "link": "https://www.amazon.com.tr/dp/B0DFX1N74Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 07:42:46"
-    },
-    {
-      "title": "SALOMON X ULTRA 360 Erkek Outdoor Ayakkabısı L45395000 Pembe",
-      "satis": "96,00 TL",
-      "ind": "%20",
-      "eski": "5.410,96 TL",
-      "asin": "B0HMWYWCHX",
-      "link": "https://www.amazon.com.tr/dp/B0HMWYWCHX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 07:42:46"
-    },
-    {
-      "title": "American Tourister Unisex Yetişkin Tekerlekli Valiz, Dark Forest, Yeşil, 67 cm",
-      "satis": "65,00 TL",
-      "ind": "%52",
-      "eski": "6.317,65 TL",
-      "asin": "B0CNXQQJLN",
-      "link": "https://www.amazon.com.tr/dp/B0CNXQQJLN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 07:42:46"
-    },
-    {
-      "title": "Furby Mercan Renkli İnteraktif Pelüş Oyuncak - Türkçe versiyonu",
-      "satis": "99,00 TL",
-      "ind": "%98",
-      "eski": "4.627,99 TL",
-      "asin": "B0D9Q8GMJF",
-      "link": "https://www.amazon.com.tr/dp/B0D9Q8GMJF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 07:42:46"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-049",
-      "satis": "55,00 TL",
-      "ind": "%17",
-      "eski": "8.792,55 TL",
-      "asin": "B0GFG4MMXV",
-      "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 06:03:52"
-    },
-    {
-      "title": "Marvel Legends Serisi X-Men '97 Cyclops Premium Rol Yapma Siperliği, Yetişkinler",
-      "satis": "6.599,00 TL",
-      "ind": "%20",
-      "eski": "8.249,00 TL",
-      "asin": "B0FDF2ZBQ4",
-      "link": "https://www.amazon.com.tr/dp/B0FDF2ZBQ4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 06:03:52"
-    },
-    {
-      "title": "Anker Prime 20.100 mAh Power Bank, Taşınabilir Şarj Cihazı, 220W, 3 Bağlantı",
-      "satis": "7.999,00 TL",
-      "ind": "%20",
-      "eski": "9.999,00 TL",
-      "asin": "B0F66NH2ZX",
-      "link": "https://www.amazon.com.tr/dp/B0F66NH2ZX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 06:03:52"
     }
   ]
 }
