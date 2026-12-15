@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 07:42:46",
-  "toplam_paylasim": 1340,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-15 09:26:40",
+  "toplam_paylasim": 1343,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 09:26:40",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 07:42:46",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-13 14:25:32",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 13:02:29",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
-    "satis": "1.896,00 TL",
-    "ind": "%13",
-    "eski": "2.190,00 TL",
-    "asin": "B08VDP4Y3S",
-    "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-15 07:42:46"
+    "title": "Anker Soundcore Liberty 5 Pro Max, Adaptif ANC, Not Alma Özelliği, Yapay Zeka",
+    "satis": "14.449,00 TL",
+    "ind": "%15",
+    "eski": "16.999,00 TL",
+    "asin": "B0GWLMMDVC",
+    "link": "https://www.amazon.com.tr/dp/B0GWLMMDVC?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-15 09:26:40"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anker Soundcore Liberty 5 Pro Max, Adaptif ANC, Not Alma Özelliği, Yapay Zeka",
+      "satis": "14.449,00 TL",
+      "ind": "%15",
+      "eski": "16.999,00 TL",
+      "asin": "B0GWLMMDVC",
+      "link": "https://www.amazon.com.tr/dp/B0GWLMMDVC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 09:26:40"
+    },
+    {
+      "title": "Beyerdynamic DT 770 Pro X Limited Edition 48 Ohm Stüdyo Referans Kulaklığı",
+      "satis": "15.759,00 TL",
+      "ind": "%15",
+      "eski": "18.440,43 TL",
+      "asin": "B0HH9KZCC4",
+      "link": "https://www.amazon.com.tr/dp/B0HH9KZCC4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 09:26:40"
+    },
+    {
+      "title": "North Bayou NB F80 17-32\" LCD/LED Monitor Mount Ergonomic Gas Spring Desk Mount 2-9",
+      "satis": "999,00 TL",
+      "ind": "%16",
+      "eski": "1.189,00 TL",
+      "asin": "B01AI2YGK4",
+      "link": "https://www.amazon.com.tr/dp/B01AI2YGK4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 09:26:40"
+    },
     {
       "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
       "satis": "1.896,00 TL",
@@ -436,36 +466,6 @@
       "asin": "B0BLSRKN35",
       "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 00:17:12"
-    },
-    {
-      "title": "Bissell Proheat 2X Revolution | Halı- Koltuk Yıkama Makinesi | 800W | 1858N",
-      "satis": "15.999,00 TL",
-      "ind": "%13",
-      "eski": "18.394,00 TL",
-      "asin": "B073WY1XVL",
-      "link": "https://www.amazon.com.tr/dp/B073WY1XVL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 00:17:12"
-    },
-    {
-      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-      "satis": "575,00 TL",
-      "ind": "%13",
-      "eski": "659,00 TL",
-      "asin": "B0CGLZM9TK",
-      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 00:17:12"
-    },
-    {
-      "title": "HI-LEVEL 256GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
-      "satis": "1.799,00 TL",
-      "ind": "%14",
-      "eski": "2.098,00 TL",
-      "asin": "B085QHSZY5",
-      "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-15 00:17:12"
     }
   ]
