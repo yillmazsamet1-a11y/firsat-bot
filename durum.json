@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 02:52:55",
-  "toplam_paylasim": 1321,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-15 04:16:57",
+  "toplam_paylasim": 1325,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 04:16:57",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 02:52:55",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-13 09:22:15",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 07:12:00",
-      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
-    "satis": "169,00 TL",
-    "ind": "%11",
-    "eski": "189,00 TL",
-    "asin": "B0F914W6K6",
-    "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-15 02:52:55"
+    "title": "Michelin MC33597 500ml 2’ Si 1 Arada PRO Serisi Avokado Özlü Deri Temizleme/Bakım ve",
+    "satis": "550,00 TL",
+    "ind": "%35",
+    "eski": "845,08 TL",
+    "asin": "B0BT4XD984",
+    "link": "https://www.amazon.com.tr/dp/B0BT4XD984?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/41-+ufGKe8L._AC_SR480,440_.jpg",
+    "zaman": "2026-12-15 04:16:57"
   },
   "son_paylasimlar": [
+    {
+      "title": "Michelin MC33597 500ml 2’ Si 1 Arada PRO Serisi Avokado Özlü Deri Temizleme/Bakım ve",
+      "satis": "550,00 TL",
+      "ind": "%35",
+      "eski": "845,08 TL",
+      "asin": "B0BT4XD984",
+      "link": "https://www.amazon.com.tr/dp/B0BT4XD984?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41-+ufGKe8L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 04:16:57"
+    },
+    {
+      "title": "Philips Hue Iris Siyah Akıllı Led Masa Lambası - 25.000 Saat Ampul Kullanım Ömrü",
+      "satis": "4.131,00 TL",
+      "ind": "%41",
+      "eski": "6.974,07 TL",
+      "asin": "B08CXY4L36",
+      "link": "https://www.amazon.com.tr/dp/B08CXY4L36?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 04:16:57"
+    },
+    {
+      "title": "American Tourister Unisex Yetişkin Tekerlekli Valiz, Banana Cream, Sarı, 68 cm",
+      "satis": "79,00 TL",
+      "ind": "%56",
+      "eski": "5.518,79 TL",
+      "asin": "B0D7M52Y2W",
+      "link": "https://www.amazon.com.tr/dp/B0D7M52Y2W?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 04:16:57"
+    },
+    {
+      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge | 360° Güçlü Emiş, TriActive",
+      "satis": "99,00 TL",
+      "ind": "%99",
+      "eski": "14.698,99 TL",
+      "asin": "B0GQTR43D6",
+      "link": "https://www.amazon.com.tr/dp/B0GQTR43D6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 04:16:57"
+    },
     {
       "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
       "satis": "169,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07ZTK7C5M?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-14 18:29:53"
-    },
-    {
-      "title": "Mattel K POP Demon Hunters Ana Karakter Mira",
-      "satis": "95,00 TL",
-      "ind": "%95",
-      "eski": "1.771,95 TL",
-      "asin": "B0GC8W5HHN",
-      "link": "https://www.amazon.com.tr/dp/B0GC8W5HHN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-14 18:29:53"
-    },
-    {
-      "title": "2'li Avantaj Paketi Ekstra Hijyenik İnce Taneli Topaksız Tozsuz Marsilya Sabunlu",
-      "satis": "309,00 TL",
-      "ind": "%21",
-      "eski": "389,00 TL",
-      "asin": "B0GCQD8JLZ",
-      "link": "https://www.amazon.com.tr/dp/B0GCQD8JLZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UlPh5dC-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 16:25:34"
-    },
-    {
-      "title": "Atelier Rebul Amber Ev Hediye Seti - Sınırlı Sayıda",
-      "satis": "4.080,00 TL",
-      "ind": "%22",
-      "eski": "5.200,00 TL",
-      "asin": "B0HSXC46D2",
-      "link": "https://www.amazon.com.tr/dp/B0HSXC46D2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71CS9GAoG2L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 16:25:34"
-    },
-    {
-      "title": "Wella Professionals Fusion Yoğun Onarıcı Şampuan 250 ml - Yıpranmış ve Güçsüz Saçlar",
-      "satis": "90,00 TL",
-      "ind": "%30",
-      "eski": "909,90 TL",
-      "asin": "B0CD99B7LZ",
-      "link": "https://www.amazon.com.tr/dp/B0CD99B7LZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51YDvP-ZpdL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-14 16:25:34"
     }
   ]
 }
