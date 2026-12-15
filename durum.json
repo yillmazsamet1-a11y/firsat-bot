@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 19:59:05",
-  "toplam_paylasim": 1376,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-15 21:20:41",
+  "toplam_paylasim": 1378,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 21:20:41",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 19:59:05",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-13 22:51:54",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 21:29:50",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
-    "satis": "149,00 TL",
-    "ind": "%17",
-    "eski": "179,00 TL",
-    "asin": "B0DX4CWV32",
-    "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-15 19:59:05"
+    "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
+    "satis": "66,00 TL",
+    "ind": "%94",
+    "eski": "1.168,66 TL",
+    "asin": "B0CS8KQ2ZL",
+    "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-15 21:20:41"
   },
   "son_paylasimlar": [
+    {
+      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
+      "satis": "66,00 TL",
+      "ind": "%94",
+      "eski": "1.168,66 TL",
+      "asin": "B0CS8KQ2ZL",
+      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 21:20:41"
+    },
+    {
+      "title": "Bosch Professional 18 V System BITURBO Akülü Darbeli Vidalama Makinesi GDS 18V-1000",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "13.961,90 TL",
+      "asin": "B093TCNH58",
+      "link": "https://www.amazon.com.tr/dp/B093TCNH58?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 21:20:41"
+    },
     {
       "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
       "satis": "149,00 TL",
@@ -446,26 +466,6 @@
       "asin": "B0F45PZH5P",
       "link": "https://www.amazon.com.tr/dp/B0F45PZH5P?tag=anlikiindirim-21",
       "img": "",
-      "zaman": "2026-12-15 11:39:17"
-    },
-    {
-      "title": "Ikarao Partybox Hoparlör Standlı Break X2 600W Karaoke Bluetooth Hoparlör Seti",
-      "satis": "24.999,00 TL",
-      "ind": "%14",
-      "eski": "28.999,00 TL",
-      "asin": "B0DWX67P89",
-      "link": "https://www.amazon.com.tr/dp/B0DWX67P89?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 11:39:17"
-    },
-    {
-      "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, 2 Parça Set, Ağız Bakımı",
-      "satis": "79,00 TL",
-      "ind": "%15",
-      "eski": "144,79 TL",
-      "asin": "B0G3PRDDW5",
-      "link": "https://www.amazon.com.tr/dp/B0G3PRDDW5?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/514PS0MKvJL._AC_SR480,440_.jpg",
       "zaman": "2026-12-15 11:39:17"
     }
   ]
