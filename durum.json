@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-15 11:39:17",
-  "toplam_paylasim": 1349,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-15 13:25:29",
+  "toplam_paylasim": 1353,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-15 13:25:29",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-15 11:39:17",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-13 17:03:03",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-13 15:35:05",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "SCHONER® 22KW Taşınabilir Elektrikli Araç Şarj İstasyonu Wi-Fi/Bluetooth Smart 5.5",
-    "satis": "19.999,00 TL",
+    "title": "Asus ROG STRIX X870E-E GAMING WIFI AMD X870E Soket AM5 DDR5 8400+(OC) MHz ATX Gaming",
+    "satis": "27.388,00 TL",
     "ind": "%13",
-    "eski": "22.999,00 TL",
-    "asin": "B0F45PZH5P",
-    "link": "https://www.amazon.com.tr/dp/B0F45PZH5P?tag=anlikiindirim-21",
+    "eski": "31.319,00 TL",
+    "asin": "B0DGQ7NHT2",
+    "link": "https://www.amazon.com.tr/dp/B0DGQ7NHT2?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-15 11:39:17"
+    "zaman": "2026-12-15 13:25:29"
   },
   "son_paylasimlar": [
+    {
+      "title": "Asus ROG STRIX X870E-E GAMING WIFI AMD X870E Soket AM5 DDR5 8400+(OC) MHz ATX Gaming",
+      "satis": "27.388,00 TL",
+      "ind": "%13",
+      "eski": "31.319,00 TL",
+      "asin": "B0DGQ7NHT2",
+      "link": "https://www.amazon.com.tr/dp/B0DGQ7NHT2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 13:25:29"
+    },
+    {
+      "title": "Logitech MX Keys S Kablosuz Klavye, Düşük Profil, Akıcı Hassas Sessiz Yazma",
+      "satis": "4.840,00 TL",
+      "ind": "%15",
+      "eski": "5.689,00 TL",
+      "asin": "B07W6JN5BK",
+      "link": "https://www.amazon.com.tr/dp/B07W6JN5BK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 13:25:29"
+    },
+    {
+      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
+      "satis": "39.999,00 TL",
+      "ind": "%17",
+      "eski": "47.989,00 TL",
+      "asin": "B0HCYVGLS3",
+      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-15 13:25:29"
+    },
+    {
+      "title": "Fissler Vitaquick düdüklü tencere, 3,5 l, çap 22 cm, paslanmaz çelik, 2 pişirme",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "8.948,90 TL",
+      "asin": "B0CSJRB3B6",
+      "link": "https://www.amazon.com.tr/dp/B0CSJRB3B6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-15 13:25:29"
+    },
     {
       "title": "SCHONER® 22KW Taşınabilir Elektrikli Araç Şarj İstasyonu Wi-Fi/Bluetooth Smart 5.5",
       "satis": "19.999,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08CXY4L36?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-15 04:16:57"
-    },
-    {
-      "title": "American Tourister Unisex Yetişkin Tekerlekli Valiz, Banana Cream, Sarı, 68 cm",
-      "satis": "79,00 TL",
-      "ind": "%56",
-      "eski": "5.518,79 TL",
-      "asin": "B0D7M52Y2W",
-      "link": "https://www.amazon.com.tr/dp/B0D7M52Y2W?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 04:16:57"
-    },
-    {
-      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge | 360° Güçlü Emiş, TriActive",
-      "satis": "99,00 TL",
-      "ind": "%99",
-      "eski": "14.698,99 TL",
-      "asin": "B0GQTR43D6",
-      "link": "https://www.amazon.com.tr/dp/B0GQTR43D6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 04:16:57"
-    },
-    {
-      "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
-      "satis": "169,00 TL",
-      "ind": "%11",
-      "eski": "189,00 TL",
-      "asin": "B0F914W6K6",
-      "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 02:52:55"
-    },
-    {
-      "title": "Anthony Jackson 3'lü Kutu Premium Erkek T-Shirt Starlight (AJ-303 B, L)",
-      "satis": "72,00 TL",
-      "ind": "%18",
-      "eski": "811,72 TL",
-      "asin": "B0DC14521W",
-      "link": "https://www.amazon.com.tr/dp/B0DC14521W?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 02:52:55"
     }
   ]
 }
