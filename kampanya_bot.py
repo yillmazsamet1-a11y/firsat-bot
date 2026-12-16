@@ -7,9 +7,9 @@ import time
 import requests
 from playwright.sync_api import sync_playwright
 
-TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "9203702774:AAHRD7T3aprg_yOozgQv1I_wBCb7yehq4Ck").strip()
-KANAL = os.environ.get("TELEGRAM_CHANNEL_ID", "@anlikiindirim").strip()
-TAG = os.environ.get("AMAZON_ASSOCIATE_TAG", "anlikiindirim-21").strip()
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+KANAL = os.environ.get("TELEGRAM_CHANNEL_ID", "").strip()
+TAG = os.environ.get("AMAZON_ASSOCIATE_TAG", "").strip()
 
 MIN_INDIRIM = int(os.environ.get("MIN_INDIRIM", "10"))
 MIN_FIYAT = float(os.environ.get("MIN_FIYAT", "50"))
