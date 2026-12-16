@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 19:58:55",
-  "toplam_paylasim": 1470,
+  "son_tarama": "2026-12-16 20:36:33",
+  "toplam_paylasim": 1472,
   "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 20:36:33",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 19:58:55",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-15 15:02:35",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 13:25:29",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
-    "satis": "12.620,00 TL",
-    "ind": "%17",
-    "eski": "15.119,91 TL",
-    "asin": "B0D841YSZC",
-    "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-16 19:58:55"
+    "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
+    "satis": "4.399,00 TL",
+    "ind": "%37",
+    "eski": "6.999,00 TL",
+    "asin": "B0DDKST7YV",
+    "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-16 20:36:33"
   },
   "son_paylasimlar": [
+    {
+      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
+      "satis": "4.399,00 TL",
+      "ind": "%37",
+      "eski": "6.999,00 TL",
+      "asin": "B0DDKST7YV",
+      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 20:36:33"
+    },
+    {
+      "title": "Razer DeathAdder Essential (2021) - Kablolu Oyun Faresi (Optik Sensör, 6400 DPI, 5",
+      "satis": "50,00 TL",
+      "ind": "%95",
+      "eski": "959,50 TL",
+      "asin": "B092R71V77",
+      "link": "https://www.amazon.com.tr/dp/B092R71V77?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 20:36:33"
+    },
     {
       "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
       "satis": "12.620,00 TL",
@@ -446,26 +466,6 @@
       "asin": "B0GVTHNTLB",
       "link": "https://www.amazon.com.tr/dp/B0GVTHNTLB?tag=anlikiindirim-21",
       "img": "",
-      "zaman": "2026-12-16 13:24:31"
-    },
-    {
-      "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, 2 Parça Set, Ağız Bakımı",
-      "satis": "79,00 TL",
-      "ind": "%15",
-      "eski": "144,79 TL",
-      "asin": "B0G3PRDDW5",
-      "link": "https://www.amazon.com.tr/dp/B0G3PRDDW5?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/514PS0MKvJL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 13:24:31"
-    },
-    {
-      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
-      "satis": "6.599,00 TL",
-      "ind": "%15",
-      "eski": "7.739,00 TL",
-      "asin": "B0DHY29PSM",
-      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
       "zaman": "2026-12-16 13:24:31"
     }
   ]
