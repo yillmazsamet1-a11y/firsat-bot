@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 10:28:58",
-  "toplam_paylasim": 1434,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-16 11:27:51",
+  "toplam_paylasim": 1437,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 11:27:51",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 10:28:58",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-14 21:42:07",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 20:12:13",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Erkek Bot K300285-047 Camper Peu Pista GM Black",
-    "satis": "50,00 TL",
-    "ind": "%18",
-    "eski": "7.749,50 TL",
-    "asin": "B0GFGDNZYF",
-    "link": "https://www.amazon.com.tr/dp/B0GFGDNZYF?tag=anlikiindirim-21",
+    "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Koyu Haki, Büyük Boy)",
+    "satis": "92,00 TL",
+    "ind": "%20",
+    "eski": "1.679,92 TL",
+    "asin": "B0FZMFHWS3",
+    "link": "https://www.amazon.com.tr/dp/B0FZMFHWS3?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 10:28:58"
+    "zaman": "2026-12-16 11:27:51"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Koyu Haki, Büyük Boy)",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "1.679,92 TL",
+      "asin": "B0FZMFHWS3",
+      "link": "https://www.amazon.com.tr/dp/B0FZMFHWS3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 11:27:51"
+    },
+    {
+      "title": "Philips Hue HDMI Sync Box 8K, 4 HDMI Bağlantısı, Akıllı Aydınlatma, Gen2 | 10 Hue",
+      "satis": "17.916,00 TL",
+      "ind": "%28",
+      "eski": "24.999,00 TL",
+      "asin": "B0DGQSY3ZT",
+      "link": "https://www.amazon.com.tr/dp/B0DGQSY3ZT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 11:27:51"
+    },
+    {
+      "title": "Camper Erkek Twins K101107-005",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "4.999,50 TL",
+      "asin": "B0GFG9SZCF",
+      "link": "https://www.amazon.com.tr/dp/B0GFG9SZCF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 11:27:51"
+    },
     {
       "title": "Erkek Bot K300285-047 Camper Peu Pista GM Black",
       "satis": "50,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H4MK6763?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81Y6k1t0IFL._AC_SR480,440_.jpg",
       "zaman": "2026-12-16 07:06:38"
-    },
-    {
-      "title": "Camper Erkek Twins K101129-002",
-      "satis": "50,00 TL",
-      "ind": "%41",
-      "eski": "4.099,50 TL",
-      "asin": "B0GFG72RB4",
-      "link": "https://www.amazon.com.tr/dp/B0GFG72RB4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:06:38"
-    },
-    {
-      "title": "DJI Mic Mini 2 Verici, Kablosuz Yaka Mikrofonu, Bluetooth, Kamera ve Akıllı Telefon",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.517,99 TL",
-      "asin": "B0G39G7TC6",
-      "link": "https://www.amazon.com.tr/dp/B0G39G7TC6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:06:38"
-    },
-    {
-      "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
-      "satis": "279,00 TL",
-      "ind": "%17",
-      "eski": "334,95 TL",
-      "asin": "B0177IQTXO",
-      "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 06:19:24"
     }
   ]
 }
