@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 16:56:40",
-  "toplam_paylasim": 1463,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-16 17:49:02",
+  "toplam_paylasim": 1465,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 17:49:02",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 16:56:40",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-15 07:42:46",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 06:03:52",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
-    "satis": "999,00 TL",
-    "ind": "%22",
-    "eski": "1.288,00 TL",
-    "asin": "B0HS4MTQGZ",
-    "link": "https://www.amazon.com.tr/dp/B0HS4MTQGZ?tag=anlikiindirim-21",
+    "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
+    "satis": "14.999,00 TL",
+    "ind": "%15",
+    "eski": "17.722,42 TL",
+    "asin": "B0GQC1WRNV",
+    "link": "https://www.amazon.com.tr/dp/B0GQC1WRNV?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 16:56:40"
+    "zaman": "2026-12-16 17:49:02"
   },
   "son_paylasimlar": [
+    {
+      "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
+      "satis": "14.999,00 TL",
+      "ind": "%15",
+      "eski": "17.722,42 TL",
+      "asin": "B0GQC1WRNV",
+      "link": "https://www.amazon.com.tr/dp/B0GQC1WRNV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 17:49:02"
+    },
+    {
+      "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir Parmak İzi Okuyucu - 3'lü",
+      "satis": "18.595,00 TL",
+      "ind": "%17",
+      "eski": "22.499,91 TL",
+      "asin": "B0H5JQ8XMT",
+      "link": "https://www.amazon.com.tr/dp/B0H5JQ8XMT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 17:49:02"
+    },
     {
       "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
       "satis": "999,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DGQSY3ZT?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 11:27:51"
-    },
-    {
-      "title": "Camper Erkek Twins K101107-005",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "4.999,50 TL",
-      "asin": "B0GFG9SZCF",
-      "link": "https://www.amazon.com.tr/dp/B0GFG9SZCF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 11:27:51"
-    },
-    {
-      "title": "Erkek Bot K300285-047 Camper Peu Pista GM Black",
-      "satis": "50,00 TL",
-      "ind": "%18",
-      "eski": "7.749,50 TL",
-      "asin": "B0GFGDNZYF",
-      "link": "https://www.amazon.com.tr/dp/B0GFGDNZYF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 10:28:58"
     }
   ]
 }
