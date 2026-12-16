@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 05:32:50",
-  "toplam_paylasim": 1403,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-16 06:19:24",
+  "toplam_paylasim": 1405,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 06:19:24",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 05:32:50",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-14 10:02:24",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 07:55:15",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Hasbro Marvel Legends Series Doctor Doom Roleplay Kask, Fantastic Four Comics",
-    "satis": "9.999,00 TL",
-    "ind": "%20",
-    "eski": "12.499,00 TL",
-    "asin": "B0D951WBR7",
-    "link": "https://www.amazon.com.tr/dp/B0D951WBR7?tag=anlikiindirim-21",
+    "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
+    "satis": "279,00 TL",
+    "ind": "%17",
+    "eski": "334,95 TL",
+    "asin": "B0177IQTXO",
+    "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 05:32:50"
+    "zaman": "2026-12-16 06:19:24"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
+      "satis": "279,00 TL",
+      "ind": "%17",
+      "eski": "334,95 TL",
+      "asin": "B0177IQTXO",
+      "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 06:19:24"
+    },
+    {
+      "title": "OLEOMAC GSH560 Benzin Motorlu Testere 3.5 HP",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "13.063,90 TL",
+      "asin": "B0FP51K44R",
+      "link": "https://www.amazon.com.tr/dp/B0FP51K44R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 06:19:24"
+    },
     {
       "title": "Hasbro Marvel Legends Series Doctor Doom Roleplay Kask, Fantastic Four Comics",
       "satis": "9.999,00 TL",
@@ -446,26 +466,6 @@
       "asin": "B0DX4CWV32",
       "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 19:59:05"
-    },
-    {
-      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-      "satis": "90,00 TL",
-      "ind": "%32",
-      "eski": "399,90 TL",
-      "asin": "B0DFHKSLLP",
-      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-15 19:59:05"
-    },
-    {
-      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
-      "satis": "4.399,00 TL",
-      "ind": "%37",
-      "eski": "6.999,00 TL",
-      "asin": "B0DDKST7YV",
-      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
       "zaman": "2026-12-15 19:59:05"
     }
   ]
