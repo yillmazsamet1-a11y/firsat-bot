@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 11:27:51",
-  "toplam_paylasim": 1437,
+  "son_tarama": "2026-12-16 12:27:27",
+  "toplam_paylasim": 1440,
   "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 12:27:27",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 11:27:51",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-14 23:00:37",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 21:42:07",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Koyu Haki, Büyük Boy)",
-    "satis": "92,00 TL",
-    "ind": "%20",
-    "eski": "1.679,92 TL",
-    "asin": "B0FZMFHWS3",
-    "link": "https://www.amazon.com.tr/dp/B0FZMFHWS3?tag=anlikiindirim-21",
+    "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
+    "satis": "329,00 TL",
+    "ind": "%18",
+    "eski": "399,00 TL",
+    "asin": "B0DFX1N74Z",
+    "link": "https://www.amazon.com.tr/dp/B0DFX1N74Z?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 11:27:51"
+    "zaman": "2026-12-16 12:27:27"
   },
   "son_paylasimlar": [
+    {
+      "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
+      "satis": "329,00 TL",
+      "ind": "%18",
+      "eski": "399,00 TL",
+      "asin": "B0DFX1N74Z",
+      "link": "https://www.amazon.com.tr/dp/B0DFX1N74Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 12:27:27"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Siyah, Kabin Boy)",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "1.279,92 TL",
+      "asin": "B0FKH8NVSW",
+      "link": "https://www.amazon.com.tr/dp/B0FKH8NVSW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 12:27:27"
+    },
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 42 EU",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.624,55 TL",
+      "asin": "B0DM9KZJC4",
+      "link": "https://www.amazon.com.tr/dp/B0DM9KZJC4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 12:27:27"
+    },
     {
       "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Koyu Haki, Büyük Boy)",
       "satis": "92,00 TL",
@@ -436,36 +466,6 @@
       "asin": "B083DMG513",
       "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
       "img": "",
-      "zaman": "2026-12-16 07:06:38"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-049",
-      "satis": "50,00 TL",
-      "ind": "%27",
-      "eski": "7.749,50 TL",
-      "asin": "B0GFG4MMXV",
-      "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:06:38"
-    },
-    {
-      "title": "Hiksemi SILK(P) 128GB M.2 2280 PCIe 3.0 NVMe SSD 1200MB/s Okuma 950MB/s Yazma",
-      "satis": "1.699,00 TL",
-      "ind": "%29",
-      "eski": "2.399,00 TL",
-      "asin": "B0HKSBBQWX",
-      "link": "https://www.amazon.com.tr/dp/B0HKSBBQWX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:06:38"
-    },
-    {
-      "title": "Lucia Yılbaşı Ağacı 150 cm Transparan",
-      "satis": "4.495,00 TL",
-      "ind": "%36",
-      "eski": "6.990,00 TL",
-      "asin": "B0H4MK6763",
-      "link": "https://www.amazon.com.tr/dp/B0H4MK6763?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81Y6k1t0IFL._AC_SR480,440_.jpg",
       "zaman": "2026-12-16 07:06:38"
     }
   ]
