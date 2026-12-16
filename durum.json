@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 00:44:49",
-  "toplam_paylasim": 1486,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-17 01:20:52",
+  "toplam_paylasim": 1488,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 01:20:52",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 00:44:49",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-16 01:19:00",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 00:01:13",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "WD_BLACK SN850X NVMe SSD 4 TB dahili SSD (oyun depolama, PCIe Gen4 teknolojisi",
-    "satis": "39.299,00 TL",
-    "ind": "%11",
-    "eski": "43.999,00 TL",
-    "asin": "B0B7CQ2CHH",
-    "link": "https://www.amazon.com.tr/dp/B0B7CQ2CHH?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-17 00:44:49"
+    "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+    "satis": "575,00 TL",
+    "ind": "%13",
+    "eski": "659,00 TL",
+    "asin": "B0CGLZM9TK",
+    "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-17 01:20:52"
   },
   "son_paylasimlar": [
+    {
+      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+      "satis": "575,00 TL",
+      "ind": "%13",
+      "eski": "659,00 TL",
+      "asin": "B0CGLZM9TK",
+      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 01:20:52"
+    },
+    {
+      "title": "Philips Hue Centris Led 4'lü Akıllı Spot Lamba 4x4.2W (Siyah) - 25.000 Saat Ampul",
+      "satis": "80,00 TL",
+      "ind": "%18",
+      "eski": "31.056,80 TL",
+      "asin": "B0DFCSWK6C",
+      "link": "https://www.amazon.com.tr/dp/B0DFCSWK6C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 01:20:52"
+    },
     {
       "title": "WD_BLACK SN850X NVMe SSD 4 TB dahili SSD (oyun depolama, PCIe Gen4 teknolojisi",
       "satis": "39.299,00 TL",
@@ -446,26 +466,6 @@
       "asin": "B0DPDF2KDL",
       "link": "https://www.amazon.com.tr/dp/B0DPDF2KDL?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51-2HpUDixL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 16:56:40"
-    },
-    {
-      "title": "EMSAN Urban Midi Çaydanlık Takımı 1,35l & 1,95l",
-      "satis": "99,00 TL",
-      "ind": "%32",
-      "eski": "999,99 TL",
-      "asin": "B0GYS3RV2S",
-      "link": "https://www.amazon.com.tr/dp/B0GYS3RV2S?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61irP1R+4fL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 16:56:40"
-    },
-    {
-      "title": "Wella Deluxe Root Lift Kök Hacim Losyon 100 ml",
-      "satis": "90,00 TL",
-      "ind": "%34",
-      "eski": "229,90 TL",
-      "asin": "B0DPNKT4QR",
-      "link": "https://www.amazon.com.tr/dp/B0DPNKT4QR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61-5d+XTOxL._AC_SR480,440_.jpg",
       "zaman": "2026-12-16 16:56:40"
     }
   ]
