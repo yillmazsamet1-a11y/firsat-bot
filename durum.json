@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 15:05:26",
-  "toplam_paylasim": 1453,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-16 15:58:59",
+  "toplam_paylasim": 1455,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 15:58:59",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 15:05:26",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-15 04:16:57",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 02:52:55",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Dell SE2425HG 23.8 inç 200Hz 1ms Full HD FreeSync Premium IPS Gaming Monitör",
-    "satis": "4.599,00 TL",
-    "ind": "%11",
-    "eski": "5.149,00 TL",
-    "asin": "B0FHHVD75B",
-    "link": "https://www.amazon.com.tr/dp/B0FHHVD75B?tag=anlikiindirim-21",
+    "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
+    "satis": "679,00 TL",
+    "ind": "%12",
+    "eski": "769,00 TL",
+    "asin": "B0GYT1XV3M",
+    "link": "https://www.amazon.com.tr/dp/B0GYT1XV3M?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 15:05:26"
+    "zaman": "2026-12-16 15:58:59"
   },
   "son_paylasimlar": [
+    {
+      "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
+      "satis": "679,00 TL",
+      "ind": "%12",
+      "eski": "769,00 TL",
+      "asin": "B0GYT1XV3M",
+      "link": "https://www.amazon.com.tr/dp/B0GYT1XV3M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 15:58:59"
+    },
+    {
+      "title": "Logitech MX Keys S Kablosuz Klavye, Düşük Profil, Akıcı Hassas Sessiz Yazma",
+      "satis": "4.840,00 TL",
+      "ind": "%14",
+      "eski": "5.637,61 TL",
+      "asin": "B07W6JN5BK",
+      "link": "https://www.amazon.com.tr/dp/B07W6JN5BK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 15:58:59"
+    },
     {
       "title": "Dell SE2425HG 23.8 inç 200Hz 1ms Full HD FreeSync Premium IPS Gaming Monitör",
       "satis": "4.599,00 TL",
@@ -445,26 +465,6 @@
       "eski": "8.126,12 TL",
       "asin": "B0F9TF9TC8",
       "link": "https://www.amazon.com.tr/dp/B0F9TF9TC8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 09:19:14"
-    },
-    {
-      "title": "Nespresso Essenza Mini C30 Matt Black Kahve Makinesi",
-      "satis": "7.299,00 TL",
-      "ind": "%17",
-      "eski": "8.799,00 TL",
-      "asin": "B0GSFWCLN9",
-      "link": "https://www.amazon.com.tr/dp/B0GSFWCLN9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 09:19:14"
-    },
-    {
-      "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
-      "satis": "51,00 TL",
-      "ind": "%23",
-      "eski": "333,51 TL",
-      "asin": "B08YJT5JT6",
-      "link": "https://www.amazon.com.tr/dp/B08YJT5JT6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 09:19:14"
     }
