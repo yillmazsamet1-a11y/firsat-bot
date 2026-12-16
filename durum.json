@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 18:29:34",
-  "toplam_paylasim": 1466,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-16 19:12:48",
+  "toplam_paylasim": 1468,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 19:12:48",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 18:29:34",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-15 11:39:17",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 09:26:40",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
-    "satis": "1.599,00 TL",
-    "ind": "%27",
-    "eski": "2.190,00 TL",
-    "asin": "B08VDP4Y3S",
-    "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-16 18:29:34"
+    "title": "MATSU Pillow Saç ve Vücut Misti Beyaz Misk & Soft Çiçeksi Notalar Dingin ve Saf",
+    "satis": "270,00 TL",
+    "ind": "%47",
+    "eski": "513,00 TL",
+    "asin": "B0GPQKKV5Y",
+    "link": "https://www.amazon.com.tr/dp/B0GPQKKV5Y?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-16 19:12:48"
   },
   "son_paylasimlar": [
+    {
+      "title": "MATSU Pillow Saç ve Vücut Misti Beyaz Misk & Soft Çiçeksi Notalar Dingin ve Saf",
+      "satis": "270,00 TL",
+      "ind": "%47",
+      "eski": "513,00 TL",
+      "asin": "B0GPQKKV5Y",
+      "link": "https://www.amazon.com.tr/dp/B0GPQKKV5Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 19:12:48"
+    },
+    {
+      "title": "Pronto Uzman Bakım Ahşap ve Lamine Yüzey Temizleyici (1 x 750 mL)",
+      "satis": "68,00 TL",
+      "ind": "%67",
+      "eski": "128,68 TL",
+      "asin": "B07KCX1P27",
+      "link": "https://www.amazon.com.tr/dp/B07KCX1P27?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 19:12:48"
+    },
     {
       "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
       "satis": "1.599,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FKH8NVSW?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 12:27:27"
-    },
-    {
-      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 42 EU",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "5.624,55 TL",
-      "asin": "B0DM9KZJC4",
-      "link": "https://www.amazon.com.tr/dp/B0DM9KZJC4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 12:27:27"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Koyu Haki, Büyük Boy)",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "1.679,92 TL",
-      "asin": "B0FZMFHWS3",
-      "link": "https://www.amazon.com.tr/dp/B0FZMFHWS3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 11:27:51"
     }
   ]
 }
