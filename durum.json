@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 02:42:58",
-  "toplam_paylasim": 1392,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-16 03:45:26",
+  "toplam_paylasim": 1394,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 03:45:26",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 02:42:58",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-14 04:16:26",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 02:53:21",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
-    "satis": "629,00 TL",
-    "ind": "%11",
-    "eski": "710,00 TL",
-    "asin": "B0BLSRKN35",
-    "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-16 02:42:58"
+    "title": "Thrustmaster T128 - PS5, PS4 ve PC Uyumlu Force Feedback Yarış Direksiyonu ve",
+    "satis": "11.199,00 TL",
+    "ind": "%20",
+    "eski": "14.006,00 TL",
+    "asin": "B0B3MSFMWN",
+    "link": "https://www.amazon.com.tr/dp/B0B3MSFMWN?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-16 03:45:26"
   },
   "son_paylasimlar": [
+    {
+      "title": "Thrustmaster T128 - PS5, PS4 ve PC Uyumlu Force Feedback Yarış Direksiyonu ve",
+      "satis": "11.199,00 TL",
+      "ind": "%20",
+      "eski": "14.006,00 TL",
+      "asin": "B0B3MSFMWN",
+      "link": "https://www.amazon.com.tr/dp/B0B3MSFMWN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 03:45:26"
+    },
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.624,55 TL",
+      "asin": "B0DJNVFHHD",
+      "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 03:45:26"
+    },
     {
       "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
       "satis": "629,00 TL",
@@ -446,26 +466,6 @@
       "asin": "B0FSDX6Y4Q",
       "link": "https://www.amazon.com.tr/dp/B0FSDX6Y4Q?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/719LqxgmNaL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 16:44:00"
-    },
-    {
-      "title": "FAQ 202 Akıllı Yaşlanma Karşıtı NIR + 7 LED Işıklı Yüz Maskesi + Mikro İğneleme Göz",
-      "satis": "29.999,00 TL",
-      "ind": "%38",
-      "eski": "47.999,00 TL",
-      "asin": "B0CLRQNWDQ",
-      "link": "https://www.amazon.com.tr/dp/B0CLRQNWDQ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61z+K2IUueL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 16:44:00"
-    },
-    {
-      "title": "COMEOR Jogginghose Damen Classic Tulum Kadın",
-      "satis": "399,00 TL",
-      "ind": "%39",
-      "eski": "649,00 TL",
-      "asin": "B0CJ9NPPVG",
-      "link": "https://www.amazon.com.tr/dp/B0CJ9NPPVG?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51BORCNiOjL._AC_SR480,440_.jpg",
       "zaman": "2026-12-15 16:44:00"
     }
   ]
