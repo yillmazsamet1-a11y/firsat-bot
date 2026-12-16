@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 15:58:59",
-  "toplam_paylasim": 1455,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-16 16:56:40",
+  "toplam_paylasim": 1463,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 16:56:40",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 15:58:59",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-15 06:03:52",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 04:16:57",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
-    "satis": "679,00 TL",
-    "ind": "%12",
-    "eski": "769,00 TL",
-    "asin": "B0GYT1XV3M",
-    "link": "https://www.amazon.com.tr/dp/B0GYT1XV3M?tag=anlikiindirim-21",
+    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
+    "satis": "999,00 TL",
+    "ind": "%22",
+    "eski": "1.288,00 TL",
+    "asin": "B0HS4MTQGZ",
+    "link": "https://www.amazon.com.tr/dp/B0HS4MTQGZ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 15:58:59"
+    "zaman": "2026-12-16 16:56:40"
   },
   "son_paylasimlar": [
+    {
+      "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
+      "satis": "999,00 TL",
+      "ind": "%22",
+      "eski": "1.288,00 TL",
+      "asin": "B0HS4MTQGZ",
+      "link": "https://www.amazon.com.tr/dp/B0HS4MTQGZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 16:56:40"
+    },
+    {
+      "title": "Romofy 7in1 Akü Takviyeli Şarjlı Lastik Şişirme Kompresörü 12000mAh Pompa | Akü",
+      "satis": "50,00 TL",
+      "ind": "%25",
+      "eski": "3.562,50 TL",
+      "asin": "B0HGBK2TKS",
+      "link": "https://www.amazon.com.tr/dp/B0HGBK2TKS?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71x4cK4mjmL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 16:56:40"
+    },
+    {
+      "title": "PAPILLOW Luxury Aloe Vera Yorgan 195x215 Çift Kişilik Aloe Veralı Yorgan",
+      "satis": "2.999,00 TL",
+      "ind": "%25",
+      "eski": "4.016,00 TL",
+      "asin": "B0CZB737NS",
+      "link": "https://www.amazon.com.tr/dp/B0CZB737NS?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/610a2KFXAqL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 16:56:40"
+    },
+    {
+      "title": "Parex Wondero Flat Yedek Mop Refil Üçlü Paket",
+      "satis": "300,00 TL",
+      "ind": "%25",
+      "eski": "399,00 TL",
+      "asin": "B0HBXGSGMG",
+      "link": "https://www.amazon.com.tr/dp/B0HBXGSGMG?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61XbzaSpHML._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 16:56:40"
+    },
+    {
+      "title": "Arzum Ok0028-05 Arzum Okka Espresso Pro M Tam Otomatik Espresso Makinesi -Krom",
+      "satis": "63,00 TL",
+      "ind": "%26",
+      "eski": "12.260,63 TL",
+      "asin": "B0DPDF2KDL",
+      "link": "https://www.amazon.com.tr/dp/B0DPDF2KDL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51-2HpUDixL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 16:56:40"
+    },
+    {
+      "title": "EMSAN Urban Midi Çaydanlık Takımı 1,35l & 1,95l",
+      "satis": "99,00 TL",
+      "ind": "%32",
+      "eski": "999,99 TL",
+      "asin": "B0GYS3RV2S",
+      "link": "https://www.amazon.com.tr/dp/B0GYS3RV2S?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61irP1R+4fL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 16:56:40"
+    },
+    {
+      "title": "Wella Deluxe Root Lift Kök Hacim Losyon 100 ml",
+      "satis": "90,00 TL",
+      "ind": "%34",
+      "eski": "229,90 TL",
+      "asin": "B0DPNKT4QR",
+      "link": "https://www.amazon.com.tr/dp/B0DPNKT4QR?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61-5d+XTOxL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 16:56:40"
+    },
+    {
+      "title": "Bosch Professional GSR 18V-45 Akülü Vidalama & GWS 18V-8 Akülü Taşlama & GBH 185",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "22.118,90 TL",
+      "asin": "B0FRSH6DGW",
+      "link": "https://www.amazon.com.tr/dp/B0FRSH6DGW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81VeVh5BfKL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 16:56:40"
+    },
     {
       "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
       "satis": "679,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFGDNZYF?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 10:28:58"
-    },
-    {
-      "title": "WMF Provence Plus 5 Parça Tencere Seti, İndüksiyon Uyumlu, Cam Kapaklı, Kaplamasız",
-      "satis": "17.598,00 TL",
-      "ind": "%20",
-      "eski": "21.999,00 TL",
-      "asin": "B0CRKL843F",
-      "link": "https://www.amazon.com.tr/dp/B0CRKL843F?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 10:28:58"
-    },
-    {
-      "title": "Gillette Venus ComfortGlide Sugarberry Kokulu Miami Kadın 3'lü Yedek Bıçak",
-      "satis": "489,00 TL",
-      "ind": "%24",
-      "eski": "645,00 TL",
-      "asin": "B08VKCPY32",
-      "link": "https://www.amazon.com.tr/dp/B08VKCPY32?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 10:28:58"
-    },
-    {
-      "title": "Logitech, Mx Keys Mini Minimalist Kablosuz Aydınlatmalı Klavye, Kompakt, Bluetooth",
-      "satis": "3.970,00 TL",
-      "ind": "%40",
-      "eski": "",
-      "asin": "B07W4DGZ56",
-      "link": "https://www.amazon.com.tr/dp/B07W4DGZ56?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 10:28:58"
-    },
-    {
-      "title": "FOREO BEAR 2 Advanced Lifting & Toning Microcurrent Facial Device - Anti Aging Face",
-      "satis": "13.199,00 TL",
-      "ind": "%45",
-      "eski": "23.999,00 TL",
-      "asin": "B0CFXQP9MP",
-      "link": "https://www.amazon.com.tr/dp/B0CFXQP9MP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 10:28:58"
-    },
-    {
-      "title": "Bosch Professional 18 V System BITURBO akülü darbeli matkap GSB 18V-150 C (maks.",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "16.654,90 TL",
-      "asin": "B093ZS8M48",
-      "link": "https://www.amazon.com.tr/dp/B093ZS8M48?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 10:28:58"
-    },
-    {
-      "title": "Bosch GAS 18V-12 MC Akülü Süpürge",
-      "satis": "90,00 TL",
-      "ind": "%100",
-      "eski": "19.907,90 TL",
-      "asin": "B0CPQ5JYH8",
-      "link": "https://www.amazon.com.tr/dp/B0CPQ5JYH8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 10:28:58"
-    },
-    {
-      "title": "Prima Premium Care Süper Paket 3 Numara 52 Adet Bebek Bezi",
-      "satis": "469,00 TL",
-      "ind": "%13",
-      "eski": "539,00 TL",
-      "asin": "B0855CDL9B",
-      "link": "https://www.amazon.com.tr/dp/B0855CDL9B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 09:19:14"
-    },
-    {
-      "title": "American Tourister DASHPOP-SPINNER 67/24 EXP TSA Valiz,67 cm",
-      "satis": "6.729,00 TL",
-      "ind": "%17",
-      "eski": "8.126,12 TL",
-      "asin": "B0F9TF9TC8",
-      "link": "https://www.amazon.com.tr/dp/B0F9TF9TC8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 09:19:14"
     }
   ]
 }
