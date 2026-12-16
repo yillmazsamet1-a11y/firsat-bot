@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 22:44:26",
-  "toplam_paylasim": 1477,
-  "paylasilan_adet": 0,
+  "son_tarama": "2026-12-16 23:21:36",
+  "toplam_paylasim": 1479,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
-  "durum": "uyari",
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 23:21:36",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 22:44:26",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-15 21:20:41",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 19:59:05",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-    "satis": "90,00 TL",
-    "ind": "%32",
-    "eski": "399,90 TL",
-    "asin": "B0DFHKSLLP",
-    "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-16 22:03:46"
+    "title": "Monster High Gömülü Sırlar 4+, HYV64 | Mystery Doll ve 5 Kutudan Çıkarma Sürpriz",
+    "satis": "599,00 TL",
+    "ind": "%15",
+    "eski": "705,22 TL",
+    "asin": "B0D7PTM9VR",
+    "link": "https://www.amazon.com.tr/dp/B0D7PTM9VR?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61dRVf5OsuL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-16 23:21:36"
   },
   "son_paylasimlar": [
+    {
+      "title": "Monster High Gömülü Sırlar 4+, HYV64 | Mystery Doll ve 5 Kutudan Çıkarma Sürpriz",
+      "satis": "599,00 TL",
+      "ind": "%15",
+      "eski": "705,22 TL",
+      "asin": "B0D7PTM9VR",
+      "link": "https://www.amazon.com.tr/dp/B0D7PTM9VR?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61dRVf5OsuL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 23:21:36"
+    },
+    {
+      "title": "Nespresso F541 Gran Lattissima Siyah Kahve Köşesi Seti",
+      "satis": "17.999,00 TL",
+      "ind": "%16",
+      "eski": "21.499,00 TL",
+      "asin": "B0GXN4FM5Y",
+      "link": "https://www.amazon.com.tr/dp/B0GXN4FM5Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 23:21:36"
+    },
     {
       "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
       "satis": "90,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0G3PB62W9?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81jk2axFZPL._AC_SR480,440_.jpg",
       "zaman": "2026-12-16 15:05:26"
-    },
-    {
-      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
-      "satis": "99,00 TL",
-      "ind": "%100",
-      "eski": "22.832,99 TL",
-      "asin": "B0GCZGMSDT",
-      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 15:05:26"
-    },
-    {
-      "title": "Apple Watch Ultra 4 GPS + Cellular, 49 mm Siyah Titanyum Kasa | Akıllı Saat ve",
-      "satis": "64.749,00 TL",
-      "ind": "%15",
-      "eski": "75.999,00 TL",
-      "asin": "B0HJ9V3R29",
-      "link": "https://www.amazon.com.tr/dp/B0HJ9V3R29?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 14:19:16"
     }
   ]
 }
