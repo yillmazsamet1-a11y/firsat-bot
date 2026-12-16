@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 00:04:30",
-  "toplam_paylasim": 1483,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-17 00:44:49",
+  "toplam_paylasim": 1486,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 00:44:49",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 00:04:30",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-16 00:01:13",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 22:54:39",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Finish Quantum Özel Seri 100 Kapsül Bulaşık Makinesi Deterjanı Tableti (1 x 100",
-    "satis": "79,00 TL",
-    "ind": "%12",
-    "eski": "524,79 TL",
-    "asin": "B0BRQPL7SV",
-    "link": "https://www.amazon.com.tr/dp/B0BRQPL7SV?tag=anlikiindirim-21",
+    "title": "WD_BLACK SN850X NVMe SSD 4 TB dahili SSD (oyun depolama, PCIe Gen4 teknolojisi",
+    "satis": "39.299,00 TL",
+    "ind": "%11",
+    "eski": "43.999,00 TL",
+    "asin": "B0B7CQ2CHH",
+    "link": "https://www.amazon.com.tr/dp/B0B7CQ2CHH?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 00:04:30"
+    "zaman": "2026-12-17 00:44:49"
   },
   "son_paylasimlar": [
+    {
+      "title": "WD_BLACK SN850X NVMe SSD 4 TB dahili SSD (oyun depolama, PCIe Gen4 teknolojisi",
+      "satis": "39.299,00 TL",
+      "ind": "%11",
+      "eski": "43.999,00 TL",
+      "asin": "B0B7CQ2CHH",
+      "link": "https://www.amazon.com.tr/dp/B0B7CQ2CHH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 00:44:49"
+    },
+    {
+      "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
+      "satis": "169,00 TL",
+      "ind": "%11",
+      "eski": "189,00 TL",
+      "asin": "B0F914W6K6",
+      "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 00:44:49"
+    },
+    {
+      "title": "Nintendo Switch 2 Mario Kart World Paketi + 3 Ay NSO (CD Media Turkey Garantili)",
+      "satis": "49.999,00 TL",
+      "ind": "%11",
+      "eski": "55.999,00 TL",
+      "asin": "B0HPT441XL",
+      "link": "https://www.amazon.com.tr/dp/B0HPT441XL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81sSHCHZtQL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 00:44:49"
+    },
     {
       "title": "Finish Quantum Özel Seri 100 Kapsül Bulaşık Makinesi Deterjanı Tableti (1 x 100",
       "satis": "79,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DPNKT4QR?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61-5d+XTOxL._AC_SR480,440_.jpg",
       "zaman": "2026-12-16 16:56:40"
-    },
-    {
-      "title": "Bosch Professional GSR 18V-45 Akülü Vidalama & GWS 18V-8 Akülü Taşlama & GBH 185",
-      "satis": "90,00 TL",
-      "ind": "%100",
-      "eski": "22.118,90 TL",
-      "asin": "B0FRSH6DGW",
-      "link": "https://www.amazon.com.tr/dp/B0FRSH6DGW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81VeVh5BfKL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 16:56:40"
-    },
-    {
-      "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
-      "satis": "679,00 TL",
-      "ind": "%12",
-      "eski": "769,00 TL",
-      "asin": "B0GYT1XV3M",
-      "link": "https://www.amazon.com.tr/dp/B0GYT1XV3M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 15:58:59"
-    },
-    {
-      "title": "Logitech MX Keys S Kablosuz Klavye, Düşük Profil, Akıcı Hassas Sessiz Yazma",
-      "satis": "4.840,00 TL",
-      "ind": "%14",
-      "eski": "5.637,61 TL",
-      "asin": "B07W6JN5BK",
-      "link": "https://www.amazon.com.tr/dp/B07W6JN5BK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 15:58:59"
     }
   ]
 }
