@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 17:49:02",
-  "toplam_paylasim": 1465,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-16 18:29:34",
+  "toplam_paylasim": 1466,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 18:29:34",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 17:49:02",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-15 09:26:40",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 07:42:46",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
-    "satis": "14.999,00 TL",
-    "ind": "%15",
-    "eski": "17.722,42 TL",
-    "asin": "B0GQC1WRNV",
-    "link": "https://www.amazon.com.tr/dp/B0GQC1WRNV?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-16 17:49:02"
+    "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
+    "satis": "1.599,00 TL",
+    "ind": "%27",
+    "eski": "2.190,00 TL",
+    "asin": "B08VDP4Y3S",
+    "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-16 18:29:34"
   },
   "son_paylasimlar": [
+    {
+      "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
+      "satis": "1.599,00 TL",
+      "ind": "%27",
+      "eski": "2.190,00 TL",
+      "asin": "B08VDP4Y3S",
+      "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 18:29:34"
+    },
     {
       "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
       "satis": "14.999,00 TL",
@@ -455,16 +465,6 @@
       "eski": "1.679,92 TL",
       "asin": "B0FZMFHWS3",
       "link": "https://www.amazon.com.tr/dp/B0FZMFHWS3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 11:27:51"
-    },
-    {
-      "title": "Philips Hue HDMI Sync Box 8K, 4 HDMI Bağlantısı, Akıllı Aydınlatma, Gen2 | 10 Hue",
-      "satis": "17.916,00 TL",
-      "ind": "%28",
-      "eski": "24.999,00 TL",
-      "asin": "B0DGQSY3ZT",
-      "link": "https://www.amazon.com.tr/dp/B0DGQSY3ZT?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 11:27:51"
     }
