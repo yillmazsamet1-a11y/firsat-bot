@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 04:50:37",
-  "toplam_paylasim": 1402,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-16 05:32:50",
+  "toplam_paylasim": 1403,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 05:32:50",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 04:50:37",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-14 07:55:15",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 06:05:09",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
-    "satis": "21.500,00 TL",
+    "title": "Hasbro Marvel Legends Series Doctor Doom Roleplay Kask, Fantastic Four Comics",
+    "satis": "9.999,00 TL",
     "ind": "%20",
-    "eski": "26.999,99 TL",
-    "asin": "B0D2Q8DF1M",
-    "link": "https://www.amazon.com.tr/dp/B0D2Q8DF1M?tag=anlikiindirim-21",
+    "eski": "12.499,00 TL",
+    "asin": "B0D951WBR7",
+    "link": "https://www.amazon.com.tr/dp/B0D951WBR7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 04:50:37"
+    "zaman": "2026-12-16 05:32:50"
   },
   "son_paylasimlar": [
+    {
+      "title": "Hasbro Marvel Legends Series Doctor Doom Roleplay Kask, Fantastic Four Comics",
+      "satis": "9.999,00 TL",
+      "ind": "%20",
+      "eski": "12.499,00 TL",
+      "asin": "B0D951WBR7",
+      "link": "https://www.amazon.com.tr/dp/B0D951WBR7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 05:32:50"
+    },
     {
       "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
       "satis": "21.500,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0DDKST7YV",
       "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-15 19:59:05"
-    },
-    {
-      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "445,90 TL",
-      "asin": "B0H6VLP7YS",
-      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-15 19:59:05"
     }
   ]
