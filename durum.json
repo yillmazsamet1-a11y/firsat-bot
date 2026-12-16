@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 20:36:33",
-  "toplam_paylasim": 1472,
+  "son_tarama": "2026-12-16 21:14:31",
+  "toplam_paylasim": 1474,
   "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 21:14:31",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 20:36:33",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-15 16:44:00",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 15:02:35",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
-    "satis": "4.399,00 TL",
-    "ind": "%37",
-    "eski": "6.999,00 TL",
-    "asin": "B0DDKST7YV",
-    "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-16 20:36:33"
+    "title": "Camper Erkek Drift Trail Ayakkabı Siyah 41 EU",
+    "satis": "55,00 TL",
+    "ind": "%21",
+    "eski": "5.624,55 TL",
+    "asin": "B0DM9LL6Z3",
+    "link": "https://www.amazon.com.tr/dp/B0DM9LL6Z3?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-16 21:14:31"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 41 EU",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.624,55 TL",
+      "asin": "B0DM9LL6Z3",
+      "link": "https://www.amazon.com.tr/dp/B0DM9LL6Z3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 21:14:31"
+    },
+    {
+      "title": "Asus ProArt PA329CRV 31.5'' 5ms 60Hz 4K IPS Pivot Monitör…",
+      "satis": "43.599,00 TL",
+      "ind": "%98",
+      "eski": "",
+      "asin": "B0C2Z16LB2",
+      "link": "https://www.amazon.com.tr/dp/B0C2Z16LB2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 21:14:31"
+    },
     {
       "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
       "satis": "4.399,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FP4XN8MN?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 14:19:16"
-    },
-    {
-      "title": "SCHONER® 22KW Taşınabilir Elektrikli Araç Şarj İstasyonu Wi-Fi/Bluetooth Smart 5.5",
-      "satis": "19.999,00 TL",
-      "ind": "%13",
-      "eski": "22.999,00 TL",
-      "asin": "B0F45PZH5P",
-      "link": "https://www.amazon.com.tr/dp/B0F45PZH5P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 13:24:31"
-    },
-    {
-      "title": "ARNICA Solara Flex Şarjlı Dik Süpürge, ET13494",
-      "satis": "14.699,00 TL",
-      "ind": "%14",
-      "eski": "16.999,00 TL",
-      "asin": "B0GVTHNTLB",
-      "link": "https://www.amazon.com.tr/dp/B0GVTHNTLB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 13:24:31"
     }
   ]
 }
