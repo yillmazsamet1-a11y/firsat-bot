@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 13:24:31",
-  "toplam_paylasim": 1444,
+  "son_tarama": "2026-12-16 14:19:16",
+  "toplam_paylasim": 1448,
   "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 14:19:16",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 13:24:31",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-15 01:39:06",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 00:17:12",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "SCHONER® 22KW Taşınabilir Elektrikli Araç Şarj İstasyonu Wi-Fi/Bluetooth Smart 5.5",
-    "satis": "19.999,00 TL",
-    "ind": "%13",
-    "eski": "22.999,00 TL",
-    "asin": "B0F45PZH5P",
-    "link": "https://www.amazon.com.tr/dp/B0F45PZH5P?tag=anlikiindirim-21",
+    "title": "Apple Watch Ultra 4 GPS + Cellular, 49 mm Siyah Titanyum Kasa | Akıllı Saat ve",
+    "satis": "64.749,00 TL",
+    "ind": "%15",
+    "eski": "75.999,00 TL",
+    "asin": "B0HJ9V3R29",
+    "link": "https://www.amazon.com.tr/dp/B0HJ9V3R29?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 13:24:31"
+    "zaman": "2026-12-16 14:19:16"
   },
   "son_paylasimlar": [
+    {
+      "title": "Apple Watch Ultra 4 GPS + Cellular, 49 mm Siyah Titanyum Kasa | Akıllı Saat ve",
+      "satis": "64.749,00 TL",
+      "ind": "%15",
+      "eski": "75.999,00 TL",
+      "asin": "B0HJ9V3R29",
+      "link": "https://www.amazon.com.tr/dp/B0HJ9V3R29?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 14:19:16"
+    },
+    {
+      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
+      "satis": "39.999,00 TL",
+      "ind": "%17",
+      "eski": "47.989,00 TL",
+      "asin": "B0HCYVGLS3",
+      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 14:19:16"
+    },
+    {
+      "title": "Logitech MX Brio Ultra HD 4K Web Kamerası, 60 FPS 1080p, Gürültü Önleyici Çift",
+      "satis": "11.890,00 TL",
+      "ind": "%20",
+      "eski": "",
+      "asin": "B0CSSVP435",
+      "link": "https://www.amazon.com.tr/dp/B0CSSVP435?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 14:19:16"
+    },
+    {
+      "title": "+18 renk/desen",
+      "satis": "1.799,00 TL",
+      "ind": "%23",
+      "eski": "2.339,00 TL",
+      "asin": "B0FP4XN8MN",
+      "link": "https://www.amazon.com.tr/dp/B0FP4XN8MN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 14:19:16"
+    },
     {
       "title": "SCHONER® 22KW Taşınabilir Elektrikli Araç Şarj İstasyonu Wi-Fi/Bluetooth Smart 5.5",
       "satis": "19.999,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07X3WK6NB?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 08:33:01"
-    },
-    {
-      "title": "SMA Optipro 3 Devam Sütü (1-3 Yaş, 400 g)",
-      "satis": "90,00 TL",
-      "ind": "%79",
-      "eski": "438,90 TL",
-      "asin": "B09DKXR9BB",
-      "link": "https://www.amazon.com.tr/dp/B09DKXR9BB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 08:33:01"
-    },
-    {
-      "title": "Bialetti - Moka Express Siyah: 3 Cups Ocak Üstü Espresso Pişiri…",
-      "satis": "99,00 TL",
-      "ind": "%20",
-      "eski": "1.695,99 TL",
-      "asin": "B06ZYYDGYN",
-      "link": "https://www.amazon.com.tr/dp/B06ZYYDGYN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:52:23"
-    },
-    {
-      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
-      "satis": "1.499,00 TL",
-      "ind": "%25",
-      "eski": "1.999,00 TL",
-      "asin": "B0FND2524R",
-      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:52:23"
-    },
-    {
-      "title": "Deep Fresh Çubuklu Oda Kokusu 100 ml (Turunçgil)",
-      "satis": "111,00 TL",
-      "ind": "%37",
-      "eski": "175,10 TL",
-      "asin": "B0CRWRFMN2",
-      "link": "https://www.amazon.com.tr/dp/B0CRWRFMN2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:52:23"
     }
   ]
 }
