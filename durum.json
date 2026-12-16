@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 07:52:23",
-  "toplam_paylasim": 1417,
+  "son_tarama": "2026-12-16 08:33:01",
+  "toplam_paylasim": 1422,
   "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 08:33:01",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 07:52:23",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-14 16:25:34",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 14:40:45",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bialetti - Moka Express Siyah: 3 Cups Ocak Üstü Espresso Pişiri…",
-    "satis": "99,00 TL",
-    "ind": "%20",
-    "eski": "1.695,99 TL",
-    "asin": "B06ZYYDGYN",
-    "link": "https://www.amazon.com.tr/dp/B06ZYYDGYN?tag=anlikiindirim-21",
+    "title": "STANLEY The IceFlow™ Twist & Flip 16oz Termos Su Şişesi 0.47 Litre - Lila",
+    "satis": "1.399,00 TL",
+    "ind": "%26",
+    "eski": "1.899,00 TL",
+    "asin": "B0FM8PWLXT",
+    "link": "https://www.amazon.com.tr/dp/B0FM8PWLXT?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 07:52:23"
+    "zaman": "2026-12-16 08:33:01"
   },
   "son_paylasimlar": [
+    {
+      "title": "STANLEY The IceFlow™ Twist & Flip 16oz Termos Su Şişesi 0.47 Litre - Lila",
+      "satis": "1.399,00 TL",
+      "ind": "%26",
+      "eski": "1.899,00 TL",
+      "asin": "B0FM8PWLXT",
+      "link": "https://www.amazon.com.tr/dp/B0FM8PWLXT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 08:33:01"
+    },
+    {
+      "title": "Deep Fresh Çubuklu Oda Kokusu 100 ml (Deniz Yosunu)",
+      "satis": "111,00 TL",
+      "ind": "%26",
+      "eski": "149,90 TL",
+      "asin": "B0CRWKGKVT",
+      "link": "https://www.amazon.com.tr/dp/B0CRWKGKVT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 08:33:01"
+    },
+    {
+      "title": "Ferrero Rocher Çikolata 350 Gr 28'li, Hediyelik Çikolata",
+      "satis": "629,00 TL",
+      "ind": "%27",
+      "eski": "860,00 TL",
+      "asin": "B07716Y6VP",
+      "link": "https://www.amazon.com.tr/dp/B07716Y6VP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 08:33:01"
+    },
+    {
+      "title": "USR AX10 Ağırlık Yeleği 10 Kg.",
+      "satis": "83,00 TL",
+      "ind": "%30",
+      "eski": "4.841,83 TL",
+      "asin": "B07X3WK6NB",
+      "link": "https://www.amazon.com.tr/dp/B07X3WK6NB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 08:33:01"
+    },
+    {
+      "title": "SMA Optipro 3 Devam Sütü (1-3 Yaş, 400 g)",
+      "satis": "90,00 TL",
+      "ind": "%79",
+      "eski": "438,90 TL",
+      "asin": "B09DKXR9BB",
+      "link": "https://www.amazon.com.tr/dp/B09DKXR9BB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 08:33:01"
+    },
     {
       "title": "Bialetti - Moka Express Siyah: 3 Cups Ocak Üstü Espresso Pişiri…",
       "satis": "99,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 03:45:26"
-    },
-    {
-      "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
-      "satis": "629,00 TL",
-      "ind": "%11",
-      "eski": "710,00 TL",
-      "asin": "B0BLSRKN35",
-      "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 02:42:58"
-    },
-    {
-      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-      "satis": "575,00 TL",
-      "ind": "%13",
-      "eski": "659,00 TL",
-      "asin": "B0CGLZM9TK",
-      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 01:19:00"
-    },
-    {
-      "title": "VFİT By Premium Delux Koşu Bandı, 20 Kademe Eğim, Brushl…",
-      "satis": "24.900,00 TL",
-      "ind": "%14",
-      "eski": "28.900,00 TL",
-      "asin": "B0HC3DM6HY",
-      "link": "https://www.amazon.com.tr/dp/B0HC3DM6HY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 01:19:00"
-    },
-    {
-      "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
-      "satis": "69,00 TL",
-      "ind": "%15",
-      "eski": "1.065,69 TL",
-      "asin": "B0DVGBT1SV",
-      "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 01:19:00"
-    },
-    {
-      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 45 EU",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "5.624,55 TL",
-      "asin": "B0DJNVSMS9",
-      "link": "https://www.amazon.com.tr/dp/B0DJNVSMS9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 01:19:00"
     }
   ]
 }
