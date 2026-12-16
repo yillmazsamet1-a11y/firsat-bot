@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 09:19:14",
-  "toplam_paylasim": 1427,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-16 10:28:58",
+  "toplam_paylasim": 1434,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 10:28:58",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 09:19:14",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-14 20:12:13",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 18:29:53",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Prima Premium Care Süper Paket 3 Numara 52 Adet Bebek Bezi",
-    "satis": "469,00 TL",
-    "ind": "%13",
-    "eski": "539,00 TL",
-    "asin": "B0855CDL9B",
-    "link": "https://www.amazon.com.tr/dp/B0855CDL9B?tag=anlikiindirim-21",
+    "title": "Erkek Bot K300285-047 Camper Peu Pista GM Black",
+    "satis": "50,00 TL",
+    "ind": "%18",
+    "eski": "7.749,50 TL",
+    "asin": "B0GFGDNZYF",
+    "link": "https://www.amazon.com.tr/dp/B0GFGDNZYF?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 09:19:14"
+    "zaman": "2026-12-16 10:28:58"
   },
   "son_paylasimlar": [
+    {
+      "title": "Erkek Bot K300285-047 Camper Peu Pista GM Black",
+      "satis": "50,00 TL",
+      "ind": "%18",
+      "eski": "7.749,50 TL",
+      "asin": "B0GFGDNZYF",
+      "link": "https://www.amazon.com.tr/dp/B0GFGDNZYF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 10:28:58"
+    },
+    {
+      "title": "WMF Provence Plus 5 Parça Tencere Seti, İndüksiyon Uyumlu, Cam Kapaklı, Kaplamasız",
+      "satis": "17.598,00 TL",
+      "ind": "%20",
+      "eski": "21.999,00 TL",
+      "asin": "B0CRKL843F",
+      "link": "https://www.amazon.com.tr/dp/B0CRKL843F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 10:28:58"
+    },
+    {
+      "title": "Gillette Venus ComfortGlide Sugarberry Kokulu Miami Kadın 3'lü Yedek Bıçak",
+      "satis": "489,00 TL",
+      "ind": "%24",
+      "eski": "645,00 TL",
+      "asin": "B08VKCPY32",
+      "link": "https://www.amazon.com.tr/dp/B08VKCPY32?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 10:28:58"
+    },
+    {
+      "title": "Logitech, Mx Keys Mini Minimalist Kablosuz Aydınlatmalı Klavye, Kompakt, Bluetooth",
+      "satis": "3.970,00 TL",
+      "ind": "%40",
+      "eski": "",
+      "asin": "B07W4DGZ56",
+      "link": "https://www.amazon.com.tr/dp/B07W4DGZ56?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 10:28:58"
+    },
+    {
+      "title": "FOREO BEAR 2 Advanced Lifting & Toning Microcurrent Facial Device - Anti Aging Face",
+      "satis": "13.199,00 TL",
+      "ind": "%45",
+      "eski": "23.999,00 TL",
+      "asin": "B0CFXQP9MP",
+      "link": "https://www.amazon.com.tr/dp/B0CFXQP9MP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 10:28:58"
+    },
+    {
+      "title": "Bosch Professional 18 V System BITURBO akülü darbeli matkap GSB 18V-150 C (maks.",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "16.654,90 TL",
+      "asin": "B093ZS8M48",
+      "link": "https://www.amazon.com.tr/dp/B093ZS8M48?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 10:28:58"
+    },
+    {
+      "title": "Bosch GAS 18V-12 MC Akülü Süpürge",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "19.907,90 TL",
+      "asin": "B0CPQ5JYH8",
+      "link": "https://www.amazon.com.tr/dp/B0CPQ5JYH8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 10:28:58"
+    },
     {
       "title": "Prima Premium Care Süper Paket 3 Numara 52 Adet Bebek Bezi",
       "satis": "469,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 06:19:24"
-    },
-    {
-      "title": "OLEOMAC GSH560 Benzin Motorlu Testere 3.5 HP",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "13.063,90 TL",
-      "asin": "B0FP51K44R",
-      "link": "https://www.amazon.com.tr/dp/B0FP51K44R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 06:19:24"
-    },
-    {
-      "title": "Hasbro Marvel Legends Series Doctor Doom Roleplay Kask, Fantastic Four Comics",
-      "satis": "9.999,00 TL",
-      "ind": "%20",
-      "eski": "12.499,00 TL",
-      "asin": "B0D951WBR7",
-      "link": "https://www.amazon.com.tr/dp/B0D951WBR7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 05:32:50"
-    },
-    {
-      "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
-      "satis": "21.500,00 TL",
-      "ind": "%20",
-      "eski": "26.999,99 TL",
-      "asin": "B0D2Q8DF1M",
-      "link": "https://www.amazon.com.tr/dp/B0D2Q8DF1M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 04:50:37"
-    },
-    {
-      "title": "TePe Supreme Diş Fırçası, Yumuşak, Karışık Renkler, 1 Adet | İki seviyeli kıllarla",
-      "satis": "340,00 TL",
-      "ind": "%20",
-      "eski": "425,00 TL",
-      "asin": "B09RMXG7LJ",
-      "link": "https://www.amazon.com.tr/dp/B09RMXG7LJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61uZEB1xFTL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 04:50:37"
-    },
-    {
-      "title": "Yale Linus L2 Lite Akıllı Kilit Gümüş Ayarlanabilir Silindir Parmak İzi Okuyucu",
-      "satis": "12.395,00 TL",
-      "ind": "%24",
-      "eski": "16.281,14 TL",
-      "asin": "B0H5JV5WTM",
-      "link": "https://www.amazon.com.tr/dp/B0H5JV5WTM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 04:50:37"
-    },
-    {
-      "title": "Michelin MC33597 500ml 2’ Si 1 Arada PRO Serisi Avokado Özlü Deri Temizleme/Bakım ve",
-      "satis": "550,00 TL",
-      "ind": "%35",
-      "eski": "845,08 TL",
-      "asin": "B0BT4XD984",
-      "link": "https://www.amazon.com.tr/dp/B0BT4XD984?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41-+ufGKe8L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 04:50:37"
-    },
-    {
-      "title": "French Avenue Liquid Brun EDP 100 ml Erkek Parfümü",
-      "satis": "62,00 TL",
-      "ind": "%39",
-      "eski": "2.543,62 TL",
-      "asin": "B0D8L92LQW",
-      "link": "https://www.amazon.com.tr/dp/B0D8L92LQW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 04:50:37"
     }
   ]
 }
