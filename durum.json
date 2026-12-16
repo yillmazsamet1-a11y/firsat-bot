@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 01:57:20",
-  "toplam_paylasim": 1489,
+  "son_tarama": "2026-12-17 02:31:40",
+  "toplam_paylasim": 1490,
   "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 02:31:40",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 01:57:20",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-16 03:45:26",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 02:42:58",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Kahve Dünyası Espresso Çekirdek 1 Kg",
-    "satis": "90,00 TL",
-    "ind": "%90",
-    "eski": "882,90 TL",
-    "asin": "B08XZGDBV7",
-    "link": "https://www.amazon.com.tr/dp/B08XZGDBV7?tag=anlikiindirim-21",
+    "title": "Anker Soundcore Rave 3S 200W, Yapay Zeka Destekli Karaoke Parti Hoparlörü, Siyah",
+    "satis": "19.499,00 TL",
+    "ind": "%12",
+    "eski": "22.099,00 TL",
+    "asin": "B0DCJV2PVW",
+    "link": "https://www.amazon.com.tr/dp/B0DCJV2PVW?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 01:57:20"
+    "zaman": "2026-12-17 02:31:40"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anker Soundcore Rave 3S 200W, Yapay Zeka Destekli Karaoke Parti Hoparlörü, Siyah",
+      "satis": "19.499,00 TL",
+      "ind": "%12",
+      "eski": "22.099,00 TL",
+      "asin": "B0DCJV2PVW",
+      "link": "https://www.amazon.com.tr/dp/B0DCJV2PVW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 02:31:40"
+    },
     {
       "title": "Kahve Dünyası Espresso Çekirdek 1 Kg",
       "satis": "90,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0CZB737NS",
       "link": "https://www.amazon.com.tr/dp/B0CZB737NS?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/610a2KFXAqL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 16:56:40"
-    },
-    {
-      "title": "Parex Wondero Flat Yedek Mop Refil Üçlü Paket",
-      "satis": "300,00 TL",
-      "ind": "%25",
-      "eski": "399,00 TL",
-      "asin": "B0HBXGSGMG",
-      "link": "https://www.amazon.com.tr/dp/B0HBXGSGMG?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61XbzaSpHML._AC_SR480,440_.jpg",
       "zaman": "2026-12-16 16:56:40"
     }
   ]
