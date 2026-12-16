@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 01:20:52",
-  "toplam_paylasim": 1488,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-17 01:57:20",
+  "toplam_paylasim": 1489,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 01:57:20",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 01:20:52",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-16 02:42:58",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 01:19:00",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-    "satis": "575,00 TL",
-    "ind": "%13",
-    "eski": "659,00 TL",
-    "asin": "B0CGLZM9TK",
-    "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-17 01:20:52"
+    "title": "Kahve Dünyası Espresso Çekirdek 1 Kg",
+    "satis": "90,00 TL",
+    "ind": "%90",
+    "eski": "882,90 TL",
+    "asin": "B08XZGDBV7",
+    "link": "https://www.amazon.com.tr/dp/B08XZGDBV7?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-17 01:57:20"
   },
   "son_paylasimlar": [
+    {
+      "title": "Kahve Dünyası Espresso Çekirdek 1 Kg",
+      "satis": "90,00 TL",
+      "ind": "%90",
+      "eski": "882,90 TL",
+      "asin": "B08XZGDBV7",
+      "link": "https://www.amazon.com.tr/dp/B08XZGDBV7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 01:57:20"
+    },
     {
       "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
       "satis": "575,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0HBXGSGMG",
       "link": "https://www.amazon.com.tr/dp/B0HBXGSGMG?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61XbzaSpHML._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 16:56:40"
-    },
-    {
-      "title": "Arzum Ok0028-05 Arzum Okka Espresso Pro M Tam Otomatik Espresso Makinesi -Krom",
-      "satis": "63,00 TL",
-      "ind": "%26",
-      "eski": "12.260,63 TL",
-      "asin": "B0DPDF2KDL",
-      "link": "https://www.amazon.com.tr/dp/B0DPDF2KDL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51-2HpUDixL._AC_SR480,440_.jpg",
       "zaman": "2026-12-16 16:56:40"
     }
   ]
