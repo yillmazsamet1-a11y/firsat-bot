@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 23:21:36",
-  "toplam_paylasim": 1479,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-17 00:04:30",
+  "toplam_paylasim": 1483,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 00:04:30",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 23:21:36",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-15 22:54:39",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 21:20:41",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Monster High Gömülü Sırlar 4+, HYV64 | Mystery Doll ve 5 Kutudan Çıkarma Sürpriz",
-    "satis": "599,00 TL",
-    "ind": "%15",
-    "eski": "705,22 TL",
-    "asin": "B0D7PTM9VR",
-    "link": "https://www.amazon.com.tr/dp/B0D7PTM9VR?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61dRVf5OsuL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-16 23:21:36"
+    "title": "Finish Quantum Özel Seri 100 Kapsül Bulaşık Makinesi Deterjanı Tableti (1 x 100",
+    "satis": "79,00 TL",
+    "ind": "%12",
+    "eski": "524,79 TL",
+    "asin": "B0BRQPL7SV",
+    "link": "https://www.amazon.com.tr/dp/B0BRQPL7SV?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-17 00:04:30"
   },
   "son_paylasimlar": [
+    {
+      "title": "Finish Quantum Özel Seri 100 Kapsül Bulaşık Makinesi Deterjanı Tableti (1 x 100",
+      "satis": "79,00 TL",
+      "ind": "%12",
+      "eski": "524,79 TL",
+      "asin": "B0BRQPL7SV",
+      "link": "https://www.amazon.com.tr/dp/B0BRQPL7SV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 00:04:30"
+    },
+    {
+      "title": "Prima Bebek Bezi Aktif Bebek Süper Paket 8 Beden 27 Adet",
+      "satis": "439,00 TL",
+      "ind": "%12",
+      "eski": "499,00 TL",
+      "asin": "B0GYT33M73",
+      "link": "https://www.amazon.com.tr/dp/B0GYT33M73?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 00:04:30"
+    },
+    {
+      "title": "UBPet C10 Pro Kameralı Akıllı Kedi Tuvaleti – Entegre HD Kameralı, Otomatik",
+      "satis": "28.299,00 TL",
+      "ind": "%29",
+      "eski": "39.999,00 TL",
+      "asin": "B0D9C2L5XR",
+      "link": "https://www.amazon.com.tr/dp/B0D9C2L5XR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 00:04:30"
+    },
+    {
+      "title": "Balparmak Yüksek Yayla Çiçek Balı (Özel Seçim) 850 Gr",
+      "satis": "96,00 TL",
+      "ind": "%29",
+      "eski": "593,96 TL",
+      "asin": "B07MLLPVSD",
+      "link": "https://www.amazon.com.tr/dp/B07MLLPVSD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 00:04:30"
+    },
     {
       "title": "Monster High Gömülü Sırlar 4+, HYV64 | Mystery Doll ve 5 Kutudan Çıkarma Sürpriz",
       "satis": "599,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07W6JN5BK?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 15:58:59"
-    },
-    {
-      "title": "Dell SE2425HG 23.8 inç 200Hz 1ms Full HD FreeSync Premium IPS Gaming Monitör",
-      "satis": "4.599,00 TL",
-      "ind": "%11",
-      "eski": "5.149,00 TL",
-      "asin": "B0FHHVD75B",
-      "link": "https://www.amazon.com.tr/dp/B0FHHVD75B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 15:05:26"
-    },
-    {
-      "title": "MeacoDry Arete® One 6L Nem Alma ve Hava Temizleyici | Kompakt, Ultra Sessiz 32dB",
-      "satis": "10.500,00 TL",
-      "ind": "%15",
-      "eski": "12.400,00 TL",
-      "asin": "B0G1ZKDYM2",
-      "link": "https://www.amazon.com.tr/dp/B0G1ZKDYM2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 15:05:26"
-    },
-    {
-      "title": "Homend Jetsteam 1165H Buhar Kazanlı Ütü Mor Beyaz",
-      "satis": "99,00 TL",
-      "ind": "%25",
-      "eski": "8.832,99 TL",
-      "asin": "B0CF1XMGYD",
-      "link": "https://www.amazon.com.tr/dp/B0CF1XMGYD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 15:05:26"
-    },
-    {
-      "title": "Mattel Brick Shop™ Hot Wheels Elite Seri Audi S | 10 yaş ve üzeri",
-      "satis": "51,00 TL",
-      "ind": "%98",
-      "eski": "2.865,51 TL",
-      "asin": "B0G3PB62W9",
-      "link": "https://www.amazon.com.tr/dp/B0G3PB62W9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81jk2axFZPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 15:05:26"
     }
   ]
 }
