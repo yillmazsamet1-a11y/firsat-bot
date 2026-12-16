@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 07:06:38",
-  "toplam_paylasim": 1412,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-16 07:52:23",
+  "toplam_paylasim": 1417,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 07:52:23",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 07:06:38",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-14 14:40:45",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 12:42:09",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Twins K100718-006",
-    "satis": "55,00 TL",
-    "ind": "%21",
-    "eski": "4.499,55 TL",
-    "asin": "B0GV1NFSXT",
-    "link": "https://www.amazon.com.tr/dp/B0GV1NFSXT?tag=anlikiindirim-21",
+    "title": "Bialetti - Moka Express Siyah: 3 Cups Ocak Üstü Espresso Pişiri…",
+    "satis": "99,00 TL",
+    "ind": "%20",
+    "eski": "1.695,99 TL",
+    "asin": "B06ZYYDGYN",
+    "link": "https://www.amazon.com.tr/dp/B06ZYYDGYN?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 07:06:38"
+    "zaman": "2026-12-16 07:52:23"
   },
   "son_paylasimlar": [
+    {
+      "title": "Bialetti - Moka Express Siyah: 3 Cups Ocak Üstü Espresso Pişiri…",
+      "satis": "99,00 TL",
+      "ind": "%20",
+      "eski": "1.695,99 TL",
+      "asin": "B06ZYYDGYN",
+      "link": "https://www.amazon.com.tr/dp/B06ZYYDGYN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 07:52:23"
+    },
+    {
+      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "1.999,00 TL",
+      "asin": "B0FND2524R",
+      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 07:52:23"
+    },
+    {
+      "title": "Deep Fresh Çubuklu Oda Kokusu 100 ml (Turunçgil)",
+      "satis": "111,00 TL",
+      "ind": "%37",
+      "eski": "175,10 TL",
+      "asin": "B0CRWRFMN2",
+      "link": "https://www.amazon.com.tr/dp/B0CRWRFMN2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 07:52:23"
+    },
+    {
+      "title": "Azzaro Chrome Legend 100 ml EDT Erkek Parfümü",
+      "satis": "90,00 TL",
+      "ind": "%98",
+      "eski": "4.413,90 TL",
+      "asin": "B0CTHXYDYD",
+      "link": "https://www.amazon.com.tr/dp/B0CTHXYDYD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 07:52:23"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 46",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GBZWZNK",
+      "link": "https://www.amazon.com.tr/dp/B07GBZWZNK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 07:52:23"
+    },
     {
       "title": "Camper Erkek Twins K100718-006",
       "satis": "55,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DJNVSMS9?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 01:19:00"
-    },
-    {
-      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak İçi Kulaklık, Kablolu, 37 dB Ses, Bass",
-      "satis": "7.599,00 TL",
-      "ind": "%20",
-      "eski": "9.557,61 TL",
-      "asin": "B0051PM3VS",
-      "link": "https://www.amazon.com.tr/dp/B0051PM3VS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 00:01:13"
-    },
-    {
-      "title": "SCHONER® 7.5kw Taşınabilir Elektrikli Araç Şarj Istasyonu -Tak ve Şarj Et",
-      "satis": "9.999,00 TL",
-      "ind": "%35",
-      "eski": "15.499,00 TL",
-      "asin": "B0H4NB753C",
-      "link": "https://www.amazon.com.tr/dp/B0H4NB753C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 00:01:13"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 43",
-      "satis": "55,00 TL",
-      "ind": "%55",
-      "eski": "4.499,55 TL",
-      "asin": "B07GCM294K",
-      "link": "https://www.amazon.com.tr/dp/B07GCM294K?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 00:01:13"
-    },
-    {
-      "title": "Kahve Dünyası Espresso Çekirdek 1 Kg",
-      "satis": "90,00 TL",
-      "ind": "%90",
-      "eski": "882,90 TL",
-      "asin": "B08XZGDBV7",
-      "link": "https://www.amazon.com.tr/dp/B08XZGDBV7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 00:01:13"
-    },
-    {
-      "title": "Canon PowerShot SX740 Kompakt Kamera 40x Optik Su…",
-      "satis": "72,00 TL",
-      "ind": "%100",
-      "eski": "35.896,72 TL",
-      "asin": "B0DPLBRVNN",
-      "link": "https://www.amazon.com.tr/dp/B0DPLBRVNN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 00:01:13"
     }
   ]
 }
