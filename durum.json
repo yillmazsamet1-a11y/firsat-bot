@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 12:27:27",
-  "toplam_paylasim": 1440,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-16 13:24:31",
+  "toplam_paylasim": 1444,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 13:24:31",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 12:27:27",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-15 00:17:12",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-14 23:00:37",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
-    "satis": "329,00 TL",
-    "ind": "%18",
-    "eski": "399,00 TL",
-    "asin": "B0DFX1N74Z",
-    "link": "https://www.amazon.com.tr/dp/B0DFX1N74Z?tag=anlikiindirim-21",
+    "title": "SCHONER® 22KW Taşınabilir Elektrikli Araç Şarj İstasyonu Wi-Fi/Bluetooth Smart 5.5",
+    "satis": "19.999,00 TL",
+    "ind": "%13",
+    "eski": "22.999,00 TL",
+    "asin": "B0F45PZH5P",
+    "link": "https://www.amazon.com.tr/dp/B0F45PZH5P?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 12:27:27"
+    "zaman": "2026-12-16 13:24:31"
   },
   "son_paylasimlar": [
+    {
+      "title": "SCHONER® 22KW Taşınabilir Elektrikli Araç Şarj İstasyonu Wi-Fi/Bluetooth Smart 5.5",
+      "satis": "19.999,00 TL",
+      "ind": "%13",
+      "eski": "22.999,00 TL",
+      "asin": "B0F45PZH5P",
+      "link": "https://www.amazon.com.tr/dp/B0F45PZH5P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 13:24:31"
+    },
+    {
+      "title": "ARNICA Solara Flex Şarjlı Dik Süpürge, ET13494",
+      "satis": "14.699,00 TL",
+      "ind": "%14",
+      "eski": "16.999,00 TL",
+      "asin": "B0GVTHNTLB",
+      "link": "https://www.amazon.com.tr/dp/B0GVTHNTLB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 13:24:31"
+    },
+    {
+      "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, 2 Parça Set, Ağız Bakımı",
+      "satis": "79,00 TL",
+      "ind": "%15",
+      "eski": "144,79 TL",
+      "asin": "B0G3PRDDW5",
+      "link": "https://www.amazon.com.tr/dp/B0G3PRDDW5?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/514PS0MKvJL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 13:24:31"
+    },
+    {
+      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
+      "satis": "6.599,00 TL",
+      "ind": "%15",
+      "eski": "7.739,00 TL",
+      "asin": "B0DHY29PSM",
+      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 13:24:31"
+    },
     {
       "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
       "satis": "329,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CRWRFMN2?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 07:52:23"
-    },
-    {
-      "title": "Azzaro Chrome Legend 100 ml EDT Erkek Parfümü",
-      "satis": "90,00 TL",
-      "ind": "%98",
-      "eski": "4.413,90 TL",
-      "asin": "B0CTHXYDYD",
-      "link": "https://www.amazon.com.tr/dp/B0CTHXYDYD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:52:23"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 46",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GBZWZNK",
-      "link": "https://www.amazon.com.tr/dp/B07GBZWZNK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:52:23"
-    },
-    {
-      "title": "Camper Erkek Twins K100718-006",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "4.499,55 TL",
-      "asin": "B0GV1NFSXT",
-      "link": "https://www.amazon.com.tr/dp/B0GV1NFSXT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:06:38"
-    },
-    {
-      "title": "Bosch 42 Parça Hassas Vidalama Ucu Seti",
-      "satis": "629,00 TL",
-      "ind": "%26",
-      "eski": "852,06 TL",
-      "asin": "B083DMG513",
-      "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 07:06:38"
     }
   ]
 }
