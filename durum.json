@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 21:14:31",
-  "toplam_paylasim": 1474,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-16 22:03:46",
+  "toplam_paylasim": 1477,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 22:03:46",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 21:14:31",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-15 18:22:11",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 16:44:00",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Drift Trail Ayakkabı Siyah 41 EU",
-    "satis": "55,00 TL",
-    "ind": "%21",
-    "eski": "5.624,55 TL",
-    "asin": "B0DM9LL6Z3",
-    "link": "https://www.amazon.com.tr/dp/B0DM9LL6Z3?tag=anlikiindirim-21",
+    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
+    "satis": "90,00 TL",
+    "ind": "%32",
+    "eski": "399,90 TL",
+    "asin": "B0DFHKSLLP",
+    "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 21:14:31"
+    "zaman": "2026-12-16 22:03:46"
   },
   "son_paylasimlar": [
+    {
+      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
+      "satis": "90,00 TL",
+      "ind": "%32",
+      "eski": "399,90 TL",
+      "asin": "B0DFHKSLLP",
+      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 22:03:46"
+    },
+    {
+      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
+      "satis": "90,00 TL",
+      "ind": "%80",
+      "eski": "445,90 TL",
+      "asin": "B0H6VLP7YS",
+      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 22:03:46"
+    },
+    {
+      "title": "AEE® 5’i 1 Arada Otomatik Kablo Soyucu, Kesici, Kıvırıcı ve Pabuç Sıkma Pensesi",
+      "satis": "99,00 TL",
+      "ind": "%83",
+      "eski": "599,99 TL",
+      "asin": "B0FWD5LGXD",
+      "link": "https://www.amazon.com.tr/dp/B0FWD5LGXD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71O1Sbv-UDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 22:03:46"
+    },
     {
       "title": "Camper Erkek Drift Trail Ayakkabı Siyah 41 EU",
       "satis": "55,00 TL",
@@ -435,36 +465,6 @@
       "eski": "75.999,00 TL",
       "asin": "B0HJ9V3R29",
       "link": "https://www.amazon.com.tr/dp/B0HJ9V3R29?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 14:19:16"
-    },
-    {
-      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
-      "satis": "39.999,00 TL",
-      "ind": "%17",
-      "eski": "47.989,00 TL",
-      "asin": "B0HCYVGLS3",
-      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 14:19:16"
-    },
-    {
-      "title": "Logitech MX Brio Ultra HD 4K Web Kamerası, 60 FPS 1080p, Gürültü Önleyici Çift",
-      "satis": "11.890,00 TL",
-      "ind": "%20",
-      "eski": "",
-      "asin": "B0CSSVP435",
-      "link": "https://www.amazon.com.tr/dp/B0CSSVP435?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 14:19:16"
-    },
-    {
-      "title": "+18 renk/desen",
-      "satis": "1.799,00 TL",
-      "ind": "%23",
-      "eski": "2.339,00 TL",
-      "asin": "B0FP4XN8MN",
-      "link": "https://www.amazon.com.tr/dp/B0FP4XN8MN?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 14:19:16"
     }
