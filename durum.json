@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-16 14:19:16",
-  "toplam_paylasim": 1448,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-16 15:05:26",
+  "toplam_paylasim": 1453,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-16 15:05:26",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-16 14:19:16",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-15 02:52:55",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-15 01:39:06",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Apple Watch Ultra 4 GPS + Cellular, 49 mm Siyah Titanyum Kasa | Akıllı Saat ve",
-    "satis": "64.749,00 TL",
-    "ind": "%15",
-    "eski": "75.999,00 TL",
-    "asin": "B0HJ9V3R29",
-    "link": "https://www.amazon.com.tr/dp/B0HJ9V3R29?tag=anlikiindirim-21",
+    "title": "Dell SE2425HG 23.8 inç 200Hz 1ms Full HD FreeSync Premium IPS Gaming Monitör",
+    "satis": "4.599,00 TL",
+    "ind": "%11",
+    "eski": "5.149,00 TL",
+    "asin": "B0FHHVD75B",
+    "link": "https://www.amazon.com.tr/dp/B0FHHVD75B?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-16 14:19:16"
+    "zaman": "2026-12-16 15:05:26"
   },
   "son_paylasimlar": [
+    {
+      "title": "Dell SE2425HG 23.8 inç 200Hz 1ms Full HD FreeSync Premium IPS Gaming Monitör",
+      "satis": "4.599,00 TL",
+      "ind": "%11",
+      "eski": "5.149,00 TL",
+      "asin": "B0FHHVD75B",
+      "link": "https://www.amazon.com.tr/dp/B0FHHVD75B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 15:05:26"
+    },
+    {
+      "title": "MeacoDry Arete® One 6L Nem Alma ve Hava Temizleyici | Kompakt, Ultra Sessiz 32dB",
+      "satis": "10.500,00 TL",
+      "ind": "%15",
+      "eski": "12.400,00 TL",
+      "asin": "B0G1ZKDYM2",
+      "link": "https://www.amazon.com.tr/dp/B0G1ZKDYM2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 15:05:26"
+    },
+    {
+      "title": "Homend Jetsteam 1165H Buhar Kazanlı Ütü Mor Beyaz",
+      "satis": "99,00 TL",
+      "ind": "%25",
+      "eski": "8.832,99 TL",
+      "asin": "B0CF1XMGYD",
+      "link": "https://www.amazon.com.tr/dp/B0CF1XMGYD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-16 15:05:26"
+    },
+    {
+      "title": "Mattel Brick Shop™ Hot Wheels Elite Seri Audi S | 10 yaş ve üzeri",
+      "satis": "51,00 TL",
+      "ind": "%98",
+      "eski": "2.865,51 TL",
+      "asin": "B0G3PB62W9",
+      "link": "https://www.amazon.com.tr/dp/B0G3PB62W9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81jk2axFZPL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 15:05:26"
+    },
+    {
+      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
+      "satis": "99,00 TL",
+      "ind": "%100",
+      "eski": "22.832,99 TL",
+      "asin": "B0GCZGMSDT",
+      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-16 15:05:26"
+    },
     {
       "title": "Apple Watch Ultra 4 GPS + Cellular, 49 mm Siyah Titanyum Kasa | Akıllı Saat ve",
       "satis": "64.749,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08YJT5JT6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 09:19:14"
-    },
-    {
-      "title": "Lena Tezgah Üstü Lavabo",
-      "satis": "6.999,00 TL",
-      "ind": "%53",
-      "eski": "14.850,00 TL",
-      "asin": "B0FP3LF584",
-      "link": "https://www.amazon.com.tr/dp/B0FP3LF584?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 09:19:14"
-    },
-    {
-      "title": "STANLEY The IceFlow™ Twist & Flip 16oz Termos Su Şişesi 0.47 Litre - Lila",
-      "satis": "1.399,00 TL",
-      "ind": "%26",
-      "eski": "1.899,00 TL",
-      "asin": "B0FM8PWLXT",
-      "link": "https://www.amazon.com.tr/dp/B0FM8PWLXT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 08:33:01"
-    },
-    {
-      "title": "Deep Fresh Çubuklu Oda Kokusu 100 ml (Deniz Yosunu)",
-      "satis": "111,00 TL",
-      "ind": "%26",
-      "eski": "149,90 TL",
-      "asin": "B0CRWKGKVT",
-      "link": "https://www.amazon.com.tr/dp/B0CRWKGKVT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 08:33:01"
-    },
-    {
-      "title": "Ferrero Rocher Çikolata 350 Gr 28'li, Hediyelik Çikolata",
-      "satis": "629,00 TL",
-      "ind": "%27",
-      "eski": "860,00 TL",
-      "asin": "B07716Y6VP",
-      "link": "https://www.amazon.com.tr/dp/B07716Y6VP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 08:33:01"
-    },
-    {
-      "title": "USR AX10 Ağırlık Yeleği 10 Kg.",
-      "satis": "83,00 TL",
-      "ind": "%30",
-      "eski": "4.841,83 TL",
-      "asin": "B07X3WK6NB",
-      "link": "https://www.amazon.com.tr/dp/B07X3WK6NB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 08:33:01"
     }
   ]
 }
