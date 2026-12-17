@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 02:13:56",
-  "toplam_paylasim": 1593,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-18 02:49:12",
+  "toplam_paylasim": 1597,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 02:49:12",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 02:13:56",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-17 04:57:10",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 04:05:35",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-    "satis": "575,00 TL",
-    "ind": "%13",
-    "eski": "659,00 TL",
-    "asin": "B0CGLZM9TK",
-    "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-18 02:13:56"
+    "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
+    "satis": "169,00 TL",
+    "ind": "%11",
+    "eski": "189,00 TL",
+    "asin": "B0F914W6K6",
+    "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-18 02:49:12"
   },
   "son_paylasimlar": [
+    {
+      "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
+      "satis": "169,00 TL",
+      "ind": "%11",
+      "eski": "189,00 TL",
+      "asin": "B0F914W6K6",
+      "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 02:49:12"
+    },
+    {
+      "title": "Next Cine800S GoogleTV Projeksiyon",
+      "satis": "13.999,00 TL",
+      "ind": "%13",
+      "eski": "15.999,00 TL",
+      "asin": "B0GVXX7QLH",
+      "link": "https://www.amazon.com.tr/dp/B0GVXX7QLH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 02:49:12"
+    },
+    {
+      "title": "Camper Erkek Peu K300285-049",
+      "satis": "50,00 TL",
+      "ind": "%27",
+      "eski": "7.749,50 TL",
+      "asin": "B0GFG4MMXV",
+      "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 02:49:12"
+    },
+    {
+      "title": "NIVEA Soft Nemlendirici Bakım Kremi 300 ml, 48 Saat Nemlendirme, Jojba Yağı,E",
+      "satis": "103,00 TL",
+      "ind": "%34",
+      "eski": "155,00 TL",
+      "asin": "B00Q4XCNH0",
+      "link": "https://www.amazon.com.tr/dp/B00Q4XCNH0?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 02:49:12"
+    },
     {
       "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
       "satis": "575,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B00N3VWV46?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 20:19:06"
-    },
-    {
-      "title": "Michelin MC33597 500ml 2’ Si 1 Arada PRO Serisi Avokado Özlü Deri Temizleme/Bakım ve",
-      "satis": "550,00 TL",
-      "ind": "%35",
-      "eski": "845,08 TL",
-      "asin": "B0BT4XD984",
-      "link": "https://www.amazon.com.tr/dp/B0BT4XD984?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41-+ufGKe8L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 20:19:06"
-    },
-    {
-      "title": "DJI Osmo Pocket 4P Standard Combo (İnci Beyazı) | DJI Türkiye Karacasulu Garantili",
-      "satis": "38.999,00 TL",
-      "ind": "%20",
-      "eski": "48.972,90 TL",
-      "asin": "B086BZZHRZ",
-      "link": "https://www.amazon.com.tr/dp/B086BZZHRZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 19:39:41"
-    },
-    {
-      "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
-      "satis": "29.999,00 TL",
-      "ind": "%36",
-      "eski": "47.209,22 TL",
-      "asin": "B0D4VWMXM5",
-      "link": "https://www.amazon.com.tr/dp/B0D4VWMXM5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 18:56:50"
-    },
-    {
-      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
-      "satis": "39.999,00 TL",
-      "ind": "%17",
-      "eski": "47.989,00 TL",
-      "asin": "B0HCYVGLS3",
-      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 18:12:43"
     }
   ]
 }
