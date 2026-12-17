@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 08:48:31",
-  "toplam_paylasim": 1522,
+  "son_tarama": "2026-12-17 09:31:27",
+  "toplam_paylasim": 1525,
   "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 09:31:27",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 08:48:31",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-16 11:27:51",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 10:28:58",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Drift Trail Ayakkabı Siyah 45 EU",
-    "satis": "55,00 TL",
-    "ind": "%21",
-    "eski": "5.624,55 TL",
-    "asin": "B0DJNVSMS9",
-    "link": "https://www.amazon.com.tr/dp/B0DJNVSMS9?tag=anlikiindirim-21",
+    "title": "Korkmaz Tostkolik Siyah Tost Makinesi",
+    "satis": "6.499,00 TL",
+    "ind": "%13",
+    "eski": "7.499,00 TL",
+    "asin": "B09SZJWV2N",
+    "link": "https://www.amazon.com.tr/dp/B09SZJWV2N?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 08:48:31"
+    "zaman": "2026-12-17 09:31:27"
   },
   "son_paylasimlar": [
+    {
+      "title": "Korkmaz Tostkolik Siyah Tost Makinesi",
+      "satis": "6.499,00 TL",
+      "ind": "%13",
+      "eski": "7.499,00 TL",
+      "asin": "B09SZJWV2N",
+      "link": "https://www.amazon.com.tr/dp/B09SZJWV2N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 09:31:27"
+    },
+    {
+      "title": "Anthony Jackson 3'lü Kutu Premium Erkek T-Shirt Starlight (AJ-303 D, 4XL)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "901,92 TL",
+      "asin": "B0DC14RPWL",
+      "link": "https://www.amazon.com.tr/dp/B0DC14RPWL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 09:31:27"
+    },
+    {
+      "title": "Merrell J86901 Moab Mid Gore-Tex Erkek Outdoor Bot Kahverengi",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "6.959,92 TL",
+      "asin": "B0H26PCF9V",
+      "link": "https://www.amazon.com.tr/dp/B0H26PCF9V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 09:31:27"
+    },
     {
       "title": "Camper Erkek Drift Trail Ayakkabı Siyah 45 EU",
       "satis": "55,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FZM6RKP2?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 04:05:35"
-    },
-    {
-      "title": "Logitech G G305 LIGHTSPEED Kablosuz Oyuncu Mouse, 12.000 DPI HERO Sensör, 6",
-      "satis": "1.270,00 TL",
-      "ind": "%60",
-      "eski": "1.299,00 TL",
-      "asin": "B07CGPZ3ZQ",
-      "link": "https://www.amazon.com.tr/dp/B07CGPZ3ZQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 04:05:35"
-    },
-    {
-      "title": "PANTENE Onarıcı & Koruyucu Şampuan 800 ml",
-      "satis": "219,00 TL",
-      "ind": "%12",
-      "eski": "249,90 TL",
-      "asin": "B08F7TM98V",
-      "link": "https://www.amazon.com.tr/dp/B08F7TM98V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 03:07:03"
-    },
-    {
-      "title": "Oral-B Ağız Sağlığı Merkezi: Ağız Duşu, 1 Oxyjet Başlığı, 1 Su Jeti Başlığı",
-      "satis": "50,00 TL",
-      "ind": "%12",
-      "eski": "3.136,50 TL",
-      "asin": "B0CBPM88FV",
-      "link": "https://www.amazon.com.tr/dp/B0CBPM88FV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 03:07:03"
     }
   ]
 }
