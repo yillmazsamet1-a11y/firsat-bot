@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 18:56:50",
-  "toplam_paylasim": 1565,
+  "son_tarama": "2026-12-17 19:39:41",
+  "toplam_paylasim": 1566,
   "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 19:39:41",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 18:56:50",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-16 21:14:31",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 20:36:33",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
-    "satis": "29.999,00 TL",
-    "ind": "%36",
-    "eski": "47.209,22 TL",
-    "asin": "B0D4VWMXM5",
-    "link": "https://www.amazon.com.tr/dp/B0D4VWMXM5?tag=anlikiindirim-21",
+    "title": "DJI Osmo Pocket 4P Standard Combo (İnci Beyazı) | DJI Türkiye Karacasulu Garantili",
+    "satis": "38.999,00 TL",
+    "ind": "%20",
+    "eski": "48.972,90 TL",
+    "asin": "B086BZZHRZ",
+    "link": "https://www.amazon.com.tr/dp/B086BZZHRZ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 18:56:50"
+    "zaman": "2026-12-17 19:39:41"
   },
   "son_paylasimlar": [
+    {
+      "title": "DJI Osmo Pocket 4P Standard Combo (İnci Beyazı) | DJI Türkiye Karacasulu Garantili",
+      "satis": "38.999,00 TL",
+      "ind": "%20",
+      "eski": "48.972,90 TL",
+      "asin": "B086BZZHRZ",
+      "link": "https://www.amazon.com.tr/dp/B086BZZHRZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 19:39:41"
+    },
     {
       "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
       "satis": "29.999,00 TL",
@@ -455,16 +465,6 @@
       "eski": "934,92 TL",
       "asin": "B0DQD6HF3Q",
       "link": "https://www.amazon.com.tr/dp/B0DQD6HF3Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 11:32:19"
-    },
-    {
-      "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
-      "satis": "69,00 TL",
-      "ind": "%15",
-      "eski": "1.065,69 TL",
-      "asin": "B0DVGBT1SV",
-      "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 11:32:19"
     }
