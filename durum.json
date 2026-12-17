@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 03:07:03",
-  "toplam_paylasim": 1494,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-17 04:05:35",
+  "toplam_paylasim": 1497,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 04:05:35",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 03:07:03",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-16 05:32:50",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 04:50:37",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "PANTENE Onarıcı & Koruyucu Şampuan 800 ml",
-    "satis": "219,00 TL",
-    "ind": "%12",
-    "eski": "249,90 TL",
-    "asin": "B08F7TM98V",
-    "link": "https://www.amazon.com.tr/dp/B08F7TM98V?tag=anlikiindirim-21",
+    "title": "Zwilling Vitality Tencere Seti 5 parça | Cam kapak, ergonomik kulplar, dökme kenarı",
+    "satis": "99,00 TL",
+    "ind": "%16",
+    "eski": "15.799,99 TL",
+    "asin": "B01LZUSF8H",
+    "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 03:07:03"
+    "zaman": "2026-12-17 04:05:35"
   },
   "son_paylasimlar": [
+    {
+      "title": "Zwilling Vitality Tencere Seti 5 parça | Cam kapak, ergonomik kulplar, dökme kenarı",
+      "satis": "99,00 TL",
+      "ind": "%16",
+      "eski": "15.799,99 TL",
+      "asin": "B01LZUSF8H",
+      "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 04:05:35"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Koyu Haki, Orta Boy)",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "1.519,92 TL",
+      "asin": "B0FZM6RKP2",
+      "link": "https://www.amazon.com.tr/dp/B0FZM6RKP2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 04:05:35"
+    },
+    {
+      "title": "Logitech G G305 LIGHTSPEED Kablosuz Oyuncu Mouse, 12.000 DPI HERO Sensör, 6",
+      "satis": "1.270,00 TL",
+      "ind": "%60",
+      "eski": "1.299,00 TL",
+      "asin": "B07CGPZ3ZQ",
+      "link": "https://www.amazon.com.tr/dp/B07CGPZ3ZQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 04:05:35"
+    },
     {
       "title": "PANTENE Onarıcı & Koruyucu Şampuan 800 ml",
       "satis": "219,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GPQKKV5Y?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-16 19:12:48"
-    },
-    {
-      "title": "Pronto Uzman Bakım Ahşap ve Lamine Yüzey Temizleyici (1 x 750 mL)",
-      "satis": "68,00 TL",
-      "ind": "%67",
-      "eski": "128,68 TL",
-      "asin": "B07KCX1P27",
-      "link": "https://www.amazon.com.tr/dp/B07KCX1P27?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 19:12:48"
-    },
-    {
-      "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
-      "satis": "1.599,00 TL",
-      "ind": "%27",
-      "eski": "2.190,00 TL",
-      "asin": "B08VDP4Y3S",
-      "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 18:29:34"
-    },
-    {
-      "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
-      "satis": "14.999,00 TL",
-      "ind": "%15",
-      "eski": "17.722,42 TL",
-      "asin": "B0GQC1WRNV",
-      "link": "https://www.amazon.com.tr/dp/B0GQC1WRNV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 17:49:02"
     }
   ]
 }
