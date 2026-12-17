@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 12:25:30",
-  "toplam_paylasim": 1539,
+  "son_tarama": "2026-12-17 13:15:47",
+  "toplam_paylasim": 1541,
   "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 13:15:47",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 12:25:30",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-16 15:05:26",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 14:19:16",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
-    "satis": "21.699,00 TL",
-    "ind": "%12",
-    "eski": "24.599,00 TL",
-    "asin": "B0HPW2N7GV",
-    "link": "https://www.amazon.com.tr/dp/B0HPW2N7GV?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-17 12:25:30"
+    "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
+    "satis": "3.239,00 TL",
+    "ind": "%10",
+    "eski": "3.599,00 TL",
+    "asin": "B0F2NC69KK",
+    "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-17 13:15:47"
   },
   "son_paylasimlar": [
+    {
+      "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
+      "satis": "3.239,00 TL",
+      "ind": "%10",
+      "eski": "3.599,00 TL",
+      "asin": "B0F2NC69KK",
+      "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 13:15:47"
+    },
+    {
+      "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, XL)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "696,92 TL",
+      "asin": "B0CCW8V5N6",
+      "link": "https://www.amazon.com.tr/dp/B0CCW8V5N6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 13:15:47"
+    },
     {
       "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
       "satis": "21.699,00 TL",
@@ -445,26 +465,6 @@
       "eski": "1.889,00 TL",
       "asin": "B0BDF8CVBN",
       "link": "https://www.amazon.com.tr/dp/B0BDF8CVBN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 06:25:54"
-    },
-    {
-      "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre - Yeşil (Shale)",
-      "satis": "1.399,00 TL",
-      "ind": "%18",
-      "eski": "1.699,00 TL",
-      "asin": "B0F32SS1D2",
-      "link": "https://www.amazon.com.tr/dp/B0F32SS1D2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 06:25:54"
-    },
-    {
-      "title": "StopEver Lady Comfort Adet Ağrıları İçin 2li Isı Pedi",
-      "satis": "52,00 TL",
-      "ind": "%38",
-      "eski": "67,52 TL",
-      "asin": "B086697XDN",
-      "link": "https://www.amazon.com.tr/dp/B086697XDN?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 06:25:54"
     }
