@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 10:40:23",
-  "toplam_paylasim": 1532,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-17 11:32:19",
+  "toplam_paylasim": 1537,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 11:32:19",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 10:40:23",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-16 13:24:31",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 12:27:27",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
-    "satis": "629,00 TL",
-    "ind": "%11",
-    "eski": "710,00 TL",
-    "asin": "B0BLSRKN35",
-    "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-17 10:40:23"
+    "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight (AJ-303 E, 3XL)",
+    "satis": "92,00 TL",
+    "ind": "%15",
+    "eski": "934,92 TL",
+    "asin": "B0DQD6HF3Q",
+    "link": "https://www.amazon.com.tr/dp/B0DQD6HF3Q?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-17 11:32:19"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight (AJ-303 E, 3XL)",
+      "satis": "92,00 TL",
+      "ind": "%15",
+      "eski": "934,92 TL",
+      "asin": "B0DQD6HF3Q",
+      "link": "https://www.amazon.com.tr/dp/B0DQD6HF3Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 11:32:19"
+    },
+    {
+      "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
+      "satis": "69,00 TL",
+      "ind": "%15",
+      "eski": "1.065,69 TL",
+      "asin": "B0DVGBT1SV",
+      "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 11:32:19"
+    },
+    {
+      "title": "TJ-WQHD34C-180 Vision 34 1ms 180Hz Wqhd (2xhdmı+2xdp) Va Frameless Curved Gaming",
+      "satis": "10.999,00 TL",
+      "ind": "%21",
+      "eski": "13.999,00 TL",
+      "asin": "B0F29WJJH6",
+      "link": "https://www.amazon.com.tr/dp/B0F29WJJH6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 11:32:19"
+    },
+    {
+      "title": "Dreame H12 Pro Islak & Kuru Dikey Süpürge",
+      "satis": "14.742,00 TL",
+      "ind": "%26",
+      "eski": "19.999,00 TL",
+      "asin": "B0BJVN2LH7",
+      "link": "https://www.amazon.com.tr/dp/B0BJVN2LH7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 11:32:19"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 46",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GBZWZNK",
+      "link": "https://www.amazon.com.tr/dp/B07GBZWZNK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 11:32:19"
+    },
     {
       "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
       "satis": "629,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0BDLLD2G9?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 05:44:46"
-    },
-    {
-      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
-      "satis": "149,00 TL",
-      "ind": "%21",
-      "eski": "189,00 TL",
-      "asin": "B0DX4CWV32",
-      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 05:44:46"
-    },
-    {
-      "title": "BY COMEOR Erkek Düz Paça Rahat Kesim Eşofman Altı Premium Kumaş",
-      "satis": "380,00 TL",
-      "ind": "%41",
-      "eski": "641,99 TL",
-      "asin": "B0D9Y9H58Q",
-      "link": "https://www.amazon.com.tr/dp/B0D9Y9H58Q?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61sTPURbLbL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 05:44:46"
-    },
-    {
-      "title": "Kadın Bot K400870-001 Camper Peu Serra Black",
-      "satis": "50,00 TL",
-      "ind": "%45",
-      "eski": "6.249,50 TL",
-      "asin": "B0GFG8TJGK",
-      "link": "https://www.amazon.com.tr/dp/B0GFG8TJGK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 05:44:46"
-    },
-    {
-      "title": "Canon Selphy Cp1500 Pembe Fotoğraf Yazıcısı Kp-36ip Fotoğraf Kağıdı Seti",
-      "satis": "10.000,00 TL",
-      "ind": "%16",
-      "eski": "11.899,00 TL",
-      "asin": "B0FD3XNNM5",
-      "link": "https://www.amazon.com.tr/dp/B0FD3XNNM5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 04:57:10"
-    },
-    {
-      "title": "Huawei Watch GT5 Pro 46mm - Titanyum | Pro seviyesinde Spo…",
-      "satis": "15.999,00 TL",
-      "ind": "%20",
-      "eski": "19.999,00 TL",
-      "asin": "B0DBLJL5NJ",
-      "link": "https://www.amazon.com.tr/dp/B0DBLJL5NJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 04:57:10"
     }
   ]
 }
