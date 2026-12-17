@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 06:25:54",
-  "toplam_paylasim": 1512,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-17 07:14:56",
+  "toplam_paylasim": 1516,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 07:14:56",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 06:25:54",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-16 08:33:01",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 07:52:23",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "40 LED Şarj Edilebilir Hareket Sensörlü Dolap Altı Aydınlatma, 2’li Paket, Manyetik",
-    "satis": "1.649,00 TL",
-    "ind": "%13",
-    "eski": "1.889,00 TL",
-    "asin": "B0BDF8CVBN",
-    "link": "https://www.amazon.com.tr/dp/B0BDF8CVBN?tag=anlikiindirim-21",
+    "title": "Camper Erkek Twins K100743-047",
+    "satis": "50,00 TL",
+    "ind": "%17",
+    "eski": "5.499,50 TL",
+    "asin": "B0H3M9B865",
+    "link": "https://www.amazon.com.tr/dp/B0H3M9B865?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 06:25:54"
+    "zaman": "2026-12-17 07:14:56"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Twins K100743-047",
+      "satis": "50,00 TL",
+      "ind": "%17",
+      "eski": "5.499,50 TL",
+      "asin": "B0H3M9B865",
+      "link": "https://www.amazon.com.tr/dp/B0H3M9B865?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 07:14:56"
+    },
+    {
+      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
+      "satis": "101,00 TL",
+      "ind": "%33",
+      "eski": "150,00 TL",
+      "asin": "B09RMSLVS8",
+      "link": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 07:14:56"
+    },
+    {
+      "title": "Lucia Yılbaşı Ağacı 150 cm Transparan",
+      "satis": "4.495,00 TL",
+      "ind": "%36",
+      "eski": "6.990,00 TL",
+      "asin": "B0H4MK6763",
+      "link": "https://www.amazon.com.tr/dp/B0H4MK6763?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81Y6k1t0IFL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 07:14:56"
+    },
+    {
+      "title": "Philips Hue Iris Siyah Akıllı Led Masa Lambası - 25.000 Saat Ampul Kullanım Ömrü",
+      "satis": "4.131,00 TL",
+      "ind": "%41",
+      "eski": "6.974,07 TL",
+      "asin": "B08CXY4L36",
+      "link": "https://www.amazon.com.tr/dp/B08CXY4L36?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 07:14:56"
+    },
     {
       "title": "40 LED Şarj Edilebilir Hareket Sensörlü Dolap Altı Aydınlatma, 2’li Paket, Manyetik",
       "satis": "1.649,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DFCSWK6C?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 01:20:52"
-    },
-    {
-      "title": "WD_BLACK SN850X NVMe SSD 4 TB dahili SSD (oyun depolama, PCIe Gen4 teknolojisi",
-      "satis": "39.299,00 TL",
-      "ind": "%11",
-      "eski": "43.999,00 TL",
-      "asin": "B0B7CQ2CHH",
-      "link": "https://www.amazon.com.tr/dp/B0B7CQ2CHH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 00:44:49"
-    },
-    {
-      "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
-      "satis": "169,00 TL",
-      "ind": "%11",
-      "eski": "189,00 TL",
-      "asin": "B0F914W6K6",
-      "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 00:44:49"
-    },
-    {
-      "title": "Nintendo Switch 2 Mario Kart World Paketi + 3 Ay NSO (CD Media Turkey Garantili)",
-      "satis": "49.999,00 TL",
-      "ind": "%11",
-      "eski": "55.999,00 TL",
-      "asin": "B0HPT441XL",
-      "link": "https://www.amazon.com.tr/dp/B0HPT441XL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81sSHCHZtQL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 00:44:49"
-    },
-    {
-      "title": "Finish Quantum Özel Seri 100 Kapsül Bulaşık Makinesi Deterjanı Tableti (1 x 100",
-      "satis": "79,00 TL",
-      "ind": "%12",
-      "eski": "524,79 TL",
-      "asin": "B0BRQPL7SV",
-      "link": "https://www.amazon.com.tr/dp/B0BRQPL7SV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 00:04:30"
     }
   ]
 }
