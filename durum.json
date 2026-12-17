@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 11:32:19",
-  "toplam_paylasim": 1537,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-17 12:25:30",
+  "toplam_paylasim": 1539,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 12:25:30",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 11:32:19",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-16 14:19:16",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 13:24:31",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight (AJ-303 E, 3XL)",
-    "satis": "92,00 TL",
-    "ind": "%15",
-    "eski": "934,92 TL",
-    "asin": "B0DQD6HF3Q",
-    "link": "https://www.amazon.com.tr/dp/B0DQD6HF3Q?tag=anlikiindirim-21",
+    "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
+    "satis": "21.699,00 TL",
+    "ind": "%12",
+    "eski": "24.599,00 TL",
+    "asin": "B0HPW2N7GV",
+    "link": "https://www.amazon.com.tr/dp/B0HPW2N7GV?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 11:32:19"
+    "zaman": "2026-12-17 12:25:30"
   },
   "son_paylasimlar": [
+    {
+      "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
+      "satis": "21.699,00 TL",
+      "ind": "%12",
+      "eski": "24.599,00 TL",
+      "asin": "B0HPW2N7GV",
+      "link": "https://www.amazon.com.tr/dp/B0HPW2N7GV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 12:25:30"
+    },
+    {
+      "title": "Creality K1C 3D Yazıcı",
+      "satis": "24.999,00 TL",
+      "ind": "%24",
+      "eski": "32.999,00 TL",
+      "asin": "B0HHN35G85",
+      "link": "https://www.amazon.com.tr/dp/B0HHN35G85?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 12:25:30"
+    },
     {
       "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight (AJ-303 E, 3XL)",
       "satis": "92,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B086697XDN?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 06:25:54"
-    },
-    {
-      "title": "Molfix Bebek Bezi 2 Beden Mini Fırsat Paketi 3-6 kg 80 Adet",
-      "satis": "90,00 TL",
-      "ind": "%15",
-      "eski": "272,90 TL",
-      "asin": "B09PYPTVH4",
-      "link": "https://www.amazon.com.tr/dp/B09PYPTVH4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 05:44:46"
-    },
-    {
-      "title": "Julius Meinl Trend Collection Coffee Crema Intenso Çekirdek Kahve 1 kg",
-      "satis": "57,00 TL",
-      "ind": "%16",
-      "eski": "1.170,57 TL",
-      "asin": "B0BDLLD2G9",
-      "link": "https://www.amazon.com.tr/dp/B0BDLLD2G9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 05:44:46"
     }
   ]
 }
