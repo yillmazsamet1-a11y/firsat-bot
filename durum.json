@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 23:05:08",
-  "toplam_paylasim": 1576,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-17 23:45:50",
+  "toplam_paylasim": 1580,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 23:45:50",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 23:05:08",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-17 01:20:52",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 00:44:49",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Julius Meinl President Çekirdek Kahve, Orta Kavrulmuş, Classic Aromalı, 500 g",
-    "satis": "78,00 TL",
-    "ind": "%18",
-    "eski": "615,78 TL",
-    "asin": "B009PIIMXA",
-    "link": "https://www.amazon.com.tr/dp/B009PIIMXA?tag=anlikiindirim-21",
+    "title": "Eti Burçak Tam Buğday Unlu Bisküvi 131 g x 24 Adet",
+    "satis": "60,00 TL",
+    "ind": "%15",
+    "eski": "507,60 TL",
+    "asin": "B092W8FNJK",
+    "link": "https://www.amazon.com.tr/dp/B092W8FNJK?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 23:05:08"
+    "zaman": "2026-12-17 23:45:50"
   },
   "son_paylasimlar": [
+    {
+      "title": "Eti Burçak Tam Buğday Unlu Bisküvi 131 g x 24 Adet",
+      "satis": "60,00 TL",
+      "ind": "%15",
+      "eski": "507,60 TL",
+      "asin": "B092W8FNJK",
+      "link": "https://www.amazon.com.tr/dp/B092W8FNJK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 23:45:50"
+    },
+    {
+      "title": "STANLEY Fast-Flow Water Jug Jug 7.5 Litre - Siyah 2.0",
+      "satis": "3.799,00 TL",
+      "ind": "%15",
+      "eski": "4.455,00 TL",
+      "asin": "B0FZVT9QD6",
+      "link": "https://www.amazon.com.tr/dp/B0FZVT9QD6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 23:45:50"
+    },
+    {
+      "title": "+10 renk/desen",
+      "satis": "76,00 TL",
+      "ind": "%38",
+      "eski": "1.680,76 TL",
+      "asin": "B0H4VYP697",
+      "link": "https://www.amazon.com.tr/dp/B0H4VYP697?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 23:45:50"
+    },
+    {
+      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Siyah-015, 41 EU",
+      "satis": "50,00 TL",
+      "ind": "%52",
+      "eski": "5.499,50 TL",
+      "asin": "B005A0A0F0",
+      "link": "https://www.amazon.com.tr/dp/B005A0A0F0?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 23:45:50"
+    },
     {
       "title": "Julius Meinl President Çekirdek Kahve, Orta Kavrulmuş, Classic Aromalı, 500 g",
       "satis": "78,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0G24CN7K9?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 15:20:40"
-    },
-    {
-      "title": "Mattel Brick Shop™ Hot Wheels Elite Seri Audi S | 10 yaş ve üzeri",
-      "satis": "51,00 TL",
-      "ind": "%98",
-      "eski": "2.865,51 TL",
-      "asin": "B0G3PB62W9",
-      "link": "https://www.amazon.com.tr/dp/B0G3PB62W9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81jk2axFZPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 15:20:40"
-    },
-    {
-      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
-      "satis": "99,00 TL",
-      "ind": "%100",
-      "eski": "22.832,99 TL",
-      "asin": "B0GCZGMSDT",
-      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 15:20:40"
-    },
-    {
-      "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
-      "satis": "203,00 TL",
-      "ind": "%12",
-      "eski": "229,90 TL",
-      "asin": "B0CTGN8J5L",
-      "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 14:41:00"
-    },
-    {
-      "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, 2 Parça Set, Ağız Bakımı",
-      "satis": "79,00 TL",
-      "ind": "%15",
-      "eski": "144,79 TL",
-      "asin": "B0G3PRDDW5",
-      "link": "https://www.amazon.com.tr/dp/B0G3PRDDW5?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/514PS0MKvJL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 14:41:00"
     }
   ]
 }
