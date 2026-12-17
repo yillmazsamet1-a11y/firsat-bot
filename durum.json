@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 22:28:32",
-  "toplam_paylasim": 1574,
+  "son_tarama": "2026-12-17 23:05:08",
+  "toplam_paylasim": 1576,
   "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 23:05:08",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 22:28:32",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-17 00:44:49",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 00:04:30",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
-    "satis": "90,00 TL",
-    "ind": "%80",
-    "eski": "445,90 TL",
-    "asin": "B0H6VLP7YS",
-    "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
+    "title": "Julius Meinl President Çekirdek Kahve, Orta Kavrulmuş, Classic Aromalı, 500 g",
+    "satis": "78,00 TL",
+    "ind": "%18",
+    "eski": "615,78 TL",
+    "asin": "B009PIIMXA",
+    "link": "https://www.amazon.com.tr/dp/B009PIIMXA?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 22:28:32"
+    "zaman": "2026-12-17 23:05:08"
   },
   "son_paylasimlar": [
+    {
+      "title": "Julius Meinl President Çekirdek Kahve, Orta Kavrulmuş, Classic Aromalı, 500 g",
+      "satis": "78,00 TL",
+      "ind": "%18",
+      "eski": "615,78 TL",
+      "asin": "B009PIIMXA",
+      "link": "https://www.amazon.com.tr/dp/B009PIIMXA?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 23:05:08"
+    },
+    {
+      "title": "XPG ADATA Lancer Blade 16GB DDR5 6000MHz RAM – CL48, Düşük Profil, Siyah",
+      "satis": "54,00 TL",
+      "ind": "%100",
+      "eski": "14.957,54 TL",
+      "asin": "B0CN8X6FZ9",
+      "link": "https://www.amazon.com.tr/dp/B0CN8X6FZ9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 23:05:08"
+    },
     {
       "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
       "satis": "90,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0G3PRDDW5?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/514PS0MKvJL._AC_SR480,440_.jpg",
       "zaman": "2026-12-17 14:41:00"
-    },
-    {
-      "title": "Logitech G G402 Hyperion Fury Kablolu Oyuncu Mouse, 4.000 DPI, Ultra Hızlı 500 IPS",
-      "satis": "829,00 TL",
-      "ind": "%20",
-      "eski": "1.039,00 TL",
-      "asin": "B00LFBEOUA",
-      "link": "https://www.amazon.com.tr/dp/B00LFBEOUA?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 14:41:00"
-    },
-    {
-      "title": "Sony Playstation 5 DualSense Wireless Controller Silver sterling (İthalatçı",
-      "satis": "61,00 TL",
-      "ind": "%11",
-      "eski": "4.025,61 TL",
-      "asin": "B0HNT8RFT9",
-      "link": "https://www.amazon.com.tr/dp/B0HNT8RFT9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 14:00:32"
     }
   ]
 }
