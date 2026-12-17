@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 16:28:30",
-  "toplam_paylasim": 1560,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-17 17:22:29",
+  "toplam_paylasim": 1563,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 17:22:29",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 16:28:30",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-16 19:12:48",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 18:29:34",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Emsan Paradiso Platin 12 Kişilik 60 Parça Çatal Kaşık Bıçak Takımı",
-    "satis": "2.499,00 TL",
-    "ind": "%27",
-    "eski": "3.419,10 TL",
-    "asin": "B0H4VP4NSH",
-    "link": "https://www.amazon.com.tr/dp/B0H4VP4NSH?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/81puKONLp0L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-17 16:28:30"
+    "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
+    "satis": "55,00 TL",
+    "ind": "%21",
+    "eski": "5.624,55 TL",
+    "asin": "B0DJNVFHHD",
+    "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-17 17:22:29"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.624,55 TL",
+      "asin": "B0DJNVFHHD",
+      "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 17:22:29"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Koyu Haki, Kabin Boy)",
+      "satis": "59,00 TL",
+      "ind": "%25",
+      "eski": "1.192,59 TL",
+      "asin": "B0FZM8TRDX",
+      "link": "https://www.amazon.com.tr/dp/B0FZM8TRDX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 17:22:29"
+    },
+    {
+      "title": "Bref Power Deluxe Manolya Kokulu Katı Tuvalet Bloğu 10 Adet İkili Paket",
+      "satis": "90,00 TL",
+      "ind": "%26",
+      "eski": "899,90 TL",
+      "asin": "B0GPD7FCV9",
+      "link": "https://www.amazon.com.tr/dp/B0GPD7FCV9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71S0wxiO+sL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 17:22:29"
+    },
     {
       "title": "Emsan Paradiso Platin 12 Kişilik 60 Parça Çatal Kaşık Bıçak Takımı",
       "satis": "2.499,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0BJVN2LH7?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 11:32:19"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 46",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GBZWZNK",
-      "link": "https://www.amazon.com.tr/dp/B07GBZWZNK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 11:32:19"
-    },
-    {
-      "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
-      "satis": "629,00 TL",
-      "ind": "%11",
-      "eski": "710,00 TL",
-      "asin": "B0BLSRKN35",
-      "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 10:40:23"
-    },
-    {
-      "title": "Camper Kadın Brutus K400818-005",
-      "satis": "50,00 TL",
-      "ind": "%12",
-      "eski": "6.499,50 TL",
-      "asin": "B0GFGG4378",
-      "link": "https://www.amazon.com.tr/dp/B0GFGG4378?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 10:40:23"
     }
   ]
 }
