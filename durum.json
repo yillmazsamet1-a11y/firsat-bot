@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 01:03:09",
-  "toplam_paylasim": 1586,
-  "paylasilan_adet": 0,
+  "son_tarama": "2026-12-18 01:39:50",
+  "toplam_paylasim": 1590,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
-  "durum": "uyari",
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 01:39:50",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 01:03:09",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-17 03:07:03",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 02:31:40",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
-    "satis": "17.999,00 TL",
-    "ind": "%14",
-    "eski": "20.999,00 TL",
-    "asin": "B0HRVH75WK",
-    "link": "https://www.amazon.com.tr/dp/B0HRVH75WK?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71ILd7rDTGL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-18 00:24:00"
+    "title": "Camper Erkek Peu K300285-049",
+    "satis": "67,00 TL",
+    "ind": "%15",
+    "eski": "7.473,67 TL",
+    "asin": "B0GFG8ZX8X",
+    "link": "https://www.amazon.com.tr/dp/B0GFG8ZX8X?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-18 01:39:50"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Peu K300285-049",
+      "satis": "67,00 TL",
+      "ind": "%15",
+      "eski": "7.473,67 TL",
+      "asin": "B0GFG8ZX8X",
+      "link": "https://www.amazon.com.tr/dp/B0GFG8ZX8X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 01:39:50"
+    },
+    {
+      "title": "adidas Response Runner 2 Erkek Spor Ayakkabı",
+      "satis": "94,00 TL",
+      "ind": "%36",
+      "eski": "1.873,94 TL",
+      "asin": "B0FW46Y6Y5",
+      "link": "https://www.amazon.com.tr/dp/B0FW46Y6Y5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 01:39:50"
+    },
+    {
+      "title": "Hifiman Arya Organic | Kulak Üstü/Over Ear Full-Size Open-Back/Arkası Açık Planar",
+      "satis": "90,00 TL",
+      "ind": "%41",
+      "eski": "49.999,90 TL",
+      "asin": "B0C5RFXMM5",
+      "link": "https://www.amazon.com.tr/dp/B0C5RFXMM5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 01:39:50"
+    },
+    {
+      "title": "GIGABYTE ANAKART AMD AM5 ATX X870 GAMING WF6",
+      "satis": "82,00 TL",
+      "ind": "%99",
+      "eski": "11.229,82 TL",
+      "asin": "B0DJ9HF8VQ",
+      "link": "https://www.amazon.com.tr/dp/B0DJ9HF8VQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 01:39:50"
+    },
     {
       "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
       "satis": "17.999,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GPD7FCV9?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71S0wxiO+sL._AC_SR480,440_.jpg",
       "zaman": "2026-12-17 17:22:29"
-    },
-    {
-      "title": "Emsan Paradiso Platin 12 Kişilik 60 Parça Çatal Kaşık Bıçak Takımı",
-      "satis": "2.499,00 TL",
-      "ind": "%27",
-      "eski": "3.419,10 TL",
-      "asin": "B0H4VP4NSH",
-      "link": "https://www.amazon.com.tr/dp/B0H4VP4NSH?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81puKONLp0L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 16:28:30"
-    },
-    {
-      "title": "Wella Deluxe Elektriklenme Karşıtı Pürüzsüzleştirici Krem 150 ml",
-      "satis": "90,00 TL",
-      "ind": "%28",
-      "eski": "229,90 TL",
-      "asin": "B0DPNS394K",
-      "link": "https://www.amazon.com.tr/dp/B0DPNS394K?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61rbCjlDB+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 16:28:30"
-    },
-    {
-      "title": "Bluefox Dijital Mutfak Terazisi - Paslanmaz Çelik Yüzeyli Hassas Mutfak Tartısı",
-      "satis": "289,00 TL",
-      "ind": "%28",
-      "eski": "399,00 TL",
-      "asin": "B08W34BD8J",
-      "link": "https://www.amazon.com.tr/dp/B08W34BD8J?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/615XjagwA-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 16:28:30"
-    },
-    {
-      "title": "PAPILLOW Gloria Ultra Soft Otel Yastığı 50 * 70 Firm",
-      "satis": "1.498,00 TL",
-      "ind": "%31",
-      "eski": "2.159,20 TL",
-      "asin": "B0C4FQGRB5",
-      "link": "https://www.amazon.com.tr/dp/B0C4FQGRB5?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61H1IY8razL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 16:28:30"
     }
   ]
 }
