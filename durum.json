@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 21:42:19",
-  "toplam_paylasim": 1572,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-17 22:28:32",
+  "toplam_paylasim": 1574,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 22:28:32",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 21:42:19",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-17 00:04:30",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 23:21:36",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Prima Premium Care Külot Bez Ultra Fırsat Paketi 7 Numara 60 Adet Bebek Bezi",
-    "satis": "1.299,00 TL",
-    "ind": "%14",
-    "eski": "1.504,50 TL",
-    "asin": "B0HGM5HJTY",
-    "link": "https://www.amazon.com.tr/dp/B0HGM5HJTY?tag=anlikiindirim-21",
+    "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
+    "satis": "90,00 TL",
+    "ind": "%80",
+    "eski": "445,90 TL",
+    "asin": "B0H6VLP7YS",
+    "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 21:42:19"
+    "zaman": "2026-12-17 22:28:32"
   },
   "son_paylasimlar": [
+    {
+      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
+      "satis": "90,00 TL",
+      "ind": "%80",
+      "eski": "445,90 TL",
+      "asin": "B0H6VLP7YS",
+      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 22:28:32"
+    },
+    {
+      "title": "MIKASA V200W Resmi FIVB iç mekan voleybolu",
+      "satis": "83,00 TL",
+      "ind": "%98",
+      "eski": "5.462,83 TL",
+      "asin": "B07S5PH3H9",
+      "link": "https://www.amazon.com.tr/dp/B07S5PH3H9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 22:28:32"
+    },
     {
       "title": "Prima Premium Care Külot Bez Ultra Fırsat Paketi 7 Numara 60 Adet Bebek Bezi",
       "satis": "1.299,00 TL",
@@ -446,26 +466,6 @@
       "asin": "B0HNT8RFT9",
       "link": "https://www.amazon.com.tr/dp/B0HNT8RFT9?tag=anlikiindirim-21",
       "img": "",
-      "zaman": "2026-12-17 14:00:32"
-    },
-    {
-      "title": "CORSAIR Vengeance DDR5 RAM 32GB (2x16GB) 6400MHz CL36-48-48-104 1.35V AMD Expo Intel",
-      "satis": "36.734,00 TL",
-      "ind": "%11",
-      "eski": "41.044,51 TL",
-      "asin": "B0F66VYML2",
-      "link": "https://www.amazon.com.tr/dp/B0F66VYML2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 14:00:32"
-    },
-    {
-      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
-      "satis": "6.599,00 TL",
-      "ind": "%15",
-      "eski": "7.739,00 TL",
-      "asin": "B0DHY29PSM",
-      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
       "zaman": "2026-12-17 14:00:32"
     }
   ]
