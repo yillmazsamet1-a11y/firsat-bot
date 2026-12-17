@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 01:39:50",
-  "toplam_paylasim": 1590,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-18 02:13:56",
+  "toplam_paylasim": 1593,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 02:13:56",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 01:39:50",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-17 04:05:35",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 03:07:03",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Peu K300285-049",
-    "satis": "67,00 TL",
-    "ind": "%15",
-    "eski": "7.473,67 TL",
-    "asin": "B0GFG8ZX8X",
-    "link": "https://www.amazon.com.tr/dp/B0GFG8ZX8X?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-18 01:39:50"
+    "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+    "satis": "575,00 TL",
+    "ind": "%13",
+    "eski": "659,00 TL",
+    "asin": "B0CGLZM9TK",
+    "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-18 02:13:56"
   },
   "son_paylasimlar": [
+    {
+      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+      "satis": "575,00 TL",
+      "ind": "%13",
+      "eski": "659,00 TL",
+      "asin": "B0CGLZM9TK",
+      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 02:13:56"
+    },
+    {
+      "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
+      "satis": "268,00 TL",
+      "ind": "%15",
+      "eski": "314,95 TL",
+      "asin": "B01GD0KZSC",
+      "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 02:13:56"
+    },
+    {
+      "title": "AEE® 5’i 1 Arada Otomatik Kablo Soyucu, Kesici, Kıvırıcı ve Pabuç Sıkma Pensesi",
+      "satis": "99,00 TL",
+      "ind": "%83",
+      "eski": "599,99 TL",
+      "asin": "B0FWD5LGXD",
+      "link": "https://www.amazon.com.tr/dp/B0FWD5LGXD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71O1Sbv-UDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 02:13:56"
+    },
     {
       "title": "Camper Erkek Peu K300285-049",
       "satis": "67,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
       "zaman": "2026-12-17 18:12:43"
-    },
-    {
-      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "5.624,55 TL",
-      "asin": "B0DJNVFHHD",
-      "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 17:22:29"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Koyu Haki, Kabin Boy)",
-      "satis": "59,00 TL",
-      "ind": "%25",
-      "eski": "1.192,59 TL",
-      "asin": "B0FZM8TRDX",
-      "link": "https://www.amazon.com.tr/dp/B0FZM8TRDX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 17:22:29"
-    },
-    {
-      "title": "Bref Power Deluxe Manolya Kokulu Katı Tuvalet Bloğu 10 Adet İkili Paket",
-      "satis": "90,00 TL",
-      "ind": "%26",
-      "eski": "899,90 TL",
-      "asin": "B0GPD7FCV9",
-      "link": "https://www.amazon.com.tr/dp/B0GPD7FCV9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71S0wxiO+sL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 17:22:29"
     }
   ]
 }
