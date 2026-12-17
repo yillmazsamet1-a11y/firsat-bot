@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 20:19:06",
-  "toplam_paylasim": 1569,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-17 20:57:17",
+  "toplam_paylasim": 1571,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 20:57:17",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 20:19:06",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-16 22:44:26",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-16 22:03:46",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bosch 42 Parça Hassas Vidalama Ucu Seti",
-    "satis": "629,00 TL",
-    "ind": "%26",
-    "eski": "852,06 TL",
-    "asin": "B083DMG513",
-    "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
+    "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
+    "satis": "93,00 TL",
+    "ind": "%19",
+    "eski": "272,93 TL",
+    "asin": "B0177IQTXO",
+    "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 20:19:06"
+    "zaman": "2026-12-17 20:57:17"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
+      "satis": "93,00 TL",
+      "ind": "%19",
+      "eski": "272,93 TL",
+      "asin": "B0177IQTXO",
+      "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 20:57:17"
+    },
+    {
+      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
+      "satis": "4.399,00 TL",
+      "ind": "%37",
+      "eski": "6.999,00 TL",
+      "asin": "B0DDKST7YV",
+      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 20:57:17"
+    },
     {
       "title": "Bosch 42 Parça Hassas Vidalama Ucu Seti",
       "satis": "629,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CS3JBP67?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 14:00:32"
-    },
-    {
-      "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
-      "satis": "3.239,00 TL",
-      "ind": "%10",
-      "eski": "3.599,00 TL",
-      "asin": "B0F2NC69KK",
-      "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 13:15:47"
-    },
-    {
-      "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, XL)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "696,92 TL",
-      "asin": "B0CCW8V5N6",
-      "link": "https://www.amazon.com.tr/dp/B0CCW8V5N6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 13:15:47"
     }
   ]
 }
