@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 18:12:43",
-  "toplam_paylasim": 1564,
+  "son_tarama": "2026-12-17 18:56:50",
+  "toplam_paylasim": 1565,
   "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 18:56:50",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 18:12:43",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-16 20:36:33",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 19:58:55",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
-    "satis": "39.999,00 TL",
-    "ind": "%17",
-    "eski": "47.989,00 TL",
-    "asin": "B0HCYVGLS3",
-    "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-17 18:12:43"
+    "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
+    "satis": "29.999,00 TL",
+    "ind": "%36",
+    "eski": "47.209,22 TL",
+    "asin": "B0D4VWMXM5",
+    "link": "https://www.amazon.com.tr/dp/B0D4VWMXM5?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-17 18:56:50"
   },
   "son_paylasimlar": [
+    {
+      "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
+      "satis": "29.999,00 TL",
+      "ind": "%36",
+      "eski": "47.209,22 TL",
+      "asin": "B0D4VWMXM5",
+      "link": "https://www.amazon.com.tr/dp/B0D4VWMXM5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 18:56:50"
+    },
     {
       "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
       "satis": "39.999,00 TL",
@@ -455,16 +465,6 @@
       "eski": "1.065,69 TL",
       "asin": "B0DVGBT1SV",
       "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 11:32:19"
-    },
-    {
-      "title": "TJ-WQHD34C-180 Vision 34 1ms 180Hz Wqhd (2xhdmı+2xdp) Va Frameless Curved Gaming",
-      "satis": "10.999,00 TL",
-      "ind": "%21",
-      "eski": "13.999,00 TL",
-      "asin": "B0F29WJJH6",
-      "link": "https://www.amazon.com.tr/dp/B0F29WJJH6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 11:32:19"
     }
