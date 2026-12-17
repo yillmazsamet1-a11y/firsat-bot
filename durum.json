@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 17:22:29",
-  "toplam_paylasim": 1563,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-17 18:12:43",
+  "toplam_paylasim": 1564,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 18:12:43",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 17:22:29",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-16 19:58:55",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 19:12:48",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
-    "satis": "55,00 TL",
-    "ind": "%21",
-    "eski": "5.624,55 TL",
-    "asin": "B0DJNVFHHD",
-    "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-17 17:22:29"
+    "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
+    "satis": "39.999,00 TL",
+    "ind": "%17",
+    "eski": "47.989,00 TL",
+    "asin": "B0HCYVGLS3",
+    "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-17 18:12:43"
   },
   "son_paylasimlar": [
+    {
+      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
+      "satis": "39.999,00 TL",
+      "ind": "%17",
+      "eski": "47.989,00 TL",
+      "asin": "B0HCYVGLS3",
+      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 18:12:43"
+    },
     {
       "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
       "satis": "55,00 TL",
@@ -455,16 +465,6 @@
       "eski": "13.999,00 TL",
       "asin": "B0F29WJJH6",
       "link": "https://www.amazon.com.tr/dp/B0F29WJJH6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 11:32:19"
-    },
-    {
-      "title": "Dreame H12 Pro Islak & Kuru Dikey Süpürge",
-      "satis": "14.742,00 TL",
-      "ind": "%26",
-      "eski": "19.999,00 TL",
-      "asin": "B0BJVN2LH7",
-      "link": "https://www.amazon.com.tr/dp/B0BJVN2LH7?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 11:32:19"
     }
