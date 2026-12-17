@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 20:57:17",
-  "toplam_paylasim": 1571,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-17 21:42:19",
+  "toplam_paylasim": 1572,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 21:42:19",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 20:57:17",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-16 23:21:36",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 22:44:26",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
-    "satis": "93,00 TL",
-    "ind": "%19",
-    "eski": "272,93 TL",
-    "asin": "B0177IQTXO",
-    "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
+    "title": "Prima Premium Care Külot Bez Ultra Fırsat Paketi 7 Numara 60 Adet Bebek Bezi",
+    "satis": "1.299,00 TL",
+    "ind": "%14",
+    "eski": "1.504,50 TL",
+    "asin": "B0HGM5HJTY",
+    "link": "https://www.amazon.com.tr/dp/B0HGM5HJTY?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 20:57:17"
+    "zaman": "2026-12-17 21:42:19"
   },
   "son_paylasimlar": [
+    {
+      "title": "Prima Premium Care Külot Bez Ultra Fırsat Paketi 7 Numara 60 Adet Bebek Bezi",
+      "satis": "1.299,00 TL",
+      "ind": "%14",
+      "eski": "1.504,50 TL",
+      "asin": "B0HGM5HJTY",
+      "link": "https://www.amazon.com.tr/dp/B0HGM5HJTY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 21:42:19"
+    },
     {
       "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
       "satis": "93,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0DHY29PSM",
       "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 14:00:32"
-    },
-    {
-      "title": "Shokz OpenSwim Pro - IP68 Su Geçirmez, Bluetooth 5.4 & 32GB MP3 Dahili Hafıza, 9",
-      "satis": "98,00 TL",
-      "ind": "%16",
-      "eski": "17.608,98 TL",
-      "asin": "B0CS3JBP67",
-      "link": "https://www.amazon.com.tr/dp/B0CS3JBP67?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-17 14:00:32"
     }
   ]
