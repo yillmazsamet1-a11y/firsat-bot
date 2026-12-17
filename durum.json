@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 14:00:32",
-  "toplam_paylasim": 1545,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-17 14:41:00",
+  "toplam_paylasim": 1548,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 14:41:00",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 14:00:32",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-16 16:56:40",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 15:58:59",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Sony Playstation 5 DualSense Wireless Controller Silver sterling (İthalatçı",
-    "satis": "61,00 TL",
-    "ind": "%11",
-    "eski": "4.025,61 TL",
-    "asin": "B0HNT8RFT9",
-    "link": "https://www.amazon.com.tr/dp/B0HNT8RFT9?tag=anlikiindirim-21",
+    "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
+    "satis": "203,00 TL",
+    "ind": "%12",
+    "eski": "229,90 TL",
+    "asin": "B0CTGN8J5L",
+    "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 14:00:32"
+    "zaman": "2026-12-17 14:41:00"
   },
   "son_paylasimlar": [
+    {
+      "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
+      "satis": "203,00 TL",
+      "ind": "%12",
+      "eski": "229,90 TL",
+      "asin": "B0CTGN8J5L",
+      "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 14:41:00"
+    },
+    {
+      "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, 2 Parça Set, Ağız Bakımı",
+      "satis": "79,00 TL",
+      "ind": "%15",
+      "eski": "144,79 TL",
+      "asin": "B0G3PRDDW5",
+      "link": "https://www.amazon.com.tr/dp/B0G3PRDDW5?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/514PS0MKvJL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 14:41:00"
+    },
+    {
+      "title": "Logitech G G402 Hyperion Fury Kablolu Oyuncu Mouse, 4.000 DPI, Ultra Hızlı 500 IPS",
+      "satis": "829,00 TL",
+      "ind": "%20",
+      "eski": "1.039,00 TL",
+      "asin": "B00LFBEOUA",
+      "link": "https://www.amazon.com.tr/dp/B00LFBEOUA?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 14:41:00"
+    },
     {
       "title": "Sony Playstation 5 DualSense Wireless Controller Silver sterling (İthalatçı",
       "satis": "61,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFGDXDV7?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 08:04:16"
-    },
-    {
-      "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
-      "satis": "95,00 TL",
-      "ind": "%19",
-      "eski": "272,95 TL",
-      "asin": "B0177IQTXO",
-      "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 08:04:16"
-    },
-    {
-      "title": "CORSAIR K70 PRO TKL High Performance Manyetik Hall Efect Switch 8K HZ RGB Mekanik",
-      "satis": "4.999,00 TL",
-      "ind": "%29",
-      "eski": "7.038,00 TL",
-      "asin": "B0HPL75HH1",
-      "link": "https://www.amazon.com.tr/dp/B0HPL75HH1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 08:04:16"
-    },
-    {
-      "title": "Camper Erkek Twins K100743-047",
-      "satis": "50,00 TL",
-      "ind": "%17",
-      "eski": "5.499,50 TL",
-      "asin": "B0H3M9B865",
-      "link": "https://www.amazon.com.tr/dp/B0H3M9B865?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 07:14:56"
     }
   ]
 }
