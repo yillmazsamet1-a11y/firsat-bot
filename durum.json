@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 23:45:50",
-  "toplam_paylasim": 1580,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-18 00:24:00",
+  "toplam_paylasim": 1586,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 00:24:00",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 23:45:50",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-17 01:57:20",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 01:20:52",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Eti Burçak Tam Buğday Unlu Bisküvi 131 g x 24 Adet",
-    "satis": "60,00 TL",
-    "ind": "%15",
-    "eski": "507,60 TL",
-    "asin": "B092W8FNJK",
-    "link": "https://www.amazon.com.tr/dp/B092W8FNJK?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-17 23:45:50"
+    "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
+    "satis": "17.999,00 TL",
+    "ind": "%14",
+    "eski": "20.999,00 TL",
+    "asin": "B0HRVH75WK",
+    "link": "https://www.amazon.com.tr/dp/B0HRVH75WK?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71ILd7rDTGL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-18 00:24:00"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
+      "satis": "17.999,00 TL",
+      "ind": "%14",
+      "eski": "20.999,00 TL",
+      "asin": "B0HRVH75WK",
+      "link": "https://www.amazon.com.tr/dp/B0HRVH75WK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71ILd7rDTGL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 00:24:00"
+    },
+    {
+      "title": "Stanley Fast Flow Su Termos, 7.50 L, Haki",
+      "satis": "3.799,00 TL",
+      "ind": "%15",
+      "eski": "4.455,00 TL",
+      "asin": "B0F5WVNVVS",
+      "link": "https://www.amazon.com.tr/dp/B0F5WVNVVS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 00:24:00"
+    },
+    {
+      "title": "Julius Meinl Jubilaeum 500 g Çekirdek Kahve",
+      "satis": "55,00 TL",
+      "ind": "%16",
+      "eski": "623,55 TL",
+      "asin": "B003WVNGAA",
+      "link": "https://www.amazon.com.tr/dp/B003WVNGAA?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 00:24:00"
+    },
+    {
+      "title": "Sage SCG600 The Dose Control™ Pro Kahve Öğütücü | Konik Çapak Kahve Öğütücü, 60",
+      "satis": "24.998,00 TL",
+      "ind": "%26",
+      "eski": "33.999,00 TL",
+      "asin": "B00VVHHPGS",
+      "link": "https://www.amazon.com.tr/dp/B00VVHHPGS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 00:24:00"
+    },
+    {
+      "title": "MSI 34 MAG 342CQR E2 Gaming Monitör, UWQHD, 21:9, Curve 1500R, VA, 180Hz 1ms",
+      "satis": "14.199,00 TL",
+      "ind": "%26",
+      "eski": "19.225,20 TL",
+      "asin": "B0DJQRN7WF",
+      "link": "https://www.amazon.com.tr/dp/B0DJQRN7WF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 00:24:00"
+    },
+    {
+      "title": "Fellas Çikolata Kaplı HighPro+ Protein Bar (50 g) Karma Kutu (3 x 3)",
+      "satis": "95,00 TL",
+      "ind": "%88",
+      "eski": "799,95 TL",
+      "asin": "B0HBCJVW6M",
+      "link": "https://www.amazon.com.tr/dp/B0HBCJVW6M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 00:24:00"
+    },
     {
       "title": "Eti Burçak Tam Buğday Unlu Bisküvi 131 g x 24 Adet",
       "satis": "60,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0C4FQGRB5?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61H1IY8razL._AC_SR480,440_.jpg",
       "zaman": "2026-12-17 16:28:30"
-    },
-    {
-      "title": "Magnezyum 3 Lü Form (BİSGLİSİNAT, SİTRAT, MALAT) & Vitamin B2, B3, B6-60 Kapsül",
-      "satis": "399,00 TL",
-      "ind": "%33",
-      "eski": "599,00 TL",
-      "asin": "B0CJ3H8KTD",
-      "link": "https://www.amazon.com.tr/dp/B0CJ3H8KTD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71fnznzWqEL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 16:28:30"
-    },
-    {
-      "title": "Camper Erkek Pelotas K101070-001",
-      "satis": "55,00 TL",
-      "ind": "%41",
-      "eski": "4.499,55 TL",
-      "asin": "B0FH7GSMJV",
-      "link": "https://www.amazon.com.tr/dp/B0FH7GSMJV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 16:28:30"
-    },
-    {
-      "title": "Scotch 4001 Güçlü Montaj Bandı, 19mmx1, 5m",
-      "satis": "149,00 TL",
-      "ind": "%49",
-      "eski": "294,90 TL",
-      "asin": "B07DXF5CDJ",
-      "link": "https://www.amazon.com.tr/dp/B07DXF5CDJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81XtsHd9qCL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 16:28:30"
-    },
-    {
-      "title": "Fissler Vitaquick düdüklü tencere, 3,5 l, çap 22 cm, paslanmaz çelik, 2 pişirme",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "8.948,90 TL",
-      "asin": "B0CSJRB3B6",
-      "link": "https://www.amazon.com.tr/dp/B0CSJRB3B6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 16:28:30"
-    },
-    {
-      "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
-      "satis": "3.199,00 TL",
-      "ind": "%11",
-      "eski": "3.607,24 TL",
-      "asin": "B0CBPLVVTC",
-      "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 15:20:40"
-    },
-    {
-      "title": "American Tourister MICKEY MAGIC-SPINNER 55/20 EXP TSA Valiz,55 cm",
-      "satis": "81,00 TL",
-      "ind": "%52",
-      "eski": "5.609,81 TL",
-      "asin": "B0G24CN7K9",
-      "link": "https://www.amazon.com.tr/dp/B0G24CN7K9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 15:20:40"
     }
   ]
 }
