@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 15:20:40",
-  "toplam_paylasim": 1552,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-17 16:28:30",
+  "toplam_paylasim": 1560,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 16:28:30",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 15:20:40",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-16 18:29:34",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 17:49:02",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
-    "satis": "3.199,00 TL",
-    "ind": "%11",
-    "eski": "3.607,24 TL",
-    "asin": "B0CBPLVVTC",
-    "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-17 15:20:40"
+    "title": "Emsan Paradiso Platin 12 Kişilik 60 Parça Çatal Kaşık Bıçak Takımı",
+    "satis": "2.499,00 TL",
+    "ind": "%27",
+    "eski": "3.419,10 TL",
+    "asin": "B0H4VP4NSH",
+    "link": "https://www.amazon.com.tr/dp/B0H4VP4NSH?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/81puKONLp0L._AC_SR480,440_.jpg",
+    "zaman": "2026-12-17 16:28:30"
   },
   "son_paylasimlar": [
+    {
+      "title": "Emsan Paradiso Platin 12 Kişilik 60 Parça Çatal Kaşık Bıçak Takımı",
+      "satis": "2.499,00 TL",
+      "ind": "%27",
+      "eski": "3.419,10 TL",
+      "asin": "B0H4VP4NSH",
+      "link": "https://www.amazon.com.tr/dp/B0H4VP4NSH?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81puKONLp0L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 16:28:30"
+    },
+    {
+      "title": "Wella Deluxe Elektriklenme Karşıtı Pürüzsüzleştirici Krem 150 ml",
+      "satis": "90,00 TL",
+      "ind": "%28",
+      "eski": "229,90 TL",
+      "asin": "B0DPNS394K",
+      "link": "https://www.amazon.com.tr/dp/B0DPNS394K?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61rbCjlDB+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 16:28:30"
+    },
+    {
+      "title": "Bluefox Dijital Mutfak Terazisi - Paslanmaz Çelik Yüzeyli Hassas Mutfak Tartısı",
+      "satis": "289,00 TL",
+      "ind": "%28",
+      "eski": "399,00 TL",
+      "asin": "B08W34BD8J",
+      "link": "https://www.amazon.com.tr/dp/B08W34BD8J?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/615XjagwA-L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 16:28:30"
+    },
+    {
+      "title": "PAPILLOW Gloria Ultra Soft Otel Yastığı 50 * 70 Firm",
+      "satis": "1.498,00 TL",
+      "ind": "%31",
+      "eski": "2.159,20 TL",
+      "asin": "B0C4FQGRB5",
+      "link": "https://www.amazon.com.tr/dp/B0C4FQGRB5?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61H1IY8razL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 16:28:30"
+    },
+    {
+      "title": "Magnezyum 3 Lü Form (BİSGLİSİNAT, SİTRAT, MALAT) & Vitamin B2, B3, B6-60 Kapsül",
+      "satis": "399,00 TL",
+      "ind": "%33",
+      "eski": "599,00 TL",
+      "asin": "B0CJ3H8KTD",
+      "link": "https://www.amazon.com.tr/dp/B0CJ3H8KTD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71fnznzWqEL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 16:28:30"
+    },
+    {
+      "title": "Camper Erkek Pelotas K101070-001",
+      "satis": "55,00 TL",
+      "ind": "%41",
+      "eski": "4.499,55 TL",
+      "asin": "B0FH7GSMJV",
+      "link": "https://www.amazon.com.tr/dp/B0FH7GSMJV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 16:28:30"
+    },
+    {
+      "title": "Scotch 4001 Güçlü Montaj Bandı, 19mmx1, 5m",
+      "satis": "149,00 TL",
+      "ind": "%49",
+      "eski": "294,90 TL",
+      "asin": "B07DXF5CDJ",
+      "link": "https://www.amazon.com.tr/dp/B07DXF5CDJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81XtsHd9qCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 16:28:30"
+    },
+    {
+      "title": "Fissler Vitaquick düdüklü tencere, 3,5 l, çap 22 cm, paslanmaz çelik, 2 pişirme",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "8.948,90 TL",
+      "asin": "B0CSJRB3B6",
+      "link": "https://www.amazon.com.tr/dp/B0CSJRB3B6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 16:28:30"
+    },
     {
       "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
       "satis": "3.199,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFGG4378?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 10:40:23"
-    },
-    {
-      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
-      "satis": "11.999,00 TL",
-      "ind": "%13",
-      "eski": "13.749,00 TL",
-      "asin": "B0DXFDZ8QY",
-      "link": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 10:40:23"
-    },
-    {
-      "title": "Sage - The Force Gauge Tamper 54 mm – Kendiliğinden hizalanan espresso tamper",
-      "satis": "11.999,00 TL",
-      "ind": "%14",
-      "eski": "13.999,00 TL",
-      "asin": "B0FHXRTGW5",
-      "link": "https://www.amazon.com.tr/dp/B0FHXRTGW5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 10:40:23"
-    },
-    {
-      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
-      "satis": "7.599,00 TL",
-      "ind": "%21",
-      "eski": "9.595,84 TL",
-      "asin": "B004V3Q1ZA",
-      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 10:40:23"
-    },
-    {
-      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
-      "satis": "66,00 TL",
-      "ind": "%94",
-      "eski": "1.168,66 TL",
-      "asin": "B0CS8KQ2ZL",
-      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 10:40:23"
-    },
-    {
-      "title": "GIGABYTE B850 AORUS ELITE WIFI7 ICE AMD AM5 ATX Gaming Anakart",
-      "satis": "64,00 TL",
-      "ind": "%100",
-      "eski": "16.923,64 TL",
-      "asin": "B0DQM7H82V",
-      "link": "https://www.amazon.com.tr/dp/B0DQM7H82V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 10:40:23"
-    },
-    {
-      "title": "Korkmaz Tostkolik Siyah Tost Makinesi",
-      "satis": "6.499,00 TL",
-      "ind": "%13",
-      "eski": "7.499,00 TL",
-      "asin": "B09SZJWV2N",
-      "link": "https://www.amazon.com.tr/dp/B09SZJWV2N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 09:31:27"
-    },
-    {
-      "title": "Anthony Jackson 3'lü Kutu Premium Erkek T-Shirt Starlight (AJ-303 D, 4XL)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "901,92 TL",
-      "asin": "B0DC14RPWL",
-      "link": "https://www.amazon.com.tr/dp/B0DC14RPWL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 09:31:27"
-    },
-    {
-      "title": "Merrell J86901 Moab Mid Gore-Tex Erkek Outdoor Bot Kahverengi",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "6.959,92 TL",
-      "asin": "B0H26PCF9V",
-      "link": "https://www.amazon.com.tr/dp/B0H26PCF9V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 09:31:27"
     }
   ]
 }
