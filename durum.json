@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 08:04:16",
-  "toplam_paylasim": 1519,
+  "son_tarama": "2026-12-17 08:48:31",
+  "toplam_paylasim": 1522,
   "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 08:48:31",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 08:04:16",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-16 10:28:58",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 09:19:14",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Kadın Kor K201799-008",
+    "title": "Camper Erkek Drift Trail Ayakkabı Siyah 45 EU",
     "satis": "55,00 TL",
-    "ind": "%18",
-    "eski": "3.824,55 TL",
-    "asin": "B0GFGDXDV7",
-    "link": "https://www.amazon.com.tr/dp/B0GFGDXDV7?tag=anlikiindirim-21",
+    "ind": "%21",
+    "eski": "5.624,55 TL",
+    "asin": "B0DJNVSMS9",
+    "link": "https://www.amazon.com.tr/dp/B0DJNVSMS9?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 08:04:16"
+    "zaman": "2026-12-17 08:48:31"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 45 EU",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.624,55 TL",
+      "asin": "B0DJNVSMS9",
+      "link": "https://www.amazon.com.tr/dp/B0DJNVSMS9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 08:48:31"
+    },
+    {
+      "title": "Nish Türk Kahvesi 1 Kg",
+      "satis": "59,00 TL",
+      "ind": "%26",
+      "eski": "560,59 TL",
+      "asin": "B07QH22GY4",
+      "link": "https://www.amazon.com.tr/dp/B07QH22GY4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 08:48:31"
+    },
+    {
+      "title": "Salomon Alphaglide Gtx Erkek Outdoor Koşu Ayakkabısı L47802100 Siyah",
+      "satis": "93,00 TL",
+      "ind": "%98",
+      "eski": "4.167,93 TL",
+      "asin": "B0DYDWKJ2D",
+      "link": "https://www.amazon.com.tr/dp/B0DYDWKJ2D?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 08:48:31"
+    },
     {
       "title": "Camper Kadın Kor K201799-008",
       "satis": "55,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CBPM88FV?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 03:07:03"
-    },
-    {
-      "title": "CORSAIR K70 PRO TKL High Performance Manyetik Hall Efect Switch RGB 8K HZ Mekanik",
-      "satis": "4.999,00 TL",
-      "ind": "%29",
-      "eski": "7.038,00 TL",
-      "asin": "B0HPL788ZW",
-      "link": "https://www.amazon.com.tr/dp/B0HPL788ZW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 03:07:03"
-    },
-    {
-      "title": "Hot Wheels F&F Tokyo Drift Bundle, JFL99",
-      "satis": "76,00 TL",
-      "ind": "%95",
-      "eski": "1.575,76 TL",
-      "asin": "B0DLGW5TJZ",
-      "link": "https://www.amazon.com.tr/dp/B0DLGW5TJZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 03:07:03"
-    },
-    {
-      "title": "Anker Soundcore Rave 3S 200W, Yapay Zeka Destekli Karaoke Parti Hoparlörü, Siyah",
-      "satis": "19.499,00 TL",
-      "ind": "%12",
-      "eski": "22.099,00 TL",
-      "asin": "B0DCJV2PVW",
-      "link": "https://www.amazon.com.tr/dp/B0DCJV2PVW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 02:31:40"
     }
   ]
 }
