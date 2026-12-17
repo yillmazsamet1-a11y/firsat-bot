@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-17 04:57:10",
-  "toplam_paylasim": 1504,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-17 05:44:46",
+  "toplam_paylasim": 1509,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-17 05:44:46",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-17 04:57:10",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-16 07:06:38",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-16 06:19:24",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Canon Selphy Cp1500 Pembe Fotoğraf Yazıcısı Kp-36ip Fotoğraf Kağıdı Seti",
-    "satis": "10.000,00 TL",
-    "ind": "%16",
-    "eski": "11.899,00 TL",
-    "asin": "B0FD3XNNM5",
-    "link": "https://www.amazon.com.tr/dp/B0FD3XNNM5?tag=anlikiindirim-21",
+    "title": "Molfix Bebek Bezi 2 Beden Mini Fırsat Paketi 3-6 kg 80 Adet",
+    "satis": "90,00 TL",
+    "ind": "%15",
+    "eski": "272,90 TL",
+    "asin": "B09PYPTVH4",
+    "link": "https://www.amazon.com.tr/dp/B09PYPTVH4?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-17 04:57:10"
+    "zaman": "2026-12-17 05:44:46"
   },
   "son_paylasimlar": [
+    {
+      "title": "Molfix Bebek Bezi 2 Beden Mini Fırsat Paketi 3-6 kg 80 Adet",
+      "satis": "90,00 TL",
+      "ind": "%15",
+      "eski": "272,90 TL",
+      "asin": "B09PYPTVH4",
+      "link": "https://www.amazon.com.tr/dp/B09PYPTVH4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 05:44:46"
+    },
+    {
+      "title": "Julius Meinl Trend Collection Coffee Crema Intenso Çekirdek Kahve 1 kg",
+      "satis": "57,00 TL",
+      "ind": "%16",
+      "eski": "1.170,57 TL",
+      "asin": "B0BDLLD2G9",
+      "link": "https://www.amazon.com.tr/dp/B0BDLLD2G9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 05:44:46"
+    },
+    {
+      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
+      "satis": "149,00 TL",
+      "ind": "%21",
+      "eski": "189,00 TL",
+      "asin": "B0DX4CWV32",
+      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 05:44:46"
+    },
+    {
+      "title": "BY COMEOR Erkek Düz Paça Rahat Kesim Eşofman Altı Premium Kumaş",
+      "satis": "380,00 TL",
+      "ind": "%41",
+      "eski": "641,99 TL",
+      "asin": "B0D9Y9H58Q",
+      "link": "https://www.amazon.com.tr/dp/B0D9Y9H58Q?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61sTPURbLbL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-17 05:44:46"
+    },
+    {
+      "title": "Kadın Bot K400870-001 Camper Peu Serra Black",
+      "satis": "50,00 TL",
+      "ind": "%45",
+      "eski": "6.249,50 TL",
+      "asin": "B0GFG8TJGK",
+      "link": "https://www.amazon.com.tr/dp/B0GFG8TJGK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-17 05:44:46"
+    },
     {
       "title": "Canon Selphy Cp1500 Pembe Fotoğraf Yazıcısı Kp-36ip Fotoğraf Kağıdı Seti",
       "satis": "10.000,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07MLLPVSD?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 00:04:30"
-    },
-    {
-      "title": "Monster High Gömülü Sırlar 4+, HYV64 | Mystery Doll ve 5 Kutudan Çıkarma Sürpriz",
-      "satis": "599,00 TL",
-      "ind": "%15",
-      "eski": "705,22 TL",
-      "asin": "B0D7PTM9VR",
-      "link": "https://www.amazon.com.tr/dp/B0D7PTM9VR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61dRVf5OsuL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 23:21:36"
-    },
-    {
-      "title": "Nespresso F541 Gran Lattissima Siyah Kahve Köşesi Seti",
-      "satis": "17.999,00 TL",
-      "ind": "%16",
-      "eski": "21.499,00 TL",
-      "asin": "B0GXN4FM5Y",
-      "link": "https://www.amazon.com.tr/dp/B0GXN4FM5Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 23:21:36"
-    },
-    {
-      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-      "satis": "90,00 TL",
-      "ind": "%32",
-      "eski": "399,90 TL",
-      "asin": "B0DFHKSLLP",
-      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 22:03:46"
-    },
-    {
-      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "445,90 TL",
-      "asin": "B0H6VLP7YS",
-      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-16 22:03:46"
-    },
-    {
-      "title": "AEE® 5’i 1 Arada Otomatik Kablo Soyucu, Kesici, Kıvırıcı ve Pabuç Sıkma Pensesi",
-      "satis": "99,00 TL",
-      "ind": "%83",
-      "eski": "599,99 TL",
-      "asin": "B0FWD5LGXD",
-      "link": "https://www.amazon.com.tr/dp/B0FWD5LGXD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71O1Sbv-UDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-16 22:03:46"
     }
   ]
 }
