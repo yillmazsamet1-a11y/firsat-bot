@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 20:24:23",
-  "toplam_paylasim": 1688,
+  "son_tarama": "2026-12-18 20:59:03",
+  "toplam_paylasim": 1689,
   "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 20:59:03",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 20:24:23",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-17 23:05:08",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 22:28:32",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Voit Flash LED Işıklı Bluetooth Uygulama Destekli Koşu Bandı Kumandalı 120 kg Taşıma",
-    "satis": "7.990,00 TL",
-    "ind": "%27",
-    "eski": "11.000,00 TL",
-    "asin": "B0HTF5RTV5",
-    "link": "https://www.amazon.com.tr/dp/B0HTF5RTV5?tag=anlikiindirim-21",
+    "title": "DJI RS 5 | İnce ayar düğmeleri, 2. nesil otomatik aks kilidi, hızlı açılan tripod, Z",
+    "satis": "90,00 TL",
+    "ind": "%100",
+    "eski": "30.336,90 TL",
+    "asin": "B0FLKBCT26",
+    "link": "https://www.amazon.com.tr/dp/B0FLKBCT26?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 20:24:23"
+    "zaman": "2026-12-18 20:59:03"
   },
   "son_paylasimlar": [
+    {
+      "title": "DJI RS 5 | İnce ayar düğmeleri, 2. nesil otomatik aks kilidi, hızlı açılan tripod, Z",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "30.336,90 TL",
+      "asin": "B0FLKBCT26",
+      "link": "https://www.amazon.com.tr/dp/B0FLKBCT26?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 20:59:03"
+    },
     {
       "title": "Voit Flash LED Işıklı Bluetooth Uygulama Destekli Koşu Bandı Kumandalı 120 kg Taşıma",
       "satis": "7.990,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B01LZUSF8H",
       "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
       "img": "",
-      "zaman": "2026-12-18 13:49:56"
-    },
-    {
-      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
-      "satis": "1.499,00 TL",
-      "ind": "%25",
-      "eski": "1.999,00 TL",
-      "asin": "B0FND2524R",
-      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
       "zaman": "2026-12-18 13:49:56"
     }
   ]
