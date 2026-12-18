@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 22:31:11",
-  "toplam_paylasim": 1693,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-18 23:13:39",
+  "toplam_paylasim": 1696,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 23:13:39",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 22:31:11",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-18 01:03:09",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "uyari"
-    },
-    {
-      "zaman": "2026-12-18 00:24:00",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
-    "satis": "999,00 TL",
-    "ind": "%22",
-    "eski": "1.288,00 TL",
-    "asin": "B0HS4MTQGZ",
-    "link": "https://www.amazon.com.tr/dp/B0HS4MTQGZ?tag=anlikiindirim-21",
+    "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
+    "satis": "58,00 TL",
+    "ind": "%25",
+    "eski": "1.278,58 TL",
+    "asin": "B088M22GFC",
+    "link": "https://www.amazon.com.tr/dp/B088M22GFC?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 22:31:11"
+    "zaman": "2026-12-18 23:13:39"
   },
   "son_paylasimlar": [
+    {
+      "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
+      "satis": "58,00 TL",
+      "ind": "%25",
+      "eski": "1.278,58 TL",
+      "asin": "B088M22GFC",
+      "link": "https://www.amazon.com.tr/dp/B088M22GFC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 23:13:39"
+    },
+    {
+      "title": "WMF Non-Stick Fry Tava Seti, Üç Parça",
+      "satis": "6.999,00 TL",
+      "ind": "%30",
+      "eski": "9.999,00 TL",
+      "asin": "B00ZVV1K9I",
+      "link": "https://www.amazon.com.tr/dp/B00ZVV1K9I?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51eN-f53svL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 23:13:39"
+    },
+    {
+      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
+      "satis": "90,00 TL",
+      "ind": "%80",
+      "eski": "445,90 TL",
+      "asin": "B0H6VLP7YS",
+      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 23:13:39"
+    },
     {
       "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
       "satis": "999,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0F32QM9G6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 15:09:02"
-    },
-    {
-      "title": "Arzum Ok0028-05 Arzum Okka Espresso Pro M Tam Otomatik Espresso Makinesi -Krom",
-      "satis": "63,00 TL",
-      "ind": "%26",
-      "eski": "12.260,63 TL",
-      "asin": "B0DPDF2KDL",
-      "link": "https://www.amazon.com.tr/dp/B0DPDF2KDL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51-2HpUDixL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 15:09:02"
-    },
-    {
-      "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
-      "satis": "1.599,00 TL",
-      "ind": "%27",
-      "eski": "2.190,00 TL",
-      "asin": "B08VDP4Y3S",
-      "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 15:09:02"
-    },
-    {
-      "title": "HI-LEVEL 256GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
-      "satis": "1.799,00 TL",
-      "ind": "%14",
-      "eski": "2.098,00 TL",
-      "asin": "B085QHSZY5",
-      "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 14:25:36"
     }
   ]
 }
