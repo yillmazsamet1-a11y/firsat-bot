@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 08:27:21",
-  "toplam_paylasim": 1631,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-18 09:13:01",
+  "toplam_paylasim": 1636,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 09:13:01",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 08:27:21",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-17 11:32:19",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 10:40:23",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "CAMPER Kadın Iman Chelsea Bot, Siyah 001, 39 EU",
-    "satis": "50,00 TL",
-    "ind": "%17",
-    "eski": "5.299,50 TL",
-    "asin": "B07B98RQPX",
-    "link": "https://www.amazon.com.tr/dp/B07B98RQPX?tag=anlikiindirim-21",
+    "title": "Camper Erkek Peu K300558-005",
+    "satis": "67,00 TL",
+    "ind": "%16",
+    "eski": "5.285,67 TL",
+    "asin": "B0GFGN5LV6",
+    "link": "https://www.amazon.com.tr/dp/B0GFGN5LV6?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 08:27:21"
+    "zaman": "2026-12-18 09:13:01"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Peu K300558-005",
+      "satis": "67,00 TL",
+      "ind": "%16",
+      "eski": "5.285,67 TL",
+      "asin": "B0GFGN5LV6",
+      "link": "https://www.amazon.com.tr/dp/B0GFGN5LV6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 09:13:01"
+    },
+    {
+      "title": "Sage Appliances SGR001 The No-Mess Waffle Izgarası, Yapışmaz Kaplama, Makinede",
+      "satis": "7.865,00 TL",
+      "ind": "%17",
+      "eski": "9.499,00 TL",
+      "asin": "B081745DCW",
+      "link": "https://www.amazon.com.tr/dp/B081745DCW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 09:13:01"
+    },
+    {
+      "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
+      "satis": "81,00 TL",
+      "ind": "%23",
+      "eski": "308,81 TL",
+      "asin": "B0C2D3XZNB",
+      "link": "https://www.amazon.com.tr/dp/B0C2D3XZNB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 09:13:01"
+    },
+    {
+      "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
+      "satis": "51,00 TL",
+      "ind": "%23",
+      "eski": "333,51 TL",
+      "asin": "B08YJT5JT6",
+      "link": "https://www.amazon.com.tr/dp/B08YJT5JT6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 09:13:01"
+    },
+    {
+      "title": "Einhell Akülü Enerji İstasyonu TE-ES 18/150/1 Li-C-Solo 1091310 | PXC | 18 V",
+      "satis": "99,00 TL",
+      "ind": "%99",
+      "eski": "7.581,99 TL",
+      "asin": "B0FPQL4Y3X",
+      "link": "https://www.amazon.com.tr/dp/B0FPQL4Y3X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 09:13:01"
+    },
     {
       "title": "CAMPER Kadın Iman Chelsea Bot, Siyah 001, 39 EU",
       "satis": "50,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
       "zaman": "2026-12-18 05:18:40"
-    },
-    {
-      "title": "Soundcore P30i Kulak İçi Bluetooth Kulaklık, Gürültü Engelleme, Güçlü Bas, 45 Saat",
-      "satis": "1.759,00 TL",
-      "ind": "%11",
-      "eski": "1.979,00 TL",
-      "asin": "B0CRTR3PMF",
-      "link": "https://www.amazon.com.tr/dp/B0CRTR3PMF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 04:31:54"
-    },
-    {
-      "title": "Prima Bebek Bezi Aktif Bebek Süper Paket 8 Beden 27 Adet",
-      "satis": "439,00 TL",
-      "ind": "%12",
-      "eski": "499,00 TL",
-      "asin": "B0GYT33M73",
-      "link": "https://www.amazon.com.tr/dp/B0GYT33M73?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 04:31:54"
-    },
-    {
-      "title": "Henckels by ZWILLING Paradigm Kızartma Tavası 28 cm",
-      "satis": "2.844,00 TL",
-      "ind": "%20",
-      "eski": "3.538,26 TL",
-      "asin": "B0HPB2FNT9",
-      "link": "https://www.amazon.com.tr/dp/B0HPB2FNT9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 04:31:54"
-    },
-    {
-      "title": "DREMEL 8240 (8240-5/65)",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "10.652,90 TL",
-      "asin": "B0DX25QFDN",
-      "link": "https://www.amazon.com.tr/dp/B0DX25QFDN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 04:31:54"
-    },
-    {
-      "title": "URUCHI iPhone 11 Pro/X/Xs İle Uyumlu PREMIUM Hizalama Apa…",
-      "satis": "203,00 TL",
-      "ind": "%12",
-      "eski": "229,90 TL",
-      "asin": "B0CK16DCMS",
-      "link": "https://www.amazon.com.tr/dp/B0CK16DCMS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 03:23:05"
     }
   ]
 }
