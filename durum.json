@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 11:23:28",
-  "toplam_paylasim": 1647,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-18 12:16:01",
+  "toplam_paylasim": 1651,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 12:16:01",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 11:23:28",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-17 14:00:32",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 13:15:47",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Nespresso F541 Gran Lattissima Siyah Kahve Köşesi Seti",
-    "satis": "17.999,00 TL",
-    "ind": "%16",
-    "eski": "21.499,00 TL",
-    "asin": "B0GXN4FM5Y",
-    "link": "https://www.amazon.com.tr/dp/B0GXN4FM5Y?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-18 11:23:28"
+    "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
+    "satis": "11.999,00 TL",
+    "ind": "%13",
+    "eski": "13.749,00 TL",
+    "asin": "B0DXFDZ8QY",
+    "link": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-18 12:16:01"
   },
   "son_paylasimlar": [
+    {
+      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
+      "satis": "11.999,00 TL",
+      "ind": "%13",
+      "eski": "13.749,00 TL",
+      "asin": "B0DXFDZ8QY",
+      "link": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 12:16:01"
+    },
+    {
+      "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
+      "satis": "21.500,00 TL",
+      "ind": "%20",
+      "eski": "26.999,99 TL",
+      "asin": "B0D2Q8DF1M",
+      "link": "https://www.amazon.com.tr/dp/B0D2Q8DF1M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 12:16:01"
+    },
+    {
+      "title": "HUAWEI WATCH 5 Akıllı Saat – X-TAP Çoklu Algılama Teknolojisi, Gerçek Zamanlı Parmak",
+      "satis": "24.999,00 TL",
+      "ind": "%22",
+      "eski": "31.999,00 TL",
+      "asin": "B0F1G7YT8B",
+      "link": "https://www.amazon.com.tr/dp/B0F1G7YT8B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 12:16:01"
+    },
+    {
+      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
+      "satis": "66,00 TL",
+      "ind": "%94",
+      "eski": "1.168,66 TL",
+      "asin": "B0CS8KQ2ZL",
+      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 12:16:01"
+    },
     {
       "title": "Nespresso F541 Gran Lattissima Siyah Kahve Köşesi Seti",
       "satis": "17.999,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FQWBQ1CG?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 07:43:52"
-    },
-    {
-      "title": "Proline Kokusuz Bentonit Kedi Kumu 20 L",
-      "satis": "98,00 TL",
-      "ind": "%71",
-      "eski": "342,98 TL",
-      "asin": "B0DDT73T4L",
-      "link": "https://www.amazon.com.tr/dp/B0DDT73T4L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 07:43:52"
-    },
-    {
-      "title": "Camper Kadın Pix K201949-001",
-      "satis": "89,00 TL",
-      "ind": "%19",
-      "eski": "4.661,89 TL",
-      "asin": "B0GFG9XZVF",
-      "link": "https://www.amazon.com.tr/dp/B0GFG9XZVF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 06:55:24"
-    },
-    {
-      "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
-      "satis": "269,00 TL",
-      "ind": "%20",
-      "eski": "334,95 TL",
-      "asin": "B0177IQTXO",
-      "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 06:55:24"
-    },
-    {
-      "title": "Logitech G G305 LIGHTSPEED Kablosuz Oyuncu Mouse, 12.000 DPI HERO Sensör, 6",
-      "satis": "1.270,00 TL",
-      "ind": "%79",
-      "eski": "1.299,00 TL",
-      "asin": "B07CGPZ3ZQ",
-      "link": "https://www.amazon.com.tr/dp/B07CGPZ3ZQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 06:55:24"
     }
   ]
 }
