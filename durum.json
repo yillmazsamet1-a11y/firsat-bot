@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 06:55:24",
-  "toplam_paylasim": 1620,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-18 07:43:52",
+  "toplam_paylasim": 1624,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 07:43:52",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 06:55:24",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-17 09:31:27",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 08:48:31",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Kadın Pix K201949-001",
-    "satis": "89,00 TL",
-    "ind": "%19",
-    "eski": "4.661,89 TL",
-    "asin": "B0GFG9XZVF",
-    "link": "https://www.amazon.com.tr/dp/B0GFG9XZVF?tag=anlikiindirim-21",
+    "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
+    "satis": "67,00 TL",
+    "ind": "%22",
+    "eski": "1.320,67 TL",
+    "asin": "B088M22GFC",
+    "link": "https://www.amazon.com.tr/dp/B088M22GFC?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 06:55:24"
+    "zaman": "2026-12-18 07:43:52"
   },
   "son_paylasimlar": [
+    {
+      "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
+      "satis": "67,00 TL",
+      "ind": "%22",
+      "eski": "1.320,67 TL",
+      "asin": "B088M22GFC",
+      "link": "https://www.amazon.com.tr/dp/B088M22GFC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 07:43:52"
+    },
+    {
+      "title": "Lucia Yılbaşı Ağacı 150 cm Transparan",
+      "satis": "4.495,00 TL",
+      "ind": "%36",
+      "eski": "6.990,00 TL",
+      "asin": "B0H4MK6763",
+      "link": "https://www.amazon.com.tr/dp/B0H4MK6763?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81Y6k1t0IFL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 07:43:52"
+    },
+    {
+      "title": "Bialetti Moka Express MacKenzie: 6 Cups Ocak Üstü Espresso Pişirici 270ml Karma Renk",
+      "satis": "99,00 TL",
+      "ind": "%40",
+      "eski": "4.008,99 TL",
+      "asin": "B0FQWBQ1CG",
+      "link": "https://www.amazon.com.tr/dp/B0FQWBQ1CG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 07:43:52"
+    },
+    {
+      "title": "Proline Kokusuz Bentonit Kedi Kumu 20 L",
+      "satis": "98,00 TL",
+      "ind": "%71",
+      "eski": "342,98 TL",
+      "asin": "B0DDT73T4L",
+      "link": "https://www.amazon.com.tr/dp/B0DDT73T4L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 07:43:52"
+    },
     {
       "title": "Camper Kadın Pix K201949-001",
       "satis": "89,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 02:49:12"
-    },
-    {
-      "title": "NIVEA Soft Nemlendirici Bakım Kremi 300 ml, 48 Saat Nemlendirme, Jojba Yağı,E",
-      "satis": "103,00 TL",
-      "ind": "%34",
-      "eski": "155,00 TL",
-      "asin": "B00Q4XCNH0",
-      "link": "https://www.amazon.com.tr/dp/B00Q4XCNH0?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 02:49:12"
-    },
-    {
-      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-      "satis": "575,00 TL",
-      "ind": "%13",
-      "eski": "659,00 TL",
-      "asin": "B0CGLZM9TK",
-      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 02:13:56"
-    },
-    {
-      "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
-      "satis": "268,00 TL",
-      "ind": "%15",
-      "eski": "314,95 TL",
-      "asin": "B01GD0KZSC",
-      "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 02:13:56"
-    },
-    {
-      "title": "AEE® 5’i 1 Arada Otomatik Kablo Soyucu, Kesici, Kıvırıcı ve Pabuç Sıkma Pensesi",
-      "satis": "99,00 TL",
-      "ind": "%83",
-      "eski": "599,99 TL",
-      "asin": "B0FWD5LGXD",
-      "link": "https://www.amazon.com.tr/dp/B0FWD5LGXD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71O1Sbv-UDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 02:13:56"
     }
   ]
 }
