@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 16:03:41",
-  "toplam_paylasim": 1675,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-18 16:57:08",
+  "toplam_paylasim": 1677,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 16:57:08",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 16:03:41",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-17 18:56:50",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 18:12:43",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Scotch-Brite Classic Ultra, 3'lü Sünger",
-    "satis": "149,00 TL",
-    "ind": "%25",
-    "eski": "198,00 TL",
-    "asin": "B0FCS19R64",
-    "link": "https://www.amazon.com.tr/dp/B0FCS19R64?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71yVqWFdwIL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-18 16:03:41"
+    "title": "Meaco Dry Arete One 12l Nem Alma Ve Hava Temizleme Cihazı | Orta büyüklükteki evler",
+    "satis": "16.700,00 TL",
+    "ind": "%20",
+    "eski": "20.999,99 TL",
+    "asin": "B09W36HZC7",
+    "link": "https://www.amazon.com.tr/dp/B09W36HZC7?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-18 16:57:08"
   },
   "son_paylasimlar": [
+    {
+      "title": "Meaco Dry Arete One 12l Nem Alma Ve Hava Temizleme Cihazı | Orta büyüklükteki evler",
+      "satis": "16.700,00 TL",
+      "ind": "%20",
+      "eski": "20.999,99 TL",
+      "asin": "B09W36HZC7",
+      "link": "https://www.amazon.com.tr/dp/B09W36HZC7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 16:57:08"
+    },
+    {
+      "title": "UBPET C20 Akıllı Kedi Tuvaleti, Mobil Uygulama Kontrollü, Otomatik Temizleme, Çift",
+      "satis": "24.499,00 TL",
+      "ind": "%30",
+      "eski": "34.999,00 TL",
+      "asin": "B0D4VD4BF1",
+      "link": "https://www.amazon.com.tr/dp/B0D4VD4BF1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 16:57:08"
+    },
     {
       "title": "Scotch-Brite Classic Ultra, 3'lü Sünger",
       "satis": "149,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
       "zaman": "2026-12-18 12:16:01"
-    },
-    {
-      "title": "Nespresso F541 Gran Lattissima Siyah Kahve Köşesi Seti",
-      "satis": "17.999,00 TL",
-      "ind": "%16",
-      "eski": "21.499,00 TL",
-      "asin": "B0GXN4FM5Y",
-      "link": "https://www.amazon.com.tr/dp/B0GXN4FM5Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 11:23:28"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz, Titanium Rengi, Dayanıklı Seyahat Bavulu",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "3.639,92 TL",
-      "asin": "B0H5KZLG8X",
-      "link": "https://www.amazon.com.tr/dp/B0H5KZLG8X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 11:23:28"
     }
   ]
 }
