@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 00:30:11",
-  "toplam_paylasim": 1708,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-19 01:07:48",
+  "toplam_paylasim": 1709,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 01:07:48",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 00:30:11",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-18 02:49:12",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 02:13:56",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Haustier CB001 Akıllı Otomatik Kedi Tuvaleti, APP ile Uzaktan Kontrol, 75lt Hazne",
-    "satis": "13.479,00 TL",
-    "ind": "%10",
-    "eski": "14.990,00 TL",
-    "asin": "B0F5BTYWG2",
-    "link": "https://www.amazon.com.tr/dp/B0F5BTYWG2?tag=anlikiindirim-21",
+    "title": "Julius Meinl Jubilaeum 500 g Çekirdek Kahve",
+    "satis": "604,00 TL",
+    "ind": "%18",
+    "eski": "738,65 TL",
+    "asin": "B003WVNGAA",
+    "link": "https://www.amazon.com.tr/dp/B003WVNGAA?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 00:30:11"
+    "zaman": "2026-12-19 01:07:48"
   },
   "son_paylasimlar": [
+    {
+      "title": "Julius Meinl Jubilaeum 500 g Çekirdek Kahve",
+      "satis": "604,00 TL",
+      "ind": "%18",
+      "eski": "738,65 TL",
+      "asin": "B003WVNGAA",
+      "link": "https://www.amazon.com.tr/dp/B003WVNGAA?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 01:07:48"
+    },
     {
       "title": "Haustier CB001 Akıllı Otomatik Kedi Tuvaleti, APP ile Uzaktan Kontrol, 75lt Hazne",
       "satis": "13.479,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B0GQC1WRNV",
       "link": "https://www.amazon.com.tr/dp/B0GQC1WRNV?tag=anlikiindirim-21",
       "img": "",
-      "zaman": "2026-12-18 17:45:20"
-    },
-    {
-      "title": "Karaca Emsan Icequeen 18 Parça 6 Kişilik Yemek Takımı",
-      "satis": "1.999,00 TL",
-      "ind": "%16",
-      "eski": "2.366,09 TL",
-      "asin": "B0GSX955QJ",
-      "link": "https://www.amazon.com.tr/dp/B0GSX955QJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/719NlJWKZVL._AC_SR480,440_.jpg",
       "zaman": "2026-12-18 17:45:20"
     }
   ]
