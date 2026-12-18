@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 04:31:54",
-  "toplam_paylasim": 1606,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-18 05:18:40",
+  "toplam_paylasim": 1609,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 05:18:40",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 04:31:54",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-17 07:14:56",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 06:25:54",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Soundcore P30i Kulak İçi Bluetooth Kulaklık, Gürültü Engelleme, Güçlü Bas, 45 Saat",
-    "satis": "1.759,00 TL",
-    "ind": "%11",
-    "eski": "1.979,00 TL",
-    "asin": "B0CRTR3PMF",
-    "link": "https://www.amazon.com.tr/dp/B0CRTR3PMF?tag=anlikiindirim-21",
+    "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
+    "satis": "329,00 TL",
+    "ind": "%12",
+    "eski": "375,73 TL",
+    "asin": "B0DFX1XG68",
+    "link": "https://www.amazon.com.tr/dp/B0DFX1XG68?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 04:31:54"
+    "zaman": "2026-12-18 05:18:40"
   },
   "son_paylasimlar": [
+    {
+      "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
+      "satis": "329,00 TL",
+      "ind": "%12",
+      "eski": "375,73 TL",
+      "asin": "B0DFX1XG68",
+      "link": "https://www.amazon.com.tr/dp/B0DFX1XG68?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 05:18:40"
+    },
+    {
+      "title": "Opalescence Beyazlatıcı Diş Macunu, Sensitivity Relief 133 g",
+      "satis": "92,00 TL",
+      "ind": "%28",
+      "eski": "467,92 TL",
+      "asin": "B06XHJ4NMJ",
+      "link": "https://www.amazon.com.tr/dp/B06XHJ4NMJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 05:18:40"
+    },
+    {
+      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
+      "satis": "50,00 TL",
+      "ind": "%34",
+      "eski": "269,50 TL",
+      "asin": "B00E3FQZK2",
+      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 05:18:40"
+    },
     {
       "title": "Soundcore P30i Kulak İçi Bluetooth Kulaklık, Gürültü Engelleme, Güçlü Bas, 45 Saat",
       "satis": "1.759,00 TL",
@@ -435,36 +465,6 @@
       "eski": "507,60 TL",
       "asin": "B092W8FNJK",
       "link": "https://www.amazon.com.tr/dp/B092W8FNJK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 23:45:50"
-    },
-    {
-      "title": "STANLEY Fast-Flow Water Jug Jug 7.5 Litre - Siyah 2.0",
-      "satis": "3.799,00 TL",
-      "ind": "%15",
-      "eski": "4.455,00 TL",
-      "asin": "B0FZVT9QD6",
-      "link": "https://www.amazon.com.tr/dp/B0FZVT9QD6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 23:45:50"
-    },
-    {
-      "title": "+10 renk/desen",
-      "satis": "76,00 TL",
-      "ind": "%38",
-      "eski": "1.680,76 TL",
-      "asin": "B0H4VYP697",
-      "link": "https://www.amazon.com.tr/dp/B0H4VYP697?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 23:45:50"
-    },
-    {
-      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Siyah-015, 41 EU",
-      "satis": "50,00 TL",
-      "ind": "%52",
-      "eski": "5.499,50 TL",
-      "asin": "B005A0A0F0",
-      "link": "https://www.amazon.com.tr/dp/B005A0A0F0?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 23:45:50"
     }
