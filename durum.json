@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 01:42:55",
-  "toplam_paylasim": 1712,
+  "son_tarama": "2026-12-19 02:14:16",
+  "toplam_paylasim": 1715,
   "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 02:14:16",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 01:42:55",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-18 04:31:54",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 03:23:05",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Nespresso F121 Kahve Köşesi Seti Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
-    "satis": "14.999,00 TL",
-    "ind": "%13",
-    "eski": "17.290,00 TL",
-    "asin": "B0HRVD9FJ6",
-    "link": "https://www.amazon.com.tr/dp/B0HRVD9FJ6?tag=anlikiindirim-21",
+    "title": "Red Bull Enerji İçeceği 473 ML (12'Li Paket, 12 x 473 ML), Enerji, Kutu",
+    "satis": "89,00 TL",
+    "ind": "%11",
+    "eski": "1.133,89 TL",
+    "asin": "B088LZX4PC",
+    "link": "https://www.amazon.com.tr/dp/B088LZX4PC?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 01:42:55"
+    "zaman": "2026-12-19 02:14:16"
   },
   "son_paylasimlar": [
+    {
+      "title": "Red Bull Enerji İçeceği 473 ML (12'Li Paket, 12 x 473 ML), Enerji, Kutu",
+      "satis": "89,00 TL",
+      "ind": "%11",
+      "eski": "1.133,89 TL",
+      "asin": "B088LZX4PC",
+      "link": "https://www.amazon.com.tr/dp/B088LZX4PC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 02:14:16"
+    },
+    {
+      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+      "satis": "575,00 TL",
+      "ind": "%13",
+      "eski": "659,00 TL",
+      "asin": "B0CGLZM9TK",
+      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 02:14:16"
+    },
+    {
+      "title": "Salomon Alphaglide Gtx Erkek Outdoor Koşu Ayakkabısı L47802100 Siyah",
+      "satis": "93,00 TL",
+      "ind": "%98",
+      "eski": "4.167,93 TL",
+      "asin": "B0DYDWKJ2D",
+      "link": "https://www.amazon.com.tr/dp/B0DYDWKJ2D?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 02:14:16"
+    },
     {
       "title": "Nespresso F121 Kahve Köşesi Seti Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
       "satis": "14.999,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0F32SS1D2?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 19:10:11"
-    },
-    {
-      "title": "Fillikutum Yılbaşı Çam Ağacı 250 cm 1600 Dal Demir Ayak Demir Gövde Premium Dal",
-      "satis": "9.499,00 TL",
-      "ind": "%27",
-      "eski": "12.999,00 TL",
-      "asin": "B0DDKPZ9J6",
-      "link": "https://www.amazon.com.tr/dp/B0DDKPZ9J6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/813vXM0ylXL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 19:10:11"
-    },
-    {
-      "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre - Purple Umbra",
-      "satis": "1.299,00 TL",
-      "ind": "%23",
-      "eski": "1.695,00 TL",
-      "asin": "B0HCCR882S",
-      "link": "https://www.amazon.com.tr/dp/B0HCCR882S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 18:26:22"
-    },
-    {
-      "title": "PANTENE Güç ve Parlaklık 3'ü 1 Arada Şampuan 400 ml",
-      "satis": "112,00 TL",
-      "ind": "%25",
-      "eski": "149,90 TL",
-      "asin": "B08F7RT8SZ",
-      "link": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61kWq2eXiDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 18:26:22"
     }
   ]
 }
