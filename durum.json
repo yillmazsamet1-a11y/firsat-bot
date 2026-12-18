@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 07:43:52",
-  "toplam_paylasim": 1624,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-18 08:27:21",
+  "toplam_paylasim": 1631,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 08:27:21",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 07:43:52",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-17 10:40:23",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 09:31:27",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
-    "satis": "67,00 TL",
-    "ind": "%22",
-    "eski": "1.320,67 TL",
-    "asin": "B088M22GFC",
-    "link": "https://www.amazon.com.tr/dp/B088M22GFC?tag=anlikiindirim-21",
+    "title": "CAMPER Kadın Iman Chelsea Bot, Siyah 001, 39 EU",
+    "satis": "50,00 TL",
+    "ind": "%17",
+    "eski": "5.299,50 TL",
+    "asin": "B07B98RQPX",
+    "link": "https://www.amazon.com.tr/dp/B07B98RQPX?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 07:43:52"
+    "zaman": "2026-12-18 08:27:21"
   },
   "son_paylasimlar": [
+    {
+      "title": "CAMPER Kadın Iman Chelsea Bot, Siyah 001, 39 EU",
+      "satis": "50,00 TL",
+      "ind": "%17",
+      "eski": "5.299,50 TL",
+      "asin": "B07B98RQPX",
+      "link": "https://www.amazon.com.tr/dp/B07B98RQPX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 08:27:21"
+    },
+    {
+      "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Kavrulmuş, Yumuşak İçim",
+      "satis": "75,00 TL",
+      "ind": "%23",
+      "eski": "290,75 TL",
+      "asin": "B009PIIP82",
+      "link": "https://www.amazon.com.tr/dp/B009PIIP82?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 08:27:21"
+    },
+    {
+      "title": "Camper Erkek Runner K101105-011",
+      "satis": "55,00 TL",
+      "ind": "%25",
+      "eski": "4.499,55 TL",
+      "asin": "B0GFFY6KBQ",
+      "link": "https://www.amazon.com.tr/dp/B0GFFY6KBQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 08:27:21"
+    },
+    {
+      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
+      "satis": "1.999,00 TL",
+      "ind": "%26",
+      "eski": "2.699,00 TL",
+      "asin": "B0D1TRFJL2",
+      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 08:27:21"
+    },
+    {
+      "title": "adidas Adizero EVO SL Shoes",
+      "satis": "58,00 TL",
+      "ind": "%34",
+      "eski": "4.846,58 TL",
+      "asin": "B0H545VDHB",
+      "link": "https://www.amazon.com.tr/dp/B0H545VDHB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 08:27:21"
+    },
+    {
+      "title": "Calvin Klein Erkek Boxer Brief 3pk Boxer Black w/Black WB XL",
+      "satis": "92,00 TL",
+      "ind": "%94",
+      "eski": "1.635,92 TL",
+      "asin": "B07DP514B7",
+      "link": "https://www.amazon.com.tr/dp/B07DP514B7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 08:27:21"
+    },
+    {
+      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Siyah-015, 40 EU",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "5.499,50 TL",
+      "asin": "B005A0A050",
+      "link": "https://www.amazon.com.tr/dp/B005A0A050?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 08:27:21"
+    },
     {
       "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
       "satis": "67,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CK16DCMS?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 03:23:05"
-    },
-    {
-      "title": "Lian Li Lancool 216 Mid-Tower Kasa - Yüksek Soğutma Performanslı, Hava Akışı Odaklı",
-      "satis": "6.999,00 TL",
-      "ind": "%13",
-      "eski": "7.999,00 TL",
-      "asin": "B0BN3TTBKM",
-      "link": "https://www.amazon.com.tr/dp/B0BN3TTBKM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 03:23:05"
-    },
-    {
-      "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Siyah",
-      "satis": "17.999,00 TL",
-      "ind": "%14",
-      "eski": "20.999,00 TL",
-      "asin": "B0HRVHQCWV",
-      "link": "https://www.amazon.com.tr/dp/B0HRVHQCWV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 03:23:05"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz HERITAGE (Bej, 3'lü Set)",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "3.719,92 TL",
-      "asin": "B0HS314KSV",
-      "link": "https://www.amazon.com.tr/dp/B0HS314KSV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 03:23:05"
-    },
-    {
-      "title": "Pril Elde Yıkama Sıvı Bulaşık Deterjanı Elma Kokulu 4 kg (3.87L) Soğuk Suda Etkili",
-      "satis": "90,00 TL",
-      "ind": "%65",
-      "eski": "253,90 TL",
-      "asin": "B07KCXQT9V",
-      "link": "https://www.amazon.com.tr/dp/B07KCXQT9V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 03:23:05"
-    },
-    {
-      "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
-      "satis": "169,00 TL",
-      "ind": "%11",
-      "eski": "189,00 TL",
-      "asin": "B0F914W6K6",
-      "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 02:49:12"
-    },
-    {
-      "title": "Next Cine800S GoogleTV Projeksiyon",
-      "satis": "13.999,00 TL",
-      "ind": "%13",
-      "eski": "15.999,00 TL",
-      "asin": "B0GVXX7QLH",
-      "link": "https://www.amazon.com.tr/dp/B0GVXX7QLH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 02:49:12"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-049",
-      "satis": "50,00 TL",
-      "ind": "%27",
-      "eski": "7.749,50 TL",
-      "asin": "B0GFG4MMXV",
-      "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 02:49:12"
     }
   ]
 }
