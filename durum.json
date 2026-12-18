@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 03:23:05",
-  "toplam_paylasim": 1602,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-18 04:31:54",
+  "toplam_paylasim": 1606,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 04:31:54",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 03:23:05",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-17 06:25:54",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 05:44:46",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "URUCHI iPhone 11 Pro/X/Xs İle Uyumlu PREMIUM Hizalama Apa…",
-    "satis": "203,00 TL",
-    "ind": "%12",
-    "eski": "229,90 TL",
-    "asin": "B0CK16DCMS",
-    "link": "https://www.amazon.com.tr/dp/B0CK16DCMS?tag=anlikiindirim-21",
+    "title": "Soundcore P30i Kulak İçi Bluetooth Kulaklık, Gürültü Engelleme, Güçlü Bas, 45 Saat",
+    "satis": "1.759,00 TL",
+    "ind": "%11",
+    "eski": "1.979,00 TL",
+    "asin": "B0CRTR3PMF",
+    "link": "https://www.amazon.com.tr/dp/B0CRTR3PMF?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 03:23:05"
+    "zaman": "2026-12-18 04:31:54"
   },
   "son_paylasimlar": [
+    {
+      "title": "Soundcore P30i Kulak İçi Bluetooth Kulaklık, Gürültü Engelleme, Güçlü Bas, 45 Saat",
+      "satis": "1.759,00 TL",
+      "ind": "%11",
+      "eski": "1.979,00 TL",
+      "asin": "B0CRTR3PMF",
+      "link": "https://www.amazon.com.tr/dp/B0CRTR3PMF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 04:31:54"
+    },
+    {
+      "title": "Prima Bebek Bezi Aktif Bebek Süper Paket 8 Beden 27 Adet",
+      "satis": "439,00 TL",
+      "ind": "%12",
+      "eski": "499,00 TL",
+      "asin": "B0GYT33M73",
+      "link": "https://www.amazon.com.tr/dp/B0GYT33M73?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 04:31:54"
+    },
+    {
+      "title": "Henckels by ZWILLING Paradigm Kızartma Tavası 28 cm",
+      "satis": "2.844,00 TL",
+      "ind": "%20",
+      "eski": "3.538,26 TL",
+      "asin": "B0HPB2FNT9",
+      "link": "https://www.amazon.com.tr/dp/B0HPB2FNT9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 04:31:54"
+    },
+    {
+      "title": "DREMEL 8240 (8240-5/65)",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "10.652,90 TL",
+      "asin": "B0DX25QFDN",
+      "link": "https://www.amazon.com.tr/dp/B0DX25QFDN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 04:31:54"
+    },
     {
       "title": "URUCHI iPhone 11 Pro/X/Xs İle Uyumlu PREMIUM Hizalama Apa…",
       "satis": "203,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B005A0A0F0?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 23:45:50"
-    },
-    {
-      "title": "Julius Meinl President Çekirdek Kahve, Orta Kavrulmuş, Classic Aromalı, 500 g",
-      "satis": "78,00 TL",
-      "ind": "%18",
-      "eski": "615,78 TL",
-      "asin": "B009PIIMXA",
-      "link": "https://www.amazon.com.tr/dp/B009PIIMXA?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 23:05:08"
-    },
-    {
-      "title": "XPG ADATA Lancer Blade 16GB DDR5 6000MHz RAM – CL48, Düşük Profil, Siyah",
-      "satis": "54,00 TL",
-      "ind": "%100",
-      "eski": "14.957,54 TL",
-      "asin": "B0CN8X6FZ9",
-      "link": "https://www.amazon.com.tr/dp/B0CN8X6FZ9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 23:05:08"
-    },
-    {
-      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "445,90 TL",
-      "asin": "B0H6VLP7YS",
-      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 22:28:32"
-    },
-    {
-      "title": "MIKASA V200W Resmi FIVB iç mekan voleybolu",
-      "satis": "83,00 TL",
-      "ind": "%98",
-      "eski": "5.462,83 TL",
-      "asin": "B07S5PH3H9",
-      "link": "https://www.amazon.com.tr/dp/B07S5PH3H9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 22:28:32"
     }
   ]
 }
