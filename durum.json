@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 14:25:36",
-  "toplam_paylasim": 1664,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-18 15:09:02",
+  "toplam_paylasim": 1667,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 15:09:02",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 14:25:36",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-17 17:22:29",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 16:28:30",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "HI-LEVEL 256GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
-    "satis": "1.799,00 TL",
-    "ind": "%14",
-    "eski": "2.098,00 TL",
-    "asin": "B085QHSZY5",
-    "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
+    "title": "Stanley Cafe To-Go Travel Mug Termos Bardak, Lila, 0.35 Litre",
+    "satis": "1.299,00 TL",
+    "ind": "%23",
+    "eski": "1.679,00 TL",
+    "asin": "B0F32QM9G6",
+    "link": "https://www.amazon.com.tr/dp/B0F32QM9G6?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 14:25:36"
+    "zaman": "2026-12-18 15:09:02"
   },
   "son_paylasimlar": [
+    {
+      "title": "Stanley Cafe To-Go Travel Mug Termos Bardak, Lila, 0.35 Litre",
+      "satis": "1.299,00 TL",
+      "ind": "%23",
+      "eski": "1.679,00 TL",
+      "asin": "B0F32QM9G6",
+      "link": "https://www.amazon.com.tr/dp/B0F32QM9G6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 15:09:02"
+    },
+    {
+      "title": "Arzum Ok0028-05 Arzum Okka Espresso Pro M Tam Otomatik Espresso Makinesi -Krom",
+      "satis": "63,00 TL",
+      "ind": "%26",
+      "eski": "12.260,63 TL",
+      "asin": "B0DPDF2KDL",
+      "link": "https://www.amazon.com.tr/dp/B0DPDF2KDL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51-2HpUDixL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 15:09:02"
+    },
+    {
+      "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
+      "satis": "1.599,00 TL",
+      "ind": "%27",
+      "eski": "2.190,00 TL",
+      "asin": "B08VDP4Y3S",
+      "link": "https://www.amazon.com.tr/dp/B08VDP4Y3S?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41G3oXOkeBL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 15:09:02"
+    },
     {
       "title": "HI-LEVEL 256GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
       "satis": "1.799,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FZVXJWZH?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 10:26:09"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 42",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GC9LYHH",
-      "link": "https://www.amazon.com.tr/dp/B07GC9LYHH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 10:26:09"
-    },
-    {
-      "title": "Camper Erkek Peu K300558-005",
-      "satis": "67,00 TL",
-      "ind": "%16",
-      "eski": "5.285,67 TL",
-      "asin": "B0GFGN5LV6",
-      "link": "https://www.amazon.com.tr/dp/B0GFGN5LV6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 09:13:01"
-    },
-    {
-      "title": "Sage Appliances SGR001 The No-Mess Waffle Izgarası, Yapışmaz Kaplama, Makinede",
-      "satis": "7.865,00 TL",
-      "ind": "%17",
-      "eski": "9.499,00 TL",
-      "asin": "B081745DCW",
-      "link": "https://www.amazon.com.tr/dp/B081745DCW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 09:13:01"
     }
   ]
 }
