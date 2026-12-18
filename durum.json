@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 01:07:48",
-  "toplam_paylasim": 1709,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-19 01:42:55",
+  "toplam_paylasim": 1712,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 01:42:55",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 01:07:48",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-18 03:23:05",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 02:49:12",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Julius Meinl Jubilaeum 500 g Çekirdek Kahve",
-    "satis": "604,00 TL",
-    "ind": "%18",
-    "eski": "738,65 TL",
-    "asin": "B003WVNGAA",
-    "link": "https://www.amazon.com.tr/dp/B003WVNGAA?tag=anlikiindirim-21",
+    "title": "Nespresso F121 Kahve Köşesi Seti Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
+    "satis": "14.999,00 TL",
+    "ind": "%13",
+    "eski": "17.290,00 TL",
+    "asin": "B0HRVD9FJ6",
+    "link": "https://www.amazon.com.tr/dp/B0HRVD9FJ6?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 01:07:48"
+    "zaman": "2026-12-19 01:42:55"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nespresso F121 Kahve Köşesi Seti Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
+      "satis": "14.999,00 TL",
+      "ind": "%13",
+      "eski": "17.290,00 TL",
+      "asin": "B0HRVD9FJ6",
+      "link": "https://www.amazon.com.tr/dp/B0HRVD9FJ6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 01:42:55"
+    },
+    {
+      "title": "Bosch 42 Parça Hassas Vidalama Ucu Seti",
+      "satis": "629,00 TL",
+      "ind": "%26",
+      "eski": "852,06 TL",
+      "asin": "B083DMG513",
+      "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 01:42:55"
+    },
+    {
+      "title": "Camper Erkek Pelotas K101070-001",
+      "satis": "55,00 TL",
+      "ind": "%41",
+      "eski": "4.499,55 TL",
+      "asin": "B0FH7GSMJV",
+      "link": "https://www.amazon.com.tr/dp/B0FH7GSMJV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 01:42:55"
+    },
     {
       "title": "Julius Meinl Jubilaeum 500 g Çekirdek Kahve",
       "satis": "604,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61kWq2eXiDL._AC_SR480,440_.jpg",
       "zaman": "2026-12-18 18:26:22"
-    },
-    {
-      "title": "+10 renk/desen",
-      "satis": "1.899,00 TL",
-      "ind": "%30",
-      "eski": "2.699,00 TL",
-      "asin": "B0FQPKJR7D",
-      "link": "https://www.amazon.com.tr/dp/B0FQPKJR7D?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 18:26:22"
-    },
-    {
-      "title": "BenQ EW3290U 31,5” 4K UHD 3840x2160 Eğlence Monitörü,%…",
-      "satis": "54,00 TL",
-      "ind": "%98",
-      "eski": "30.189,54 TL",
-      "asin": "B0DXJVNHNQ",
-      "link": "https://www.amazon.com.tr/dp/B0DXJVNHNQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 18:26:22"
-    },
-    {
-      "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
-      "satis": "14.999,00 TL",
-      "ind": "%15",
-      "eski": "17.722,42 TL",
-      "asin": "B0GQC1WRNV",
-      "link": "https://www.amazon.com.tr/dp/B0GQC1WRNV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 17:45:20"
     }
   ]
 }
