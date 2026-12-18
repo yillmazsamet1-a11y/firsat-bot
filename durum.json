@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 13:05:28",
-  "toplam_paylasim": 1656,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-18 13:49:56",
+  "toplam_paylasim": 1662,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 13:49:56",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 13:05:28",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-17 15:20:40",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 14:41:00",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Ikarao Yetişkinler ve Çocuklar İçin Taşınabilir Karaoke Makinesi, Dahili Şarkı",
-    "satis": "14.999,00 TL",
-    "ind": "%17",
-    "eski": "17.999,00 TL",
-    "asin": "B0DHPN1DMJ",
-    "link": "https://www.amazon.com.tr/dp/B0DHPN1DMJ?tag=anlikiindirim-21",
+    "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
+    "satis": "69,00 TL",
+    "ind": "%15",
+    "eski": "1.065,69 TL",
+    "asin": "B0DVGBT1SV",
+    "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 13:05:28"
+    "zaman": "2026-12-18 13:49:56"
   },
   "son_paylasimlar": [
+    {
+      "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
+      "satis": "69,00 TL",
+      "ind": "%15",
+      "eski": "1.065,69 TL",
+      "asin": "B0DVGBT1SV",
+      "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 13:49:56"
+    },
+    {
+      "title": "Karaca Hatır Su Hazneli Otomatik Türk Kahve Makinesi Cabbage Green",
+      "satis": "1.999,00 TL",
+      "ind": "%17",
+      "eski": "2.418,99 TL",
+      "asin": "B0FHVW1769",
+      "link": "https://www.amazon.com.tr/dp/B0FHVW1769?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/5190cafCmGL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 13:49:56"
+    },
+    {
+      "title": "Zwilling Vitality Tencere Seti 5 parça | Cam kapak, ergonomik kulplar, dökme kenarı",
+      "satis": "99,00 TL",
+      "ind": "%24",
+      "eski": "14.219,99 TL",
+      "asin": "B01LZUSF8H",
+      "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 13:49:56"
+    },
+    {
+      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "1.999,00 TL",
+      "asin": "B0FND2524R",
+      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 13:49:56"
+    },
+    {
+      "title": "Kahve Dünyası Filtre Kahve 250gr",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "200,90 TL",
+      "asin": "B07XLD4Y8Q",
+      "link": "https://www.amazon.com.tr/dp/B07XLD4Y8Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 13:49:56"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 46",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GBZWZNK",
+      "link": "https://www.amazon.com.tr/dp/B07GBZWZNK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 13:49:56"
+    },
     {
       "title": "Ikarao Yetişkinler ve Çocuklar İçin Taşınabilir Karaoke Makinesi, Dahili Şarkı",
       "satis": "14.999,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08YJT5JT6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 09:13:01"
-    },
-    {
-      "title": "Einhell Akülü Enerji İstasyonu TE-ES 18/150/1 Li-C-Solo 1091310 | PXC | 18 V",
-      "satis": "99,00 TL",
-      "ind": "%99",
-      "eski": "7.581,99 TL",
-      "asin": "B0FPQL4Y3X",
-      "link": "https://www.amazon.com.tr/dp/B0FPQL4Y3X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 09:13:01"
-    },
-    {
-      "title": "CAMPER Kadın Iman Chelsea Bot, Siyah 001, 39 EU",
-      "satis": "50,00 TL",
-      "ind": "%17",
-      "eski": "5.299,50 TL",
-      "asin": "B07B98RQPX",
-      "link": "https://www.amazon.com.tr/dp/B07B98RQPX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 08:27:21"
-    },
-    {
-      "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Kavrulmuş, Yumuşak İçim",
-      "satis": "75,00 TL",
-      "ind": "%23",
-      "eski": "290,75 TL",
-      "asin": "B009PIIP82",
-      "link": "https://www.amazon.com.tr/dp/B009PIIP82?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 08:27:21"
-    },
-    {
-      "title": "Camper Erkek Runner K101105-011",
-      "satis": "55,00 TL",
-      "ind": "%25",
-      "eski": "4.499,55 TL",
-      "asin": "B0GFFY6KBQ",
-      "link": "https://www.amazon.com.tr/dp/B0GFFY6KBQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 08:27:21"
-    },
-    {
-      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
-      "satis": "1.999,00 TL",
-      "ind": "%26",
-      "eski": "2.699,00 TL",
-      "asin": "B0D1TRFJL2",
-      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 08:27:21"
-    },
-    {
-      "title": "adidas Adizero EVO SL Shoes",
-      "satis": "58,00 TL",
-      "ind": "%34",
-      "eski": "4.846,58 TL",
-      "asin": "B0H545VDHB",
-      "link": "https://www.amazon.com.tr/dp/B0H545VDHB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 08:27:21"
     }
   ]
 }
