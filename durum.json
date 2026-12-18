@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 12:16:01",
-  "toplam_paylasim": 1651,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-18 13:05:28",
+  "toplam_paylasim": 1656,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 13:05:28",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 12:16:01",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-17 14:41:00",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 14:00:32",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
-    "satis": "11.999,00 TL",
-    "ind": "%13",
-    "eski": "13.749,00 TL",
-    "asin": "B0DXFDZ8QY",
-    "link": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-18 12:16:01"
+    "title": "Ikarao Yetişkinler ve Çocuklar İçin Taşınabilir Karaoke Makinesi, Dahili Şarkı",
+    "satis": "14.999,00 TL",
+    "ind": "%17",
+    "eski": "17.999,00 TL",
+    "asin": "B0DHPN1DMJ",
+    "link": "https://www.amazon.com.tr/dp/B0DHPN1DMJ?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-18 13:05:28"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ikarao Yetişkinler ve Çocuklar İçin Taşınabilir Karaoke Makinesi, Dahili Şarkı",
+      "satis": "14.999,00 TL",
+      "ind": "%17",
+      "eski": "17.999,00 TL",
+      "asin": "B0DHPN1DMJ",
+      "link": "https://www.amazon.com.tr/dp/B0DHPN1DMJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 13:05:28"
+    },
+    {
+      "title": "Meaco Dry Arete One 20l Nem Alma Cihazı",
+      "satis": "99,00 TL",
+      "ind": "%20",
+      "eski": "22.399,99 TL",
+      "asin": "B093TK2M7F",
+      "link": "https://www.amazon.com.tr/dp/B093TK2M7F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 13:05:28"
+    },
+    {
+      "title": "Keter 15317203037 Job Box Takım Çantası, Siyah",
+      "satis": "6.199,00 TL",
+      "ind": "%24",
+      "eski": "8.200,00 TL",
+      "asin": "B07NQ3WWKR",
+      "link": "https://www.amazon.com.tr/dp/B07NQ3WWKR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 13:05:28"
+    },
+    {
+      "title": "Philips Hue HDMI Sync Box 8K, 4 HDMI Bağlantısı, Akıllı Aydınlatma, Gen2 | 10 Hue",
+      "satis": "17.916,00 TL",
+      "ind": "%28",
+      "eski": "24.999,00 TL",
+      "asin": "B0DGQSY3ZT",
+      "link": "https://www.amazon.com.tr/dp/B0DGQSY3ZT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 13:05:28"
+    },
+    {
+      "title": "GIGABYTE B850 AORUS ELITE WIFI7 ICE AMD AM5 ATX Gaming Anakart",
+      "satis": "64,00 TL",
+      "ind": "%100",
+      "eski": "16.923,64 TL",
+      "asin": "B0DQM7H82V",
+      "link": "https://www.amazon.com.tr/dp/B0DQM7H82V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 13:05:28"
+    },
     {
       "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
       "satis": "11.999,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H545VDHB?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 08:27:21"
-    },
-    {
-      "title": "Calvin Klein Erkek Boxer Brief 3pk Boxer Black w/Black WB XL",
-      "satis": "92,00 TL",
-      "ind": "%94",
-      "eski": "1.635,92 TL",
-      "asin": "B07DP514B7",
-      "link": "https://www.amazon.com.tr/dp/B07DP514B7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 08:27:21"
-    },
-    {
-      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Siyah-015, 40 EU",
-      "satis": "50,00 TL",
-      "ind": "%99",
-      "eski": "5.499,50 TL",
-      "asin": "B005A0A050",
-      "link": "https://www.amazon.com.tr/dp/B005A0A050?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 08:27:21"
-    },
-    {
-      "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
-      "satis": "67,00 TL",
-      "ind": "%22",
-      "eski": "1.320,67 TL",
-      "asin": "B088M22GFC",
-      "link": "https://www.amazon.com.tr/dp/B088M22GFC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 07:43:52"
-    },
-    {
-      "title": "Lucia Yılbaşı Ağacı 150 cm Transparan",
-      "satis": "4.495,00 TL",
-      "ind": "%36",
-      "eski": "6.990,00 TL",
-      "asin": "B0H4MK6763",
-      "link": "https://www.amazon.com.tr/dp/B0H4MK6763?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81Y6k1t0IFL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 07:43:52"
-    },
-    {
-      "title": "Bialetti Moka Express MacKenzie: 6 Cups Ocak Üstü Espresso Pişirici 270ml Karma Renk",
-      "satis": "99,00 TL",
-      "ind": "%40",
-      "eski": "4.008,99 TL",
-      "asin": "B0FQWBQ1CG",
-      "link": "https://www.amazon.com.tr/dp/B0FQWBQ1CG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 07:43:52"
     }
   ]
 }
