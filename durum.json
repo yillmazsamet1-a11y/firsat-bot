@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 23:55:25",
-  "toplam_paylasim": 1703,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-19 00:30:11",
+  "toplam_paylasim": 1708,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 00:30:11",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 23:55:25",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-18 02:13:56",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 01:39:50",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "KIOXIA TransMemory U301 128GB USB Bellek – USB 3.2 Gen 1, Siyah",
-    "satis": "529,00 TL",
+    "title": "Haustier CB001 Akıllı Otomatik Kedi Tuvaleti, APP ile Uzaktan Kontrol, 75lt Hazne",
+    "satis": "13.479,00 TL",
     "ind": "%10",
-    "eski": "589,00 TL",
-    "asin": "B0CDX82RZY",
-    "link": "https://www.amazon.com.tr/dp/B0CDX82RZY?tag=anlikiindirim-21",
+    "eski": "14.990,00 TL",
+    "asin": "B0F5BTYWG2",
+    "link": "https://www.amazon.com.tr/dp/B0F5BTYWG2?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 23:55:25"
+    "zaman": "2026-12-19 00:30:11"
   },
   "son_paylasimlar": [
+    {
+      "title": "Haustier CB001 Akıllı Otomatik Kedi Tuvaleti, APP ile Uzaktan Kontrol, 75lt Hazne",
+      "satis": "13.479,00 TL",
+      "ind": "%10",
+      "eski": "14.990,00 TL",
+      "asin": "B0F5BTYWG2",
+      "link": "https://www.amazon.com.tr/dp/B0F5BTYWG2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 00:30:11"
+    },
+    {
+      "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
+      "satis": "17.999,00 TL",
+      "ind": "%14",
+      "eski": "20.999,00 TL",
+      "asin": "B0HRVH75WK",
+      "link": "https://www.amazon.com.tr/dp/B0HRVH75WK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71ILd7rDTGL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 00:30:11"
+    },
+    {
+      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
+      "satis": "6.599,00 TL",
+      "ind": "%15",
+      "eski": "7.739,00 TL",
+      "asin": "B0DHY29PSM",
+      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 00:30:11"
+    },
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.624,55 TL",
+      "asin": "B0DJNVFHHD",
+      "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 00:30:11"
+    },
+    {
+      "title": "NIVEA Soft Nemlendirici Bakım Kremi 300 ml, 72 Saat Nemlendirme, Jojba Yağı,E",
+      "satis": "103,00 TL",
+      "ind": "%34",
+      "eski": "155,00 TL",
+      "asin": "B00Q4XCNH0",
+      "link": "https://www.amazon.com.tr/dp/B00Q4XCNH0?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 00:30:11"
+    },
     {
       "title": "KIOXIA TransMemory U301 128GB USB Bellek – USB 3.2 Gen 1, Siyah",
       "satis": "529,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GSX955QJ?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/719NlJWKZVL._AC_SR480,440_.jpg",
       "zaman": "2026-12-18 17:45:20"
-    },
-    {
-      "title": "Fissler Vitaquick düdüklü tencere, 3,5 l, çap 22 cm, paslanmaz çelik, 2 pişirme",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "8.948,90 TL",
-      "asin": "B0CSJRB3B6",
-      "link": "https://www.amazon.com.tr/dp/B0CSJRB3B6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51V-qRYrmpL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 17:45:20"
-    },
-    {
-      "title": "Meaco Dry Arete One 12l Nem Alma Ve Hava Temizleme Cihazı | Orta büyüklükteki evler",
-      "satis": "16.700,00 TL",
-      "ind": "%20",
-      "eski": "20.999,99 TL",
-      "asin": "B09W36HZC7",
-      "link": "https://www.amazon.com.tr/dp/B09W36HZC7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 16:57:08"
-    },
-    {
-      "title": "UBPET C20 Akıllı Kedi Tuvaleti, Mobil Uygulama Kontrollü, Otomatik Temizleme, Çift",
-      "satis": "24.499,00 TL",
-      "ind": "%30",
-      "eski": "34.999,00 TL",
-      "asin": "B0D4VD4BF1",
-      "link": "https://www.amazon.com.tr/dp/B0D4VD4BF1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 16:57:08"
-    },
-    {
-      "title": "Scotch-Brite Classic Ultra, 3'lü Sünger",
-      "satis": "149,00 TL",
-      "ind": "%25",
-      "eski": "198,00 TL",
-      "asin": "B0FCS19R64",
-      "link": "https://www.amazon.com.tr/dp/B0FCS19R64?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71yVqWFdwIL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 16:03:41"
-    },
-    {
-      "title": "PAPILLOW Premium Grande Yumuşak ve İnce Otel Yastığı Thin 50x70 | Dört Mevsim",
-      "satis": "1.299,00 TL",
-      "ind": "%25",
-      "eski": "1.740,00 TL",
-      "asin": "B0H7NHCCXS",
-      "link": "https://www.amazon.com.tr/dp/B0H7NHCCXS?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51ZwGIxkuML._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 16:03:41"
     }
   ]
 }
