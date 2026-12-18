@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 13:49:56",
-  "toplam_paylasim": 1662,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-18 14:25:36",
+  "toplam_paylasim": 1664,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 14:25:36",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 13:49:56",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-17 16:28:30",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 15:20:40",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
-    "satis": "69,00 TL",
-    "ind": "%15",
-    "eski": "1.065,69 TL",
-    "asin": "B0DVGBT1SV",
-    "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
+    "title": "HI-LEVEL 256GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
+    "satis": "1.799,00 TL",
+    "ind": "%14",
+    "eski": "2.098,00 TL",
+    "asin": "B085QHSZY5",
+    "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 13:49:56"
+    "zaman": "2026-12-18 14:25:36"
   },
   "son_paylasimlar": [
+    {
+      "title": "HI-LEVEL 256GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
+      "satis": "1.799,00 TL",
+      "ind": "%14",
+      "eski": "2.098,00 TL",
+      "asin": "B085QHSZY5",
+      "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 14:25:36"
+    },
+    {
+      "title": "HUAWEI WATCH 5 Akıllı Saat – X-TAP Çoklu Algılama Teknolojisi, Gerçek Zamanlı Parmak",
+      "satis": "19.999,00 TL",
+      "ind": "%17",
+      "eski": "23.999,00 TL",
+      "asin": "B0F1G7R5R7",
+      "link": "https://www.amazon.com.tr/dp/B0F1G7R5R7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 14:25:36"
+    },
     {
       "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
       "satis": "69,00 TL",
@@ -445,26 +465,6 @@
       "eski": "9.499,00 TL",
       "asin": "B081745DCW",
       "link": "https://www.amazon.com.tr/dp/B081745DCW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 09:13:01"
-    },
-    {
-      "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
-      "satis": "81,00 TL",
-      "ind": "%23",
-      "eski": "308,81 TL",
-      "asin": "B0C2D3XZNB",
-      "link": "https://www.amazon.com.tr/dp/B0C2D3XZNB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 09:13:01"
-    },
-    {
-      "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
-      "satis": "51,00 TL",
-      "ind": "%23",
-      "eski": "333,51 TL",
-      "asin": "B08YJT5JT6",
-      "link": "https://www.amazon.com.tr/dp/B08YJT5JT6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 09:13:01"
     }
