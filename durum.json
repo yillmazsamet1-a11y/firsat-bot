@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 21:46:46",
-  "toplam_paylasim": 1691,
+  "son_tarama": "2026-12-18 22:31:11",
+  "toplam_paylasim": 1693,
   "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 22:31:11",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 21:46:46",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-18 00:24:00",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 23:45:50",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bialetti - Venus: 10 Cups Ocak Üstü Espresso Pişirici - 460ml -…",
-    "satis": "99,00 TL",
-    "ind": "%30",
-    "eski": "3.025,99 TL",
-    "asin": "B07ZL4WWWR",
-    "link": "https://www.amazon.com.tr/dp/B07ZL4WWWR?tag=anlikiindirim-21",
+    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
+    "satis": "999,00 TL",
+    "ind": "%22",
+    "eski": "1.288,00 TL",
+    "asin": "B0HS4MTQGZ",
+    "link": "https://www.amazon.com.tr/dp/B0HS4MTQGZ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 21:46:46"
+    "zaman": "2026-12-18 22:31:11"
   },
   "son_paylasimlar": [
+    {
+      "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
+      "satis": "999,00 TL",
+      "ind": "%22",
+      "eski": "1.288,00 TL",
+      "asin": "B0HS4MTQGZ",
+      "link": "https://www.amazon.com.tr/dp/B0HS4MTQGZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 22:31:11"
+    },
+    {
+      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
+      "satis": "145,00 TL",
+      "ind": "%24",
+      "eski": "189,90 TL",
+      "asin": "B0CDHGZZ9P",
+      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 22:31:11"
+    },
     {
       "title": "Bialetti - Venus: 10 Cups Ocak Üstü Espresso Pişirici - 460ml -…",
       "satis": "99,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 14:25:36"
-    },
-    {
-      "title": "HUAWEI WATCH 5 Akıllı Saat – X-TAP Çoklu Algılama Teknolojisi, Gerçek Zamanlı Parmak",
-      "satis": "19.999,00 TL",
-      "ind": "%17",
-      "eski": "23.999,00 TL",
-      "asin": "B0F1G7R5R7",
-      "link": "https://www.amazon.com.tr/dp/B0F1G7R5R7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 14:25:36"
-    },
-    {
-      "title": "Enjoy Kuru Kedi Maması, Tavuklu, Yetişkin 12 Kg",
-      "satis": "69,00 TL",
-      "ind": "%15",
-      "eski": "1.065,69 TL",
-      "asin": "B0DVGBT1SV",
-      "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 13:49:56"
     }
   ]
 }
