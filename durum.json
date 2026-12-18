@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 10:26:09",
-  "toplam_paylasim": 1641,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-18 11:23:28",
+  "toplam_paylasim": 1647,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 11:23:28",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 10:26:09",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-17 13:15:47",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 12:25:30",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
-    "satis": "12.620,00 TL",
-    "ind": "%17",
-    "eski": "15.119,91 TL",
-    "asin": "B0D841YSZC",
-    "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
+    "title": "Nespresso F541 Gran Lattissima Siyah Kahve Köşesi Seti",
+    "satis": "17.999,00 TL",
+    "ind": "%16",
+    "eski": "21.499,00 TL",
+    "asin": "B0GXN4FM5Y",
+    "link": "https://www.amazon.com.tr/dp/B0GXN4FM5Y?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 10:26:09"
+    "zaman": "2026-12-18 11:23:28"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nespresso F541 Gran Lattissima Siyah Kahve Köşesi Seti",
+      "satis": "17.999,00 TL",
+      "ind": "%16",
+      "eski": "21.499,00 TL",
+      "asin": "B0GXN4FM5Y",
+      "link": "https://www.amazon.com.tr/dp/B0GXN4FM5Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 11:23:28"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz, Titanium Rengi, Dayanıklı Seyahat Bavulu",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "3.639,92 TL",
+      "asin": "B0H5KZLG8X",
+      "link": "https://www.amazon.com.tr/dp/B0H5KZLG8X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 11:23:28"
+    },
+    {
+      "title": "Hifiman Edition XV | Kulak Üstü/Over-Ear, Full-Size, Açık Tasarımlı (Open-Back)",
+      "satis": "90,00 TL",
+      "ind": "%22",
+      "eski": "30.999,90 TL",
+      "asin": "B0FM2CKWKM",
+      "link": "https://www.amazon.com.tr/dp/B0FM2CKWKM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 11:23:28"
+    },
+    {
+      "title": "Biofeline Kediler İçin Plus B Damla 50ml ve Tüy Dökülmesini Engelleyici Biotinli Tüy",
+      "satis": "216,00 TL",
+      "ind": "%25",
+      "eski": "289,00 TL",
+      "asin": "B0DPB767N9",
+      "link": "https://www.amazon.com.tr/dp/B0DPB767N9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61XgEhFLeoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 11:23:28"
+    },
+    {
+      "title": "UBPet C10 Pro Kameralı Akıllı Kedi Tuvaleti – Entegre HD Kameralı, Otomatik",
+      "satis": "28.299,00 TL",
+      "ind": "%29",
+      "eski": "39.999,00 TL",
+      "asin": "B0D9C2L5XR",
+      "link": "https://www.amazon.com.tr/dp/B0D9C2L5XR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 11:23:28"
+    },
+    {
+      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 45",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "4.999,50 TL",
+      "asin": "B08379KPH3",
+      "link": "https://www.amazon.com.tr/dp/B08379KPH3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 11:23:28"
+    },
     {
       "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
       "satis": "12.620,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07CGPZ3ZQ?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 06:55:24"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B0741ZWDSF",
-      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 06:55:24"
-    },
-    {
-      "title": "U.S. Polo Assn. Büyük Boy Kumaş Valiz Siyah 26050",
-      "satis": "99,00 TL",
-      "ind": "%98",
-      "eski": "4.627,99 TL",
-      "asin": "B0HN53W6C2",
-      "link": "https://www.amazon.com.tr/dp/B0HN53W6C2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 06:55:24"
-    },
-    {
-      "title": "TePe Supreme Diş Fırçası, Yumuşak, Karışık Renkler, 1 Adet | İki seviyeli kıllarla",
-      "satis": "340,00 TL",
-      "ind": "%20",
-      "eski": "425,00 TL",
-      "asin": "B09RMXG7LJ",
-      "link": "https://www.amazon.com.tr/dp/B09RMXG7LJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61uZEB1xFTL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 06:07:41"
-    },
-    {
-      "title": "Moonlife Marista 6 Kapak Tek Çekmeceli Kahve Köşesi Beyaz",
-      "satis": "6.475,00 TL",
-      "ind": "%30",
-      "eski": "9.250,00 TL",
-      "asin": "B0GWMK9KH8",
-      "link": "https://www.amazon.com.tr/dp/B0GWMK9KH8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 06:07:41"
-    },
-    {
-      "title": "BY COMEOR Erkek Düz Paça Rahat Kesim Eşofman Altı Premium Kumaş",
-      "satis": "380,00 TL",
-      "ind": "%41",
-      "eski": "641,99 TL",
-      "asin": "B0D9Y9H58Q",
-      "link": "https://www.amazon.com.tr/dp/B0D9Y9H58Q?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61sTPURbLbL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 06:07:41"
-    },
-    {
-      "title": "Biscoff Karamelize Bisküvi 125 g 12 Adet",
-      "satis": "95,00 TL",
-      "ind": "%91",
-      "eski": "1.049,95 TL",
-      "asin": "B0HK8BX24T",
-      "link": "https://www.amazon.com.tr/dp/B0HK8BX24T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 06:07:41"
     }
   ]
 }
