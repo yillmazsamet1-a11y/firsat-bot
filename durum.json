@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 17:45:20",
-  "toplam_paylasim": 1680,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-18 18:26:22",
+  "toplam_paylasim": 1684,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 18:26:22",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 17:45:20",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-17 20:19:06",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 19:39:41",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
-    "satis": "14.999,00 TL",
-    "ind": "%15",
-    "eski": "17.722,42 TL",
-    "asin": "B0GQC1WRNV",
-    "link": "https://www.amazon.com.tr/dp/B0GQC1WRNV?tag=anlikiindirim-21",
+    "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre - Purple Umbra",
+    "satis": "1.299,00 TL",
+    "ind": "%23",
+    "eski": "1.695,00 TL",
+    "asin": "B0HCCR882S",
+    "link": "https://www.amazon.com.tr/dp/B0HCCR882S?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 17:45:20"
+    "zaman": "2026-12-18 18:26:22"
   },
   "son_paylasimlar": [
+    {
+      "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre - Purple Umbra",
+      "satis": "1.299,00 TL",
+      "ind": "%23",
+      "eski": "1.695,00 TL",
+      "asin": "B0HCCR882S",
+      "link": "https://www.amazon.com.tr/dp/B0HCCR882S?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 18:26:22"
+    },
+    {
+      "title": "PANTENE Güç ve Parlaklık 3'ü 1 Arada Şampuan 400 ml",
+      "satis": "112,00 TL",
+      "ind": "%25",
+      "eski": "149,90 TL",
+      "asin": "B08F7RT8SZ",
+      "link": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61kWq2eXiDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 18:26:22"
+    },
+    {
+      "title": "+10 renk/desen",
+      "satis": "1.899,00 TL",
+      "ind": "%30",
+      "eski": "2.699,00 TL",
+      "asin": "B0FQPKJR7D",
+      "link": "https://www.amazon.com.tr/dp/B0FQPKJR7D?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 18:26:22"
+    },
+    {
+      "title": "BenQ EW3290U 31,5” 4K UHD 3840x2160 Eğlence Monitörü,%…",
+      "satis": "54,00 TL",
+      "ind": "%98",
+      "eski": "30.189,54 TL",
+      "asin": "B0DXJVNHNQ",
+      "link": "https://www.amazon.com.tr/dp/B0DXJVNHNQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 18:26:22"
+    },
     {
       "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
       "satis": "14.999,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B093TK2M7F?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 13:05:28"
-    },
-    {
-      "title": "Keter 15317203037 Job Box Takım Çantası, Siyah",
-      "satis": "6.199,00 TL",
-      "ind": "%24",
-      "eski": "8.200,00 TL",
-      "asin": "B07NQ3WWKR",
-      "link": "https://www.amazon.com.tr/dp/B07NQ3WWKR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 13:05:28"
-    },
-    {
-      "title": "Philips Hue HDMI Sync Box 8K, 4 HDMI Bağlantısı, Akıllı Aydınlatma, Gen2 | 10 Hue",
-      "satis": "17.916,00 TL",
-      "ind": "%28",
-      "eski": "24.999,00 TL",
-      "asin": "B0DGQSY3ZT",
-      "link": "https://www.amazon.com.tr/dp/B0DGQSY3ZT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 13:05:28"
-    },
-    {
-      "title": "GIGABYTE B850 AORUS ELITE WIFI7 ICE AMD AM5 ATX Gaming Anakart",
-      "satis": "64,00 TL",
-      "ind": "%100",
-      "eski": "16.923,64 TL",
-      "asin": "B0DQM7H82V",
-      "link": "https://www.amazon.com.tr/dp/B0DQM7H82V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 13:05:28"
-    },
-    {
-      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
-      "satis": "11.999,00 TL",
-      "ind": "%13",
-      "eski": "13.749,00 TL",
-      "asin": "B0DXFDZ8QY",
-      "link": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 12:16:01"
     }
   ]
 }
