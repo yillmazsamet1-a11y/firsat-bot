@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 20:59:03",
-  "toplam_paylasim": 1689,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-18 21:46:46",
+  "toplam_paylasim": 1691,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 21:46:46",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 20:59:03",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-17 23:45:50",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 23:05:08",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "DJI RS 5 | İnce ayar düğmeleri, 2. nesil otomatik aks kilidi, hızlı açılan tripod, Z",
-    "satis": "90,00 TL",
-    "ind": "%100",
-    "eski": "30.336,90 TL",
-    "asin": "B0FLKBCT26",
-    "link": "https://www.amazon.com.tr/dp/B0FLKBCT26?tag=anlikiindirim-21",
+    "title": "Bialetti - Venus: 10 Cups Ocak Üstü Espresso Pişirici - 460ml -…",
+    "satis": "99,00 TL",
+    "ind": "%30",
+    "eski": "3.025,99 TL",
+    "asin": "B07ZL4WWWR",
+    "link": "https://www.amazon.com.tr/dp/B07ZL4WWWR?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 20:59:03"
+    "zaman": "2026-12-18 21:46:46"
   },
   "son_paylasimlar": [
+    {
+      "title": "Bialetti - Venus: 10 Cups Ocak Üstü Espresso Pişirici - 460ml -…",
+      "satis": "99,00 TL",
+      "ind": "%30",
+      "eski": "3.025,99 TL",
+      "asin": "B07ZL4WWWR",
+      "link": "https://www.amazon.com.tr/dp/B07ZL4WWWR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 21:46:46"
+    },
+    {
+      "title": "Topping Audio D90 III DISCRETE DAC, Silver, Balanced Discrete DAC Bluetooth 5.1",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "54.864,90 TL",
+      "asin": "B0DG8HHLR8",
+      "link": "https://www.amazon.com.tr/dp/B0DG8HHLR8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 21:46:46"
+    },
     {
       "title": "DJI RS 5 | İnce ayar düğmeleri, 2. nesil otomatik aks kilidi, hızlı açılan tripod, Z",
       "satis": "90,00 TL",
@@ -445,26 +465,6 @@
       "eski": "1.065,69 TL",
       "asin": "B0DVGBT1SV",
       "link": "https://www.amazon.com.tr/dp/B0DVGBT1SV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 13:49:56"
-    },
-    {
-      "title": "Karaca Hatır Su Hazneli Otomatik Türk Kahve Makinesi Cabbage Green",
-      "satis": "1.999,00 TL",
-      "ind": "%17",
-      "eski": "2.418,99 TL",
-      "asin": "B0FHVW1769",
-      "link": "https://www.amazon.com.tr/dp/B0FHVW1769?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/5190cafCmGL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 13:49:56"
-    },
-    {
-      "title": "Zwilling Vitality Tencere Seti 5 parça | Cam kapak, ergonomik kulplar, dökme kenarı",
-      "satis": "99,00 TL",
-      "ind": "%24",
-      "eski": "14.219,99 TL",
-      "asin": "B01LZUSF8H",
-      "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 13:49:56"
     }
