@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 09:13:01",
-  "toplam_paylasim": 1636,
+  "son_tarama": "2026-12-18 10:26:09",
+  "toplam_paylasim": 1641,
   "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 10:26:09",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 09:13:01",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-17 12:25:30",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 11:32:19",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Peu K300558-005",
-    "satis": "67,00 TL",
-    "ind": "%16",
-    "eski": "5.285,67 TL",
-    "asin": "B0GFGN5LV6",
-    "link": "https://www.amazon.com.tr/dp/B0GFGN5LV6?tag=anlikiindirim-21",
+    "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
+    "satis": "12.620,00 TL",
+    "ind": "%17",
+    "eski": "15.119,91 TL",
+    "asin": "B0D841YSZC",
+    "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 09:13:01"
+    "zaman": "2026-12-18 10:26:09"
   },
   "son_paylasimlar": [
+    {
+      "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
+      "satis": "12.620,00 TL",
+      "ind": "%17",
+      "eski": "15.119,91 TL",
+      "asin": "B0D841YSZC",
+      "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 10:26:09"
+    },
+    {
+      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
+      "satis": "149,00 TL",
+      "ind": "%21",
+      "eski": "189,00 TL",
+      "asin": "B0DX4CWV32",
+      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 10:26:09"
+    },
+    {
+      "title": "Dynamic 1001 Tek Kişilik Çok Fonksiyonlu Ağırlık ve Fitness İstasyonu",
+      "satis": "12.900,00 TL",
+      "ind": "%22",
+      "eski": "16.555,00 TL",
+      "asin": "B0HQDLXTMZ",
+      "link": "https://www.amazon.com.tr/dp/B0HQDLXTMZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 10:26:09"
+    },
+    {
+      "title": "+18 renk/desen",
+      "satis": "1.799,00 TL",
+      "ind": "%25",
+      "eski": "2.389,00 TL",
+      "asin": "B0FZVXJWZH",
+      "link": "https://www.amazon.com.tr/dp/B0FZVXJWZH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 10:26:09"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 42",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GC9LYHH",
+      "link": "https://www.amazon.com.tr/dp/B07GC9LYHH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 10:26:09"
+    },
     {
       "title": "Camper Erkek Peu K300558-005",
       "satis": "67,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HK8BX24T?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 06:07:41"
-    },
-    {
-      "title": "Razer Wolverine V3 Pro - Xbox ve PC için Kablosuz Espor Kumandası (HyperSpeed",
-      "satis": "54,00 TL",
-      "ind": "%99",
-      "eski": "8.450,54 TL",
-      "asin": "B0D7W5L9YY",
-      "link": "https://www.amazon.com.tr/dp/B0D7W5L9YY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 06:07:41"
-    },
-    {
-      "title": "Qbrick System Pro Drawer 1 Toolbox 2.0 Basic RED Takım Çantası",
-      "satis": "82,00 TL",
-      "ind": "%99",
-      "eski": "5.534,82 TL",
-      "asin": "B0DXTRYD46",
-      "link": "https://www.amazon.com.tr/dp/B0DXTRYD46?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 06:07:41"
-    },
-    {
-      "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
-      "satis": "329,00 TL",
-      "ind": "%12",
-      "eski": "375,73 TL",
-      "asin": "B0DFX1XG68",
-      "link": "https://www.amazon.com.tr/dp/B0DFX1XG68?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 05:18:40"
-    },
-    {
-      "title": "Opalescence Beyazlatıcı Diş Macunu, Sensitivity Relief 133 g",
-      "satis": "92,00 TL",
-      "ind": "%28",
-      "eski": "467,92 TL",
-      "asin": "B06XHJ4NMJ",
-      "link": "https://www.amazon.com.tr/dp/B06XHJ4NMJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 05:18:40"
-    },
-    {
-      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
-      "satis": "50,00 TL",
-      "ind": "%34",
-      "eski": "269,50 TL",
-      "asin": "B00E3FQZK2",
-      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 05:18:40"
     }
   ]
 }
