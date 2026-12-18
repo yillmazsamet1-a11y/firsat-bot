@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 15:09:02",
-  "toplam_paylasim": 1667,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-18 16:03:41",
+  "toplam_paylasim": 1675,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 16:03:41",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 15:09:02",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-17 18:12:43",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 17:22:29",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Stanley Cafe To-Go Travel Mug Termos Bardak, Lila, 0.35 Litre",
-    "satis": "1.299,00 TL",
-    "ind": "%23",
-    "eski": "1.679,00 TL",
-    "asin": "B0F32QM9G6",
-    "link": "https://www.amazon.com.tr/dp/B0F32QM9G6?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-18 15:09:02"
+    "title": "Scotch-Brite Classic Ultra, 3'lü Sünger",
+    "satis": "149,00 TL",
+    "ind": "%25",
+    "eski": "198,00 TL",
+    "asin": "B0FCS19R64",
+    "link": "https://www.amazon.com.tr/dp/B0FCS19R64?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71yVqWFdwIL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-18 16:03:41"
   },
   "son_paylasimlar": [
+    {
+      "title": "Scotch-Brite Classic Ultra, 3'lü Sünger",
+      "satis": "149,00 TL",
+      "ind": "%25",
+      "eski": "198,00 TL",
+      "asin": "B0FCS19R64",
+      "link": "https://www.amazon.com.tr/dp/B0FCS19R64?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71yVqWFdwIL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 16:03:41"
+    },
+    {
+      "title": "PAPILLOW Premium Grande Yumuşak ve İnce Otel Yastığı Thin 50x70 | Dört Mevsim",
+      "satis": "1.299,00 TL",
+      "ind": "%25",
+      "eski": "1.740,00 TL",
+      "asin": "B0H7NHCCXS",
+      "link": "https://www.amazon.com.tr/dp/B0H7NHCCXS?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51ZwGIxkuML._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 16:03:41"
+    },
+    {
+      "title": "Bref Power Deluxe Yasemin Kokulu Katı Tuvalet Bloğu 10 Adet İkili Paket",
+      "satis": "90,00 TL",
+      "ind": "%26",
+      "eski": "899,90 TL",
+      "asin": "B0GPDNX8V1",
+      "link": "https://www.amazon.com.tr/dp/B0GPDNX8V1?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71ySVdJFQAL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 16:03:41"
+    },
+    {
+      "title": "Schwarzkopf Men Perfect 70 Koyu Kahve Erkek Saç Boyası 3’Lü Set + Tarak Hediyeli",
+      "satis": "90,00 TL",
+      "ind": "%26",
+      "eski": "579,90 TL",
+      "asin": "B0GPDCFPX5",
+      "link": "https://www.amazon.com.tr/dp/B0GPDCFPX5?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61shbGDp0yL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 16:03:41"
+    },
+    {
+      "title": "Bluefox 2 Adet Silver Duş Filtresi İçin Yedek Kartuş (2)",
+      "satis": "599,00 TL",
+      "ind": "%30",
+      "eski": "859,00 TL",
+      "asin": "B0BFLR9QZX",
+      "link": "https://www.amazon.com.tr/dp/B0BFLR9QZX?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51pBAWFdk7L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 16:03:41"
+    },
+    {
+      "title": "Ravensburger RPB178261 Yetişkin Yapboz, Hatıralar",
+      "satis": "94,00 TL",
+      "ind": "%38",
+      "eski": "24.489,94 TL",
+      "asin": "B01D24PK96",
+      "link": "https://www.amazon.com.tr/dp/B01D24PK96?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/615DSG1JDIL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 16:03:41"
+    },
+    {
+      "title": "Mattel Brick Shop™ Hot Wheels Elite Seri Audi S | 10 yaş ve üzeri",
+      "satis": "51,00 TL",
+      "ind": "%98",
+      "eski": "2.865,51 TL",
+      "asin": "B0G3PB62W9",
+      "link": "https://www.amazon.com.tr/dp/B0G3PB62W9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81jk2axFZPL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 16:03:41"
+    },
+    {
+      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
+      "satis": "99,00 TL",
+      "ind": "%100",
+      "eski": "22.832,99 TL",
+      "asin": "B0GCZGMSDT",
+      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 16:03:41"
+    },
     {
       "title": "Stanley Cafe To-Go Travel Mug Termos Bardak, Lila, 0.35 Litre",
       "satis": "1.299,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H5KZLG8X?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 11:23:28"
-    },
-    {
-      "title": "Hifiman Edition XV | Kulak Üstü/Over-Ear, Full-Size, Açık Tasarımlı (Open-Back)",
-      "satis": "90,00 TL",
-      "ind": "%22",
-      "eski": "30.999,90 TL",
-      "asin": "B0FM2CKWKM",
-      "link": "https://www.amazon.com.tr/dp/B0FM2CKWKM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 11:23:28"
-    },
-    {
-      "title": "Biofeline Kediler İçin Plus B Damla 50ml ve Tüy Dökülmesini Engelleyici Biotinli Tüy",
-      "satis": "216,00 TL",
-      "ind": "%25",
-      "eski": "289,00 TL",
-      "asin": "B0DPB767N9",
-      "link": "https://www.amazon.com.tr/dp/B0DPB767N9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61XgEhFLeoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 11:23:28"
-    },
-    {
-      "title": "UBPet C10 Pro Kameralı Akıllı Kedi Tuvaleti – Entegre HD Kameralı, Otomatik",
-      "satis": "28.299,00 TL",
-      "ind": "%29",
-      "eski": "39.999,00 TL",
-      "asin": "B0D9C2L5XR",
-      "link": "https://www.amazon.com.tr/dp/B0D9C2L5XR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 11:23:28"
-    },
-    {
-      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 45",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "4.999,50 TL",
-      "asin": "B08379KPH3",
-      "link": "https://www.amazon.com.tr/dp/B08379KPH3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 11:23:28"
-    },
-    {
-      "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
-      "satis": "12.620,00 TL",
-      "ind": "%17",
-      "eski": "15.119,91 TL",
-      "asin": "B0D841YSZC",
-      "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 10:26:09"
-    },
-    {
-      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
-      "satis": "149,00 TL",
-      "ind": "%21",
-      "eski": "189,00 TL",
-      "asin": "B0DX4CWV32",
-      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 10:26:09"
-    },
-    {
-      "title": "Dynamic 1001 Tek Kişilik Çok Fonksiyonlu Ağırlık ve Fitness İstasyonu",
-      "satis": "12.900,00 TL",
-      "ind": "%22",
-      "eski": "16.555,00 TL",
-      "asin": "B0HQDLXTMZ",
-      "link": "https://www.amazon.com.tr/dp/B0HQDLXTMZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 10:26:09"
-    },
-    {
-      "title": "+18 renk/desen",
-      "satis": "1.799,00 TL",
-      "ind": "%25",
-      "eski": "2.389,00 TL",
-      "asin": "B0FZVXJWZH",
-      "link": "https://www.amazon.com.tr/dp/B0FZVXJWZH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 10:26:09"
     }
   ]
 }
