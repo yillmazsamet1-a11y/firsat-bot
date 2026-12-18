@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 18:26:22",
-  "toplam_paylasim": 1684,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-18 19:10:11",
+  "toplam_paylasim": 1686,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 19:10:11",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 18:26:22",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-17 20:57:17",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 20:19:06",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre - Purple Umbra",
+    "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre - Yeşil (Shale)",
     "satis": "1.299,00 TL",
-    "ind": "%23",
-    "eski": "1.695,00 TL",
-    "asin": "B0HCCR882S",
-    "link": "https://www.amazon.com.tr/dp/B0HCCR882S?tag=anlikiindirim-21",
+    "ind": "%24",
+    "eski": "1.699,00 TL",
+    "asin": "B0F32SS1D2",
+    "link": "https://www.amazon.com.tr/dp/B0F32SS1D2?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-18 18:26:22"
+    "zaman": "2026-12-18 19:10:11"
   },
   "son_paylasimlar": [
+    {
+      "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre - Yeşil (Shale)",
+      "satis": "1.299,00 TL",
+      "ind": "%24",
+      "eski": "1.699,00 TL",
+      "asin": "B0F32SS1D2",
+      "link": "https://www.amazon.com.tr/dp/B0F32SS1D2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 19:10:11"
+    },
+    {
+      "title": "Fillikutum Yılbaşı Çam Ağacı 250 cm 1600 Dal Demir Ayak Demir Gövde Premium Dal",
+      "satis": "9.499,00 TL",
+      "ind": "%27",
+      "eski": "12.999,00 TL",
+      "asin": "B0DDKPZ9J6",
+      "link": "https://www.amazon.com.tr/dp/B0DDKPZ9J6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/813vXM0ylXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 19:10:11"
+    },
     {
       "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre - Purple Umbra",
       "satis": "1.299,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07GBZWZNK?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 13:49:56"
-    },
-    {
-      "title": "Ikarao Yetişkinler ve Çocuklar İçin Taşınabilir Karaoke Makinesi, Dahili Şarkı",
-      "satis": "14.999,00 TL",
-      "ind": "%17",
-      "eski": "17.999,00 TL",
-      "asin": "B0DHPN1DMJ",
-      "link": "https://www.amazon.com.tr/dp/B0DHPN1DMJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 13:05:28"
-    },
-    {
-      "title": "Meaco Dry Arete One 20l Nem Alma Cihazı",
-      "satis": "99,00 TL",
-      "ind": "%20",
-      "eski": "22.399,99 TL",
-      "asin": "B093TK2M7F",
-      "link": "https://www.amazon.com.tr/dp/B093TK2M7F?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 13:05:28"
     }
   ]
 }
