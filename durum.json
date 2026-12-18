@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 05:18:40",
-  "toplam_paylasim": 1609,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-18 06:07:41",
+  "toplam_paylasim": 1615,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 06:07:41",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 05:18:40",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-17 08:04:16",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 07:14:56",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
-    "satis": "329,00 TL",
-    "ind": "%12",
-    "eski": "375,73 TL",
-    "asin": "B0DFX1XG68",
-    "link": "https://www.amazon.com.tr/dp/B0DFX1XG68?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-18 05:18:40"
+    "title": "TePe Supreme Diş Fırçası, Yumuşak, Karışık Renkler, 1 Adet | İki seviyeli kıllarla",
+    "satis": "340,00 TL",
+    "ind": "%20",
+    "eski": "425,00 TL",
+    "asin": "B09RMXG7LJ",
+    "link": "https://www.amazon.com.tr/dp/B09RMXG7LJ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61uZEB1xFTL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-18 06:07:41"
   },
   "son_paylasimlar": [
+    {
+      "title": "TePe Supreme Diş Fırçası, Yumuşak, Karışık Renkler, 1 Adet | İki seviyeli kıllarla",
+      "satis": "340,00 TL",
+      "ind": "%20",
+      "eski": "425,00 TL",
+      "asin": "B09RMXG7LJ",
+      "link": "https://www.amazon.com.tr/dp/B09RMXG7LJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61uZEB1xFTL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 06:07:41"
+    },
+    {
+      "title": "Moonlife Marista 6 Kapak Tek Çekmeceli Kahve Köşesi Beyaz",
+      "satis": "6.475,00 TL",
+      "ind": "%30",
+      "eski": "9.250,00 TL",
+      "asin": "B0GWMK9KH8",
+      "link": "https://www.amazon.com.tr/dp/B0GWMK9KH8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 06:07:41"
+    },
+    {
+      "title": "BY COMEOR Erkek Düz Paça Rahat Kesim Eşofman Altı Premium Kumaş",
+      "satis": "380,00 TL",
+      "ind": "%41",
+      "eski": "641,99 TL",
+      "asin": "B0D9Y9H58Q",
+      "link": "https://www.amazon.com.tr/dp/B0D9Y9H58Q?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61sTPURbLbL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-18 06:07:41"
+    },
+    {
+      "title": "Biscoff Karamelize Bisküvi 125 g 12 Adet",
+      "satis": "95,00 TL",
+      "ind": "%91",
+      "eski": "1.049,95 TL",
+      "asin": "B0HK8BX24T",
+      "link": "https://www.amazon.com.tr/dp/B0HK8BX24T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 06:07:41"
+    },
+    {
+      "title": "Razer Wolverine V3 Pro - Xbox ve PC için Kablosuz Espor Kumandası (HyperSpeed",
+      "satis": "54,00 TL",
+      "ind": "%99",
+      "eski": "8.450,54 TL",
+      "asin": "B0D7W5L9YY",
+      "link": "https://www.amazon.com.tr/dp/B0D7W5L9YY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 06:07:41"
+    },
+    {
+      "title": "Qbrick System Pro Drawer 1 Toolbox 2.0 Basic RED Takım Çantası",
+      "satis": "82,00 TL",
+      "ind": "%99",
+      "eski": "5.534,82 TL",
+      "asin": "B0DXTRYD46",
+      "link": "https://www.amazon.com.tr/dp/B0DXTRYD46?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 06:07:41"
+    },
     {
       "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super Hızlı Şarj GaN Pro Isı",
       "satis": "329,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HRVH75WK?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71ILd7rDTGL._AC_SR480,440_.jpg",
       "zaman": "2026-12-18 00:24:00"
-    },
-    {
-      "title": "Stanley Fast Flow Su Termos, 7.50 L, Haki",
-      "satis": "3.799,00 TL",
-      "ind": "%15",
-      "eski": "4.455,00 TL",
-      "asin": "B0F5WVNVVS",
-      "link": "https://www.amazon.com.tr/dp/B0F5WVNVVS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 00:24:00"
-    },
-    {
-      "title": "Julius Meinl Jubilaeum 500 g Çekirdek Kahve",
-      "satis": "55,00 TL",
-      "ind": "%16",
-      "eski": "623,55 TL",
-      "asin": "B003WVNGAA",
-      "link": "https://www.amazon.com.tr/dp/B003WVNGAA?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 00:24:00"
-    },
-    {
-      "title": "Sage SCG600 The Dose Control™ Pro Kahve Öğütücü | Konik Çapak Kahve Öğütücü, 60",
-      "satis": "24.998,00 TL",
-      "ind": "%26",
-      "eski": "33.999,00 TL",
-      "asin": "B00VVHHPGS",
-      "link": "https://www.amazon.com.tr/dp/B00VVHHPGS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 00:24:00"
-    },
-    {
-      "title": "MSI 34 MAG 342CQR E2 Gaming Monitör, UWQHD, 21:9, Curve 1500R, VA, 180Hz 1ms",
-      "satis": "14.199,00 TL",
-      "ind": "%26",
-      "eski": "19.225,20 TL",
-      "asin": "B0DJQRN7WF",
-      "link": "https://www.amazon.com.tr/dp/B0DJQRN7WF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 00:24:00"
-    },
-    {
-      "title": "Fellas Çikolata Kaplı HighPro+ Protein Bar (50 g) Karma Kutu (3 x 3)",
-      "satis": "95,00 TL",
-      "ind": "%88",
-      "eski": "799,95 TL",
-      "asin": "B0HBCJVW6M",
-      "link": "https://www.amazon.com.tr/dp/B0HBCJVW6M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 00:24:00"
-    },
-    {
-      "title": "Eti Burçak Tam Buğday Unlu Bisküvi 131 g x 24 Adet",
-      "satis": "60,00 TL",
-      "ind": "%15",
-      "eski": "507,60 TL",
-      "asin": "B092W8FNJK",
-      "link": "https://www.amazon.com.tr/dp/B092W8FNJK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 23:45:50"
     }
   ]
 }
