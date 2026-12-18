@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 02:49:12",
-  "toplam_paylasim": 1597,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-18 03:23:05",
+  "toplam_paylasim": 1602,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 03:23:05",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 02:49:12",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-17 05:44:46",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 04:57:10",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
-    "satis": "169,00 TL",
-    "ind": "%11",
-    "eski": "189,00 TL",
-    "asin": "B0F914W6K6",
-    "link": "https://www.amazon.com.tr/dp/B0F914W6K6?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71WvoEcmCRL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-18 02:49:12"
+    "title": "URUCHI iPhone 11 Pro/X/Xs İle Uyumlu PREMIUM Hizalama Apa…",
+    "satis": "203,00 TL",
+    "ind": "%12",
+    "eski": "229,90 TL",
+    "asin": "B0CK16DCMS",
+    "link": "https://www.amazon.com.tr/dp/B0CK16DCMS?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-18 03:23:05"
   },
   "son_paylasimlar": [
+    {
+      "title": "URUCHI iPhone 11 Pro/X/Xs İle Uyumlu PREMIUM Hizalama Apa…",
+      "satis": "203,00 TL",
+      "ind": "%12",
+      "eski": "229,90 TL",
+      "asin": "B0CK16DCMS",
+      "link": "https://www.amazon.com.tr/dp/B0CK16DCMS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 03:23:05"
+    },
+    {
+      "title": "Lian Li Lancool 216 Mid-Tower Kasa - Yüksek Soğutma Performanslı, Hava Akışı Odaklı",
+      "satis": "6.999,00 TL",
+      "ind": "%13",
+      "eski": "7.999,00 TL",
+      "asin": "B0BN3TTBKM",
+      "link": "https://www.amazon.com.tr/dp/B0BN3TTBKM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 03:23:05"
+    },
+    {
+      "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Siyah",
+      "satis": "17.999,00 TL",
+      "ind": "%14",
+      "eski": "20.999,00 TL",
+      "asin": "B0HRVHQCWV",
+      "link": "https://www.amazon.com.tr/dp/B0HRVHQCWV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 03:23:05"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz HERITAGE (Bej, 3'lü Set)",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "3.719,92 TL",
+      "asin": "B0HS314KSV",
+      "link": "https://www.amazon.com.tr/dp/B0HS314KSV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 03:23:05"
+    },
+    {
+      "title": "Pril Elde Yıkama Sıvı Bulaşık Deterjanı Elma Kokulu 4 kg (3.87L) Soğuk Suda Etkili",
+      "satis": "90,00 TL",
+      "ind": "%65",
+      "eski": "253,90 TL",
+      "asin": "B07KCXQT9V",
+      "link": "https://www.amazon.com.tr/dp/B07KCXQT9V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 03:23:05"
+    },
     {
       "title": "KingMa Metal Kancalı Havalandırma Destekli Araç içi Telefon Tutucu",
       "satis": "169,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07S5PH3H9?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-17 22:28:32"
-    },
-    {
-      "title": "Prima Premium Care Külot Bez Ultra Fırsat Paketi 7 Numara 60 Adet Bebek Bezi",
-      "satis": "1.299,00 TL",
-      "ind": "%14",
-      "eski": "1.504,50 TL",
-      "asin": "B0HGM5HJTY",
-      "link": "https://www.amazon.com.tr/dp/B0HGM5HJTY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 21:42:19"
-    },
-    {
-      "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
-      "satis": "93,00 TL",
-      "ind": "%19",
-      "eski": "272,93 TL",
-      "asin": "B0177IQTXO",
-      "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 20:57:17"
-    },
-    {
-      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
-      "satis": "4.399,00 TL",
-      "ind": "%37",
-      "eski": "6.999,00 TL",
-      "asin": "B0DDKST7YV",
-      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-17 20:57:17"
-    },
-    {
-      "title": "Bosch 42 Parça Hassas Vidalama Ucu Seti",
-      "satis": "629,00 TL",
-      "ind": "%26",
-      "eski": "852,06 TL",
-      "asin": "B083DMG513",
-      "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 20:19:06"
-    },
-    {
-      "title": "Julius Meinl President Blend Öğütülmüş Filtre Kahve, 220 Gram x 8 Adet",
-      "satis": "55,00 TL",
-      "ind": "%26",
-      "eski": "2.203,55 TL",
-      "asin": "B00N3VWV46",
-      "link": "https://www.amazon.com.tr/dp/B00N3VWV46?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-17 20:19:06"
     }
   ]
 }
