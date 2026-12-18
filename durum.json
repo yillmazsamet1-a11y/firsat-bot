@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-18 06:07:41",
-  "toplam_paylasim": 1615,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-18 06:55:24",
+  "toplam_paylasim": 1620,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-18 06:55:24",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-18 06:07:41",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-17 08:48:31",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-17 08:04:16",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "TePe Supreme Diş Fırçası, Yumuşak, Karışık Renkler, 1 Adet | İki seviyeli kıllarla",
-    "satis": "340,00 TL",
-    "ind": "%20",
-    "eski": "425,00 TL",
-    "asin": "B09RMXG7LJ",
-    "link": "https://www.amazon.com.tr/dp/B09RMXG7LJ?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61uZEB1xFTL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-18 06:07:41"
+    "title": "Camper Kadın Pix K201949-001",
+    "satis": "89,00 TL",
+    "ind": "%19",
+    "eski": "4.661,89 TL",
+    "asin": "B0GFG9XZVF",
+    "link": "https://www.amazon.com.tr/dp/B0GFG9XZVF?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-18 06:55:24"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Kadın Pix K201949-001",
+      "satis": "89,00 TL",
+      "ind": "%19",
+      "eski": "4.661,89 TL",
+      "asin": "B0GFG9XZVF",
+      "link": "https://www.amazon.com.tr/dp/B0GFG9XZVF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 06:55:24"
+    },
+    {
+      "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
+      "satis": "269,00 TL",
+      "ind": "%20",
+      "eski": "334,95 TL",
+      "asin": "B0177IQTXO",
+      "link": "https://www.amazon.com.tr/dp/B0177IQTXO?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 06:55:24"
+    },
+    {
+      "title": "Logitech G G305 LIGHTSPEED Kablosuz Oyuncu Mouse, 12.000 DPI HERO Sensör, 6",
+      "satis": "1.270,00 TL",
+      "ind": "%79",
+      "eski": "1.299,00 TL",
+      "asin": "B07CGPZ3ZQ",
+      "link": "https://www.amazon.com.tr/dp/B07CGPZ3ZQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 06:55:24"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B0741ZWDSF",
+      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 06:55:24"
+    },
+    {
+      "title": "U.S. Polo Assn. Büyük Boy Kumaş Valiz Siyah 26050",
+      "satis": "99,00 TL",
+      "ind": "%98",
+      "eski": "4.627,99 TL",
+      "asin": "B0HN53W6C2",
+      "link": "https://www.amazon.com.tr/dp/B0HN53W6C2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-18 06:55:24"
+    },
     {
       "title": "TePe Supreme Diş Fırçası, Yumuşak, Karışık Renkler, 1 Adet | İki seviyeli kıllarla",
       "satis": "340,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FWD5LGXD?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71O1Sbv-UDL._AC_SR480,440_.jpg",
       "zaman": "2026-12-18 02:13:56"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-049",
-      "satis": "67,00 TL",
-      "ind": "%15",
-      "eski": "7.473,67 TL",
-      "asin": "B0GFG8ZX8X",
-      "link": "https://www.amazon.com.tr/dp/B0GFG8ZX8X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 01:39:50"
-    },
-    {
-      "title": "adidas Response Runner 2 Erkek Spor Ayakkabı",
-      "satis": "94,00 TL",
-      "ind": "%36",
-      "eski": "1.873,94 TL",
-      "asin": "B0FW46Y6Y5",
-      "link": "https://www.amazon.com.tr/dp/B0FW46Y6Y5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 01:39:50"
-    },
-    {
-      "title": "Hifiman Arya Organic | Kulak Üstü/Over Ear Full-Size Open-Back/Arkası Açık Planar",
-      "satis": "90,00 TL",
-      "ind": "%41",
-      "eski": "49.999,90 TL",
-      "asin": "B0C5RFXMM5",
-      "link": "https://www.amazon.com.tr/dp/B0C5RFXMM5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 01:39:50"
-    },
-    {
-      "title": "GIGABYTE ANAKART AMD AM5 ATX X870 GAMING WF6",
-      "satis": "82,00 TL",
-      "ind": "%99",
-      "eski": "11.229,82 TL",
-      "asin": "B0DJ9HF8VQ",
-      "link": "https://www.amazon.com.tr/dp/B0DJ9HF8VQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 01:39:50"
-    },
-    {
-      "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
-      "satis": "17.999,00 TL",
-      "ind": "%14",
-      "eski": "20.999,00 TL",
-      "asin": "B0HRVH75WK",
-      "link": "https://www.amazon.com.tr/dp/B0HRVH75WK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71ILd7rDTGL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 00:24:00"
     }
   ]
 }
