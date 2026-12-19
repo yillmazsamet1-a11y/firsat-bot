@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 03:23:11",
-  "toplam_paylasim": 1719,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-19 04:30:22",
+  "toplam_paylasim": 1723,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 04:30:22",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 03:23:11",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-18 06:55:24",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 06:07:41",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
-    "satis": "10.999,00 TL",
-    "ind": "%18",
-    "eski": "13.487,69 TL",
-    "asin": "B09CD393H7",
-    "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
+    "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisibl…",
+    "satis": "95,00 TL",
+    "ind": "%46",
+    "eski": "99,95 TL",
+    "asin": "B07MFQZXQQ",
+    "link": "https://www.amazon.com.tr/dp/B07MFQZXQQ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 03:23:11"
+    "zaman": "2026-12-19 04:30:22"
   },
   "son_paylasimlar": [
+    {
+      "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisibl…",
+      "satis": "95,00 TL",
+      "ind": "%46",
+      "eski": "99,95 TL",
+      "asin": "B07MFQZXQQ",
+      "link": "https://www.amazon.com.tr/dp/B07MFQZXQQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 04:30:22"
+    },
+    {
+      "title": "MATSU Pillow Saç ve Vücut Misti Beyaz Misk & Soft Çiçeksi Notalar Dingin ve Saf",
+      "satis": "270,00 TL",
+      "ind": "%47",
+      "eski": "513,00 TL",
+      "asin": "B0GPQKKV5Y",
+      "link": "https://www.amazon.com.tr/dp/B0GPQKKV5Y?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41JgCn7KCmL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 04:30:22"
+    },
+    {
+      "title": "ROX Wood Çift Mengeneli Hobi Marangoz Tezgahı 190 cm (153ROX0112)",
+      "satis": "21.499,00 TL",
+      "ind": "%56",
+      "eski": "49.383,00 TL",
+      "asin": "B0F31RQX5W",
+      "link": "https://www.amazon.com.tr/dp/B0F31RQX5W?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 04:30:22"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 45",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GC1G7GK",
+      "link": "https://www.amazon.com.tr/dp/B07GC1G7GK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 04:30:22"
+    },
     {
       "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
       "satis": "10.999,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 23:13:39"
-    },
-    {
-      "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
-      "satis": "999,00 TL",
-      "ind": "%22",
-      "eski": "1.288,00 TL",
-      "asin": "B0HS4MTQGZ",
-      "link": "https://www.amazon.com.tr/dp/B0HS4MTQGZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 22:31:11"
-    },
-    {
-      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
-      "satis": "145,00 TL",
-      "ind": "%24",
-      "eski": "189,90 TL",
-      "asin": "B0CDHGZZ9P",
-      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 22:31:11"
-    },
-    {
-      "title": "Bialetti - Venus: 10 Cups Ocak Üstü Espresso Pişirici - 460ml -…",
-      "satis": "99,00 TL",
-      "ind": "%30",
-      "eski": "3.025,99 TL",
-      "asin": "B07ZL4WWWR",
-      "link": "https://www.amazon.com.tr/dp/B07ZL4WWWR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 21:46:46"
-    },
-    {
-      "title": "Topping Audio D90 III DISCRETE DAC, Silver, Balanced Discrete DAC Bluetooth 5.1",
-      "satis": "90,00 TL",
-      "ind": "%100",
-      "eski": "54.864,90 TL",
-      "asin": "B0DG8HHLR8",
-      "link": "https://www.amazon.com.tr/dp/B0DG8HHLR8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 21:46:46"
     }
   ]
 }
