@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-19 14:04:28",
-  "toplam_paylasim": 1784,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-19 14:38:22",
+  "toplam_paylasim": 1787,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-19 14:04:28",
-      "mesaj": "Gönderim hatası (B07GCM294K): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 14:38:22",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 14:04:28",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -155,24 +155,49 @@
       "zaman": "2026-12-18 19:10:11",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 18:26:22",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
-    "satis": "11.999,00 TL",
-    "ind": "%13",
-    "eski": "13.749,00 TL",
-    "asin": "B0DXFDZ8QY",
-    "link": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-19 14:04:28"
+    "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
+    "satis": "203,00 TL",
+    "ind": "%12",
+    "eski": "229,90 TL",
+    "asin": "B0CTGN8J5L",
+    "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-19 14:38:22"
   },
   "son_paylasimlar": [
+    {
+      "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
+      "satis": "203,00 TL",
+      "ind": "%12",
+      "eski": "229,90 TL",
+      "asin": "B0CTGN8J5L",
+      "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 14:38:22"
+    },
+    {
+      "title": "Zwilling Vitality Tencere Seti 5 parça | Cam kapak, ergonomik kulplar, dökme kenarı",
+      "satis": "99,00 TL",
+      "ind": "%24",
+      "eski": "14.219,99 TL",
+      "asin": "B01LZUSF8H",
+      "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 14:38:22"
+    },
+    {
+      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "1.999,00 TL",
+      "asin": "B0FND2524R",
+      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 14:38:22"
+    },
     {
       "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
       "satis": "11.999,00 TL",
@@ -442,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HMX1JF2G?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 10:19:15"
-    },
-    {
-      "title": "The North Face Erkek Hedgehog Gore-tex Yürüyüş Ayakkabıları, 44.5 EU",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "8.657,90 TL",
-      "asin": "B0DST1658X",
-      "link": "https://www.amazon.com.tr/dp/B0DST1658X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 10:19:15"
-    },
-    {
-      "title": "Bialetti - Manuel Kahve Değirmeni - Paslanmaz Çelik - Mat Siyah",
-      "satis": "99,00 TL",
-      "ind": "%22",
-      "eski": "4.075,99 TL",
-      "asin": "B0CJNHT3WY",
-      "link": "https://www.amazon.com.tr/dp/B0CJNHT3WY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 09:19:24"
-    },
-    {
-      "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
-      "satis": "265,00 TL",
-      "ind": "%22",
-      "eski": "338,92 TL",
-      "asin": "B0HNT9YNRM",
-      "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 09:19:24"
     }
   ]
 }
