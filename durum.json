@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 20:12:36",
-  "toplam_paylasim": 1810,
-  "paylasilan_adet": 0,
-  "bulunan_link": 0,
-  "durum": "uyari",
+  "son_tarama": "2026-12-19 20:44:48",
+  "toplam_paylasim": 1815,
+  "paylasilan_adet": 5,
+  "bulunan_link": 15,
+  "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 20:44:48",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 20:12:36",
       "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-19 01:42:55",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 01:07:48",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Pro Plan Original Tavuklu Kuru Yavru Kedi Maması 10 kg",
-    "satis": "3.276,00 TL",
-    "ind": "%10",
-    "eski": "3.641,00 TL",
-    "asin": "B07KFJLKZ4",
-    "link": "https://www.amazon.com.tr/dp/B07KFJLKZ4?tag=anlikiindirim-21",
+    "title": "DJI Romo S Robot Süpürge, Paspas Fonksiyonu, 25.000 Pa Emme Gücü, Drone Seviyesinde",
+    "satis": "37.999,00 TL",
+    "ind": "%13",
+    "eski": "43.589,00 TL",
+    "asin": "B0FPRJLLNB",
+    "link": "https://www.amazon.com.tr/dp/B0FPRJLLNB?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 19:37:07"
+    "zaman": "2026-12-19 20:44:48"
   },
   "son_paylasimlar": [
+    {
+      "title": "DJI Romo S Robot Süpürge, Paspas Fonksiyonu, 25.000 Pa Emme Gücü, Drone Seviyesinde",
+      "satis": "37.999,00 TL",
+      "ind": "%13",
+      "eski": "43.589,00 TL",
+      "asin": "B0FPRJLLNB",
+      "link": "https://www.amazon.com.tr/dp/B0FPRJLLNB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 20:44:48"
+    },
+    {
+      "title": "SCHONER® 22KW Taşınabilir Elektrikli Araç Şarj İstasyonu Wi-Fi/Bluetooth Smart 5.5",
+      "satis": "19.999,00 TL",
+      "ind": "%13",
+      "eski": "22.999,00 TL",
+      "asin": "B0F45PZH5P",
+      "link": "https://www.amazon.com.tr/dp/B0F45PZH5P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 20:44:48"
+    },
+    {
+      "title": "UBPet C10 Pro Kameralı Akıllı Kedi Tuvaleti – Entegre HD Kameralı, Otomatik",
+      "satis": "28.299,00 TL",
+      "ind": "%29",
+      "eski": "39.999,00 TL",
+      "asin": "B0D9C2L5XR",
+      "link": "https://www.amazon.com.tr/dp/B0D9C2L5XR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 20:44:48"
+    },
+    {
+      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
+      "satis": "4.399,00 TL",
+      "ind": "%37",
+      "eski": "6.999,00 TL",
+      "asin": "B0DDKST7YV",
+      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 20:44:48"
+    },
+    {
+      "title": "Roomba Plus 515 Combo Robot Süpürge ve Paspas Beyaz",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "27.869,90 TL",
+      "asin": "B0GXWW96HL",
+      "link": "https://www.amazon.com.tr/dp/B0GXWW96HL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 20:44:48"
+    },
     {
       "title": "Pro Plan Original Tavuklu Kuru Yavru Kedi Maması 10 kg",
       "satis": "3.276,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 14:38:22"
-    },
-    {
-      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
-      "satis": "1.499,00 TL",
-      "ind": "%25",
-      "eski": "1.999,00 TL",
-      "asin": "B0FND2524R",
-      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 14:38:22"
-    },
-    {
-      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
-      "satis": "11.999,00 TL",
-      "ind": "%13",
-      "eski": "13.749,00 TL",
-      "asin": "B0DXFDZ8QY",
-      "link": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 14:04:28"
-    },
-    {
-      "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Siyah",
-      "satis": "17.999,00 TL",
-      "ind": "%14",
-      "eski": "20.999,00 TL",
-      "asin": "B0HRVHQCWV",
-      "link": "https://www.amazon.com.tr/dp/B0HRVHQCWV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 14:04:28"
-    },
-    {
-      "title": "AOC Agon Pro AG276QZD2-27 inç QHD OLED Monitör, 240 Hz, 0,03 ms GtG, FreeSync",
-      "satis": "22.299,00 TL",
-      "ind": "%27",
-      "eski": "30.589,05 TL",
-      "asin": "B0D966ZJGR",
-      "link": "https://www.amazon.com.tr/dp/B0D966ZJGR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 14:04:28"
-    },
-    {
-      "title": "GROHE Get Eviye Bataryası |360˚ Dönüş Açısı | Krom | 30361000",
-      "satis": "16.020,00 TL",
-      "ind": "%55",
-      "eski": "35.240,99 TL",
-      "asin": "B07DLFXX7C",
-      "link": "https://www.amazon.com.tr/dp/B07DLFXX7C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 14:04:28"
     }
   ]
 }
