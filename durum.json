@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 09:19:24",
-  "toplam_paylasim": 1756,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-19 10:19:15",
+  "toplam_paylasim": 1762,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 10:19:15",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 09:19:24",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-18 13:49:56",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 13:05:28",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bialetti - Manuel Kahve Değirmeni - Paslanmaz Çelik - Mat Siyah",
-    "satis": "99,00 TL",
-    "ind": "%22",
-    "eski": "4.075,99 TL",
-    "asin": "B0CJNHT3WY",
-    "link": "https://www.amazon.com.tr/dp/B0CJNHT3WY?tag=anlikiindirim-21",
+    "title": "Camper Erkek Brutus Ayakkabı Kahverengi 43 EU",
+    "satis": "55,00 TL",
+    "ind": "%21",
+    "eski": "4.949,55 TL",
+    "asin": "B0FH7CC76T",
+    "link": "https://www.amazon.com.tr/dp/B0FH7CC76T?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 09:19:24"
+    "zaman": "2026-12-19 10:19:15"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Brutus Ayakkabı Kahverengi 43 EU",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "4.949,55 TL",
+      "asin": "B0FH7CC76T",
+      "link": "https://www.amazon.com.tr/dp/B0FH7CC76T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 10:19:15"
+    },
+    {
+      "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
+      "satis": "81,00 TL",
+      "ind": "%23",
+      "eski": "308,81 TL",
+      "asin": "B0C2D3XZNB",
+      "link": "https://www.amazon.com.tr/dp/B0C2D3XZNB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 10:19:15"
+    },
+    {
+      "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Kavrulmuş, Yumuşak İçim",
+      "satis": "275,00 TL",
+      "ind": "%28",
+      "eski": "379,95 TL",
+      "asin": "B009PIIP82",
+      "link": "https://www.amazon.com.tr/dp/B009PIIP82?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 10:19:15"
+    },
+    {
+      "title": "L’Oréal Paris Elseve Hydra [Hyaluronic] 72 Saat Nem ile Dolgunlaştıran Maske 300ml",
+      "satis": "90,00 TL",
+      "ind": "%57",
+      "eski": "209,90 TL",
+      "asin": "B0BC9ZQJLV",
+      "link": "https://www.amazon.com.tr/dp/B0BC9ZQJLV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 10:19:15"
+    },
+    {
+      "title": "SALOMON X ULTRA 360 Erkek Outdoor Ayakkabısı L45395000 Pembe",
+      "satis": "96,00 TL",
+      "ind": "%98",
+      "eski": "5.410,96 TL",
+      "asin": "B0HMX1JF2G",
+      "link": "https://www.amazon.com.tr/dp/B0HMX1JF2G?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 10:19:15"
+    },
+    {
+      "title": "The North Face Erkek Hedgehog Gore-tex Yürüyüş Ayakkabıları, 44.5 EU",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "8.657,90 TL",
+      "asin": "B0DST1658X",
+      "link": "https://www.amazon.com.tr/dp/B0DST1658X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 10:19:15"
+    },
     {
       "title": "Bialetti - Manuel Kahve Değirmeni - Paslanmaz Çelik - Mat Siyah",
       "satis": "99,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GHS891XH?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 06:42:39"
-    },
-    {
-      "title": "Logitech Flip Folio iPad Pro 11 inç (M4), iPad Air 11 inç (M2 ve M3), iPad Air (5.",
-      "satis": "6.169,00 TL",
-      "ind": "%20",
-      "eski": "7.699,00 TL",
-      "asin": "B0G538HRZH",
-      "link": "https://www.amazon.com.tr/dp/B0G538HRZH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 06:42:39"
-    },
-    {
-      "title": "Adidas TERREX HIKSTER LT Erkek Outdoor Ayakkabısı KJ3089 Krem",
-      "satis": "72,00 TL",
-      "ind": "%25",
-      "eski": "3.016,72 TL",
-      "asin": "B0HQTRM8BD",
-      "link": "https://www.amazon.com.tr/dp/B0HQTRM8BD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 06:00:55"
-    },
-    {
-      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Siyah-015, 42 EU",
-      "satis": "50,00 TL",
-      "ind": "%32",
-      "eski": "5.499,50 TL",
-      "asin": "B005A0A0PK",
-      "link": "https://www.amazon.com.tr/dp/B005A0A0PK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 06:00:55"
-    },
-    {
-      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
-      "satis": "50,00 TL",
-      "ind": "%34",
-      "eski": "269,50 TL",
-      "asin": "B00E3FQZK2",
-      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 06:00:55"
-    },
-    {
-      "title": "Razer Huntsman V3 Pro Tenkeyless 8KHz - PC mekanik oyun klavyesi - 8KHz HyperPolling",
-      "satis": "9.999,00 TL",
-      "ind": "%39",
-      "eski": "16.479,33 TL",
-      "asin": "B0FPM8K8MV",
-      "link": "https://www.amazon.com.tr/dp/B0FPM8K8MV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 06:00:55"
-    },
-    {
-      "title": "DJI Mic Mini 2 Verici, Kablosuz Yaka Mikrofonu, Bluetooth, Kamera ve Akıllı Telefon",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.517,99 TL",
-      "asin": "B0G39G7TC6",
-      "link": "https://www.amazon.com.tr/dp/B0G39G7TC6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 06:00:55"
     }
   ]
 }
