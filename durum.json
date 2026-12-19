@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 02:49:21",
-  "toplam_paylasim": 1718,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-19 03:23:11",
+  "toplam_paylasim": 1719,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 03:23:11",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 02:49:21",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-18 06:07:41",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 05:18:40",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "HI-LEVEL 128GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
-    "satis": "1.160,00 TL",
-    "ind": "%11",
-    "eski": "1.298,00 TL",
-    "asin": "B08F713HJQ",
-    "link": "https://www.amazon.com.tr/dp/B08F713HJQ?tag=anlikiindirim-21",
+    "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
+    "satis": "10.999,00 TL",
+    "ind": "%18",
+    "eski": "13.487,69 TL",
+    "asin": "B09CD393H7",
+    "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 02:49:21"
+    "zaman": "2026-12-19 03:23:11"
   },
   "son_paylasimlar": [
+    {
+      "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
+      "satis": "10.999,00 TL",
+      "ind": "%18",
+      "eski": "13.487,69 TL",
+      "asin": "B09CD393H7",
+      "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 03:23:11"
+    },
     {
       "title": "HI-LEVEL 128GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
       "satis": "1.160,00 TL",
@@ -457,16 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DG8HHLR8?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 21:46:46"
-    },
-    {
-      "title": "DJI RS 5 | İnce ayar düğmeleri, 2. nesil otomatik aks kilidi, hızlı açılan tripod, Z",
-      "satis": "90,00 TL",
-      "ind": "%100",
-      "eski": "30.336,90 TL",
-      "asin": "B0FLKBCT26",
-      "link": "https://www.amazon.com.tr/dp/B0FLKBCT26?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 20:59:03"
     }
   ]
 }
