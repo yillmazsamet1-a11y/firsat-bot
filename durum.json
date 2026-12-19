@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 17:51:28",
-  "toplam_paylasim": 1805,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-19 18:23:40",
+  "toplam_paylasim": 1807,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 18:23:40",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 17:51:28",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-18 23:13:39",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 22:31:11",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "L'Oréal Professionnel Paris Serie Expert Absolut Repair Yıpranmış Saçlar Için",
-    "satis": "632,00 TL",
+    "title": "HUAWEI MatePad Air 12\"PaperMatte Tablet, 12+256GB,Bulut Mavisi + Klavye | 10100mAh",
+    "satis": "41.999,00 TL",
     "ind": "%11",
-    "eski": "711,67 TL",
-    "asin": "B094DHJ3X3",
-    "link": "https://www.amazon.com.tr/dp/B094DHJ3X3?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-19 17:51:28"
+    "eski": "46.999,00 TL",
+    "asin": "B0HJV5HVKL",
+    "link": "https://www.amazon.com.tr/dp/B0HJV5HVKL?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/716ISPqfpfL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-19 18:23:40"
   },
   "son_paylasimlar": [
+    {
+      "title": "HUAWEI MatePad Air 12\"PaperMatte Tablet, 12+256GB,Bulut Mavisi + Klavye | 10100mAh",
+      "satis": "41.999,00 TL",
+      "ind": "%11",
+      "eski": "46.999,00 TL",
+      "asin": "B0HJV5HVKL",
+      "link": "https://www.amazon.com.tr/dp/B0HJV5HVKL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/716ISPqfpfL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 18:23:40"
+    },
+    {
+      "title": "Bosch L-BOXX Contractor Set 3",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "14.480,90 TL",
+      "asin": "B0G65G51TX",
+      "link": "https://www.amazon.com.tr/dp/B0G65G51TX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 18:23:40"
+    },
     {
       "title": "L'Oréal Professionnel Paris Serie Expert Absolut Repair Yıpranmış Saçlar Için",
       "satis": "632,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HGM5HJTY?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 13:31:37"
-    },
-    {
-      "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
-      "satis": "21.500,00 TL",
-      "ind": "%20",
-      "eski": "26.999,99 TL",
-      "asin": "B0D2Q8DF1M",
-      "link": "https://www.amazon.com.tr/dp/B0D2Q8DF1M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 13:31:37"
-    },
-    {
-      "title": "Camper Erkek Brutus K300560-001",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "7.299,50 TL",
-      "asin": "B0GFGGGRYP",
-      "link": "https://www.amazon.com.tr/dp/B0GFGGGRYP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 12:57:07"
     }
   ]
 }
