@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 18:23:40",
-  "toplam_paylasim": 1807,
+  "son_tarama": "2026-12-19 18:58:24",
+  "toplam_paylasim": 1809,
   "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 18:58:24",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 18:23:40",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-18 23:55:25",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 23:13:39",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "HUAWEI MatePad Air 12\"PaperMatte Tablet, 12+256GB,Bulut Mavisi + Klavye | 10100mAh",
-    "satis": "41.999,00 TL",
+    "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
+    "satis": "3.199,00 TL",
     "ind": "%11",
-    "eski": "46.999,00 TL",
-    "asin": "B0HJV5HVKL",
-    "link": "https://www.amazon.com.tr/dp/B0HJV5HVKL?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/716ISPqfpfL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-19 18:23:40"
+    "eski": "3.607,24 TL",
+    "asin": "B0CBPLVVTC",
+    "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-19 18:58:24"
   },
   "son_paylasimlar": [
+    {
+      "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
+      "satis": "3.199,00 TL",
+      "ind": "%11",
+      "eski": "3.607,24 TL",
+      "asin": "B0CBPLVVTC",
+      "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 18:58:24"
+    },
+    {
+      "title": "Casio CDP-S160RD Taşınabilir Dijital Piyano (Kırmızı)",
+      "satis": "20.589,00 TL",
+      "ind": "%17",
+      "eski": "24.729,80 TL",
+      "asin": "B09VSM6X6L",
+      "link": "https://www.amazon.com.tr/dp/B09VSM6X6L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 18:58:24"
+    },
     {
       "title": "HUAWEI MatePad Air 12\"PaperMatte Tablet, 12+256GB,Bulut Mavisi + Klavye | 10100mAh",
       "satis": "41.999,00 TL",
@@ -445,26 +465,6 @@
       "eski": "24.599,00 TL",
       "asin": "B0HPW2N7GV",
       "link": "https://www.amazon.com.tr/dp/B0HPW2N7GV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 13:31:37"
-    },
-    {
-      "title": "Tefal EverSharp Pro 5 parçalı bıçak seti, kendinden bilenen bı…",
-      "satis": "5.499,00 TL",
-      "ind": "%13",
-      "eski": "6.289,00 TL",
-      "asin": "B0G1YRK4G7",
-      "link": "https://www.amazon.com.tr/dp/B0G1YRK4G7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 13:31:37"
-    },
-    {
-      "title": "Prima Premium Care Külot Bez Ultra Fırsat Paketi 7 Numara 60 Adet Bebek Bezi",
-      "satis": "1.299,00 TL",
-      "ind": "%14",
-      "eski": "1.504,50 TL",
-      "asin": "B0HGM5HJTY",
-      "link": "https://www.amazon.com.tr/dp/B0HGM5HJTY?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 13:31:37"
     }
