@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 15:12:04",
-  "toplam_paylasim": 1791,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-19 16:01:42",
+  "toplam_paylasim": 1794,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 16:01:42",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 15:12:04",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-18 20:24:23",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 19:50:19",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Kadın Ada K201586-025",
-    "satis": "55,00 TL",
+    "title": "ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Ed. Gelişmiş Oyun Grafik Kartı | Nvidia",
+    "satis": "34.599,00 TL",
     "ind": "%14",
-    "eski": "5.174,55 TL",
-    "asin": "B0GFG1DR5P",
-    "link": "https://www.amazon.com.tr/dp/B0GFG1DR5P?tag=anlikiindirim-21",
+    "eski": "39.999,00 TL",
+    "asin": "B0H7S9GBBV",
+    "link": "https://www.amazon.com.tr/dp/B0H7S9GBBV?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 15:12:04"
+    "zaman": "2026-12-19 16:01:42"
   },
   "son_paylasimlar": [
+    {
+      "title": "ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Ed. Gelişmiş Oyun Grafik Kartı | Nvidia",
+      "satis": "34.599,00 TL",
+      "ind": "%14",
+      "eski": "39.999,00 TL",
+      "asin": "B0H7S9GBBV",
+      "link": "https://www.amazon.com.tr/dp/B0H7S9GBBV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 16:01:42"
+    },
+    {
+      "title": "STANLEY The IceFlow™ Twist & Flip16oz Termos Su Şişesi 0.47 Litre - Lila | Paslanmaz",
+      "satis": "1.299,00 TL",
+      "ind": "%32",
+      "eski": "1.899,00 TL",
+      "asin": "B0FM8PWLXT",
+      "link": "https://www.amazon.com.tr/dp/B0FM8PWLXT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 16:01:42"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 42",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GC9LYHH",
+      "link": "https://www.amazon.com.tr/dp/B07GC9LYHH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 16:01:42"
+    },
     {
       "title": "Camper Kadın Ada K201586-025",
       "satis": "55,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FXVV3KS4?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51-w3qVbuPL._AC_SR480,440_.jpg",
       "zaman": "2026-12-19 11:02:19"
-    },
-    {
-      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
-      "satis": "1.999,00 TL",
-      "ind": "%26",
-      "eski": "2.699,00 TL",
-      "asin": "B0D1TRFJL2",
-      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 11:02:19"
-    },
-    {
-      "title": "Matsu Professional Matsu Bonding Maske, 350 ml",
-      "satis": "298,00 TL",
-      "ind": "%72",
-      "eski": "1.049,90 TL",
-      "asin": "B0CVNF2QK3",
-      "link": "https://www.amazon.com.tr/dp/B0CVNF2QK3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 11:02:19"
-    },
-    {
-      "title": "Camper Erkek Brutus Ayakkabı Kahverengi 43 EU",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "4.949,55 TL",
-      "asin": "B0FH7CC76T",
-      "link": "https://www.amazon.com.tr/dp/B0FH7CC76T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 10:19:15"
     }
   ]
 }
