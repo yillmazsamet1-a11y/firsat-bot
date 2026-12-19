@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-19 13:31:37",
-  "toplam_paylasim": 1780,
+  "son_tarama": "2026-12-19 14:04:28",
+  "toplam_paylasim": 1784,
   "paylasilan_adet": 4,
   "bulunan_link": 15,
-  "durum": "ok",
-  "hatalar": [],
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-19 14:04:28",
+      "mesaj": "Gönderim hatası (B07GCM294K): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 14:04:28",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 13:31:37",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +160,59 @@
       "zaman": "2026-12-18 18:26:22",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 17:45:20",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
-    "satis": "21.699,00 TL",
-    "ind": "%12",
-    "eski": "24.599,00 TL",
-    "asin": "B0HPW2N7GV",
-    "link": "https://www.amazon.com.tr/dp/B0HPW2N7GV?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-19 13:31:37"
+    "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
+    "satis": "11.999,00 TL",
+    "ind": "%13",
+    "eski": "13.749,00 TL",
+    "asin": "B0DXFDZ8QY",
+    "link": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-19 14:04:28"
   },
   "son_paylasimlar": [
+    {
+      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
+      "satis": "11.999,00 TL",
+      "ind": "%13",
+      "eski": "13.749,00 TL",
+      "asin": "B0DXFDZ8QY",
+      "link": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 14:04:28"
+    },
+    {
+      "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Siyah",
+      "satis": "17.999,00 TL",
+      "ind": "%14",
+      "eski": "20.999,00 TL",
+      "asin": "B0HRVHQCWV",
+      "link": "https://www.amazon.com.tr/dp/B0HRVHQCWV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 14:04:28"
+    },
+    {
+      "title": "AOC Agon Pro AG276QZD2-27 inç QHD OLED Monitör, 240 Hz, 0,03 ms GtG, FreeSync",
+      "satis": "22.299,00 TL",
+      "ind": "%27",
+      "eski": "30.589,05 TL",
+      "asin": "B0D966ZJGR",
+      "link": "https://www.amazon.com.tr/dp/B0D966ZJGR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 14:04:28"
+    },
+    {
+      "title": "GROHE Get Eviye Bataryası |360˚ Dönüş Açısı | Krom | 30361000",
+      "satis": "16.020,00 TL",
+      "ind": "%55",
+      "eski": "35.240,99 TL",
+      "asin": "B07DLFXX7C",
+      "link": "https://www.amazon.com.tr/dp/B07DLFXX7C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 14:04:28"
+    },
     {
       "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
       "satis": "21.699,00 TL",
@@ -427,46 +472,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
       "zaman": "2026-12-19 09:19:24"
-    },
-    {
-      "title": "ZWILLING Fresh & Save Cube Vakumlu Saklama Kabı 3M, 21 Santimetre, Şeffaf Akdeniz",
-      "satis": "99,00 TL",
-      "ind": "%25",
-      "eski": "1.421,99 TL",
-      "asin": "B0FF4P66TS",
-      "link": "https://www.amazon.com.tr/dp/B0FF4P66TS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 09:19:24"
-    },
-    {
-      "title": "USR CBP Serisi Bumper Plakalar (10 Kg - Yeşil)",
-      "satis": "93,00 TL",
-      "ind": "%30",
-      "eski": "3.142,93 TL",
-      "asin": "B0DJFM4VR6",
-      "link": "https://www.amazon.com.tr/dp/B0DJFM4VR6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 09:19:24"
-    },
-    {
-      "title": "Deep Hydrating Nem Maskesi 350 ml | Kuru Saçlar & Anti-Frizz",
-      "satis": "298,00 TL",
-      "ind": "%53",
-      "eski": "629,90 TL",
-      "asin": "B0CVNGJZKB",
-      "link": "https://www.amazon.com.tr/dp/B0CVNGJZKB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 09:19:24"
-    },
-    {
-      "title": "Celenes By Sweden Somon DNA PDRN Onarıcı & Yenileyici Cica Yüz Kremi, 50 ml",
-      "satis": "251,00 TL",
-      "ind": "%18",
-      "eski": "307,34 TL",
-      "asin": "B0GRGFRTJ9",
-      "link": "https://www.amazon.com.tr/dp/B0GRGFRTJ9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51HLNQGb2VL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 08:42:34"
     }
   ]
 }
