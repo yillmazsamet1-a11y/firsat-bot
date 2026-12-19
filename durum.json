@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 23:03:33",
-  "toplam_paylasim": 1824,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-19 23:39:45",
+  "toplam_paylasim": 1829,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 23:39:45",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 23:03:33",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-19 05:17:33",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 04:30:22",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Peu K300285-049",
-    "satis": "67,00 TL",
-    "ind": "%15",
-    "eski": "7.473,67 TL",
-    "asin": "B0GFG8ZX8X",
-    "link": "https://www.amazon.com.tr/dp/B0GFG8ZX8X?tag=anlikiindirim-21",
+    "title": "UBPET C20 Akıllı Kedi Tuvaleti, Mobil Uygulama Kontrollü, Otomatik Temizleme, Çift",
+    "satis": "24.499,00 TL",
+    "ind": "%30",
+    "eski": "34.999,00 TL",
+    "asin": "B0D4VD4BF1",
+    "link": "https://www.amazon.com.tr/dp/B0D4VD4BF1?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 23:03:33"
+    "zaman": "2026-12-19 23:39:45"
   },
   "son_paylasimlar": [
+    {
+      "title": "UBPET C20 Akıllı Kedi Tuvaleti, Mobil Uygulama Kontrollü, Otomatik Temizleme, Çift",
+      "satis": "24.499,00 TL",
+      "ind": "%30",
+      "eski": "34.999,00 TL",
+      "asin": "B0D4VD4BF1",
+      "link": "https://www.amazon.com.tr/dp/B0D4VD4BF1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 23:39:45"
+    },
+    {
+      "title": "V-Fit by Assist Destek Kemerli Eğimli Titreşimli Koşu ve Yürüyüş Bandı 110 kg",
+      "satis": "12.900,00 TL",
+      "ind": "%35",
+      "eski": "19.900,00 TL",
+      "asin": "B0HRFV13KP",
+      "link": "https://www.amazon.com.tr/dp/B0HRFV13KP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 23:39:45"
+    },
+    {
+      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
+      "satis": "90,00 TL",
+      "ind": "%80",
+      "eski": "445,90 TL",
+      "asin": "B0H6VLP7YS",
+      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 23:39:45"
+    },
+    {
+      "title": "Bosch Professional GSA 1300 PCE Panter Testere (1.300 W, Ahşapta kesme derinliği",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "9.831,90 TL",
+      "asin": "B00531AOZM",
+      "link": "https://www.amazon.com.tr/dp/B00531AOZM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 23:39:45"
+    },
+    {
+      "title": "CAMPER Erkek Neuman Ayakkabı,Koyu Kahverengi, 43",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B0837BFSQP",
+      "link": "https://www.amazon.com.tr/dp/B0837BFSQP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 23:39:45"
+    },
     {
       "title": "Camper Erkek Peu K300285-049",
       "satis": "67,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CRTYZG5C?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 17:14:33"
-    },
-    {
-      "title": "Camper Erkek Alo K101137-002",
-      "satis": "55,00 TL",
-      "ind": "%68",
-      "eski": "5.849,55 TL",
-      "asin": "B0GFG267XB",
-      "link": "https://www.amazon.com.tr/dp/B0GFG267XB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 17:14:33"
-    },
-    {
-      "title": "Shure SM7dB Dynamic Vocal Microphone w/Built-In Preamp for Streaming, Podcast, &",
-      "satis": "36.999,00 TL",
-      "ind": "%26",
-      "eski": "50.150,00 TL",
-      "asin": "B0CCSVYWMH",
-      "link": "https://www.amazon.com.tr/dp/B0CCSVYWMH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 16:42:21"
-    },
-    {
-      "title": "Philips Hue HDMI Sync Box 8K, 4 HDMI Bağlantısı, Akıllı Aydınlatma, Gen2 | 10 Hue",
-      "satis": "17.916,00 TL",
-      "ind": "%28",
-      "eski": "24.999,00 TL",
-      "asin": "B0DGQSY3ZT",
-      "link": "https://www.amazon.com.tr/dp/B0DGQSY3ZT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 16:42:21"
-    },
-    {
-      "title": "KIOXIA TransMemory U301 32GB USB Bellek – USB 3.2 Gen 1, Beyaz",
-      "satis": "199,00 TL",
-      "ind": "%50",
-      "eski": "398,48 TL",
-      "asin": "B088PCYBBJ",
-      "link": "https://www.amazon.com.tr/dp/B088PCYBBJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 16:42:21"
-    },
-    {
-      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
-      "satis": "99,00 TL",
-      "ind": "%100",
-      "eski": "22.832,99 TL",
-      "asin": "B0GCZGMSDT",
-      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 16:42:21"
     }
   ]
 }
