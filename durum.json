@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 08:42:34",
-  "toplam_paylasim": 1751,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-19 09:19:24",
+  "toplam_paylasim": 1756,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 09:19:24",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 08:42:34",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-18 13:05:28",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 12:16:01",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Celenes By Sweden Somon DNA PDRN Onarıcı & Yenileyici Cica Yüz Kremi, 50 ml",
-    "satis": "251,00 TL",
-    "ind": "%18",
-    "eski": "307,34 TL",
-    "asin": "B0GRGFRTJ9",
-    "link": "https://www.amazon.com.tr/dp/B0GRGFRTJ9?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51HLNQGb2VL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-19 08:42:34"
+    "title": "Bialetti - Manuel Kahve Değirmeni - Paslanmaz Çelik - Mat Siyah",
+    "satis": "99,00 TL",
+    "ind": "%22",
+    "eski": "4.075,99 TL",
+    "asin": "B0CJNHT3WY",
+    "link": "https://www.amazon.com.tr/dp/B0CJNHT3WY?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-19 09:19:24"
   },
   "son_paylasimlar": [
+    {
+      "title": "Bialetti - Manuel Kahve Değirmeni - Paslanmaz Çelik - Mat Siyah",
+      "satis": "99,00 TL",
+      "ind": "%22",
+      "eski": "4.075,99 TL",
+      "asin": "B0CJNHT3WY",
+      "link": "https://www.amazon.com.tr/dp/B0CJNHT3WY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 09:19:24"
+    },
+    {
+      "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
+      "satis": "265,00 TL",
+      "ind": "%22",
+      "eski": "338,92 TL",
+      "asin": "B0HNT9YNRM",
+      "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 09:19:24"
+    },
+    {
+      "title": "ZWILLING Fresh & Save Cube Vakumlu Saklama Kabı 3M, 21 Santimetre, Şeffaf Akdeniz",
+      "satis": "99,00 TL",
+      "ind": "%25",
+      "eski": "1.421,99 TL",
+      "asin": "B0FF4P66TS",
+      "link": "https://www.amazon.com.tr/dp/B0FF4P66TS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 09:19:24"
+    },
+    {
+      "title": "USR CBP Serisi Bumper Plakalar (10 Kg - Yeşil)",
+      "satis": "93,00 TL",
+      "ind": "%30",
+      "eski": "3.142,93 TL",
+      "asin": "B0DJFM4VR6",
+      "link": "https://www.amazon.com.tr/dp/B0DJFM4VR6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 09:19:24"
+    },
+    {
+      "title": "Deep Hydrating Nem Maskesi 350 ml | Kuru Saçlar & Anti-Frizz",
+      "satis": "298,00 TL",
+      "ind": "%53",
+      "eski": "629,90 TL",
+      "asin": "B0CVNGJZKB",
+      "link": "https://www.amazon.com.tr/dp/B0CVNGJZKB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 09:19:24"
+    },
     {
       "title": "Celenes By Sweden Somon DNA PDRN Onarıcı & Yenileyici Cica Yüz Kremi, 50 ml",
       "satis": "251,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0G39G7TC6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 06:00:55"
-    },
-    {
-      "title": "The North Face M Verto Alpine Gore-Tex Trekking Ayakkabısı, 44 EU, NF0A83NDMN81",
-      "satis": "75,00 TL",
-      "ind": "%99",
-      "eski": "9.835,75 TL",
-      "asin": "B0CX5BCRD5",
-      "link": "https://www.amazon.com.tr/dp/B0CX5BCRD5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 06:00:55"
-    },
-    {
-      "title": "Salomon Xt-6 Gore-Tex Erkek Outdoor Ayakkabısı L47975000 Bej",
-      "satis": "92,00 TL",
-      "ind": "%99",
-      "eski": "11.249,92 TL",
-      "asin": "B0FS1QBXJ2",
-      "link": "https://www.amazon.com.tr/dp/B0FS1QBXJ2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 06:00:55"
-    },
-    {
-      "title": "adidas Response Runner 2 Erkek Spor Ayakkabı",
-      "satis": "94,00 TL",
-      "ind": "%36",
-      "eski": "1.873,94 TL",
-      "asin": "B0FW46Y6Y5",
-      "link": "https://www.amazon.com.tr/dp/B0FW46Y6Y5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 05:17:33"
-    },
-    {
-      "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisibl…",
-      "satis": "95,00 TL",
-      "ind": "%46",
-      "eski": "99,95 TL",
-      "asin": "B07MFQZXQQ",
-      "link": "https://www.amazon.com.tr/dp/B07MFQZXQQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 04:30:22"
-    },
-    {
-      "title": "MATSU Pillow Saç ve Vücut Misti Beyaz Misk & Soft Çiçeksi Notalar Dingin ve Saf",
-      "satis": "270,00 TL",
-      "ind": "%47",
-      "eski": "513,00 TL",
-      "asin": "B0GPQKKV5Y",
-      "link": "https://www.amazon.com.tr/dp/B0GPQKKV5Y?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41JgCn7KCmL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 04:30:22"
     }
   ]
 }
