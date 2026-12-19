@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 04:30:22",
-  "toplam_paylasim": 1723,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-19 05:17:33",
+  "toplam_paylasim": 1724,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 05:17:33",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 04:30:22",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-18 07:43:52",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 06:55:24",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisibl…",
-    "satis": "95,00 TL",
-    "ind": "%46",
-    "eski": "99,95 TL",
-    "asin": "B07MFQZXQQ",
-    "link": "https://www.amazon.com.tr/dp/B07MFQZXQQ?tag=anlikiindirim-21",
+    "title": "adidas Response Runner 2 Erkek Spor Ayakkabı",
+    "satis": "94,00 TL",
+    "ind": "%36",
+    "eski": "1.873,94 TL",
+    "asin": "B0FW46Y6Y5",
+    "link": "https://www.amazon.com.tr/dp/B0FW46Y6Y5?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 04:30:22"
+    "zaman": "2026-12-19 05:17:33"
   },
   "son_paylasimlar": [
+    {
+      "title": "adidas Response Runner 2 Erkek Spor Ayakkabı",
+      "satis": "94,00 TL",
+      "ind": "%36",
+      "eski": "1.873,94 TL",
+      "asin": "B0FW46Y6Y5",
+      "link": "https://www.amazon.com.tr/dp/B0FW46Y6Y5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 05:17:33"
+    },
     {
       "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisibl…",
       "satis": "95,00 TL",
@@ -456,16 +466,6 @@
       "asin": "B00ZVV1K9I",
       "link": "https://www.amazon.com.tr/dp/B00ZVV1K9I?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51eN-f53svL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 23:13:39"
-    },
-    {
-      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "445,90 TL",
-      "asin": "B0H6VLP7YS",
-      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-18 23:13:39"
     }
   ]
