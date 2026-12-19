@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 05:17:33",
-  "toplam_paylasim": 1724,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-19 06:00:55",
+  "toplam_paylasim": 1731,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 06:00:55",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 05:17:33",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-18 08:27:21",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 07:43:52",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "adidas Response Runner 2 Erkek Spor Ayakkabı",
-    "satis": "94,00 TL",
-    "ind": "%36",
-    "eski": "1.873,94 TL",
-    "asin": "B0FW46Y6Y5",
-    "link": "https://www.amazon.com.tr/dp/B0FW46Y6Y5?tag=anlikiindirim-21",
+    "title": "Adidas TERREX HIKSTER LT Erkek Outdoor Ayakkabısı KJ3089 Krem",
+    "satis": "72,00 TL",
+    "ind": "%25",
+    "eski": "3.016,72 TL",
+    "asin": "B0HQTRM8BD",
+    "link": "https://www.amazon.com.tr/dp/B0HQTRM8BD?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 05:17:33"
+    "zaman": "2026-12-19 06:00:55"
   },
   "son_paylasimlar": [
+    {
+      "title": "Adidas TERREX HIKSTER LT Erkek Outdoor Ayakkabısı KJ3089 Krem",
+      "satis": "72,00 TL",
+      "ind": "%25",
+      "eski": "3.016,72 TL",
+      "asin": "B0HQTRM8BD",
+      "link": "https://www.amazon.com.tr/dp/B0HQTRM8BD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 06:00:55"
+    },
+    {
+      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Siyah-015, 42 EU",
+      "satis": "50,00 TL",
+      "ind": "%32",
+      "eski": "5.499,50 TL",
+      "asin": "B005A0A0PK",
+      "link": "https://www.amazon.com.tr/dp/B005A0A0PK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 06:00:55"
+    },
+    {
+      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
+      "satis": "50,00 TL",
+      "ind": "%34",
+      "eski": "269,50 TL",
+      "asin": "B00E3FQZK2",
+      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 06:00:55"
+    },
+    {
+      "title": "Razer Huntsman V3 Pro Tenkeyless 8KHz - PC mekanik oyun klavyesi - 8KHz HyperPolling",
+      "satis": "9.999,00 TL",
+      "ind": "%39",
+      "eski": "16.479,33 TL",
+      "asin": "B0FPM8K8MV",
+      "link": "https://www.amazon.com.tr/dp/B0FPM8K8MV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 06:00:55"
+    },
+    {
+      "title": "DJI Mic Mini 2 Verici, Kablosuz Yaka Mikrofonu, Bluetooth, Kamera ve Akıllı Telefon",
+      "satis": "99,00 TL",
+      "ind": "%96",
+      "eski": "2.517,99 TL",
+      "asin": "B0G39G7TC6",
+      "link": "https://www.amazon.com.tr/dp/B0G39G7TC6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 06:00:55"
+    },
+    {
+      "title": "The North Face M Verto Alpine Gore-Tex Trekking Ayakkabısı, 44 EU, NF0A83NDMN81",
+      "satis": "75,00 TL",
+      "ind": "%99",
+      "eski": "9.835,75 TL",
+      "asin": "B0CX5BCRD5",
+      "link": "https://www.amazon.com.tr/dp/B0CX5BCRD5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 06:00:55"
+    },
+    {
+      "title": "Salomon Xt-6 Gore-Tex Erkek Outdoor Ayakkabısı L47975000 Bej",
+      "satis": "92,00 TL",
+      "ind": "%99",
+      "eski": "11.249,92 TL",
+      "asin": "B0FS1QBXJ2",
+      "link": "https://www.amazon.com.tr/dp/B0FS1QBXJ2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 06:00:55"
+    },
     {
       "title": "adidas Response Runner 2 Erkek Spor Ayakkabı",
       "satis": "94,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DG6WTRYT?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-18 23:55:25"
-    },
-    {
-      "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
-      "satis": "3.239,00 TL",
-      "ind": "%10",
-      "eski": "3.599,00 TL",
-      "asin": "B0F2NC69KK",
-      "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 23:55:25"
-    },
-    {
-      "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
-      "satis": "679,00 TL",
-      "ind": "%12",
-      "eski": "769,00 TL",
-      "asin": "B0GYT1XV3M",
-      "link": "https://www.amazon.com.tr/dp/B0GYT1XV3M?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81JiaB7APbL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 23:55:25"
-    },
-    {
-      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
-      "satis": "39.999,00 TL",
-      "ind": "%17",
-      "eski": "47.989,00 TL",
-      "asin": "B0HCYVGLS3",
-      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 23:55:25"
-    },
-    {
-      "title": "GKE 18V-20 Solo Aküsüz | Yük başına 350 kesime kadar, 18 cm'ye kadar keser, kömürsüz",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "8.774,90 TL",
-      "asin": "B0FHHTQ1PY",
-      "link": "https://www.amazon.com.tr/dp/B0FHHTQ1PY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51xq+s6Ql-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 23:55:25"
-    },
-    {
-      "title": "XPG ADATA Lancer Blade 16GB DDR5 6000MHz RAM – CL48, Düşük Profil, Siyah",
-      "satis": "54,00 TL",
-      "ind": "%100",
-      "eski": "14.957,54 TL",
-      "asin": "B0CN8X6FZ9",
-      "link": "https://www.amazon.com.tr/dp/B0CN8X6FZ9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 23:55:25"
-    },
-    {
-      "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
-      "satis": "58,00 TL",
-      "ind": "%25",
-      "eski": "1.278,58 TL",
-      "asin": "B088M22GFC",
-      "link": "https://www.amazon.com.tr/dp/B088M22GFC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 23:13:39"
-    },
-    {
-      "title": "WMF Non-Stick Fry Tava Seti, Üç Parça",
-      "satis": "6.999,00 TL",
-      "ind": "%30",
-      "eski": "9.999,00 TL",
-      "asin": "B00ZVV1K9I",
-      "link": "https://www.amazon.com.tr/dp/B00ZVV1K9I?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51eN-f53svL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-18 23:13:39"
     }
   ]
 }
