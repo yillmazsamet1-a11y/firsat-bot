@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 23:39:45",
-  "toplam_paylasim": 1829,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-20 00:11:56",
+  "toplam_paylasim": 1835,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 00:11:56",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 23:39:45",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-19 06:00:55",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 05:17:33",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "UBPET C20 Akıllı Kedi Tuvaleti, Mobil Uygulama Kontrollü, Otomatik Temizleme, Çift",
-    "satis": "24.499,00 TL",
-    "ind": "%30",
-    "eski": "34.999,00 TL",
-    "asin": "B0D4VD4BF1",
-    "link": "https://www.amazon.com.tr/dp/B0D4VD4BF1?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-19 23:39:45"
+    "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
+    "satis": "27.999,00 TL",
+    "ind": "%10",
+    "eski": "30.999,00 TL",
+    "asin": "B0HR615LFB",
+    "link": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-20 00:11:56"
   },
   "son_paylasimlar": [
+    {
+      "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
+      "satis": "27.999,00 TL",
+      "ind": "%10",
+      "eski": "30.999,00 TL",
+      "asin": "B0HR615LFB",
+      "link": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 00:11:56"
+    },
+    {
+      "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
+      "satis": "3.239,00 TL",
+      "ind": "%10",
+      "eski": "3.599,00 TL",
+      "asin": "B0F2NC69KK",
+      "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 00:11:56"
+    },
+    {
+      "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
+      "satis": "679,00 TL",
+      "ind": "%12",
+      "eski": "769,00 TL",
+      "asin": "B0GYT1XV3M",
+      "link": "https://www.amazon.com.tr/dp/B0GYT1XV3M?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81JiaB7APbL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 00:11:56"
+    },
+    {
+      "title": "Karaca Emsan Icequeen 18 Parça 6 Kişilik Yemek Takımı",
+      "satis": "1.999,00 TL",
+      "ind": "%16",
+      "eski": "2.366,09 TL",
+      "asin": "B0GSX955QJ",
+      "link": "https://www.amazon.com.tr/dp/B0GSX955QJ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/719NlJWKZVL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 00:11:56"
+    },
+    {
+      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
+      "satis": "39.999,00 TL",
+      "ind": "%17",
+      "eski": "47.989,00 TL",
+      "asin": "B0HCYVGLS3",
+      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 00:11:56"
+    },
+    {
+      "title": "+10 renk/desen",
+      "satis": "1.899,00 TL",
+      "ind": "%30",
+      "eski": "2.699,00 TL",
+      "asin": "B0G2YZSWZC",
+      "link": "https://www.amazon.com.tr/dp/B0G2YZSWZC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 00:11:56"
+    },
     {
       "title": "UBPET C20 Akıllı Kedi Tuvaleti, Mobil Uygulama Kontrollü, Otomatik Temizleme, Çift",
       "satis": "24.499,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0G65G51TX?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 18:23:40"
-    },
-    {
-      "title": "L'Oréal Professionnel Paris Serie Expert Absolut Repair Yıpranmış Saçlar Için",
-      "satis": "632,00 TL",
-      "ind": "%11",
-      "eski": "711,67 TL",
-      "asin": "B094DHJ3X3",
-      "link": "https://www.amazon.com.tr/dp/B094DHJ3X3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 17:51:28"
-    },
-    {
-      "title": "Asus ROG STRIX X870E-E GAMING WIFI AMD X870E Soket AM5 DDR5 8400+(OC) MHz ATX Gaming",
-      "satis": "27.388,00 TL",
-      "ind": "%13",
-      "eski": "31.319,00 TL",
-      "asin": "B0DGQ7NHT2",
-      "link": "https://www.amazon.com.tr/dp/B0DGQ7NHT2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 17:51:28"
-    },
-    {
-      "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
-      "satis": "14.999,00 TL",
-      "ind": "%15",
-      "eski": "17.722,42 TL",
-      "asin": "B0GQC1WRNV",
-      "link": "https://www.amazon.com.tr/dp/B0GQC1WRNV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 17:51:28"
-    },
-    {
-      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 43",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "4.999,50 TL",
-      "asin": "B0837BN6JF",
-      "link": "https://www.amazon.com.tr/dp/B0837BN6JF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 17:51:28"
-    },
-    {
-      "title": "SMA Optipro 2 Devam Sütü (6-12 Ay, 800 g x 3 Adet)",
-      "satis": "2.394,00 TL",
-      "ind": "%11",
-      "eski": "2.700,00 TL",
-      "asin": "B09RG3D3V4",
-      "link": "https://www.amazon.com.tr/dp/B09RG3D3V4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 17:14:33"
-    },
-    {
-      "title": "Soundcore R50i NC Kulak İçi Bluetooth Kulaklık, Gürültü Engelleme, Güçlü Bas, 45",
-      "satis": "1.759,00 TL",
-      "ind": "%11",
-      "eski": "1.979,00 TL",
-      "asin": "B0CRTYZG5C",
-      "link": "https://www.amazon.com.tr/dp/B0CRTYZG5C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 17:14:33"
     }
   ]
 }
