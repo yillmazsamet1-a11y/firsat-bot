@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 00:11:56",
-  "toplam_paylasim": 1835,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-20 00:46:34",
+  "toplam_paylasim": 1838,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 00:46:34",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 00:11:56",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-19 06:42:39",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 06:00:55",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
-    "satis": "27.999,00 TL",
-    "ind": "%10",
-    "eski": "30.999,00 TL",
-    "asin": "B0HR615LFB",
-    "link": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-20 00:11:56"
+    "title": "RELOOP RP-7000 MK2 BLACK",
+    "satis": "90,00 TL",
+    "ind": "%11",
+    "eski": "43.999,90 TL",
+    "asin": "B076S7TKX3",
+    "link": "https://www.amazon.com.tr/dp/B076S7TKX3?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-20 00:46:34"
   },
   "son_paylasimlar": [
+    {
+      "title": "RELOOP RP-7000 MK2 BLACK",
+      "satis": "90,00 TL",
+      "ind": "%11",
+      "eski": "43.999,90 TL",
+      "asin": "B076S7TKX3",
+      "link": "https://www.amazon.com.tr/dp/B076S7TKX3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 00:46:34"
+    },
+    {
+      "title": "+10 renk/desen",
+      "satis": "89,00 TL",
+      "ind": "%42",
+      "eski": "1.565,89 TL",
+      "asin": "B0FZVJ9KW8",
+      "link": "https://www.amazon.com.tr/dp/B0FZVJ9KW8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 00:46:34"
+    },
+    {
+      "title": "CAMPER Erkek Neuman Ayakkabı,Koyu Kahverengi, 42",
+      "satis": "55,00 TL",
+      "ind": "%55",
+      "eski": "4.499,55 TL",
+      "asin": "B0837B7FFD",
+      "link": "https://www.amazon.com.tr/dp/B0837B7FFD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 00:46:34"
+    },
     {
       "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
       "satis": "27.999,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 18:58:24"
-    },
-    {
-      "title": "Casio CDP-S160RD Taşınabilir Dijital Piyano (Kırmızı)",
-      "satis": "20.589,00 TL",
-      "ind": "%17",
-      "eski": "24.729,80 TL",
-      "asin": "B09VSM6X6L",
-      "link": "https://www.amazon.com.tr/dp/B09VSM6X6L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 18:58:24"
-    },
-    {
-      "title": "HUAWEI MatePad Air 12\"PaperMatte Tablet, 12+256GB,Bulut Mavisi + Klavye | 10100mAh",
-      "satis": "41.999,00 TL",
-      "ind": "%11",
-      "eski": "46.999,00 TL",
-      "asin": "B0HJV5HVKL",
-      "link": "https://www.amazon.com.tr/dp/B0HJV5HVKL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/716ISPqfpfL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 18:23:40"
-    },
-    {
-      "title": "Bosch L-BOXX Contractor Set 3",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "14.480,90 TL",
-      "asin": "B0G65G51TX",
-      "link": "https://www.amazon.com.tr/dp/B0G65G51TX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 18:23:40"
     }
   ]
 }
