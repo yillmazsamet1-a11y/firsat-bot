@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 02:14:27",
-  "toplam_paylasim": 1845,
+  "son_tarama": "2026-12-20 02:45:28",
+  "toplam_paylasim": 1847,
   "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 02:45:28",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 02:14:27",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-19 09:19:24",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 08:42:34",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-    "satis": "575,00 TL",
-    "ind": "%13",
-    "eski": "659,00 TL",
-    "asin": "B0CGLZM9TK",
-    "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-20 02:14:27"
+    "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, 3XL)",
+    "satis": "92,00 TL",
+    "ind": "%18",
+    "eski": "778,92 TL",
+    "asin": "B0CCW7G2B3",
+    "link": "https://www.amazon.com.tr/dp/B0CCW7G2B3?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-20 02:45:28"
   },
   "son_paylasimlar": [
+    {
+      "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, 3XL)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "778,92 TL",
+      "asin": "B0CCW7G2B3",
+      "link": "https://www.amazon.com.tr/dp/B0CCW7G2B3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 02:45:28"
+    },
+    {
+      "title": "American Tourister AIRCONIC-SPINNER 55/20 TSA MIDNIGHT NAVY Valiz,55 cm",
+      "satis": "74,00 TL",
+      "ind": "%57",
+      "eski": "4.975,74 TL",
+      "asin": "B07ZTK7C5M",
+      "link": "https://www.amazon.com.tr/dp/B07ZTK7C5M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 02:45:28"
+    },
     {
       "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
       "satis": "575,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
       "zaman": "2026-12-19 22:33:06"
-    },
-    {
-      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 45",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "4.999,50 TL",
-      "asin": "B08379KPH3",
-      "link": "https://www.amazon.com.tr/dp/B08379KPH3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 21:57:21"
-    },
-    {
-      "title": "Anker Soundcore Liberty 5 Pro Max, Adaptif ANC, Not Alma Özelliği, Yapay Zeka",
-      "satis": "14.449,00 TL",
-      "ind": "%15",
-      "eski": "16.999,00 TL",
-      "asin": "B0GWLN2Y14",
-      "link": "https://www.amazon.com.tr/dp/B0GWLN2Y14?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 21:12:28"
     }
   ]
 }
