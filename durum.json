@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 21:57:21",
-  "toplam_paylasim": 1817,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-19 22:33:06",
+  "toplam_paylasim": 1821,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 22:33:06",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 21:57:21",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-19 03:23:11",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 02:49:21",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 45",
-    "satis": "50,00 TL",
-    "ind": "%50",
-    "eski": "4.999,50 TL",
-    "asin": "B08379KPH3",
-    "link": "https://www.amazon.com.tr/dp/B08379KPH3?tag=anlikiindirim-21",
+    "title": "Gillette Fusion5 Avantajlı Yedek Tıraş Bıçağı 8 Adet",
+    "satis": "1.066,00 TL",
+    "ind": "%10",
+    "eski": "1.184,90 TL",
+    "asin": "B0144MD484",
+    "link": "https://www.amazon.com.tr/dp/B0144MD484?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 21:57:21"
+    "zaman": "2026-12-19 22:33:06"
   },
   "son_paylasimlar": [
+    {
+      "title": "Gillette Fusion5 Avantajlı Yedek Tıraş Bıçağı 8 Adet",
+      "satis": "1.066,00 TL",
+      "ind": "%10",
+      "eski": "1.184,90 TL",
+      "asin": "B0144MD484",
+      "link": "https://www.amazon.com.tr/dp/B0144MD484?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 22:33:06"
+    },
+    {
+      "title": "Sennheiser Momentum 4 Wireless Kulak Üstü Kulaklık Denim",
+      "satis": "19.349,00 TL",
+      "ind": "%10",
+      "eski": "21.499,00 TL",
+      "asin": "B0CJL1QQN6",
+      "link": "https://www.amazon.com.tr/dp/B0CJL1QQN6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 22:33:06"
+    },
+    {
+      "title": "VALENCIA VC204 KLASİK GİTAR, SCALE 4/4, NATUREL MAT, KAPAK SITKA",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "4.354,90 TL",
+      "asin": "B01DC1M61O",
+      "link": "https://www.amazon.com.tr/dp/B01DC1M61O?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 22:33:06"
+    },
+    {
+      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
+      "satis": "145,00 TL",
+      "ind": "%24",
+      "eski": "189,90 TL",
+      "asin": "B0CDHGZZ9P",
+      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 22:33:06"
+    },
     {
       "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 45",
       "satis": "50,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07GC9LYHH?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 16:01:42"
-    },
-    {
-      "title": "Camper Kadın Ada K201586-025",
-      "satis": "55,00 TL",
-      "ind": "%14",
-      "eski": "5.174,55 TL",
-      "asin": "B0GFG1DR5P",
-      "link": "https://www.amazon.com.tr/dp/B0GFG1DR5P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 15:12:04"
-    },
-    {
-      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
-      "satis": "4.499,00 TL",
-      "ind": "%15",
-      "eski": "5.299,00 TL",
-      "asin": "B0BD5L1ZJQ",
-      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 15:12:04"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz, Titanium Rengi, Dayanıklı Seyahat Bavulu",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "3.639,92 TL",
-      "asin": "B0H5KZLG8X",
-      "link": "https://www.amazon.com.tr/dp/B0H5KZLG8X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 15:12:04"
-    },
-    {
-      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 44",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "4.999,50 TL",
-      "asin": "B08379SHGQ",
-      "link": "https://www.amazon.com.tr/dp/B08379SHGQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 15:12:04"
     }
   ]
 }
