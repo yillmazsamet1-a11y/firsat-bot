@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 22:33:06",
-  "toplam_paylasim": 1821,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-19 23:03:33",
+  "toplam_paylasim": 1824,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 23:03:33",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 22:33:06",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-19 04:30:22",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 03:23:11",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Gillette Fusion5 Avantajlı Yedek Tıraş Bıçağı 8 Adet",
-    "satis": "1.066,00 TL",
-    "ind": "%10",
-    "eski": "1.184,90 TL",
-    "asin": "B0144MD484",
-    "link": "https://www.amazon.com.tr/dp/B0144MD484?tag=anlikiindirim-21",
+    "title": "Camper Erkek Peu K300285-049",
+    "satis": "67,00 TL",
+    "ind": "%15",
+    "eski": "7.473,67 TL",
+    "asin": "B0GFG8ZX8X",
+    "link": "https://www.amazon.com.tr/dp/B0GFG8ZX8X?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 22:33:06"
+    "zaman": "2026-12-19 23:03:33"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Peu K300285-049",
+      "satis": "67,00 TL",
+      "ind": "%15",
+      "eski": "7.473,67 TL",
+      "asin": "B0GFG8ZX8X",
+      "link": "https://www.amazon.com.tr/dp/B0GFG8ZX8X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 23:03:33"
+    },
+    {
+      "title": "CAMPER Erkek Neuman Ayakkabı,Koyu Kahverengi, 45",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B08379SHGX",
+      "link": "https://www.amazon.com.tr/dp/B08379SHGX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 23:03:33"
+    },
+    {
+      "title": "Bosch Professional 18V Akü Şarj Cihazı Seti (3 x 5.0 Ah; GAL 18V-40; L-Boxx)",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "12.054,90 TL",
+      "asin": "B0C25SGXCN",
+      "link": "https://www.amazon.com.tr/dp/B0C25SGXCN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 23:03:33"
+    },
     {
       "title": "Gillette Fusion5 Avantajlı Yedek Tıraş Bıçağı 8 Adet",
       "satis": "1.066,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
       "zaman": "2026-12-19 16:42:21"
-    },
-    {
-      "title": "ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Ed. Gelişmiş Oyun Grafik Kartı | Nvidia",
-      "satis": "34.599,00 TL",
-      "ind": "%14",
-      "eski": "39.999,00 TL",
-      "asin": "B0H7S9GBBV",
-      "link": "https://www.amazon.com.tr/dp/B0H7S9GBBV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 16:01:42"
-    },
-    {
-      "title": "STANLEY The IceFlow™ Twist & Flip16oz Termos Su Şişesi 0.47 Litre - Lila | Paslanmaz",
-      "satis": "1.299,00 TL",
-      "ind": "%32",
-      "eski": "1.899,00 TL",
-      "asin": "B0FM8PWLXT",
-      "link": "https://www.amazon.com.tr/dp/B0FM8PWLXT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 16:01:42"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 42",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GC9LYHH",
-      "link": "https://www.amazon.com.tr/dp/B07GC9LYHH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 16:01:42"
     }
   ]
 }
