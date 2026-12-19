@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 17:14:33",
-  "toplam_paylasim": 1801,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-19 17:51:28",
+  "toplam_paylasim": 1805,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 17:51:28",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 17:14:33",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-18 22:31:11",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 21:46:46",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "SMA Optipro 2 Devam Sütü (6-12 Ay, 800 g x 3 Adet)",
-    "satis": "2.394,00 TL",
+    "title": "L'Oréal Professionnel Paris Serie Expert Absolut Repair Yıpranmış Saçlar Için",
+    "satis": "632,00 TL",
     "ind": "%11",
-    "eski": "2.700,00 TL",
-    "asin": "B09RG3D3V4",
-    "link": "https://www.amazon.com.tr/dp/B09RG3D3V4?tag=anlikiindirim-21",
+    "eski": "711,67 TL",
+    "asin": "B094DHJ3X3",
+    "link": "https://www.amazon.com.tr/dp/B094DHJ3X3?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 17:14:33"
+    "zaman": "2026-12-19 17:51:28"
   },
   "son_paylasimlar": [
+    {
+      "title": "L'Oréal Professionnel Paris Serie Expert Absolut Repair Yıpranmış Saçlar Için",
+      "satis": "632,00 TL",
+      "ind": "%11",
+      "eski": "711,67 TL",
+      "asin": "B094DHJ3X3",
+      "link": "https://www.amazon.com.tr/dp/B094DHJ3X3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 17:51:28"
+    },
+    {
+      "title": "Asus ROG STRIX X870E-E GAMING WIFI AMD X870E Soket AM5 DDR5 8400+(OC) MHz ATX Gaming",
+      "satis": "27.388,00 TL",
+      "ind": "%13",
+      "eski": "31.319,00 TL",
+      "asin": "B0DGQ7NHT2",
+      "link": "https://www.amazon.com.tr/dp/B0DGQ7NHT2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 17:51:28"
+    },
+    {
+      "title": "Oral-B iO9 Şarjlı/Elektrikli Diş Fırçası, 2'li Set, Rose Quartz & Siyah, 2 Fırça",
+      "satis": "14.999,00 TL",
+      "ind": "%15",
+      "eski": "17.722,42 TL",
+      "asin": "B0GQC1WRNV",
+      "link": "https://www.amazon.com.tr/dp/B0GQC1WRNV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 17:51:28"
+    },
+    {
+      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 43",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "4.999,50 TL",
+      "asin": "B0837BN6JF",
+      "link": "https://www.amazon.com.tr/dp/B0837BN6JF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 17:51:28"
+    },
     {
       "title": "SMA Optipro 2 Devam Sütü (6-12 Ay, 800 g x 3 Adet)",
       "satis": "2.394,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFGGGRYP?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 12:57:07"
-    },
-    {
-      "title": "WMF Provence Plus 5 Parça Tencere Seti, İndüksiyon Uyumlu, Cam Kapaklı, Kaplamasız",
-      "satis": "16.999,00 TL",
-      "ind": "%23",
-      "eski": "21.999,00 TL",
-      "asin": "B0CRKL843F",
-      "link": "https://www.amazon.com.tr/dp/B0CRKL843F?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 12:19:04"
-    },
-    {
-      "title": "+10 renk/desen",
-      "satis": "1.799,00 TL",
-      "ind": "%31",
-      "eski": "2.624,25 TL",
-      "asin": "B0FX37NSYB",
-      "link": "https://www.amazon.com.tr/dp/B0FX37NSYB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 12:19:04"
-    },
-    {
-      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
-      "satis": "101,00 TL",
-      "ind": "%33",
-      "eski": "150,00 TL",
-      "asin": "B09RMSLVS8",
-      "link": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 12:19:04"
-    },
-    {
-      "title": "Starbucks By Nespresso Blonde Espresso Kapsül Kahve 1 X 10 Adet",
-      "satis": "90,00 TL",
-      "ind": "%58",
-      "eski": "214,90 TL",
-      "asin": "B07SYYDKW7",
-      "link": "https://www.amazon.com.tr/dp/B07SYYDKW7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 12:19:04"
     }
   ]
 }
