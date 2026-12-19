@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 16:01:42",
-  "toplam_paylasim": 1794,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-19 16:42:21",
+  "toplam_paylasim": 1798,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 16:42:21",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 16:01:42",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-18 20:59:03",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 20:24:23",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Ed. Gelişmiş Oyun Grafik Kartı | Nvidia",
-    "satis": "34.599,00 TL",
-    "ind": "%14",
-    "eski": "39.999,00 TL",
-    "asin": "B0H7S9GBBV",
-    "link": "https://www.amazon.com.tr/dp/B0H7S9GBBV?tag=anlikiindirim-21",
+    "title": "Shure SM7dB Dynamic Vocal Microphone w/Built-In Preamp for Streaming, Podcast, &",
+    "satis": "36.999,00 TL",
+    "ind": "%26",
+    "eski": "50.150,00 TL",
+    "asin": "B0CCSVYWMH",
+    "link": "https://www.amazon.com.tr/dp/B0CCSVYWMH?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 16:01:42"
+    "zaman": "2026-12-19 16:42:21"
   },
   "son_paylasimlar": [
+    {
+      "title": "Shure SM7dB Dynamic Vocal Microphone w/Built-In Preamp for Streaming, Podcast, &",
+      "satis": "36.999,00 TL",
+      "ind": "%26",
+      "eski": "50.150,00 TL",
+      "asin": "B0CCSVYWMH",
+      "link": "https://www.amazon.com.tr/dp/B0CCSVYWMH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 16:42:21"
+    },
+    {
+      "title": "Philips Hue HDMI Sync Box 8K, 4 HDMI Bağlantısı, Akıllı Aydınlatma, Gen2 | 10 Hue",
+      "satis": "17.916,00 TL",
+      "ind": "%28",
+      "eski": "24.999,00 TL",
+      "asin": "B0DGQSY3ZT",
+      "link": "https://www.amazon.com.tr/dp/B0DGQSY3ZT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 16:42:21"
+    },
+    {
+      "title": "KIOXIA TransMemory U301 32GB USB Bellek – USB 3.2 Gen 1, Beyaz",
+      "satis": "199,00 TL",
+      "ind": "%50",
+      "eski": "398,48 TL",
+      "asin": "B088PCYBBJ",
+      "link": "https://www.amazon.com.tr/dp/B088PCYBBJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 16:42:21"
+    },
+    {
+      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
+      "satis": "99,00 TL",
+      "ind": "%100",
+      "eski": "22.832,99 TL",
+      "asin": "B0GCZGMSDT",
+      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 16:42:21"
+    },
     {
       "title": "ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Ed. Gelişmiş Oyun Grafik Kartı | Nvidia",
       "satis": "34.599,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07FXRS4ZW?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 11:43:13"
-    },
-    {
-      "title": "Royal Canin Mini Adult Köpek Maması, 8 Kg | Genel Gelişimi Desteklerken Kilo ve",
-      "satis": "71,00 TL",
-      "ind": "%98",
-      "eski": "2.997,71 TL",
-      "asin": "B000T4FWQ4",
-      "link": "https://www.amazon.com.tr/dp/B000T4FWQ4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 11:43:13"
-    },
-    {
-      "title": "Jurassic World 76968 Dinozor Fosilleri: Tyrannosaurus Rex (3145 PARÇA)",
-      "satis": "12.199,00 TL",
-      "ind": "%14",
-      "eski": "14.199,00 TL",
-      "asin": "B0DWXPKQ5C",
-      "link": "https://www.amazon.com.tr/dp/B0DWXPKQ5C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 11:02:19"
-    },
-    {
-      "title": "L'Oréal Professionnel Paris Serie Expert Absolut Repair Yıpranmış Saçlar Için",
-      "satis": "1.002,00 TL",
-      "ind": "%16",
-      "eski": "1.190,00 TL",
-      "asin": "B097J8DRV1",
-      "link": "https://www.amazon.com.tr/dp/B097J8DRV1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 11:02:19"
-    },
-    {
-      "title": "Karseell Kolajen Saç Bakım Maskesi Maca Özü Onarıcı Repair 250 ml",
-      "satis": "524,00 TL",
-      "ind": "%19",
-      "eski": "650,11 TL",
-      "asin": "B0FXVV3KS4",
-      "link": "https://www.amazon.com.tr/dp/B0FXVV3KS4?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51-w3qVbuPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 11:02:19"
     }
   ]
 }
