@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 06:00:55",
-  "toplam_paylasim": 1731,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-19 06:42:39",
+  "toplam_paylasim": 1734,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 06:42:39",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 06:00:55",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-18 09:13:01",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 08:27:21",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Adidas TERREX HIKSTER LT Erkek Outdoor Ayakkabısı KJ3089 Krem",
-    "satis": "72,00 TL",
-    "ind": "%25",
-    "eski": "3.016,72 TL",
-    "asin": "B0HQTRM8BD",
-    "link": "https://www.amazon.com.tr/dp/B0HQTRM8BD?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-19 06:00:55"
+    "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
+    "satis": "1.185,00 TL",
+    "ind": "%19",
+    "eski": "1.456,90 TL",
+    "asin": "B0BX12DL56",
+    "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-19 06:42:39"
   },
   "son_paylasimlar": [
+    {
+      "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
+      "satis": "1.185,00 TL",
+      "ind": "%19",
+      "eski": "1.456,90 TL",
+      "asin": "B0BX12DL56",
+      "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 06:42:39"
+    },
+    {
+      "title": "Philips Hue Essential LED Şerit 5 Metre - 15.000 Saat Ampul Kulla…",
+      "satis": "2.489,00 TL",
+      "ind": "%20",
+      "eski": "3.099,00 TL",
+      "asin": "B0GHS891XH",
+      "link": "https://www.amazon.com.tr/dp/B0GHS891XH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 06:42:39"
+    },
+    {
+      "title": "Logitech Flip Folio iPad Pro 11 inç (M4), iPad Air 11 inç (M2 ve M3), iPad Air (5.",
+      "satis": "6.169,00 TL",
+      "ind": "%20",
+      "eski": "7.699,00 TL",
+      "asin": "B0G538HRZH",
+      "link": "https://www.amazon.com.tr/dp/B0G538HRZH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 06:42:39"
+    },
     {
       "title": "Adidas TERREX HIKSTER LT Erkek Outdoor Ayakkabısı KJ3089 Krem",
       "satis": "72,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 00:30:11"
-    },
-    {
-      "title": "NIVEA Soft Nemlendirici Bakım Kremi 300 ml, 72 Saat Nemlendirme, Jojba Yağı,E",
-      "satis": "103,00 TL",
-      "ind": "%34",
-      "eski": "155,00 TL",
-      "asin": "B00Q4XCNH0",
-      "link": "https://www.amazon.com.tr/dp/B00Q4XCNH0?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 00:30:11"
-    },
-    {
-      "title": "KIOXIA TransMemory U301 128GB USB Bellek – USB 3.2 Gen 1, Siyah",
-      "satis": "529,00 TL",
-      "ind": "%10",
-      "eski": "589,00 TL",
-      "asin": "B0CDX82RZY",
-      "link": "https://www.amazon.com.tr/dp/B0CDX82RZY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 23:55:25"
-    },
-    {
-      "title": "Fairy Platinum Bulaşık Makinesi Deterjanı Kapsülü/Tableti 96 Yıkama Limon Kokulu",
-      "satis": "729,00 TL",
-      "ind": "%10",
-      "eski": "810,25 TL",
-      "asin": "B0DG6WTRYT",
-      "link": "https://www.amazon.com.tr/dp/B0DG6WTRYT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-18 23:55:25"
     }
   ]
 }
