@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 06:42:39",
-  "toplam_paylasim": 1734,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-19 07:24:35",
+  "toplam_paylasim": 1740,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 07:24:35",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 06:42:39",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-18 10:26:09",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 09:13:01",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
-    "satis": "1.185,00 TL",
-    "ind": "%19",
-    "eski": "1.456,90 TL",
-    "asin": "B0BX12DL56",
-    "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-19 06:42:39"
+    "title": "Philips Smart Lighting LED Ampul A80 E27 150W Eşdeğer RGB - Google Home, Alexa",
+    "satis": "1.620,00 TL",
+    "ind": "%14",
+    "eski": "1.876,22 TL",
+    "asin": "B0F8P7SHDR",
+    "link": "https://www.amazon.com.tr/dp/B0F8P7SHDR?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-19 07:24:35"
   },
   "son_paylasimlar": [
+    {
+      "title": "Philips Smart Lighting LED Ampul A80 E27 150W Eşdeğer RGB - Google Home, Alexa",
+      "satis": "1.620,00 TL",
+      "ind": "%14",
+      "eski": "1.876,22 TL",
+      "asin": "B0F8P7SHDR",
+      "link": "https://www.amazon.com.tr/dp/B0F8P7SHDR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 07:24:35"
+    },
+    {
+      "title": "Bosch Aerotwin Silecek Seti Tesla Model Y (2019-2025), Vw T-Roc (2019-2024), Audi",
+      "satis": "919,00 TL",
+      "ind": "%16",
+      "eski": "1.087,99 TL",
+      "asin": "B07Z7B2KK8",
+      "link": "https://www.amazon.com.tr/dp/B07Z7B2KK8?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61DxUlgiw+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 07:24:35"
+    },
+    {
+      "title": "NIVEA SUN SPF50+Yüksek Güneş Koruyucu 200 ml,Suya Dayanıklı,Nemlendirici,C",
+      "satis": "400,00 TL",
+      "ind": "%33",
+      "eski": "599,16 TL",
+      "asin": "B07L7PTBDR",
+      "link": "https://www.amazon.com.tr/dp/B07L7PTBDR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 07:24:35"
+    },
+    {
+      "title": "Garnier Men Lekesiz Koruma Roll-On Deodorant",
+      "satis": "95,00 TL",
+      "ind": "%47",
+      "eski": "144,95 TL",
+      "asin": "B0872F7T3P",
+      "link": "https://www.amazon.com.tr/dp/B0872F7T3P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 07:24:35"
+    },
+    {
+      "title": "Nescafé Gold Filtre Kahve, 250 g",
+      "satis": "90,00 TL",
+      "ind": "%53",
+      "eski": "190,90 TL",
+      "asin": "B09Y41MBSD",
+      "link": "https://www.amazon.com.tr/dp/B09Y41MBSD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 07:24:35"
+    },
+    {
+      "title": "Bosch Home And Garden Akku Stichsäge Universalsaw 18V-100 (Ohne Akku, 18 Volt",
+      "satis": "90,00 TL",
+      "ind": "%97",
+      "eski": "3.337,90 TL",
+      "asin": "B09BJXZF46",
+      "link": "https://www.amazon.com.tr/dp/B09BJXZF46?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 07:24:35"
+    },
     {
       "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
       "satis": "1.185,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 01:42:55"
-    },
-    {
-      "title": "Camper Erkek Pelotas K101070-001",
-      "satis": "55,00 TL",
-      "ind": "%41",
-      "eski": "4.499,55 TL",
-      "asin": "B0FH7GSMJV",
-      "link": "https://www.amazon.com.tr/dp/B0FH7GSMJV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 01:42:55"
-    },
-    {
-      "title": "Julius Meinl Jubilaeum 500 g Çekirdek Kahve",
-      "satis": "604,00 TL",
-      "ind": "%18",
-      "eski": "738,65 TL",
-      "asin": "B003WVNGAA",
-      "link": "https://www.amazon.com.tr/dp/B003WVNGAA?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 01:07:48"
-    },
-    {
-      "title": "Haustier CB001 Akıllı Otomatik Kedi Tuvaleti, APP ile Uzaktan Kontrol, 75lt Hazne",
-      "satis": "13.479,00 TL",
-      "ind": "%10",
-      "eski": "14.990,00 TL",
-      "asin": "B0F5BTYWG2",
-      "link": "https://www.amazon.com.tr/dp/B0F5BTYWG2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 00:30:11"
-    },
-    {
-      "title": "Nespresso F541 Kahve Köşesi Seti, Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
-      "satis": "17.999,00 TL",
-      "ind": "%14",
-      "eski": "20.999,00 TL",
-      "asin": "B0HRVH75WK",
-      "link": "https://www.amazon.com.tr/dp/B0HRVH75WK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71ILd7rDTGL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 00:30:11"
-    },
-    {
-      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
-      "satis": "6.599,00 TL",
-      "ind": "%15",
-      "eski": "7.739,00 TL",
-      "asin": "B0DHY29PSM",
-      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 00:30:11"
-    },
-    {
-      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "5.624,55 TL",
-      "asin": "B0DJNVFHHD",
-      "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 00:30:11"
     }
   ]
 }
