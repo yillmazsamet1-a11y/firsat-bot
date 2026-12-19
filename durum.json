@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 16:42:21",
-  "toplam_paylasim": 1798,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-19 17:14:33",
+  "toplam_paylasim": 1801,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 17:14:33",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 16:42:21",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-18 21:46:46",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 20:59:03",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Shure SM7dB Dynamic Vocal Microphone w/Built-In Preamp for Streaming, Podcast, &",
-    "satis": "36.999,00 TL",
-    "ind": "%26",
-    "eski": "50.150,00 TL",
-    "asin": "B0CCSVYWMH",
-    "link": "https://www.amazon.com.tr/dp/B0CCSVYWMH?tag=anlikiindirim-21",
+    "title": "SMA Optipro 2 Devam Sütü (6-12 Ay, 800 g x 3 Adet)",
+    "satis": "2.394,00 TL",
+    "ind": "%11",
+    "eski": "2.700,00 TL",
+    "asin": "B09RG3D3V4",
+    "link": "https://www.amazon.com.tr/dp/B09RG3D3V4?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 16:42:21"
+    "zaman": "2026-12-19 17:14:33"
   },
   "son_paylasimlar": [
+    {
+      "title": "SMA Optipro 2 Devam Sütü (6-12 Ay, 800 g x 3 Adet)",
+      "satis": "2.394,00 TL",
+      "ind": "%11",
+      "eski": "2.700,00 TL",
+      "asin": "B09RG3D3V4",
+      "link": "https://www.amazon.com.tr/dp/B09RG3D3V4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 17:14:33"
+    },
+    {
+      "title": "Soundcore R50i NC Kulak İçi Bluetooth Kulaklık, Gürültü Engelleme, Güçlü Bas, 45",
+      "satis": "1.759,00 TL",
+      "ind": "%11",
+      "eski": "1.979,00 TL",
+      "asin": "B0CRTYZG5C",
+      "link": "https://www.amazon.com.tr/dp/B0CRTYZG5C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 17:14:33"
+    },
+    {
+      "title": "Camper Erkek Alo K101137-002",
+      "satis": "55,00 TL",
+      "ind": "%68",
+      "eski": "5.849,55 TL",
+      "asin": "B0GFG267XB",
+      "link": "https://www.amazon.com.tr/dp/B0GFG267XB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 17:14:33"
+    },
     {
       "title": "Shure SM7dB Dynamic Vocal Microphone w/Built-In Preamp for Streaming, Podcast, &",
       "satis": "36.999,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07SYYDKW7?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 12:19:04"
-    },
-    {
-      "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
-      "satis": "268,00 TL",
-      "ind": "%15",
-      "eski": "314,95 TL",
-      "asin": "B01GD0KZSC",
-      "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 11:43:13"
-    },
-    {
-      "title": "Shokz OpenSwim Pro - IP68 Su Geçirmez, Bluetooth 5.4 & 32GB MP3 Dahili Hafıza, 9",
-      "satis": "98,00 TL",
-      "ind": "%16",
-      "eski": "17.608,98 TL",
-      "asin": "B0CS3JBP67",
-      "link": "https://www.amazon.com.tr/dp/B0CS3JBP67?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 11:43:13"
-    },
-    {
-      "title": "Philips Hue Play, Akıllı LED Aydınlatma, Siyah, Güç Adaptörü Dahil - 25.000 Saat",
-      "satis": "3.319,00 TL",
-      "ind": "%20",
-      "eski": "4.149,00 TL",
-      "asin": "B07FXRS4ZW",
-      "link": "https://www.amazon.com.tr/dp/B07FXRS4ZW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 11:43:13"
     }
   ]
 }
