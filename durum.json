@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 14:38:22",
-  "toplam_paylasim": 1787,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-19 15:12:04",
+  "toplam_paylasim": 1791,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 15:12:04",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 14:38:22",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-18 19:50:19",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 19:10:11",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
-    "satis": "203,00 TL",
-    "ind": "%12",
-    "eski": "229,90 TL",
-    "asin": "B0CTGN8J5L",
-    "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
+    "title": "Camper Kadın Ada K201586-025",
+    "satis": "55,00 TL",
+    "ind": "%14",
+    "eski": "5.174,55 TL",
+    "asin": "B0GFG1DR5P",
+    "link": "https://www.amazon.com.tr/dp/B0GFG1DR5P?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 14:38:22"
+    "zaman": "2026-12-19 15:12:04"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Kadın Ada K201586-025",
+      "satis": "55,00 TL",
+      "ind": "%14",
+      "eski": "5.174,55 TL",
+      "asin": "B0GFG1DR5P",
+      "link": "https://www.amazon.com.tr/dp/B0GFG1DR5P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 15:12:04"
+    },
+    {
+      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
+      "satis": "4.499,00 TL",
+      "ind": "%15",
+      "eski": "5.299,00 TL",
+      "asin": "B0BD5L1ZJQ",
+      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 15:12:04"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz, Titanium Rengi, Dayanıklı Seyahat Bavulu",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "3.639,92 TL",
+      "asin": "B0H5KZLG8X",
+      "link": "https://www.amazon.com.tr/dp/B0H5KZLG8X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 15:12:04"
+    },
+    {
+      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 44",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "4.999,50 TL",
+      "asin": "B08379SHGQ",
+      "link": "https://www.amazon.com.tr/dp/B08379SHGQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 15:12:04"
+    },
     {
       "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
       "satis": "203,00 TL",
@@ -425,46 +465,6 @@
       "eski": "4.949,55 TL",
       "asin": "B0FH7CC76T",
       "link": "https://www.amazon.com.tr/dp/B0FH7CC76T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 10:19:15"
-    },
-    {
-      "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
-      "satis": "81,00 TL",
-      "ind": "%23",
-      "eski": "308,81 TL",
-      "asin": "B0C2D3XZNB",
-      "link": "https://www.amazon.com.tr/dp/B0C2D3XZNB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 10:19:15"
-    },
-    {
-      "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Kavrulmuş, Yumuşak İçim",
-      "satis": "275,00 TL",
-      "ind": "%28",
-      "eski": "379,95 TL",
-      "asin": "B009PIIP82",
-      "link": "https://www.amazon.com.tr/dp/B009PIIP82?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 10:19:15"
-    },
-    {
-      "title": "L’Oréal Paris Elseve Hydra [Hyaluronic] 72 Saat Nem ile Dolgunlaştıran Maske 300ml",
-      "satis": "90,00 TL",
-      "ind": "%57",
-      "eski": "209,90 TL",
-      "asin": "B0BC9ZQJLV",
-      "link": "https://www.amazon.com.tr/dp/B0BC9ZQJLV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 10:19:15"
-    },
-    {
-      "title": "SALOMON X ULTRA 360 Erkek Outdoor Ayakkabısı L45395000 Pembe",
-      "satis": "96,00 TL",
-      "ind": "%98",
-      "eski": "5.410,96 TL",
-      "asin": "B0HMX1JF2G",
-      "link": "https://www.amazon.com.tr/dp/B0HMX1JF2G?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 10:19:15"
     }
