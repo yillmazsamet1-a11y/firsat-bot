@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 21:12:28",
-  "toplam_paylasim": 1816,
+  "son_tarama": "2026-12-19 21:57:21",
+  "toplam_paylasim": 1817,
   "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 21:57:21",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 21:12:28",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-19 02:49:21",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 02:14:16",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Anker Soundcore Liberty 5 Pro Max, Adaptif ANC, Not Alma Özelliği, Yapay Zeka",
-    "satis": "14.449,00 TL",
-    "ind": "%15",
-    "eski": "16.999,00 TL",
-    "asin": "B0GWLN2Y14",
-    "link": "https://www.amazon.com.tr/dp/B0GWLN2Y14?tag=anlikiindirim-21",
+    "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 45",
+    "satis": "50,00 TL",
+    "ind": "%50",
+    "eski": "4.999,50 TL",
+    "asin": "B08379KPH3",
+    "link": "https://www.amazon.com.tr/dp/B08379KPH3?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 21:12:28"
+    "zaman": "2026-12-19 21:57:21"
   },
   "son_paylasimlar": [
+    {
+      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 45",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "4.999,50 TL",
+      "asin": "B08379KPH3",
+      "link": "https://www.amazon.com.tr/dp/B08379KPH3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 21:57:21"
+    },
     {
       "title": "Anker Soundcore Liberty 5 Pro Max, Adaptif ANC, Not Alma Özelliği, Yapay Zeka",
       "satis": "14.449,00 TL",
@@ -457,16 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08379SHGQ?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 15:12:04"
-    },
-    {
-      "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
-      "satis": "203,00 TL",
-      "ind": "%12",
-      "eski": "229,90 TL",
-      "asin": "B0CTGN8J5L",
-      "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 14:38:22"
     }
   ]
 }
