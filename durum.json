@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 00:46:34",
-  "toplam_paylasim": 1838,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-20 01:14:13",
+  "toplam_paylasim": 1842,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 01:14:13",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 00:46:34",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-19 07:24:35",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 06:42:39",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "RELOOP RP-7000 MK2 BLACK",
-    "satis": "90,00 TL",
-    "ind": "%11",
-    "eski": "43.999,90 TL",
-    "asin": "B076S7TKX3",
-    "link": "https://www.amazon.com.tr/dp/B076S7TKX3?tag=anlikiindirim-21",
+    "title": "Toshiba Canvio Slim 2.5\" 1TB USB 3.2 Gen-1 Siyah (HDTD310EK3DA) Taşınabilir Harici",
+    "satis": "4.569,00 TL",
+    "ind": "%15",
+    "eski": "5.344,98 TL",
+    "asin": "B07P9H15QZ",
+    "link": "https://www.amazon.com.tr/dp/B07P9H15QZ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 00:46:34"
+    "zaman": "2026-12-20 01:14:13"
   },
   "son_paylasimlar": [
+    {
+      "title": "Toshiba Canvio Slim 2.5\" 1TB USB 3.2 Gen-1 Siyah (HDTD310EK3DA) Taşınabilir Harici",
+      "satis": "4.569,00 TL",
+      "ind": "%15",
+      "eski": "5.344,98 TL",
+      "asin": "B07P9H15QZ",
+      "link": "https://www.amazon.com.tr/dp/B07P9H15QZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 01:14:13"
+    },
+    {
+      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
+      "satis": "6.599,00 TL",
+      "ind": "%15",
+      "eski": "7.739,00 TL",
+      "asin": "B0DHY29PSM",
+      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 01:14:13"
+    },
+    {
+      "title": "Bosch Home and Garden PSA 700 E Panter Testere, 710 W, Elektrikli, 150 mm'e Kadar",
+      "satis": "4.098,00 TL",
+      "ind": "%17",
+      "eski": "4.962,41 TL",
+      "asin": "B0097D2FGI",
+      "link": "https://www.amazon.com.tr/dp/B0097D2FGI?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 01:14:13"
+    },
+    {
+      "title": "Voit Flash LED Işıklı Bluetooth Uygulama Destekli Koşu Bandı Kumandalı 120 kg Taşıma",
+      "satis": "7.990,00 TL",
+      "ind": "%27",
+      "eski": "11.000,00 TL",
+      "asin": "B0HTF5RTV5",
+      "link": "https://www.amazon.com.tr/dp/B0HTF5RTV5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 01:14:13"
+    },
     {
       "title": "RELOOP RP-7000 MK2 BLACK",
       "satis": "90,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0D9C2L5XR?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 20:44:48"
-    },
-    {
-      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
-      "satis": "4.399,00 TL",
-      "ind": "%37",
-      "eski": "6.999,00 TL",
-      "asin": "B0DDKST7YV",
-      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 20:44:48"
-    },
-    {
-      "title": "Roomba Plus 515 Combo Robot Süpürge ve Paspas Beyaz",
-      "satis": "90,00 TL",
-      "ind": "%100",
-      "eski": "27.869,90 TL",
-      "asin": "B0GXWW96HL",
-      "link": "https://www.amazon.com.tr/dp/B0GXWW96HL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 20:44:48"
-    },
-    {
-      "title": "Pro Plan Original Tavuklu Kuru Yavru Kedi Maması 10 kg",
-      "satis": "3.276,00 TL",
-      "ind": "%10",
-      "eski": "3.641,00 TL",
-      "asin": "B07KFJLKZ4",
-      "link": "https://www.amazon.com.tr/dp/B07KFJLKZ4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 19:37:07"
-    },
-    {
-      "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
-      "satis": "3.199,00 TL",
-      "ind": "%11",
-      "eski": "3.607,24 TL",
-      "asin": "B0CBPLVVTC",
-      "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 18:58:24"
     }
   ]
 }
