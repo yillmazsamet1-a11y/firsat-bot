@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 20:44:48",
-  "toplam_paylasim": 1815,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-19 21:12:28",
+  "toplam_paylasim": 1816,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 21:12:28",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 20:44:48",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-19 02:14:16",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 01:42:55",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "DJI Romo S Robot Süpürge, Paspas Fonksiyonu, 25.000 Pa Emme Gücü, Drone Seviyesinde",
-    "satis": "37.999,00 TL",
-    "ind": "%13",
-    "eski": "43.589,00 TL",
-    "asin": "B0FPRJLLNB",
-    "link": "https://www.amazon.com.tr/dp/B0FPRJLLNB?tag=anlikiindirim-21",
+    "title": "Anker Soundcore Liberty 5 Pro Max, Adaptif ANC, Not Alma Özelliği, Yapay Zeka",
+    "satis": "14.449,00 TL",
+    "ind": "%15",
+    "eski": "16.999,00 TL",
+    "asin": "B0GWLN2Y14",
+    "link": "https://www.amazon.com.tr/dp/B0GWLN2Y14?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 20:44:48"
+    "zaman": "2026-12-19 21:12:28"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anker Soundcore Liberty 5 Pro Max, Adaptif ANC, Not Alma Özelliği, Yapay Zeka",
+      "satis": "14.449,00 TL",
+      "ind": "%15",
+      "eski": "16.999,00 TL",
+      "asin": "B0GWLN2Y14",
+      "link": "https://www.amazon.com.tr/dp/B0GWLN2Y14?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 21:12:28"
+    },
     {
       "title": "DJI Romo S Robot Süpürge, Paspas Fonksiyonu, 25.000 Pa Emme Gücü, Drone Seviyesinde",
       "satis": "37.999,00 TL",
@@ -455,16 +465,6 @@
       "eski": "229,90 TL",
       "asin": "B0CTGN8J5L",
       "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 14:38:22"
-    },
-    {
-      "title": "Zwilling Vitality Tencere Seti 5 parça | Cam kapak, ergonomik kulplar, dökme kenarı",
-      "satis": "99,00 TL",
-      "ind": "%24",
-      "eski": "14.219,99 TL",
-      "asin": "B01LZUSF8H",
-      "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 14:38:22"
     }
