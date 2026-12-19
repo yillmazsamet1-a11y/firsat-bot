@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 11:43:13",
-  "toplam_paylasim": 1771,
+  "son_tarama": "2026-12-19 12:19:04",
+  "toplam_paylasim": 1775,
   "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 12:19:04",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 11:43:13",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-18 16:03:41",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 15:09:02",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
-    "satis": "268,00 TL",
-    "ind": "%15",
-    "eski": "314,95 TL",
-    "asin": "B01GD0KZSC",
-    "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
+    "title": "WMF Provence Plus 5 Parça Tencere Seti, İndüksiyon Uyumlu, Cam Kapaklı, Kaplamasız",
+    "satis": "16.999,00 TL",
+    "ind": "%23",
+    "eski": "21.999,00 TL",
+    "asin": "B0CRKL843F",
+    "link": "https://www.amazon.com.tr/dp/B0CRKL843F?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 11:43:13"
+    "zaman": "2026-12-19 12:19:04"
   },
   "son_paylasimlar": [
+    {
+      "title": "WMF Provence Plus 5 Parça Tencere Seti, İndüksiyon Uyumlu, Cam Kapaklı, Kaplamasız",
+      "satis": "16.999,00 TL",
+      "ind": "%23",
+      "eski": "21.999,00 TL",
+      "asin": "B0CRKL843F",
+      "link": "https://www.amazon.com.tr/dp/B0CRKL843F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 12:19:04"
+    },
+    {
+      "title": "+10 renk/desen",
+      "satis": "1.799,00 TL",
+      "ind": "%31",
+      "eski": "2.624,25 TL",
+      "asin": "B0FX37NSYB",
+      "link": "https://www.amazon.com.tr/dp/B0FX37NSYB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 12:19:04"
+    },
+    {
+      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
+      "satis": "101,00 TL",
+      "ind": "%33",
+      "eski": "150,00 TL",
+      "asin": "B09RMSLVS8",
+      "link": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 12:19:04"
+    },
+    {
+      "title": "Starbucks By Nespresso Blonde Espresso Kapsül Kahve 1 X 10 Adet",
+      "satis": "90,00 TL",
+      "ind": "%58",
+      "eski": "214,90 TL",
+      "asin": "B07SYYDKW7",
+      "link": "https://www.amazon.com.tr/dp/B07SYYDKW7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 12:19:04"
+    },
     {
       "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
       "satis": "268,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08XZJMHP4?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 08:42:34"
-    },
-    {
-      "title": "Adidas Adistar Control 5 Unisex Günlük Ayakkabı KI6154 Gri",
-      "satis": "51,00 TL",
-      "ind": "%99",
-      "eski": "3.710,51 TL",
-      "asin": "B0GGJ69PCH",
-      "link": "https://www.amazon.com.tr/dp/B0GGJ69PCH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 08:42:34"
-    },
-    {
-      "title": "Eti Popkek Portakallı Kek 60 g x 24 Adet",
-      "satis": "61,00 TL",
-      "ind": "%24",
-      "eski": "333,61 TL",
-      "asin": "B092SZ3H1R",
-      "link": "https://www.amazon.com.tr/dp/B092SZ3H1R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 08:05:45"
-    },
-    {
-      "title": "Gillette Fusion Proglide Tıraş Makinesi + 2 Adet Yedek Tıraş Bıçağı",
-      "satis": "90,00 TL",
-      "ind": "%77",
-      "eski": "390,90 TL",
-      "asin": "B0777R31F6",
-      "link": "https://www.amazon.com.tr/dp/B0777R31F6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 08:05:45"
-    },
-    {
-      "title": "Antrasit Slim Fit Yün Karışımlı Palto 50317440 VR006",
-      "satis": "68,00 TL",
-      "ind": "%99",
-      "eski": "4.799,68 TL",
-      "asin": "B0HFZ1M883",
-      "link": "https://www.amazon.com.tr/dp/B0HFZ1M883?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 08:05:45"
     }
   ]
 }
