@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 10:19:15",
-  "toplam_paylasim": 1762,
-  "paylasilan_adet": 6,
+  "son_tarama": "2026-12-19 11:02:19",
+  "toplam_paylasim": 1767,
+  "paylasilan_adet": 5,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 11:02:19",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 10:19:15",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-18 14:25:36",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 13:49:56",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Brutus Ayakkabı Kahverengi 43 EU",
-    "satis": "55,00 TL",
-    "ind": "%21",
-    "eski": "4.949,55 TL",
-    "asin": "B0FH7CC76T",
-    "link": "https://www.amazon.com.tr/dp/B0FH7CC76T?tag=anlikiindirim-21",
+    "title": "Jurassic World 76968 Dinozor Fosilleri: Tyrannosaurus Rex (3145 PARÇA)",
+    "satis": "12.199,00 TL",
+    "ind": "%14",
+    "eski": "14.199,00 TL",
+    "asin": "B0DWXPKQ5C",
+    "link": "https://www.amazon.com.tr/dp/B0DWXPKQ5C?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 10:19:15"
+    "zaman": "2026-12-19 11:02:19"
   },
   "son_paylasimlar": [
+    {
+      "title": "Jurassic World 76968 Dinozor Fosilleri: Tyrannosaurus Rex (3145 PARÇA)",
+      "satis": "12.199,00 TL",
+      "ind": "%14",
+      "eski": "14.199,00 TL",
+      "asin": "B0DWXPKQ5C",
+      "link": "https://www.amazon.com.tr/dp/B0DWXPKQ5C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 11:02:19"
+    },
+    {
+      "title": "L'Oréal Professionnel Paris Serie Expert Absolut Repair Yıpranmış Saçlar Için",
+      "satis": "1.002,00 TL",
+      "ind": "%16",
+      "eski": "1.190,00 TL",
+      "asin": "B097J8DRV1",
+      "link": "https://www.amazon.com.tr/dp/B097J8DRV1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 11:02:19"
+    },
+    {
+      "title": "Karseell Kolajen Saç Bakım Maskesi Maca Özü Onarıcı Repair 250 ml",
+      "satis": "524,00 TL",
+      "ind": "%19",
+      "eski": "650,11 TL",
+      "asin": "B0FXVV3KS4",
+      "link": "https://www.amazon.com.tr/dp/B0FXVV3KS4?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51-w3qVbuPL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 11:02:19"
+    },
+    {
+      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
+      "satis": "1.999,00 TL",
+      "ind": "%26",
+      "eski": "2.699,00 TL",
+      "asin": "B0D1TRFJL2",
+      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-19 11:02:19"
+    },
+    {
+      "title": "Matsu Professional Matsu Bonding Maske, 350 ml",
+      "satis": "298,00 TL",
+      "ind": "%72",
+      "eski": "1.049,90 TL",
+      "asin": "B0CVNF2QK3",
+      "link": "https://www.amazon.com.tr/dp/B0CVNF2QK3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 11:02:19"
+    },
     {
       "title": "Camper Erkek Brutus Ayakkabı Kahverengi 43 EU",
       "satis": "55,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07L7PTBDR?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 07:24:35"
-    },
-    {
-      "title": "Garnier Men Lekesiz Koruma Roll-On Deodorant",
-      "satis": "95,00 TL",
-      "ind": "%47",
-      "eski": "144,95 TL",
-      "asin": "B0872F7T3P",
-      "link": "https://www.amazon.com.tr/dp/B0872F7T3P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 07:24:35"
-    },
-    {
-      "title": "Nescafé Gold Filtre Kahve, 250 g",
-      "satis": "90,00 TL",
-      "ind": "%53",
-      "eski": "190,90 TL",
-      "asin": "B09Y41MBSD",
-      "link": "https://www.amazon.com.tr/dp/B09Y41MBSD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 07:24:35"
-    },
-    {
-      "title": "Bosch Home And Garden Akku Stichsäge Universalsaw 18V-100 (Ohne Akku, 18 Volt",
-      "satis": "90,00 TL",
-      "ind": "%97",
-      "eski": "3.337,90 TL",
-      "asin": "B09BJXZF46",
-      "link": "https://www.amazon.com.tr/dp/B09BJXZF46?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 07:24:35"
-    },
-    {
-      "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
-      "satis": "1.185,00 TL",
-      "ind": "%19",
-      "eski": "1.456,90 TL",
-      "asin": "B0BX12DL56",
-      "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 06:42:39"
-    },
-    {
-      "title": "Philips Hue Essential LED Şerit 5 Metre - 15.000 Saat Ampul Kulla…",
-      "satis": "2.489,00 TL",
-      "ind": "%20",
-      "eski": "3.099,00 TL",
-      "asin": "B0GHS891XH",
-      "link": "https://www.amazon.com.tr/dp/B0GHS891XH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 06:42:39"
     }
   ]
 }
