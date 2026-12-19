@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 12:19:04",
-  "toplam_paylasim": 1775,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-19 12:57:07",
+  "toplam_paylasim": 1776,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 12:57:07",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 12:19:04",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-18 16:57:08",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 16:03:41",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "WMF Provence Plus 5 Parça Tencere Seti, İndüksiyon Uyumlu, Cam Kapaklı, Kaplamasız",
-    "satis": "16.999,00 TL",
-    "ind": "%23",
-    "eski": "21.999,00 TL",
-    "asin": "B0CRKL843F",
-    "link": "https://www.amazon.com.tr/dp/B0CRKL843F?tag=anlikiindirim-21",
+    "title": "Camper Erkek Brutus K300560-001",
+    "satis": "50,00 TL",
+    "ind": "%50",
+    "eski": "7.299,50 TL",
+    "asin": "B0GFGGGRYP",
+    "link": "https://www.amazon.com.tr/dp/B0GFGGGRYP?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 12:19:04"
+    "zaman": "2026-12-19 12:57:07"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Brutus K300560-001",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "7.299,50 TL",
+      "asin": "B0GFGGGRYP",
+      "link": "https://www.amazon.com.tr/dp/B0GFGGGRYP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 12:57:07"
+    },
     {
       "title": "WMF Provence Plus 5 Parça Tencere Seti, İndüksiyon Uyumlu, Cam Kapaklı, Kaplamasız",
       "satis": "16.999,00 TL",
@@ -455,16 +465,6 @@
       "eski": "399,90 TL",
       "asin": "B0DFHKSLLP",
       "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 08:42:34"
-    },
-    {
-      "title": "Kahve Dünyası 3'ü 1 Arada Klasik Hazır Kahve 40'lı",
-      "satis": "90,00 TL",
-      "ind": "%67",
-      "eski": "272,90 TL",
-      "asin": "B08XZJMHP4",
-      "link": "https://www.amazon.com.tr/dp/B08XZJMHP4?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 08:42:34"
     }
