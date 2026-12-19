@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-19 12:57:07",
-  "toplam_paylasim": 1776,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-19 13:31:37",
+  "toplam_paylasim": 1780,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-19 13:31:37",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-19 12:57:07",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-18 17:45:20",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-18 16:57:08",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Brutus K300560-001",
-    "satis": "50,00 TL",
-    "ind": "%50",
-    "eski": "7.299,50 TL",
-    "asin": "B0GFGGGRYP",
-    "link": "https://www.amazon.com.tr/dp/B0GFGGGRYP?tag=anlikiindirim-21",
+    "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
+    "satis": "21.699,00 TL",
+    "ind": "%12",
+    "eski": "24.599,00 TL",
+    "asin": "B0HPW2N7GV",
+    "link": "https://www.amazon.com.tr/dp/B0HPW2N7GV?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-19 12:57:07"
+    "zaman": "2026-12-19 13:31:37"
   },
   "son_paylasimlar": [
+    {
+      "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
+      "satis": "21.699,00 TL",
+      "ind": "%12",
+      "eski": "24.599,00 TL",
+      "asin": "B0HPW2N7GV",
+      "link": "https://www.amazon.com.tr/dp/B0HPW2N7GV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 13:31:37"
+    },
+    {
+      "title": "Tefal EverSharp Pro 5 parçalı bıçak seti, kendinden bilenen bı…",
+      "satis": "5.499,00 TL",
+      "ind": "%13",
+      "eski": "6.289,00 TL",
+      "asin": "B0G1YRK4G7",
+      "link": "https://www.amazon.com.tr/dp/B0G1YRK4G7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 13:31:37"
+    },
+    {
+      "title": "Prima Premium Care Külot Bez Ultra Fırsat Paketi 7 Numara 60 Adet Bebek Bezi",
+      "satis": "1.299,00 TL",
+      "ind": "%14",
+      "eski": "1.504,50 TL",
+      "asin": "B0HGM5HJTY",
+      "link": "https://www.amazon.com.tr/dp/B0HGM5HJTY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 13:31:37"
+    },
+    {
+      "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
+      "satis": "21.500,00 TL",
+      "ind": "%20",
+      "eski": "26.999,99 TL",
+      "asin": "B0D2Q8DF1M",
+      "link": "https://www.amazon.com.tr/dp/B0D2Q8DF1M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-19 13:31:37"
+    },
     {
       "title": "Camper Erkek Brutus K300560-001",
       "satis": "50,00 TL",
@@ -426,46 +466,6 @@
       "asin": "B0GRGFRTJ9",
       "link": "https://www.amazon.com.tr/dp/B0GRGFRTJ9?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51HLNQGb2VL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-19 08:42:34"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Antrasit, 3'lü Set)",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "3.559,92 TL",
-      "asin": "B0FKH5MWN3",
-      "link": "https://www.amazon.com.tr/dp/B0FKH5MWN3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 08:42:34"
-    },
-    {
-      "title": "KIOXIA TransMemory U301 128GB USB Bellek – USB 3.2 Gen 1, Beyaz",
-      "satis": "539,00 TL",
-      "ind": "%23",
-      "eski": "699,00 TL",
-      "asin": "B088H8CRC9",
-      "link": "https://www.amazon.com.tr/dp/B088H8CRC9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 08:42:34"
-    },
-    {
-      "title": "Levi's Original Housemark 1/4 Zip Up Erkek Sweatshirt Blacks (0000) XXL",
-      "satis": "69,00 TL",
-      "ind": "%28",
-      "eski": "2.257,69 TL",
-      "asin": "B0CNCWHQ9T",
-      "link": "https://www.amazon.com.tr/dp/B0CNCWHQ9T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 08:42:34"
-    },
-    {
-      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-      "satis": "90,00 TL",
-      "ind": "%32",
-      "eski": "399,90 TL",
-      "asin": "B0DFHKSLLP",
-      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-19 08:42:34"
     }
   ]
