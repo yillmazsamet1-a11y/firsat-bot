@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 01:48:52",
-  "toplam_paylasim": 1843,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-20 02:14:27",
+  "toplam_paylasim": 1845,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 02:14:27",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 01:48:52",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-19 08:42:34",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 08:05:45",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Philips Hue Iris Siyah Akıllı Led Masa Lambası - 25.000 Saat Ampul Kullanım Ömrü",
-    "satis": "4.131,00 TL",
-    "ind": "%41",
-    "eski": "6.974,07 TL",
-    "asin": "B08CXY4L36",
-    "link": "https://www.amazon.com.tr/dp/B08CXY4L36?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-20 01:48:52"
+    "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+    "satis": "575,00 TL",
+    "ind": "%13",
+    "eski": "659,00 TL",
+    "asin": "B0CGLZM9TK",
+    "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-20 02:14:27"
   },
   "son_paylasimlar": [
+    {
+      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+      "satis": "575,00 TL",
+      "ind": "%13",
+      "eski": "659,00 TL",
+      "asin": "B0CGLZM9TK",
+      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 02:14:27"
+    },
+    {
+      "title": "Bosch Professional GSR 18V-45 Akülü Vidalama & GWS 18V-8 Akülü Taşlama & GBH 185",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "22.118,90 TL",
+      "asin": "B0FRSH6DGW",
+      "link": "https://www.amazon.com.tr/dp/B0FRSH6DGW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81VeVh5BfKL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 02:14:27"
+    },
     {
       "title": "Philips Hue Iris Siyah Akıllı Led Masa Lambası - 25.000 Saat Ampul Kullanım Ömrü",
       "satis": "4.131,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GWLN2Y14?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 21:12:28"
-    },
-    {
-      "title": "DJI Romo S Robot Süpürge, Paspas Fonksiyonu, 25.000 Pa Emme Gücü, Drone Seviyesinde",
-      "satis": "37.999,00 TL",
-      "ind": "%13",
-      "eski": "43.589,00 TL",
-      "asin": "B0FPRJLLNB",
-      "link": "https://www.amazon.com.tr/dp/B0FPRJLLNB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 20:44:48"
-    },
-    {
-      "title": "SCHONER® 22KW Taşınabilir Elektrikli Araç Şarj İstasyonu Wi-Fi/Bluetooth Smart 5.5",
-      "satis": "19.999,00 TL",
-      "ind": "%13",
-      "eski": "22.999,00 TL",
-      "asin": "B0F45PZH5P",
-      "link": "https://www.amazon.com.tr/dp/B0F45PZH5P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 20:44:48"
     }
   ]
 }
