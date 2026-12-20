@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 03:10:01",
-  "toplam_paylasim": 1848,
+  "son_tarama": "2026-12-20 04:10:31",
+  "toplam_paylasim": 1849,
   "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 04:10:31",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 03:10:01",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-19 11:02:19",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 10:19:15",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bioxcin Forte Saç Dökülmesine Karşı Bitkisel Şampuan (1 x 300 ml) | Isırgan otu",
-    "satis": "99,00 TL",
-    "ind": "%46",
-    "eski": "181,99 TL",
-    "asin": "B00LHYCBNC",
-    "link": "https://www.amazon.com.tr/dp/B00LHYCBNC?tag=anlikiindirim-21",
+    "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, L)",
+    "satis": "92,00 TL",
+    "ind": "%18",
+    "eski": "696,92 TL",
+    "asin": "B0CCW7TQQ6",
+    "link": "https://www.amazon.com.tr/dp/B0CCW7TQQ6?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 03:10:01"
+    "zaman": "2026-12-20 04:10:31"
   },
   "son_paylasimlar": [
+    {
+      "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, L)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "696,92 TL",
+      "asin": "B0CCW7TQQ6",
+      "link": "https://www.amazon.com.tr/dp/B0CCW7TQQ6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 04:10:31"
+    },
     {
       "title": "Bioxcin Forte Saç Dökülmesine Karşı Bitkisel Şampuan (1 x 300 ml) | Isırgan otu",
       "satis": "99,00 TL",
@@ -455,16 +465,6 @@
       "eski": "21.499,00 TL",
       "asin": "B0CJL1QQN6",
       "link": "https://www.amazon.com.tr/dp/B0CJL1QQN6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 22:33:06"
-    },
-    {
-      "title": "VALENCIA VC204 KLASİK GİTAR, SCALE 4/4, NATUREL MAT, KAPAK SITKA",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "4.354,90 TL",
-      "asin": "B01DC1M61O",
-      "link": "https://www.amazon.com.tr/dp/B01DC1M61O?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 22:33:06"
     }
