@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 14:24:01",
-  "toplam_paylasim": 1914,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-20 14:57:30",
+  "toplam_paylasim": 1917,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 14:57:30",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 14:24:01",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-19 20:44:48",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 20:12:36",
-      "mesaj": "0 yeni fırsat @anlikiindirim kanalına paylaşıldı (0 aday incelendi).",
-      "tip": "uyari"
     }
   ],
   "son_urun": {
-    "title": "Gillette Venus Breeze Yedek Kadın Tıraş Bıçağı 4'lü",
-    "satis": "459,00 TL",
-    "ind": "%11",
-    "eski": "515,00 TL",
-    "asin": "B00159PZH8",
-    "link": "https://www.amazon.com.tr/dp/B00159PZH8?tag=anlikiindirim-21",
+    "title": "Nespresso Essenza Mini D30 Matt Black Kahve Makinesi",
+    "satis": "6.999,00 TL",
+    "ind": "%20",
+    "eski": "8.749,00 TL",
+    "asin": "B0GSRLLB7C",
+    "link": "https://www.amazon.com.tr/dp/B0GSRLLB7C?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 14:24:01"
+    "zaman": "2026-12-20 14:57:30"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nespresso Essenza Mini D30 Matt Black Kahve Makinesi",
+      "satis": "6.999,00 TL",
+      "ind": "%20",
+      "eski": "8.749,00 TL",
+      "asin": "B0GSRLLB7C",
+      "link": "https://www.amazon.com.tr/dp/B0GSRLLB7C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 14:57:30"
+    },
+    {
+      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre - Haki (Dried Pine) | 36 saat.",
+      "satis": "5.799,00 TL",
+      "ind": "%21",
+      "eski": "7.299,00 TL",
+      "asin": "B0FKC3G34M",
+      "link": "https://www.amazon.com.tr/dp/B0FKC3G34M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 14:57:30"
+    },
+    {
+      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "1.999,00 TL",
+      "asin": "B0FND2524R",
+      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 14:57:30"
+    },
     {
       "title": "Gillette Venus Breeze Yedek Kadın Tıraş Bıçağı 4'lü",
       "satis": "459,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DT7QV99H?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 11:24:04"
-    },
-    {
-      "title": "SALOMON Outdoor Ayakkabı | Trail Koşu Ayakkabıları",
-      "satis": "89,00 TL",
-      "ind": "%99",
-      "eski": "8.989,89 TL",
-      "asin": "B0C8V8C5RX",
-      "link": "https://www.amazon.com.tr/dp/B0C8V8C5RX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 11:24:04"
-    },
-    {
-      "title": "Karaca Çaysever Robotea Pro Connect 4 in 1 Konuşan Cam Çay Makinesi Silver",
-      "satis": "58,00 TL",
-      "ind": "%99",
-      "eski": "9.210,58 TL",
-      "asin": "B0BZJKX3CZ",
-      "link": "https://www.amazon.com.tr/dp/B0BZJKX3CZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 11:24:04"
-    },
-    {
-      "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
-      "satis": "629,00 TL",
-      "ind": "%11",
-      "eski": "710,00 TL",
-      "asin": "B0BLSRKN35",
-      "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 10:37:46"
     }
   ]
 }
