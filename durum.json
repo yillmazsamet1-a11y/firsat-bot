@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 23:49:15",
-  "toplam_paylasim": 1949,
-  "paylasilan_adet": 5,
+  "son_tarama": "2026-12-21 00:31:26",
+  "toplam_paylasim": 1956,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-21 00:31:26",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 23:49:15",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-20 03:10:01",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 02:45:28",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "oneisall Kedi ve Köpek Bakım Seti",
-    "satis": "10.999,00 TL",
-    "ind": "%12",
-    "eski": "12.506,40 TL",
-    "asin": "B0BHYZV3HY",
-    "link": "https://www.amazon.com.tr/dp/B0BHYZV3HY?tag=anlikiindirim-21",
+    "title": "Ducray Sensinol Hassas Saç Derisindeki Rahatsızlık Hissini Azaltmaya Yardımcı",
+    "satis": "785,00 TL",
+    "ind": "%11",
+    "eski": "877,20 TL",
+    "asin": "B0DXFZC4WV",
+    "link": "https://www.amazon.com.tr/dp/B0DXFZC4WV?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 23:49:15"
+    "zaman": "2026-12-21 00:31:26"
   },
   "son_paylasimlar": [
+    {
+      "title": "Ducray Sensinol Hassas Saç Derisindeki Rahatsızlık Hissini Azaltmaya Yardımcı",
+      "satis": "785,00 TL",
+      "ind": "%11",
+      "eski": "877,20 TL",
+      "asin": "B0DXFZC4WV",
+      "link": "https://www.amazon.com.tr/dp/B0DXFZC4WV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 00:31:26"
+    },
+    {
+      "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
+      "satis": "679,00 TL",
+      "ind": "%12",
+      "eski": "769,00 TL",
+      "asin": "B0GYT1XV3M",
+      "link": "https://www.amazon.com.tr/dp/B0GYT1XV3M?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81JiaB7APbL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 00:31:26"
+    },
+    {
+      "title": "Casio B650WD-1ADF Kol Saati, Retro, Digital, Gri, Unisex",
+      "satis": "2.206,00 TL",
+      "ind": "%15",
+      "eski": "2.604,00 TL",
+      "asin": "B07CGRCD33",
+      "link": "https://www.amazon.com.tr/dp/B07CGRCD33?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 00:31:26"
+    },
+    {
+      "title": "Avene-Cleanance Solaire 50 Ml",
+      "satis": "530,00 TL",
+      "ind": "%22",
+      "eski": "679,09 TL",
+      "asin": "B09R7Q1NKX",
+      "link": "https://www.amazon.com.tr/dp/B09R7Q1NKX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 00:31:26"
+    },
+    {
+      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
+      "satis": "145,00 TL",
+      "ind": "%24",
+      "eski": "189,90 TL",
+      "asin": "B0CDHGZZ9P",
+      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 00:31:26"
+    },
+    {
+      "title": "Royal Canin Mini Adult Köpek Maması, 8 Kg | Genel Gelişimi Desteklerken Kilo ve",
+      "satis": "71,00 TL",
+      "ind": "%98",
+      "eski": "2.997,71 TL",
+      "asin": "B000T4FWQ4",
+      "link": "https://www.amazon.com.tr/dp/B000T4FWQ4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 00:31:26"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 40",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GCFHB84",
+      "link": "https://www.amazon.com.tr/dp/B07GCFHB84?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 00:31:26"
+    },
     {
       "title": "oneisall Kedi ve Köpek Bakım Seti",
       "satis": "10.999,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FR452976?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 18:56:07"
-    },
-    {
-      "title": "MOZA R9 V2 Direct Drive Wheelbase",
-      "satis": "51,00 TL",
-      "ind": "%100",
-      "eski": "34.599,51 TL",
-      "asin": "B0BQV3SJHX",
-      "link": "https://www.amazon.com.tr/dp/B0BQV3SJHX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 18:56:07"
-    },
-    {
-      "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
-      "satis": "29.999,00 TL",
-      "ind": "%36",
-      "eski": "47.209,22 TL",
-      "asin": "B0D4VWMXM5",
-      "link": "https://www.amazon.com.tr/dp/B0D4VWMXM5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 18:15:49"
-    },
-    {
-      "title": "ReHome Guruss Cg075 Kömürlü Barbekü Mangal Tam Set",
-      "satis": "21.564,00 TL",
-      "ind": "%11",
-      "eski": "24.299,00 TL",
-      "asin": "B0CC95L8TT",
-      "link": "https://www.amazon.com.tr/dp/B0CC95L8TT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 17:30:03"
-    },
-    {
-      "title": "Bosch Professional Ghp 5/75 Basınçlı Yıkama Makinesi\" | Maksimum Basınç 185 bar",
-      "satis": "90,00 TL",
-      "ind": "%100",
-      "eski": "32.686,90 TL",
-      "asin": "B00SYUN5XW",
-      "link": "https://www.amazon.com.tr/dp/B00SYUN5XW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 17:30:03"
-    },
-    {
-      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
-      "satis": "99,00 TL",
-      "ind": "%100",
-      "eski": "22.832,99 TL",
-      "asin": "B0GCZGMSDT",
-      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 17:30:03"
-    },
-    {
-      "title": "Fairy Platinum Bulaşık Makinesi Deterjanı Kapsülü/Tableti 72 Yıkama Limon Kokulu",
-      "satis": "599,00 TL",
-      "ind": "%10",
-      "eski": "667,95 TL",
-      "asin": "B07MG11RK6",
-      "link": "https://www.amazon.com.tr/dp/B07MG11RK6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 16:35:04"
-    },
-    {
-      "title": "Samsung 27\" Odyssey OLED G6 G60SF, OLED, QHD 2560x1440 (2K), 500 Hz, 0.03 ms, HDMI",
-      "satis": "29.849,00 TL",
-      "ind": "%10",
-      "eski": "33.119,08 TL",
-      "asin": "B0G1THDDR8",
-      "link": "https://www.amazon.com.tr/dp/B0G1THDDR8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 16:35:04"
     }
   ]
 }
