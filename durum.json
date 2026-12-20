@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 04:55:36",
-  "toplam_paylasim": 1853,
+  "son_tarama": "2026-12-20 05:36:09",
+  "toplam_paylasim": 1857,
   "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 05:36:09",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 04:55:36",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-19 12:19:04",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 11:43:13",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Ariel Dağ Esintisi Beyazlar Toz Çamaşır Deterjanı 4.5 Kg 30 Yıkama",
-    "satis": "369,00 TL",
-    "ind": "%11",
-    "eski": "413,90 TL",
-    "asin": "B07KCXFBCF",
-    "link": "https://www.amazon.com.tr/dp/B07KCXFBCF?tag=anlikiindirim-21",
+    "title": "Steelseries Arctis GameBuds Gaming Earbuds Siyah",
+    "satis": "8.799,00 TL",
+    "ind": "%12",
+    "eski": "9.999,00 TL",
+    "asin": "B0DF2GMH32",
+    "link": "https://www.amazon.com.tr/dp/B0DF2GMH32?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 04:55:36"
+    "zaman": "2026-12-20 05:36:09"
   },
   "son_paylasimlar": [
+    {
+      "title": "Steelseries Arctis GameBuds Gaming Earbuds Siyah",
+      "satis": "8.799,00 TL",
+      "ind": "%12",
+      "eski": "9.999,00 TL",
+      "asin": "B0DF2GMH32",
+      "link": "https://www.amazon.com.tr/dp/B0DF2GMH32?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 05:36:09"
+    },
+    {
+      "title": "HI-LEVEL 256GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
+      "satis": "1.799,00 TL",
+      "ind": "%14",
+      "eski": "2.098,00 TL",
+      "asin": "B085QHSZY5",
+      "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 05:36:09"
+    },
+    {
+      "title": "Charrier Parfums of France \"Collection Luxe\" hediye seti 5 minyatür Eau de Parfum",
+      "satis": "1.290,00 TL",
+      "ind": "%33",
+      "eski": "1.932,90 TL",
+      "asin": "B01FO03JM6",
+      "link": "https://www.amazon.com.tr/dp/B01FO03JM6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71VoIDoRcCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 05:36:09"
+    },
+    {
+      "title": "Lattafa Khamrah - Vanilla, Warm Spicy, Amber, Cinnamon - Eau de Parfum Long-Lasting",
+      "satis": "50,00 TL",
+      "ind": "%35",
+      "eski": "2.541,50 TL",
+      "asin": "B0B92Y18GT",
+      "link": "https://www.amazon.com.tr/dp/B0B92Y18GT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 05:36:09"
+    },
     {
       "title": "Ariel Dağ Esintisi Beyazlar Toz Çamaşır Deterjanı 4.5 Kg 30 Yıkama",
       "satis": "369,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HRFV13KP?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-19 23:39:45"
-    },
-    {
-      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "445,90 TL",
-      "asin": "B0H6VLP7YS",
-      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 23:39:45"
-    },
-    {
-      "title": "Bosch Professional GSA 1300 PCE Panter Testere (1.300 W, Ahşapta kesme derinliği",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "9.831,90 TL",
-      "asin": "B00531AOZM",
-      "link": "https://www.amazon.com.tr/dp/B00531AOZM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 23:39:45"
-    },
-    {
-      "title": "CAMPER Erkek Neuman Ayakkabı,Koyu Kahverengi, 43",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B0837BFSQP",
-      "link": "https://www.amazon.com.tr/dp/B0837BFSQP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 23:39:45"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-049",
-      "satis": "67,00 TL",
-      "ind": "%15",
-      "eski": "7.473,67 TL",
-      "asin": "B0GFG8ZX8X",
-      "link": "https://www.amazon.com.tr/dp/B0GFG8ZX8X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 23:03:33"
     }
   ]
 }
