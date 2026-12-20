@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 12:42:47",
-  "toplam_paylasim": 1903,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-20 13:16:02",
+  "toplam_paylasim": 1906,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 13:16:02",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 12:42:47",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-19 18:58:24",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 18:23:40",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bioderma Sensibio Defensive Rich Hassas ve Kuru Cilt Antioksidan E Vitamini Yoğun",
-    "satis": "958,00 TL",
-    "ind": "%10",
-    "eski": "1.065,00 TL",
-    "asin": "B09BRHFQX4",
-    "link": "https://www.amazon.com.tr/dp/B09BRHFQX4?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51o2KDuec+L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-20 12:42:47"
+    "title": "Anker Soundcore Rave 3S 200W, Yapay Zeka Destekli Karaoke Parti Hoparlörü, Siyah",
+    "satis": "19.499,00 TL",
+    "ind": "%12",
+    "eski": "22.099,00 TL",
+    "asin": "B0DCJV2PVW",
+    "link": "https://www.amazon.com.tr/dp/B0DCJV2PVW?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-20 13:16:02"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anker Soundcore Rave 3S 200W, Yapay Zeka Destekli Karaoke Parti Hoparlörü, Siyah",
+      "satis": "19.499,00 TL",
+      "ind": "%12",
+      "eski": "22.099,00 TL",
+      "asin": "B0DCJV2PVW",
+      "link": "https://www.amazon.com.tr/dp/B0DCJV2PVW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 13:16:02"
+    },
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 41 EU",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.624,55 TL",
+      "asin": "B0DM9LL6Z3",
+      "link": "https://www.amazon.com.tr/dp/B0DM9LL6Z3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 13:16:02"
+    },
+    {
+      "title": "XPG ADATA Lancer Blade 16GB DDR5 6000MHz RAM – CL48, Düşük Profil, Siyah",
+      "satis": "54,00 TL",
+      "ind": "%100",
+      "eski": "14.957,54 TL",
+      "asin": "B0CN8X6FZ9",
+      "link": "https://www.amazon.com.tr/dp/B0CN8X6FZ9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 13:16:02"
+    },
     {
       "title": "Bioderma Sensibio Defensive Rich Hassas ve Kuru Cilt Antioksidan E Vitamini Yoğun",
       "satis": "958,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HLZL5X38?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 09:45:04"
-    },
-    {
-      "title": "Fairy Platinum Bulaşık Makinesi Deterjanı Kapsülü/Tableti 50 Yıkama",
-      "satis": "449,00 TL",
-      "ind": "%40",
-      "eski": "752,00 TL",
-      "asin": "B0FJ1XV566",
-      "link": "https://www.amazon.com.tr/dp/B0FJ1XV566?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 09:45:04"
-    },
-    {
-      "title": "Eti Browni Gold Vişne Soslu Çikolatalı Kek 45 g x 24 Adet",
-      "satis": "61,00 TL",
-      "ind": "%13",
-      "eski": "333,61 TL",
-      "asin": "B0BVGC2BKW",
-      "link": "https://www.amazon.com.tr/dp/B0BVGC2BKW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 08:55:36"
-    },
-    {
-      "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, 2 Parça Set, Ağız Bakımı",
-      "satis": "79,00 TL",
-      "ind": "%15",
-      "eski": "144,79 TL",
-      "asin": "B0G3PRDDW5",
-      "link": "https://www.amazon.com.tr/dp/B0G3PRDDW5?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/514PS0MKvJL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 08:55:36"
     }
   ]
 }
