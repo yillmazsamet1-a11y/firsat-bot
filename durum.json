@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 14:57:30",
-  "toplam_paylasim": 1917,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-20 15:45:38",
+  "toplam_paylasim": 1918,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 15:45:38",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 14:57:30",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-19 21:12:28",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 20:44:48",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Nespresso Essenza Mini D30 Matt Black Kahve Makinesi",
-    "satis": "6.999,00 TL",
-    "ind": "%20",
-    "eski": "8.749,00 TL",
-    "asin": "B0GSRLLB7C",
-    "link": "https://www.amazon.com.tr/dp/B0GSRLLB7C?tag=anlikiindirim-21",
+    "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, L)",
+    "satis": "92,00 TL",
+    "ind": "%18",
+    "eski": "696,92 TL",
+    "asin": "B09987F63Z",
+    "link": "https://www.amazon.com.tr/dp/B09987F63Z?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 14:57:30"
+    "zaman": "2026-12-20 15:45:38"
   },
   "son_paylasimlar": [
+    {
+      "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, L)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "696,92 TL",
+      "asin": "B09987F63Z",
+      "link": "https://www.amazon.com.tr/dp/B09987F63Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 15:45:38"
+    },
     {
       "title": "Nespresso Essenza Mini D30 Matt Black Kahve Makinesi",
       "satis": "6.999,00 TL",
@@ -455,16 +465,6 @@
       "eski": "10.226,69 TL",
       "asin": "B007WQJSZI",
       "link": "https://www.amazon.com.tr/dp/B007WQJSZI?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 11:24:04"
-    },
-    {
-      "title": "Salted Spirit Saç & Vücut Misti 50 ml | Ahududu & Vanilya",
-      "satis": "316,00 TL",
-      "ind": "%42",
-      "eski": "544,27 TL",
-      "asin": "B0DT7QV99H",
-      "link": "https://www.amazon.com.tr/dp/B0DT7QV99H?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 11:24:04"
     }
