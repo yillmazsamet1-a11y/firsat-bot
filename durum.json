@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 08:19:27",
-  "toplam_paylasim": 1869,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-20 08:55:36",
+  "toplam_paylasim": 1875,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 08:55:36",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 08:19:27",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-19 15:12:04",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 14:38:22",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color (MASSIMO, 5XL)",
-    "satis": "67,00 TL",
-    "ind": "%27",
-    "eski": "690,67 TL",
-    "asin": "B0CB1W9PHG",
-    "link": "https://www.amazon.com.tr/dp/B0CB1W9PHG?tag=anlikiindirim-21",
+    "title": "Eti Browni Gold Vişne Soslu Çikolatalı Kek 45 g x 24 Adet",
+    "satis": "61,00 TL",
+    "ind": "%13",
+    "eski": "333,61 TL",
+    "asin": "B0BVGC2BKW",
+    "link": "https://www.amazon.com.tr/dp/B0BVGC2BKW?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 08:19:27"
+    "zaman": "2026-12-20 08:55:36"
   },
   "son_paylasimlar": [
+    {
+      "title": "Eti Browni Gold Vişne Soslu Çikolatalı Kek 45 g x 24 Adet",
+      "satis": "61,00 TL",
+      "ind": "%13",
+      "eski": "333,61 TL",
+      "asin": "B0BVGC2BKW",
+      "link": "https://www.amazon.com.tr/dp/B0BVGC2BKW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 08:55:36"
+    },
+    {
+      "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, 2 Parça Set, Ağız Bakımı",
+      "satis": "79,00 TL",
+      "ind": "%15",
+      "eski": "144,79 TL",
+      "asin": "B0G3PRDDW5",
+      "link": "https://www.amazon.com.tr/dp/B0G3PRDDW5?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/514PS0MKvJL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 08:55:36"
+    },
+    {
+      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
+      "satis": "90,00 TL",
+      "ind": "%32",
+      "eski": "399,90 TL",
+      "asin": "B0DFHKSLLP",
+      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 08:55:36"
+    },
+    {
+      "title": "Kahve Dünyası Filtre Kahve 250gr",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "200,90 TL",
+      "asin": "B07XLD4Y8Q",
+      "link": "https://www.amazon.com.tr/dp/B07XLD4Y8Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 08:55:36"
+    },
+    {
+      "title": "PURINA ONE Kısırlaştırılmış Kediler İçin sos icerisinde SOMONLU ve HAVUCLU mini",
+      "satis": "1.603,00 TL",
+      "ind": "%63",
+      "eski": "4.299,00 TL",
+      "asin": "B0F7RWK6ZC",
+      "link": "https://www.amazon.com.tr/dp/B0F7RWK6ZC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 08:55:36"
+    },
+    {
+      "title": "Tchibo Cafissimo Coffee Fine Aroma 96 Adet Kapsül Kahve",
+      "satis": "51,00 TL",
+      "ind": "%97",
+      "eski": "1.533,51 TL",
+      "asin": "B09GBB866D",
+      "link": "https://www.amazon.com.tr/dp/B09GBB866D?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 08:55:36"
+    },
     {
       "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color (MASSIMO, 5XL)",
       "satis": "67,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07ZTK7C5M?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 02:45:28"
-    },
-    {
-      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-      "satis": "575,00 TL",
-      "ind": "%13",
-      "eski": "659,00 TL",
-      "asin": "B0CGLZM9TK",
-      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 02:14:27"
-    },
-    {
-      "title": "Bosch Professional GSR 18V-45 Akülü Vidalama & GWS 18V-8 Akülü Taşlama & GBH 185",
-      "satis": "90,00 TL",
-      "ind": "%100",
-      "eski": "22.118,90 TL",
-      "asin": "B0FRSH6DGW",
-      "link": "https://www.amazon.com.tr/dp/B0FRSH6DGW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81VeVh5BfKL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 02:14:27"
-    },
-    {
-      "title": "Philips Hue Iris Siyah Akıllı Led Masa Lambası - 25.000 Saat Ampul Kullanım Ömrü",
-      "satis": "4.131,00 TL",
-      "ind": "%41",
-      "eski": "6.974,07 TL",
-      "asin": "B08CXY4L36",
-      "link": "https://www.amazon.com.tr/dp/B08CXY4L36?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 01:48:52"
-    },
-    {
-      "title": "Toshiba Canvio Slim 2.5\" 1TB USB 3.2 Gen-1 Siyah (HDTD310EK3DA) Taşınabilir Harici",
-      "satis": "4.569,00 TL",
-      "ind": "%15",
-      "eski": "5.344,98 TL",
-      "asin": "B07P9H15QZ",
-      "link": "https://www.amazon.com.tr/dp/B07P9H15QZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 01:14:13"
-    },
-    {
-      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
-      "satis": "6.599,00 TL",
-      "ind": "%15",
-      "eski": "7.739,00 TL",
-      "asin": "B0DHY29PSM",
-      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 01:14:13"
-    },
-    {
-      "title": "Bosch Home and Garden PSA 700 E Panter Testere, 710 W, Elektrikli, 150 mm'e Kadar",
-      "satis": "4.098,00 TL",
-      "ind": "%17",
-      "eski": "4.962,41 TL",
-      "asin": "B0097D2FGI",
-      "link": "https://www.amazon.com.tr/dp/B0097D2FGI?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 01:14:13"
     }
   ]
 }
