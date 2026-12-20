@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 16:35:04",
-  "toplam_paylasim": 1921,
+  "son_tarama": "2026-12-20 17:30:03",
+  "toplam_paylasim": 1924,
   "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 17:30:03",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 16:35:04",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-19 22:33:06",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 21:57:21",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Fairy Platinum Bulaşık Makinesi Deterjanı Kapsülü/Tableti 72 Yıkama Limon Kokulu",
-    "satis": "599,00 TL",
-    "ind": "%10",
-    "eski": "667,95 TL",
-    "asin": "B07MG11RK6",
-    "link": "https://www.amazon.com.tr/dp/B07MG11RK6?tag=anlikiindirim-21",
+    "title": "ReHome Guruss Cg075 Kömürlü Barbekü Mangal Tam Set",
+    "satis": "21.564,00 TL",
+    "ind": "%11",
+    "eski": "24.299,00 TL",
+    "asin": "B0CC95L8TT",
+    "link": "https://www.amazon.com.tr/dp/B0CC95L8TT?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 16:35:04"
+    "zaman": "2026-12-20 17:30:03"
   },
   "son_paylasimlar": [
+    {
+      "title": "ReHome Guruss Cg075 Kömürlü Barbekü Mangal Tam Set",
+      "satis": "21.564,00 TL",
+      "ind": "%11",
+      "eski": "24.299,00 TL",
+      "asin": "B0CC95L8TT",
+      "link": "https://www.amazon.com.tr/dp/B0CC95L8TT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 17:30:03"
+    },
+    {
+      "title": "Bosch Professional Ghp 5/75 Basınçlı Yıkama Makinesi\" | Maksimum Basınç 185 bar",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "32.686,90 TL",
+      "asin": "B00SYUN5XW",
+      "link": "https://www.amazon.com.tr/dp/B00SYUN5XW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 17:30:03"
+    },
+    {
+      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso Makinesi (EP5547/90) Ve Espresso",
+      "satis": "99,00 TL",
+      "ind": "%100",
+      "eski": "22.832,99 TL",
+      "asin": "B0GCZGMSDT",
+      "link": "https://www.amazon.com.tr/dp/B0GCZGMSDT?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51wb2FzLg5L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 17:30:03"
+    },
     {
       "title": "Fairy Platinum Bulaşık Makinesi Deterjanı Kapsülü/Tableti 72 Yıkama Limon Kokulu",
       "satis": "599,00 TL",
@@ -437,36 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07GC1G7GK?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 12:06:18"
-    },
-    {
-      "title": "Quest Mono Triclimate 3in1 Erkek Kahverengi Outdoor Mont NF0A8G0SP4W1",
-      "satis": "99,00 TL",
-      "ind": "%99",
-      "eski": "12.576,99 TL",
-      "asin": "B0G38Y3YWN",
-      "link": "https://www.amazon.com.tr/dp/B0G38Y3YWN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 12:06:18"
-    },
-    {
-      "title": "Philips Hue Flare Akıllı Duvar Aydınlatma - Beyaz - Renkli ışık, ColorCast",
-      "satis": "5.490,00 TL",
-      "ind": "%16",
-      "eski": "6.500,00 TL",
-      "asin": "B0F9FT5X31",
-      "link": "https://www.amazon.com.tr/dp/B0F9FT5X31?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 11:24:04"
-    },
-    {
-      "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
-      "satis": "10.999,00 TL",
-      "ind": "%18",
-      "eski": "13.487,69 TL",
-      "asin": "B09CD393H7",
-      "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 11:24:04"
     }
   ]
 }
