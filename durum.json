@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 20:43:57",
-  "toplam_paylasim": 1935,
+  "son_tarama": "2026-12-20 21:31:36",
+  "toplam_paylasim": 1939,
   "paylasilan_adet": 4,
-  "bulunan_link": 15,
+  "bulunan_link": 14,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 21:31:36",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 20:43:57",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-20 01:14:13",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 00:46:34",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Prima Premium Care Aylık Fırsat Paketi 6 Numara 93 Adet Bebek Bezi",
-    "satis": "1.529,00 TL",
-    "ind": "%10",
-    "eski": "1.699,15 TL",
-    "asin": "B08FB9WLK6",
-    "link": "https://www.amazon.com.tr/dp/B08FB9WLK6?tag=anlikiindirim-21",
+    "title": "Oral-B Ağız Sağlığı Merkezi: Ağız Duşu, 1 Oxyjet Başlığı, 1 Su Jeti Başlığı",
+    "satis": "50,00 TL",
+    "ind": "%12",
+    "eski": "3.136,50 TL",
+    "asin": "B0CBPM88FV",
+    "link": "https://www.amazon.com.tr/dp/B0CBPM88FV?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 20:43:57"
+    "zaman": "2026-12-20 21:31:36"
   },
   "son_paylasimlar": [
+    {
+      "title": "Oral-B Ağız Sağlığı Merkezi: Ağız Duşu, 1 Oxyjet Başlığı, 1 Su Jeti Başlığı",
+      "satis": "50,00 TL",
+      "ind": "%12",
+      "eski": "3.136,50 TL",
+      "asin": "B0CBPM88FV",
+      "link": "https://www.amazon.com.tr/dp/B0CBPM88FV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 21:31:36"
+    },
+    {
+      "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
+      "satis": "203,00 TL",
+      "ind": "%12",
+      "eski": "229,90 TL",
+      "asin": "B0CTGN8J5L",
+      "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 21:31:36"
+    },
+    {
+      "title": "Jurassic World 76968 Dinozor Fosilleri: Tyrannosaurus Rex (3145 PARÇA)",
+      "satis": "12.199,00 TL",
+      "ind": "%14",
+      "eski": "14.199,00 TL",
+      "asin": "B0DWXPKQ5C",
+      "link": "https://www.amazon.com.tr/dp/B0DWXPKQ5C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 21:31:36"
+    },
+    {
+      "title": "Anthony Jackson 3'lü Kutu Premium Erkek T-Shirt Starlight (AJ-303 B, XL)",
+      "satis": "72,00 TL",
+      "ind": "%18",
+      "eski": "811,72 TL",
+      "asin": "B0DC1246ZD",
+      "link": "https://www.amazon.com.tr/dp/B0DC1246ZD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 21:31:36"
+    },
     {
       "title": "Prima Premium Care Aylık Fırsat Paketi 6 Numara 93 Adet Bebek Bezi",
       "satis": "1.529,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0G4MBHTMT?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 13:53:05"
-    },
-    {
-      "title": "HUAWEI WATCH 5 Akıllı Saat – X-TAP Çoklu Algılama Teknolojisi, Gerçek Zamanlı Parmak",
-      "satis": "19.999,00 TL",
-      "ind": "%17",
-      "eski": "23.999,00 TL",
-      "asin": "B0F1G7R5R7",
-      "link": "https://www.amazon.com.tr/dp/B0F1G7R5R7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 13:53:05"
-    },
-    {
-      "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, 5XL)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "778,92 TL",
-      "asin": "B0CCW6LM38",
-      "link": "https://www.amazon.com.tr/dp/B0CCW6LM38?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 13:53:05"
-    },
-    {
-      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
-      "satis": "1.999,00 TL",
-      "ind": "%26",
-      "eski": "2.699,00 TL",
-      "asin": "B0D1TRFJL2",
-      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 13:53:05"
-    },
-    {
-      "title": "Anker Soundcore Rave 3S 200W, Yapay Zeka Destekli Karaoke Parti Hoparlörü, Siyah",
-      "satis": "19.499,00 TL",
-      "ind": "%12",
-      "eski": "22.099,00 TL",
-      "asin": "B0DCJV2PVW",
-      "link": "https://www.amazon.com.tr/dp/B0DCJV2PVW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 13:16:02"
     }
   ]
 }
