@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 22:56:10",
-  "toplam_paylasim": 1944,
-  "paylasilan_adet": 2,
-  "bulunan_link": 12,
+  "son_tarama": "2026-12-20 23:49:15",
+  "toplam_paylasim": 1949,
+  "paylasilan_adet": 5,
+  "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 23:49:15",
+      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 22:56:10",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -150,24 +155,69 @@
       "zaman": "2026-12-20 02:45:28",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 02:14:27",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "HUAWEI WATCH GT Runner 2 Akıllı Saat (Erkekler için), Mavi | 14 gün pil, Maraton",
-    "satis": "12.399,00 TL",
-    "ind": "%11",
-    "eski": "13.999,00 TL",
-    "asin": "B0GL92QT18",
-    "link": "https://www.amazon.com.tr/dp/B0GL92QT18?tag=anlikiindirim-21",
+    "title": "oneisall Kedi ve Köpek Bakım Seti",
+    "satis": "10.999,00 TL",
+    "ind": "%12",
+    "eski": "12.506,40 TL",
+    "asin": "B0BHYZV3HY",
+    "link": "https://www.amazon.com.tr/dp/B0BHYZV3HY?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 22:56:10"
+    "zaman": "2026-12-20 23:49:15"
   },
   "son_paylasimlar": [
+    {
+      "title": "oneisall Kedi ve Köpek Bakım Seti",
+      "satis": "10.999,00 TL",
+      "ind": "%12",
+      "eski": "12.506,40 TL",
+      "asin": "B0BHYZV3HY",
+      "link": "https://www.amazon.com.tr/dp/B0BHYZV3HY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 23:49:15"
+    },
+    {
+      "title": "Anthony Jackson 3'lü Kutu Premium Erkek T-Shirt Starlight (AJ-303 B, M)",
+      "satis": "72,00 TL",
+      "ind": "%18",
+      "eski": "811,72 TL",
+      "asin": "B0DC12J2KH",
+      "link": "https://www.amazon.com.tr/dp/B0DC12J2KH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 23:49:15"
+    },
+    {
+      "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, XXL)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "696,92 TL",
+      "asin": "B0997ZP7YN",
+      "link": "https://www.amazon.com.tr/dp/B0997ZP7YN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 23:49:15"
+    },
+    {
+      "title": "FAQ 202 Yüz Maskesi Cihazı + Nemlendirici Serum Seti – 8 Modlu Kablosuz Maske, 600",
+      "satis": "31.999,00 TL",
+      "ind": "%24",
+      "eski": "41.999,00 TL",
+      "asin": "B0FTT531Q3",
+      "link": "https://www.amazon.com.tr/dp/B0FTT531Q3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 23:49:15"
+    },
+    {
+      "title": "Topping Audio D90 III DISCRETE DAC, Silver, Balanced Discrete DAC Bluetooth 5.1",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "54.864,90 TL",
+      "asin": "B0DG8HHLR8",
+      "link": "https://www.amazon.com.tr/dp/B0DG8HHLR8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 23:49:15"
+    },
     {
       "title": "HUAWEI WATCH GT Runner 2 Akıllı Saat (Erkekler için), Mavi | 14 gün pil, Maraton",
       "satis": "12.399,00 TL",
@@ -417,56 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0G1THDDR8?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 16:35:04"
-    },
-    {
-      "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, XL)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "696,92 TL",
-      "asin": "B09983G7TV",
-      "link": "https://www.amazon.com.tr/dp/B09983G7TV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 16:35:04"
-    },
-    {
-      "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, L)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "696,92 TL",
-      "asin": "B09987F63Z",
-      "link": "https://www.amazon.com.tr/dp/B09987F63Z?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 15:45:38"
-    },
-    {
-      "title": "Nespresso Essenza Mini D30 Matt Black Kahve Makinesi",
-      "satis": "6.999,00 TL",
-      "ind": "%20",
-      "eski": "8.749,00 TL",
-      "asin": "B0GSRLLB7C",
-      "link": "https://www.amazon.com.tr/dp/B0GSRLLB7C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 14:57:30"
-    },
-    {
-      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre - Haki (Dried Pine) | 36 saat.",
-      "satis": "5.799,00 TL",
-      "ind": "%21",
-      "eski": "7.299,00 TL",
-      "asin": "B0FKC3G34M",
-      "link": "https://www.amazon.com.tr/dp/B0FKC3G34M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 14:57:30"
-    },
-    {
-      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
-      "satis": "1.499,00 TL",
-      "ind": "%25",
-      "eski": "1.999,00 TL",
-      "asin": "B0FND2524R",
-      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 14:57:30"
     }
   ]
 }
