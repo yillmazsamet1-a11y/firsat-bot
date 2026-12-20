@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 07:42:21",
-  "toplam_paylasim": 1867,
+  "son_tarama": "2026-12-20 08:19:27",
+  "toplam_paylasim": 1869,
   "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 08:19:27",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 07:42:21",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-19 14:38:22",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 14:04:28",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "MATSU Pillow Saç ve Vücut Misti Beyaz Misk & Soft Çiçeksi Notalar Dingin ve Saf",
-    "satis": "270,00 TL",
-    "ind": "%47",
-    "eski": "513,00 TL",
-    "asin": "B0GPQKKV5Y",
-    "link": "https://www.amazon.com.tr/dp/B0GPQKKV5Y?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/41JgCn7KCmL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-20 07:42:21"
+    "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color (MASSIMO, 5XL)",
+    "satis": "67,00 TL",
+    "ind": "%27",
+    "eski": "690,67 TL",
+    "asin": "B0CB1W9PHG",
+    "link": "https://www.amazon.com.tr/dp/B0CB1W9PHG?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-20 08:19:27"
   },
   "son_paylasimlar": [
+    {
+      "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color (MASSIMO, 5XL)",
+      "satis": "67,00 TL",
+      "ind": "%27",
+      "eski": "690,67 TL",
+      "asin": "B0CB1W9PHG",
+      "link": "https://www.amazon.com.tr/dp/B0CB1W9PHG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 08:19:27"
+    },
+    {
+      "title": "Prova Invisible EDP Erkek Parfüm 120 ml",
+      "satis": "151,00 TL",
+      "ind": "%40",
+      "eski": "252,33 TL",
+      "asin": "B099H7F7JL",
+      "link": "https://www.amazon.com.tr/dp/B099H7F7JL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 08:19:27"
+    },
     {
       "title": "MATSU Pillow Saç ve Vücut Misti Beyaz Misk & Soft Çiçeksi Notalar Dingin ve Saf",
       "satis": "270,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0097D2FGI?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 01:14:13"
-    },
-    {
-      "title": "Voit Flash LED Işıklı Bluetooth Uygulama Destekli Koşu Bandı Kumandalı 120 kg Taşıma",
-      "satis": "7.990,00 TL",
-      "ind": "%27",
-      "eski": "11.000,00 TL",
-      "asin": "B0HTF5RTV5",
-      "link": "https://www.amazon.com.tr/dp/B0HTF5RTV5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 01:14:13"
-    },
-    {
-      "title": "RELOOP RP-7000 MK2 BLACK",
-      "satis": "90,00 TL",
-      "ind": "%11",
-      "eski": "43.999,90 TL",
-      "asin": "B076S7TKX3",
-      "link": "https://www.amazon.com.tr/dp/B076S7TKX3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 00:46:34"
     }
   ]
 }
