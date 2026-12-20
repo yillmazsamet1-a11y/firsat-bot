@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 15:45:38",
-  "toplam_paylasim": 1918,
-  "paylasilan_adet": 1,
+  "son_tarama": "2026-12-20 16:35:04",
+  "toplam_paylasim": 1921,
+  "paylasilan_adet": 3,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 16:35:04",
+      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 15:45:38",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,49 @@
       "zaman": "2026-12-19 21:57:21",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 21:12:28",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, L)",
-    "satis": "92,00 TL",
-    "ind": "%18",
-    "eski": "696,92 TL",
-    "asin": "B09987F63Z",
-    "link": "https://www.amazon.com.tr/dp/B09987F63Z?tag=anlikiindirim-21",
+    "title": "Fairy Platinum Bulaşık Makinesi Deterjanı Kapsülü/Tableti 72 Yıkama Limon Kokulu",
+    "satis": "599,00 TL",
+    "ind": "%10",
+    "eski": "667,95 TL",
+    "asin": "B07MG11RK6",
+    "link": "https://www.amazon.com.tr/dp/B07MG11RK6?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 15:45:38"
+    "zaman": "2026-12-20 16:35:04"
   },
   "son_paylasimlar": [
+    {
+      "title": "Fairy Platinum Bulaşık Makinesi Deterjanı Kapsülü/Tableti 72 Yıkama Limon Kokulu",
+      "satis": "599,00 TL",
+      "ind": "%10",
+      "eski": "667,95 TL",
+      "asin": "B07MG11RK6",
+      "link": "https://www.amazon.com.tr/dp/B07MG11RK6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 16:35:04"
+    },
+    {
+      "title": "Samsung 27\" Odyssey OLED G6 G60SF, OLED, QHD 2560x1440 (2K), 500 Hz, 0.03 ms, HDMI",
+      "satis": "29.849,00 TL",
+      "ind": "%10",
+      "eski": "33.119,08 TL",
+      "asin": "B0G1THDDR8",
+      "link": "https://www.amazon.com.tr/dp/B0G1THDDR8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 16:35:04"
+    },
+    {
+      "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, XL)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "696,92 TL",
+      "asin": "B09983G7TV",
+      "link": "https://www.amazon.com.tr/dp/B09983G7TV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 16:35:04"
+    },
     {
       "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, L)",
       "satis": "92,00 TL",
@@ -435,36 +465,6 @@
       "eski": "13.487,69 TL",
       "asin": "B09CD393H7",
       "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 11:24:04"
-    },
-    {
-      "title": "Sütas Tereyağı 1000 g x 2 adet",
-      "satis": "1.489,00 TL",
-      "ind": "%22",
-      "eski": "1.899,00 TL",
-      "asin": "B0CMMK2MTT",
-      "link": "https://www.amazon.com.tr/dp/B0CMMK2MTT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 11:24:04"
-    },
-    {
-      "title": "Dynamic 1001 Tek Kişilik Çok Fonksiyonlu Ağırlık ve Fitness İstasyonu",
-      "satis": "12.900,00 TL",
-      "ind": "%22",
-      "eski": "16.555,00 TL",
-      "asin": "B0HQDLXTMZ",
-      "link": "https://www.amazon.com.tr/dp/B0HQDLXTMZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 11:24:04"
-    },
-    {
-      "title": "Samsonite Unisex Yetişkin Tekerlekli Valiz, CRIMSON RED, 75 cm",
-      "satis": "69,00 TL",
-      "ind": "%39",
-      "eski": "10.226,69 TL",
-      "asin": "B007WQJSZI",
-      "link": "https://www.amazon.com.tr/dp/B007WQJSZI?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 11:24:04"
     }
