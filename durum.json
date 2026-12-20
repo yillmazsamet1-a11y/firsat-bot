@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 13:16:02",
-  "toplam_paylasim": 1906,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-20 13:53:05",
+  "toplam_paylasim": 1910,
+  "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 13:53:05",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 13:16:02",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-19 19:37:07",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 18:58:24",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Anker Soundcore Rave 3S 200W, Yapay Zeka Destekli Karaoke Parti Hoparlörü, Siyah",
-    "satis": "19.499,00 TL",
+    "title": "Karcher RCW 4 Extra+ Cam Silme Robotu",
+    "satis": "15.999,00 TL",
     "ind": "%12",
-    "eski": "22.099,00 TL",
-    "asin": "B0DCJV2PVW",
-    "link": "https://www.amazon.com.tr/dp/B0DCJV2PVW?tag=anlikiindirim-21",
+    "eski": "18.087,00 TL",
+    "asin": "B0G4MBHTMT",
+    "link": "https://www.amazon.com.tr/dp/B0G4MBHTMT?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 13:16:02"
+    "zaman": "2026-12-20 13:53:05"
   },
   "son_paylasimlar": [
+    {
+      "title": "Karcher RCW 4 Extra+ Cam Silme Robotu",
+      "satis": "15.999,00 TL",
+      "ind": "%12",
+      "eski": "18.087,00 TL",
+      "asin": "B0G4MBHTMT",
+      "link": "https://www.amazon.com.tr/dp/B0G4MBHTMT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 13:53:05"
+    },
+    {
+      "title": "HUAWEI WATCH 5 Akıllı Saat – X-TAP Çoklu Algılama Teknolojisi, Gerçek Zamanlı Parmak",
+      "satis": "19.999,00 TL",
+      "ind": "%17",
+      "eski": "23.999,00 TL",
+      "asin": "B0F1G7R5R7",
+      "link": "https://www.amazon.com.tr/dp/B0F1G7R5R7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 13:53:05"
+    },
+    {
+      "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, 5XL)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "778,92 TL",
+      "asin": "B0CCW6LM38",
+      "link": "https://www.amazon.com.tr/dp/B0CCW6LM38?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 13:53:05"
+    },
+    {
+      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
+      "satis": "1.999,00 TL",
+      "ind": "%26",
+      "eski": "2.699,00 TL",
+      "asin": "B0D1TRFJL2",
+      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 13:53:05"
+    },
     {
       "title": "Anker Soundcore Rave 3S 200W, Yapay Zeka Destekli Karaoke Parti Hoparlörü, Siyah",
       "satis": "19.499,00 TL",
@@ -426,46 +466,6 @@
       "asin": "B0HNT9YNRM",
       "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 09:45:04"
-    },
-    {
-      "title": "Villa TURQAN 3 Lt Erken Hasat Soğuk Sıkım Memecik Natürel Sızma Zeytinyağı | Tek",
-      "satis": "1.558,00 TL",
-      "ind": "%24",
-      "eski": "2.050,00 TL",
-      "asin": "B08KQBQQSP",
-      "link": "https://www.amazon.com.tr/dp/B08KQBQQSP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 09:45:04"
-    },
-    {
-      "title": "Biofeline Kediler İçin Plus B Damla 50ml ve Tüy Dökülmesini Engelleyici Biotinli Tüy",
-      "satis": "216,00 TL",
-      "ind": "%25",
-      "eski": "289,00 TL",
-      "asin": "B0DPB767N9",
-      "link": "https://www.amazon.com.tr/dp/B0DPB767N9?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61XgEhFLeoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 09:45:04"
-    },
-    {
-      "title": "Zwilling Four Star Şef Bıçağı, Paslanmaz Çelik, Siyah | Dövme, özel çelik, ergonomik",
-      "satis": "99,00 TL",
-      "ind": "%29",
-      "eski": "4.265,99 TL",
-      "asin": "B00008S0T3",
-      "link": "https://www.amazon.com.tr/dp/B00008S0T3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 09:45:04"
-    },
-    {
-      "title": "Kadın Rugan Biker Ceket Bordo",
-      "satis": "99,00 TL",
-      "ind": "%30",
-      "eski": "3.849,99 TL",
-      "asin": "B0HLZL5X38",
-      "link": "https://www.amazon.com.tr/dp/B0HLZL5X38?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-20 09:45:04"
     }
   ]
