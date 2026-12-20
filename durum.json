@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-20 18:56:07",
-  "toplam_paylasim": 1927,
-  "paylasilan_adet": 2,
-  "bulunan_link": 14,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-20 18:56:07",
-      "mesaj": "Gönderim hatası (B0CRTYZG5C): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "son_tarama": "2026-12-20 19:51:56",
+  "toplam_paylasim": 1931,
+  "paylasilan_adet": 4,
+  "bulunan_link": 15,
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 19:51:56",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 18:56:07",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
@@ -155,24 +155,59 @@
       "zaman": "2026-12-20 00:11:56",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 23:39:45",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Dyson Purifier Hot+Cool™ HP2 De-NOx Isıtıcı Özellikli Hava Temizleyici (Beyaz/Altın)",
-    "satis": "37.999,00 TL",
+    "title": "URUCHI iPhone 15 Pro Max İle Uyumlu PREMIUM Hizalama Apa…",
+    "satis": "203,00 TL",
     "ind": "%12",
-    "eski": "42.999,00 TL",
-    "asin": "B0FR452976",
-    "link": "https://www.amazon.com.tr/dp/B0FR452976?tag=anlikiindirim-21",
+    "eski": "229,90 TL",
+    "asin": "B0CTGMSPQ5",
+    "link": "https://www.amazon.com.tr/dp/B0CTGMSPQ5?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 18:56:07"
+    "zaman": "2026-12-20 19:51:56"
   },
   "son_paylasimlar": [
+    {
+      "title": "URUCHI iPhone 15 Pro Max İle Uyumlu PREMIUM Hizalama Apa…",
+      "satis": "203,00 TL",
+      "ind": "%12",
+      "eski": "229,90 TL",
+      "asin": "B0CTGMSPQ5",
+      "link": "https://www.amazon.com.tr/dp/B0CTGMSPQ5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 19:51:56"
+    },
+    {
+      "title": "Asus ROG STRIX X870E-E GAMING WIFI AMD X870E Soket AM5 DDR5 8400+(OC) MHz ATX Gaming",
+      "satis": "27.388,00 TL",
+      "ind": "%13",
+      "eski": "31.319,00 TL",
+      "asin": "B0DGQ7NHT2",
+      "link": "https://www.amazon.com.tr/dp/B0DGQ7NHT2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 19:51:56"
+    },
+    {
+      "title": "Oral-B iO Radiant White Beyaz Diş Fırçası Yedek Başlığı 4 Adet",
+      "satis": "90,00 TL",
+      "ind": "%92",
+      "eski": "1.074,90 TL",
+      "asin": "B0DXPHR4PQ",
+      "link": "https://www.amazon.com.tr/dp/B0DXPHR4PQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 19:51:56"
+    },
+    {
+      "title": "Camper Erkek Alo K101137-002",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "5.849,55 TL",
+      "asin": "B0GFGD1V7Y",
+      "link": "https://www.amazon.com.tr/dp/B0GFGD1V7Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 19:51:56"
+    },
     {
       "title": "Dyson Purifier Hot+Cool™ HP2 De-NOx Isıtıcı Özellikli Hava Temizleyici (Beyaz/Altın)",
       "satis": "37.999,00 TL",
@@ -432,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FN3VZKG6?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61THCcf3HGL._AC_SR480,440_.jpg",
       "zaman": "2026-12-20 12:42:47"
-    },
-    {
-      "title": "Nespresso F121 Kahve Köşesi Seti Süt Çözümlü Espresso Kahve Makinesi, Beyaz",
-      "satis": "14.999,00 TL",
-      "ind": "%13",
-      "eski": "17.290,00 TL",
-      "asin": "B0HRVD9FJ6",
-      "link": "https://www.amazon.com.tr/dp/B0HRVD9FJ6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 12:42:47"
-    },
-    {
-      "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027",
-      "satis": "999,00 TL",
-      "ind": "%22",
-      "eski": "1.288,00 TL",
-      "asin": "B0HS4MTQGZ",
-      "link": "https://www.amazon.com.tr/dp/B0HS4MTQGZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 12:42:47"
-    },
-    {
-      "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
-      "satis": "268,00 TL",
-      "ind": "%15",
-      "eski": "314,95 TL",
-      "asin": "B01GD0KZSC",
-      "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 12:06:18"
-    },
-    {
-      "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
-      "satis": "1.019,00 TL",
-      "ind": "%15",
-      "eski": "1.199,00 TL",
-      "asin": "B0CMMLKWMG",
-      "link": "https://www.amazon.com.tr/dp/B0CMMLKWMG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 12:06:18"
     }
   ]
 }
