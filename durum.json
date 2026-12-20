@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 06:16:59",
-  "toplam_paylasim": 1859,
-  "paylasilan_adet": 2,
+  "son_tarama": "2026-12-20 07:00:48",
+  "toplam_paylasim": 1865,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 07:00:48",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 06:16:59",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-19 13:31:37",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 12:57:07",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "SONGMICS tekerlekli elbise askısı, ağır hizmet tipi elbise askısı, uzatılabilir",
-    "satis": "2.539,00 TL",
+    "title": "PANTENE Güç ve Parlaklık 3'ü 1 Arada Şampuan 400 ml",
+    "satis": "112,00 TL",
     "ind": "%25",
-    "eski": "3.389,00 TL",
-    "asin": "B077TVQC8J",
-    "link": "https://www.amazon.com.tr/dp/B077TVQC8J?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-20 06:16:59"
+    "eski": "149,90 TL",
+    "asin": "B08F7RT8SZ",
+    "link": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61kWq2eXiDL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-20 07:00:48"
   },
   "son_paylasimlar": [
+    {
+      "title": "PANTENE Güç ve Parlaklık 3'ü 1 Arada Şampuan 400 ml",
+      "satis": "112,00 TL",
+      "ind": "%25",
+      "eski": "149,90 TL",
+      "asin": "B08F7RT8SZ",
+      "link": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61kWq2eXiDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 07:00:48"
+    },
+    {
+      "title": "Bosch 42 Parça Hassas Vidalama Ucu Seti",
+      "satis": "629,00 TL",
+      "ind": "%26",
+      "eski": "852,06 TL",
+      "asin": "B083DMG513",
+      "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 07:00:48"
+    },
+    {
+      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
+      "satis": "50,00 TL",
+      "ind": "%34",
+      "eski": "269,50 TL",
+      "asin": "B00E3FQZK2",
+      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 07:00:48"
+    },
+    {
+      "title": "Camper Erkek Pelotas K101070-001",
+      "satis": "55,00 TL",
+      "ind": "%47",
+      "eski": "4.499,55 TL",
+      "asin": "B0FH7GHKGB",
+      "link": "https://www.amazon.com.tr/dp/B0FH7GHKGB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 07:00:48"
+    },
+    {
+      "title": "DREMEL,Bosch, 3200 Çok Amaçlı El Motoru, 130 W, F0133200JA, 90 Aksesuarlı, Siyah",
+      "satis": "90,00 TL",
+      "ind": "%98",
+      "eski": "4.734,90 TL",
+      "asin": "B0DFK15V7M",
+      "link": "https://www.amazon.com.tr/dp/B0DFK15V7M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 07:00:48"
+    },
+    {
+      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Siyah-015, 40 EU",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "5.499,50 TL",
+      "asin": "B005A0A050",
+      "link": "https://www.amazon.com.tr/dp/B005A0A050?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 07:00:48"
+    },
     {
       "title": "SONGMICS tekerlekli elbise askısı, ağır hizmet tipi elbise askısı, uzatılabilir",
       "satis": "2.539,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0837B7FFD?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 00:46:34"
-    },
-    {
-      "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
-      "satis": "27.999,00 TL",
-      "ind": "%10",
-      "eski": "30.999,00 TL",
-      "asin": "B0HR615LFB",
-      "link": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 00:11:56"
-    },
-    {
-      "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
-      "satis": "3.239,00 TL",
-      "ind": "%10",
-      "eski": "3.599,00 TL",
-      "asin": "B0F2NC69KK",
-      "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 00:11:56"
-    },
-    {
-      "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
-      "satis": "679,00 TL",
-      "ind": "%12",
-      "eski": "769,00 TL",
-      "asin": "B0GYT1XV3M",
-      "link": "https://www.amazon.com.tr/dp/B0GYT1XV3M?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81JiaB7APbL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 00:11:56"
-    },
-    {
-      "title": "Karaca Emsan Icequeen 18 Parça 6 Kişilik Yemek Takımı",
-      "satis": "1.999,00 TL",
-      "ind": "%16",
-      "eski": "2.366,09 TL",
-      "asin": "B0GSX955QJ",
-      "link": "https://www.amazon.com.tr/dp/B0GSX955QJ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/719NlJWKZVL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 00:11:56"
-    },
-    {
-      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
-      "satis": "39.999,00 TL",
-      "ind": "%17",
-      "eski": "47.989,00 TL",
-      "asin": "B0HCYVGLS3",
-      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7124eh5xTnL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 00:11:56"
-    },
-    {
-      "title": "+10 renk/desen",
-      "satis": "1.899,00 TL",
-      "ind": "%30",
-      "eski": "2.699,00 TL",
-      "asin": "B0G2YZSWZC",
-      "link": "https://www.amazon.com.tr/dp/B0G2YZSWZC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 00:11:56"
     }
   ]
 }
