@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 22:20:46",
-  "toplam_paylasim": 1942,
-  "paylasilan_adet": 3,
-  "bulunan_link": 9,
+  "son_tarama": "2026-12-20 22:56:10",
+  "toplam_paylasim": 1944,
+  "paylasilan_adet": 2,
+  "bulunan_link": 12,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 22:56:10",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 22:20:46",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-20 02:14:27",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 01:48:52",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Ariel Dağ Esintisi Renkliler Toz Çamaşır Deterjanı 12 Kg 80 Yıkama",
-    "satis": "579,00 TL",
+    "title": "HUAWEI WATCH GT Runner 2 Akıllı Saat (Erkekler için), Mavi | 14 gün pil, Maraton",
+    "satis": "12.399,00 TL",
     "ind": "%11",
-    "eski": "649,90 TL",
-    "asin": "B09F6WFTM1",
-    "link": "https://www.amazon.com.tr/dp/B09F6WFTM1?tag=anlikiindirim-21",
+    "eski": "13.999,00 TL",
+    "asin": "B0GL92QT18",
+    "link": "https://www.amazon.com.tr/dp/B0GL92QT18?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 22:20:46"
+    "zaman": "2026-12-20 22:56:10"
   },
   "son_paylasimlar": [
+    {
+      "title": "HUAWEI WATCH GT Runner 2 Akıllı Saat (Erkekler için), Mavi | 14 gün pil, Maraton",
+      "satis": "12.399,00 TL",
+      "ind": "%11",
+      "eski": "13.999,00 TL",
+      "asin": "B0GL92QT18",
+      "link": "https://www.amazon.com.tr/dp/B0GL92QT18?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 22:56:10"
+    },
+    {
+      "title": "Red Bull Enerji İçeceği 473 ML (12'Li Paket, 12 x 473 ML), Enerji, Kutu",
+      "satis": "89,00 TL",
+      "ind": "%11",
+      "eski": "1.133,89 TL",
+      "asin": "B088LZX4PC",
+      "link": "https://www.amazon.com.tr/dp/B088LZX4PC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 22:56:10"
+    },
     {
       "title": "Ariel Dağ Esintisi Renkliler Toz Çamaşır Deterjanı 12 Kg 80 Yıkama",
       "satis": "579,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
       "zaman": "2026-12-20 14:57:30"
-    },
-    {
-      "title": "Gillette Venus Breeze Yedek Kadın Tıraş Bıçağı 4'lü",
-      "satis": "459,00 TL",
-      "ind": "%11",
-      "eski": "515,00 TL",
-      "asin": "B00159PZH8",
-      "link": "https://www.amazon.com.tr/dp/B00159PZH8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 14:24:01"
-    },
-    {
-      "title": "Soundcore P30i Kulak İçi Bluetooth Kulaklık, Gürültü Engelleme, Güçlü Bas, 45 Saat",
-      "satis": "1.759,00 TL",
-      "ind": "%11",
-      "eski": "1.979,00 TL",
-      "asin": "B0CRTR3PMF",
-      "link": "https://www.amazon.com.tr/dp/B0CRTR3PMF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 14:24:01"
     }
   ]
 }
