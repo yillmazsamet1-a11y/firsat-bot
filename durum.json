@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 11:24:04",
-  "toplam_paylasim": 1893,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-20 12:06:18",
+  "toplam_paylasim": 1899,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 12:06:18",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 11:24:04",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-19 17:51:28",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 17:14:33",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Philips Hue Flare Akıllı Duvar Aydınlatma - Beyaz - Renkli ışık, ColorCast",
-    "satis": "5.490,00 TL",
-    "ind": "%16",
-    "eski": "6.500,00 TL",
-    "asin": "B0F9FT5X31",
-    "link": "https://www.amazon.com.tr/dp/B0F9FT5X31?tag=anlikiindirim-21",
+    "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
+    "satis": "268,00 TL",
+    "ind": "%15",
+    "eski": "314,95 TL",
+    "asin": "B01GD0KZSC",
+    "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 11:24:04"
+    "zaman": "2026-12-20 12:06:18"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
+      "satis": "268,00 TL",
+      "ind": "%15",
+      "eski": "314,95 TL",
+      "asin": "B01GD0KZSC",
+      "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 12:06:18"
+    },
+    {
+      "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
+      "satis": "1.019,00 TL",
+      "ind": "%15",
+      "eski": "1.199,00 TL",
+      "asin": "B0CMMLKWMG",
+      "link": "https://www.amazon.com.tr/dp/B0CMMLKWMG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 12:06:18"
+    },
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.624,55 TL",
+      "asin": "B0DJNVFHHD",
+      "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 12:06:18"
+    },
+    {
+      "title": "Flowblue Yeni Nesil Ultra Sessiz Ve Ultra Hızlı Otomatik Damacana Pompası Beyaz",
+      "satis": "90,00 TL",
+      "ind": "%92",
+      "eski": "1.189,90 TL",
+      "asin": "B0FQ98BY5H",
+      "link": "https://www.amazon.com.tr/dp/B0FQ98BY5H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 12:06:18"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 45",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GC1G7GK",
+      "link": "https://www.amazon.com.tr/dp/B07GC1G7GK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 12:06:18"
+    },
+    {
+      "title": "Quest Mono Triclimate 3in1 Erkek Kahverengi Outdoor Mont NF0A8G0SP4W1",
+      "satis": "99,00 TL",
+      "ind": "%99",
+      "eski": "12.576,99 TL",
+      "asin": "B0G38Y3YWN",
+      "link": "https://www.amazon.com.tr/dp/B0G38Y3YWN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 12:06:18"
+    },
     {
       "title": "Philips Hue Flare Akıllı Duvar Aydınlatma - Beyaz - Renkli ışık, ColorCast",
       "satis": "5.490,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B09GBB866D?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 08:55:36"
-    },
-    {
-      "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color (MASSIMO, 5XL)",
-      "satis": "67,00 TL",
-      "ind": "%27",
-      "eski": "690,67 TL",
-      "asin": "B0CB1W9PHG",
-      "link": "https://www.amazon.com.tr/dp/B0CB1W9PHG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 08:19:27"
-    },
-    {
-      "title": "Prova Invisible EDP Erkek Parfüm 120 ml",
-      "satis": "151,00 TL",
-      "ind": "%40",
-      "eski": "252,33 TL",
-      "asin": "B099H7F7JL",
-      "link": "https://www.amazon.com.tr/dp/B099H7F7JL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 08:19:27"
-    },
-    {
-      "title": "MATSU Pillow Saç ve Vücut Misti Beyaz Misk & Soft Çiçeksi Notalar Dingin ve Saf",
-      "satis": "270,00 TL",
-      "ind": "%47",
-      "eski": "513,00 TL",
-      "asin": "B0GPQKKV5Y",
-      "link": "https://www.amazon.com.tr/dp/B0GPQKKV5Y?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41JgCn7KCmL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 07:42:21"
-    },
-    {
-      "title": "GKE 18V-20 Solo Aküsüz | Yük başına 350 kesime kadar, 18 cm'ye kadar keser, kömürsüz",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "8.774,90 TL",
-      "asin": "B0FHHTQ1PY",
-      "link": "https://www.amazon.com.tr/dp/B0FHHTQ1PY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51xq+s6Ql-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 07:42:21"
-    },
-    {
-      "title": "PANTENE Güç ve Parlaklık 3'ü 1 Arada Şampuan 400 ml",
-      "satis": "112,00 TL",
-      "ind": "%25",
-      "eski": "149,90 TL",
-      "asin": "B08F7RT8SZ",
-      "link": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61kWq2eXiDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 07:00:48"
-    },
-    {
-      "title": "Bosch 42 Parça Hassas Vidalama Ucu Seti",
-      "satis": "629,00 TL",
-      "ind": "%26",
-      "eski": "852,06 TL",
-      "asin": "B083DMG513",
-      "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 07:00:48"
     }
   ]
 }
