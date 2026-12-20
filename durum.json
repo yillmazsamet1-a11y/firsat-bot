@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-20 18:15:49",
-  "toplam_paylasim": 1925,
-  "paylasilan_adet": 1,
-  "bulunan_link": 15,
-  "durum": "ok",
-  "hatalar": [],
+  "son_tarama": "2026-12-20 18:56:07",
+  "toplam_paylasim": 1927,
+  "paylasilan_adet": 2,
+  "bulunan_link": 14,
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-20 18:56:07",
+      "mesaj": "Gönderim hatası (B0CRTYZG5C): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 18:56:07",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 18:15:49",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +160,39 @@
       "zaman": "2026-12-19 23:39:45",
       "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 23:03:33",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
-    "satis": "29.999,00 TL",
-    "ind": "%36",
-    "eski": "47.209,22 TL",
-    "asin": "B0D4VWMXM5",
-    "link": "https://www.amazon.com.tr/dp/B0D4VWMXM5?tag=anlikiindirim-21",
+    "title": "Dyson Purifier Hot+Cool™ HP2 De-NOx Isıtıcı Özellikli Hava Temizleyici (Beyaz/Altın)",
+    "satis": "37.999,00 TL",
+    "ind": "%12",
+    "eski": "42.999,00 TL",
+    "asin": "B0FR452976",
+    "link": "https://www.amazon.com.tr/dp/B0FR452976?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 18:15:49"
+    "zaman": "2026-12-20 18:56:07"
   },
   "son_paylasimlar": [
+    {
+      "title": "Dyson Purifier Hot+Cool™ HP2 De-NOx Isıtıcı Özellikli Hava Temizleyici (Beyaz/Altın)",
+      "satis": "37.999,00 TL",
+      "ind": "%12",
+      "eski": "42.999,00 TL",
+      "asin": "B0FR452976",
+      "link": "https://www.amazon.com.tr/dp/B0FR452976?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 18:56:07"
+    },
+    {
+      "title": "MOZA R9 V2 Direct Drive Wheelbase",
+      "satis": "51,00 TL",
+      "ind": "%100",
+      "eski": "34.599,51 TL",
+      "asin": "B0BQV3SJHX",
+      "link": "https://www.amazon.com.tr/dp/B0BQV3SJHX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 18:56:07"
+    },
     {
       "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
       "satis": "29.999,00 TL",
@@ -445,26 +470,6 @@
       "eski": "1.199,00 TL",
       "asin": "B0CMMLKWMG",
       "link": "https://www.amazon.com.tr/dp/B0CMMLKWMG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 12:06:18"
-    },
-    {
-      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 44 EU",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "5.624,55 TL",
-      "asin": "B0DJNVFHHD",
-      "link": "https://www.amazon.com.tr/dp/B0DJNVFHHD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 12:06:18"
-    },
-    {
-      "title": "Flowblue Yeni Nesil Ultra Sessiz Ve Ultra Hızlı Otomatik Damacana Pompası Beyaz",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.189,90 TL",
-      "asin": "B0FQ98BY5H",
-      "link": "https://www.amazon.com.tr/dp/B0FQ98BY5H?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 12:06:18"
     }
