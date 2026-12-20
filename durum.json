@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-21 00:31:26",
-  "toplam_paylasim": 1956,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-21 01:19:56",
+  "toplam_paylasim": 1962,
+  "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-21 01:19:56",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-21 00:31:26",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-20 04:10:31",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 03:10:01",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Ducray Sensinol Hassas Saç Derisindeki Rahatsızlık Hissini Azaltmaya Yardımcı",
-    "satis": "785,00 TL",
-    "ind": "%11",
-    "eski": "877,20 TL",
-    "asin": "B0DXFZC4WV",
-    "link": "https://www.amazon.com.tr/dp/B0DXFZC4WV?tag=anlikiindirim-21",
+    "title": "DJI Romo S Robot Süpürge, Paspas Fonksiyonu, 25.000 Pa Emme Gücü, Drone Seviyesinde",
+    "satis": "37.999,00 TL",
+    "ind": "%13",
+    "eski": "43.589,00 TL",
+    "asin": "B0FPRJLLNB",
+    "link": "https://www.amazon.com.tr/dp/B0FPRJLLNB?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-21 00:31:26"
+    "zaman": "2026-12-21 01:19:56"
   },
   "son_paylasimlar": [
+    {
+      "title": "DJI Romo S Robot Süpürge, Paspas Fonksiyonu, 25.000 Pa Emme Gücü, Drone Seviyesinde",
+      "satis": "37.999,00 TL",
+      "ind": "%13",
+      "eski": "43.589,00 TL",
+      "asin": "B0FPRJLLNB",
+      "link": "https://www.amazon.com.tr/dp/B0FPRJLLNB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 01:19:56"
+    },
+    {
+      "title": "Flormar Nemlendirici Parlak Ruj- Sheer Up Lipstick - 003 Pinky Nude - 8682536012010",
+      "satis": "250,00 TL",
+      "ind": "%24",
+      "eski": "329,00 TL",
+      "asin": "B0BKQVWXJ7",
+      "link": "https://www.amazon.com.tr/dp/B0BKQVWXJ7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 01:19:56"
+    },
+    {
+      "title": "Zwilling Vitality Tencere Seti 5 parça | Cam kapak, ergonomik kulplar, dökme kenarı",
+      "satis": "99,00 TL",
+      "ind": "%24",
+      "eski": "14.219,99 TL",
+      "asin": "B01LZUSF8H",
+      "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 01:19:56"
+    },
+    {
+      "title": "WMF Non-Stick Fry Tava Seti, Üç Parça",
+      "satis": "6.999,00 TL",
+      "ind": "%30",
+      "eski": "9.999,00 TL",
+      "asin": "B00ZVV1K9I",
+      "link": "https://www.amazon.com.tr/dp/B00ZVV1K9I?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51eN-f53svL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 01:19:56"
+    },
+    {
+      "title": "L'Oreal Paris Elseve Dream Long Onarıcı Bakım Kremi 250 ml",
+      "satis": "90,00 TL",
+      "ind": "%33",
+      "eski": "109,90 TL",
+      "asin": "B0FCMQLS8C",
+      "link": "https://www.amazon.com.tr/dp/B0FCMQLS8C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 01:19:56"
+    },
+    {
+      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
+      "satis": "4.399,00 TL",
+      "ind": "%37",
+      "eski": "6.999,00 TL",
+      "asin": "B0DDKST7YV",
+      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 01:19:56"
+    },
     {
       "title": "Ducray Sensinol Hassas Saç Derisindeki Rahatsızlık Hissini Azaltmaya Yardımcı",
       "satis": "785,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FB8RPP88?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 20:43:57"
-    },
-    {
-      "title": "SALOMON X ULTRA 360 Erkek Outdoor Ayakkabısı L45395000 Pembe",
-      "satis": "96,00 TL",
-      "ind": "%98",
-      "eski": "5.410,96 TL",
-      "asin": "B0HMX6TMPS",
-      "link": "https://www.amazon.com.tr/dp/B0HMX6TMPS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 20:43:57"
-    },
-    {
-      "title": "URUCHI iPhone 15 Pro Max İle Uyumlu PREMIUM Hizalama Apa…",
-      "satis": "203,00 TL",
-      "ind": "%12",
-      "eski": "229,90 TL",
-      "asin": "B0CTGMSPQ5",
-      "link": "https://www.amazon.com.tr/dp/B0CTGMSPQ5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 19:51:56"
-    },
-    {
-      "title": "Asus ROG STRIX X870E-E GAMING WIFI AMD X870E Soket AM5 DDR5 8400+(OC) MHz ATX Gaming",
-      "satis": "27.388,00 TL",
-      "ind": "%13",
-      "eski": "31.319,00 TL",
-      "asin": "B0DGQ7NHT2",
-      "link": "https://www.amazon.com.tr/dp/B0DGQ7NHT2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 19:51:56"
-    },
-    {
-      "title": "Oral-B iO Radiant White Beyaz Diş Fırçası Yedek Başlığı 4 Adet",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.074,90 TL",
-      "asin": "B0DXPHR4PQ",
-      "link": "https://www.amazon.com.tr/dp/B0DXPHR4PQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 19:51:56"
-    },
-    {
-      "title": "Camper Erkek Alo K101137-002",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "5.849,55 TL",
-      "asin": "B0GFGD1V7Y",
-      "link": "https://www.amazon.com.tr/dp/B0GFGD1V7Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 19:51:56"
-    },
-    {
-      "title": "Dyson Purifier Hot+Cool™ HP2 De-NOx Isıtıcı Özellikli Hava Temizleyici (Beyaz/Altın)",
-      "satis": "37.999,00 TL",
-      "ind": "%12",
-      "eski": "42.999,00 TL",
-      "asin": "B0FR452976",
-      "link": "https://www.amazon.com.tr/dp/B0FR452976?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 18:56:07"
     }
   ]
 }
