@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 08:55:36",
-  "toplam_paylasim": 1875,
+  "son_tarama": "2026-12-20 09:45:04",
+  "toplam_paylasim": 1881,
   "paylasilan_adet": 6,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 09:45:04",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 08:55:36",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,79 @@
       "zaman": "2026-12-19 16:01:42",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 15:12:04",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Eti Browni Gold Vişne Soslu Çikolatalı Kek 45 g x 24 Adet",
-    "satis": "61,00 TL",
-    "ind": "%13",
-    "eski": "333,61 TL",
-    "asin": "B0BVGC2BKW",
-    "link": "https://www.amazon.com.tr/dp/B0BVGC2BKW?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-20 08:55:36"
+    "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
+    "satis": "265,00 TL",
+    "ind": "%22",
+    "eski": "338,92 TL",
+    "asin": "B0HNT9YNRM",
+    "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-20 09:45:04"
   },
   "son_paylasimlar": [
+    {
+      "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
+      "satis": "265,00 TL",
+      "ind": "%22",
+      "eski": "338,92 TL",
+      "asin": "B0HNT9YNRM",
+      "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 09:45:04"
+    },
+    {
+      "title": "Villa TURQAN 3 Lt Erken Hasat Soğuk Sıkım Memecik Natürel Sızma Zeytinyağı | Tek",
+      "satis": "1.558,00 TL",
+      "ind": "%24",
+      "eski": "2.050,00 TL",
+      "asin": "B08KQBQQSP",
+      "link": "https://www.amazon.com.tr/dp/B08KQBQQSP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 09:45:04"
+    },
+    {
+      "title": "Biofeline Kediler İçin Plus B Damla 50ml ve Tüy Dökülmesini Engelleyici Biotinli Tüy",
+      "satis": "216,00 TL",
+      "ind": "%25",
+      "eski": "289,00 TL",
+      "asin": "B0DPB767N9",
+      "link": "https://www.amazon.com.tr/dp/B0DPB767N9?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61XgEhFLeoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-20 09:45:04"
+    },
+    {
+      "title": "Zwilling Four Star Şef Bıçağı, Paslanmaz Çelik, Siyah | Dövme, özel çelik, ergonomik",
+      "satis": "99,00 TL",
+      "ind": "%29",
+      "eski": "4.265,99 TL",
+      "asin": "B00008S0T3",
+      "link": "https://www.amazon.com.tr/dp/B00008S0T3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 09:45:04"
+    },
+    {
+      "title": "Kadın Rugan Biker Ceket Bordo",
+      "satis": "99,00 TL",
+      "ind": "%30",
+      "eski": "3.849,99 TL",
+      "asin": "B0HLZL5X38",
+      "link": "https://www.amazon.com.tr/dp/B0HLZL5X38?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 09:45:04"
+    },
+    {
+      "title": "Fairy Platinum Bulaşık Makinesi Deterjanı Kapsülü/Tableti 50 Yıkama",
+      "satis": "449,00 TL",
+      "ind": "%40",
+      "eski": "752,00 TL",
+      "asin": "B0FJ1XV566",
+      "link": "https://www.amazon.com.tr/dp/B0FJ1XV566?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 09:45:04"
+    },
     {
       "title": "Eti Browni Gold Vişne Soslu Çikolatalı Kek 45 g x 24 Adet",
       "satis": "61,00 TL",
@@ -407,66 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HPL75HH1?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 04:55:36"
-    },
-    {
-      "title": "Yataş Aster Çift Kişilik Ranforce Nevresim Takımı Adaçayı",
-      "satis": "90,00 TL",
-      "ind": "%30",
-      "eski": "1.599,90 TL",
-      "asin": "B0CB6K17V2",
-      "link": "https://www.amazon.com.tr/dp/B0CB6K17V2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81V2JVM-O4L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 04:55:36"
-    },
-    {
-      "title": "Beyblade X Soar Phoenix 9-60GF Deluxe İp Fırlatıcı Seti, Saldırı Tipi Sağ Dönen Top",
-      "satis": "66,00 TL",
-      "ind": "%94",
-      "eski": "1.168,66 TL",
-      "asin": "B0CS8KQ2ZL",
-      "link": "https://www.amazon.com.tr/dp/B0CS8KQ2ZL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81nvIcSbQeL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 04:55:36"
-    },
-    {
-      "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, L)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "696,92 TL",
-      "asin": "B0CCW7TQQ6",
-      "link": "https://www.amazon.com.tr/dp/B0CCW7TQQ6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 04:10:31"
-    },
-    {
-      "title": "Bioxcin Forte Saç Dökülmesine Karşı Bitkisel Şampuan (1 x 300 ml) | Isırgan otu",
-      "satis": "99,00 TL",
-      "ind": "%46",
-      "eski": "181,99 TL",
-      "asin": "B00LHYCBNC",
-      "link": "https://www.amazon.com.tr/dp/B00LHYCBNC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 03:10:01"
-    },
-    {
-      "title": "ANTHONY JACKSON 6'lı Kutu Premium Likralı Erkek Boxer (EDDY, 3XL)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "778,92 TL",
-      "asin": "B0CCW7G2B3",
-      "link": "https://www.amazon.com.tr/dp/B0CCW7G2B3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 02:45:28"
-    },
-    {
-      "title": "American Tourister AIRCONIC-SPINNER 55/20 TSA MIDNIGHT NAVY Valiz,55 cm",
-      "satis": "74,00 TL",
-      "ind": "%57",
-      "eski": "4.975,74 TL",
-      "asin": "B07ZTK7C5M",
-      "link": "https://www.amazon.com.tr/dp/B07ZTK7C5M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 02:45:28"
     }
   ]
 }
