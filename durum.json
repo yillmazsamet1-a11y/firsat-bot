@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 17:30:03",
-  "toplam_paylasim": 1924,
-  "paylasilan_adet": 3,
+  "son_tarama": "2026-12-20 18:15:49",
+  "toplam_paylasim": 1925,
+  "paylasilan_adet": 1,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 18:15:49",
+      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 17:30:03",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,29 @@
       "zaman": "2026-12-19 23:03:33",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 22:33:06",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "ReHome Guruss Cg075 Kömürlü Barbekü Mangal Tam Set",
-    "satis": "21.564,00 TL",
-    "ind": "%11",
-    "eski": "24.299,00 TL",
-    "asin": "B0CC95L8TT",
-    "link": "https://www.amazon.com.tr/dp/B0CC95L8TT?tag=anlikiindirim-21",
+    "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
+    "satis": "29.999,00 TL",
+    "ind": "%36",
+    "eski": "47.209,22 TL",
+    "asin": "B0D4VWMXM5",
+    "link": "https://www.amazon.com.tr/dp/B0D4VWMXM5?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 17:30:03"
+    "zaman": "2026-12-20 18:15:49"
   },
   "son_paylasimlar": [
+    {
+      "title": "Klipsch Flexus Core 100 Soundbar (siyah)",
+      "satis": "29.999,00 TL",
+      "ind": "%36",
+      "eski": "47.209,22 TL",
+      "asin": "B0D4VWMXM5",
+      "link": "https://www.amazon.com.tr/dp/B0D4VWMXM5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 18:15:49"
+    },
     {
       "title": "ReHome Guruss Cg075 Kömürlü Barbekü Mangal Tam Set",
       "satis": "21.564,00 TL",
@@ -455,16 +465,6 @@
       "eski": "1.189,90 TL",
       "asin": "B0FQ98BY5H",
       "link": "https://www.amazon.com.tr/dp/B0FQ98BY5H?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 12:06:18"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 45",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GC1G7GK",
-      "link": "https://www.amazon.com.tr/dp/B07GC1G7GK?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 12:06:18"
     }
