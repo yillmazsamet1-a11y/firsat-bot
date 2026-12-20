@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 05:36:09",
-  "toplam_paylasim": 1857,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-20 06:16:59",
+  "toplam_paylasim": 1859,
+  "paylasilan_adet": 2,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 06:16:59",
+      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 05:36:09",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,39 @@
       "zaman": "2026-12-19 12:57:07",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 12:19:04",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Steelseries Arctis GameBuds Gaming Earbuds Siyah",
-    "satis": "8.799,00 TL",
-    "ind": "%12",
-    "eski": "9.999,00 TL",
-    "asin": "B0DF2GMH32",
-    "link": "https://www.amazon.com.tr/dp/B0DF2GMH32?tag=anlikiindirim-21",
+    "title": "SONGMICS tekerlekli elbise askısı, ağır hizmet tipi elbise askısı, uzatılabilir",
+    "satis": "2.539,00 TL",
+    "ind": "%25",
+    "eski": "3.389,00 TL",
+    "asin": "B077TVQC8J",
+    "link": "https://www.amazon.com.tr/dp/B077TVQC8J?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 05:36:09"
+    "zaman": "2026-12-20 06:16:59"
   },
   "son_paylasimlar": [
+    {
+      "title": "SONGMICS tekerlekli elbise askısı, ağır hizmet tipi elbise askısı, uzatılabilir",
+      "satis": "2.539,00 TL",
+      "ind": "%25",
+      "eski": "3.389,00 TL",
+      "asin": "B077TVQC8J",
+      "link": "https://www.amazon.com.tr/dp/B077TVQC8J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 06:16:59"
+    },
+    {
+      "title": "Dremel 3000 130 Watt El Motoru - 25 Aksesuarlı",
+      "satis": "90,00 TL",
+      "ind": "%98",
+      "eski": "4.195,90 TL",
+      "asin": "B0156XHE90",
+      "link": "https://www.amazon.com.tr/dp/B0156XHE90?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 06:16:59"
+    },
     {
       "title": "Steelseries Arctis GameBuds Gaming Earbuds Siyah",
       "satis": "8.799,00 TL",
@@ -447,26 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0G2YZSWZC?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 00:11:56"
-    },
-    {
-      "title": "UBPET C20 Akıllı Kedi Tuvaleti, Mobil Uygulama Kontrollü, Otomatik Temizleme, Çift",
-      "satis": "24.499,00 TL",
-      "ind": "%30",
-      "eski": "34.999,00 TL",
-      "asin": "B0D4VD4BF1",
-      "link": "https://www.amazon.com.tr/dp/B0D4VD4BF1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 23:39:45"
-    },
-    {
-      "title": "V-Fit by Assist Destek Kemerli Eğimli Titreşimli Koşu ve Yürüyüş Bandı 110 kg",
-      "satis": "12.900,00 TL",
-      "ind": "%35",
-      "eski": "19.900,00 TL",
-      "asin": "B0HRFV13KP",
-      "link": "https://www.amazon.com.tr/dp/B0HRFV13KP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-19 23:39:45"
     }
   ]
 }
