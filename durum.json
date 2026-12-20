@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 19:51:56",
-  "toplam_paylasim": 1931,
+  "son_tarama": "2026-12-20 20:43:57",
+  "toplam_paylasim": 1935,
   "paylasilan_adet": 4,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 20:43:57",
+      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 19:51:56",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,59 @@
       "zaman": "2026-12-20 00:46:34",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 00:11:56",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "URUCHI iPhone 15 Pro Max İle Uyumlu PREMIUM Hizalama Apa…",
-    "satis": "203,00 TL",
-    "ind": "%12",
-    "eski": "229,90 TL",
-    "asin": "B0CTGMSPQ5",
-    "link": "https://www.amazon.com.tr/dp/B0CTGMSPQ5?tag=anlikiindirim-21",
+    "title": "Prima Premium Care Aylık Fırsat Paketi 6 Numara 93 Adet Bebek Bezi",
+    "satis": "1.529,00 TL",
+    "ind": "%10",
+    "eski": "1.699,15 TL",
+    "asin": "B08FB9WLK6",
+    "link": "https://www.amazon.com.tr/dp/B08FB9WLK6?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-20 19:51:56"
+    "zaman": "2026-12-20 20:43:57"
   },
   "son_paylasimlar": [
+    {
+      "title": "Prima Premium Care Aylık Fırsat Paketi 6 Numara 93 Adet Bebek Bezi",
+      "satis": "1.529,00 TL",
+      "ind": "%10",
+      "eski": "1.699,15 TL",
+      "asin": "B08FB9WLK6",
+      "link": "https://www.amazon.com.tr/dp/B08FB9WLK6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 20:43:57"
+    },
+    {
+      "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
+      "satis": "3.199,00 TL",
+      "ind": "%11",
+      "eski": "3.607,24 TL",
+      "asin": "B0CBPLVVTC",
+      "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 20:43:57"
+    },
+    {
+      "title": "Insta360 X5 Başlangıç Paketi - 8K 360 Derece Aksiyon Kamerası | Spor kamerası, az",
+      "satis": "27.448,00 TL",
+      "ind": "%17",
+      "eski": "32.999,00 TL",
+      "asin": "B0FB8RPP88",
+      "link": "https://www.amazon.com.tr/dp/B0FB8RPP88?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 20:43:57"
+    },
+    {
+      "title": "SALOMON X ULTRA 360 Erkek Outdoor Ayakkabısı L45395000 Pembe",
+      "satis": "96,00 TL",
+      "ind": "%98",
+      "eski": "5.410,96 TL",
+      "asin": "B0HMX6TMPS",
+      "link": "https://www.amazon.com.tr/dp/B0HMX6TMPS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 20:43:57"
+    },
     {
       "title": "URUCHI iPhone 15 Pro Max İle Uyumlu PREMIUM Hizalama Apa…",
       "satis": "203,00 TL",
@@ -427,46 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DCJV2PVW?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 13:16:02"
-    },
-    {
-      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 41 EU",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "5.624,55 TL",
-      "asin": "B0DM9LL6Z3",
-      "link": "https://www.amazon.com.tr/dp/B0DM9LL6Z3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 13:16:02"
-    },
-    {
-      "title": "XPG ADATA Lancer Blade 16GB DDR5 6000MHz RAM – CL48, Düşük Profil, Siyah",
-      "satis": "54,00 TL",
-      "ind": "%100",
-      "eski": "14.957,54 TL",
-      "asin": "B0CN8X6FZ9",
-      "link": "https://www.amazon.com.tr/dp/B0CN8X6FZ9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 13:16:02"
-    },
-    {
-      "title": "Bioderma Sensibio Defensive Rich Hassas ve Kuru Cilt Antioksidan E Vitamini Yoğun",
-      "satis": "958,00 TL",
-      "ind": "%10",
-      "eski": "1.065,00 TL",
-      "asin": "B09BRHFQX4",
-      "link": "https://www.amazon.com.tr/dp/B09BRHFQX4?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51o2KDuec+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 12:42:47"
-    },
-    {
-      "title": "Ariel Professional Sıvı Çamaşır Yıkama Deterjanı Renkliler 70 Yıkama",
-      "satis": "579,00 TL",
-      "ind": "%10",
-      "eski": "644,90 TL",
-      "asin": "B0FN3VZKG6",
-      "link": "https://www.amazon.com.tr/dp/B0FN3VZKG6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61THCcf3HGL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 12:42:47"
     }
   ]
 }
