@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-20 10:37:46",
-  "toplam_paylasim": 1885,
-  "paylasilan_adet": 4,
+  "son_tarama": "2026-12-20 11:24:04",
+  "toplam_paylasim": 1893,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-20 11:24:04",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-20 10:37:46",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-19 17:14:33",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-19 16:42:21",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
-    "satis": "629,00 TL",
-    "ind": "%11",
-    "eski": "710,00 TL",
-    "asin": "B0BLSRKN35",
-    "link": "https://www.amazon.com.tr/dp/B0BLSRKN35?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71ozBvU38zL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-20 10:37:46"
+    "title": "Philips Hue Flare Akıllı Duvar Aydınlatma - Beyaz - Renkli ışık, ColorCast",
+    "satis": "5.490,00 TL",
+    "ind": "%16",
+    "eski": "6.500,00 TL",
+    "asin": "B0F9FT5X31",
+    "link": "https://www.amazon.com.tr/dp/B0F9FT5X31?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-20 11:24:04"
   },
   "son_paylasimlar": [
+    {
+      "title": "Philips Hue Flare Akıllı Duvar Aydınlatma - Beyaz - Renkli ışık, ColorCast",
+      "satis": "5.490,00 TL",
+      "ind": "%16",
+      "eski": "6.500,00 TL",
+      "asin": "B0F9FT5X31",
+      "link": "https://www.amazon.com.tr/dp/B0F9FT5X31?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 11:24:04"
+    },
+    {
+      "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
+      "satis": "10.999,00 TL",
+      "ind": "%18",
+      "eski": "13.487,69 TL",
+      "asin": "B09CD393H7",
+      "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 11:24:04"
+    },
+    {
+      "title": "Sütas Tereyağı 1000 g x 2 adet",
+      "satis": "1.489,00 TL",
+      "ind": "%22",
+      "eski": "1.899,00 TL",
+      "asin": "B0CMMK2MTT",
+      "link": "https://www.amazon.com.tr/dp/B0CMMK2MTT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 11:24:04"
+    },
+    {
+      "title": "Dynamic 1001 Tek Kişilik Çok Fonksiyonlu Ağırlık ve Fitness İstasyonu",
+      "satis": "12.900,00 TL",
+      "ind": "%22",
+      "eski": "16.555,00 TL",
+      "asin": "B0HQDLXTMZ",
+      "link": "https://www.amazon.com.tr/dp/B0HQDLXTMZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 11:24:04"
+    },
+    {
+      "title": "Samsonite Unisex Yetişkin Tekerlekli Valiz, CRIMSON RED, 75 cm",
+      "satis": "69,00 TL",
+      "ind": "%39",
+      "eski": "10.226,69 TL",
+      "asin": "B007WQJSZI",
+      "link": "https://www.amazon.com.tr/dp/B007WQJSZI?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 11:24:04"
+    },
+    {
+      "title": "Salted Spirit Saç & Vücut Misti 50 ml | Ahududu & Vanilya",
+      "satis": "316,00 TL",
+      "ind": "%42",
+      "eski": "544,27 TL",
+      "asin": "B0DT7QV99H",
+      "link": "https://www.amazon.com.tr/dp/B0DT7QV99H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 11:24:04"
+    },
+    {
+      "title": "SALOMON Outdoor Ayakkabı | Trail Koşu Ayakkabıları",
+      "satis": "89,00 TL",
+      "ind": "%99",
+      "eski": "8.989,89 TL",
+      "asin": "B0C8V8C5RX",
+      "link": "https://www.amazon.com.tr/dp/B0C8V8C5RX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 11:24:04"
+    },
+    {
+      "title": "Karaca Çaysever Robotea Pro Connect 4 in 1 Konuşan Cam Çay Makinesi Silver",
+      "satis": "58,00 TL",
+      "ind": "%99",
+      "eski": "9.210,58 TL",
+      "asin": "B0BZJKX3CZ",
+      "link": "https://www.amazon.com.tr/dp/B0BZJKX3CZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-20 11:24:04"
+    },
     {
       "title": "Addis Ababa Coffee - Premium Blend Espresso Çekirdek Kahve 1000 Gr.",
       "satis": "629,00 TL",
@@ -387,86 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B083DMG513?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-20 07:00:48"
-    },
-    {
-      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
-      "satis": "50,00 TL",
-      "ind": "%34",
-      "eski": "269,50 TL",
-      "asin": "B00E3FQZK2",
-      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-20 07:00:48"
-    },
-    {
-      "title": "Camper Erkek Pelotas K101070-001",
-      "satis": "55,00 TL",
-      "ind": "%47",
-      "eski": "4.499,55 TL",
-      "asin": "B0FH7GHKGB",
-      "link": "https://www.amazon.com.tr/dp/B0FH7GHKGB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 07:00:48"
-    },
-    {
-      "title": "DREMEL,Bosch, 3200 Çok Amaçlı El Motoru, 130 W, F0133200JA, 90 Aksesuarlı, Siyah",
-      "satis": "90,00 TL",
-      "ind": "%98",
-      "eski": "4.734,90 TL",
-      "asin": "B0DFK15V7M",
-      "link": "https://www.amazon.com.tr/dp/B0DFK15V7M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 07:00:48"
-    },
-    {
-      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Siyah-015, 40 EU",
-      "satis": "50,00 TL",
-      "ind": "%99",
-      "eski": "5.499,50 TL",
-      "asin": "B005A0A050",
-      "link": "https://www.amazon.com.tr/dp/B005A0A050?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 07:00:48"
-    },
-    {
-      "title": "SONGMICS tekerlekli elbise askısı, ağır hizmet tipi elbise askısı, uzatılabilir",
-      "satis": "2.539,00 TL",
-      "ind": "%25",
-      "eski": "3.389,00 TL",
-      "asin": "B077TVQC8J",
-      "link": "https://www.amazon.com.tr/dp/B077TVQC8J?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 06:16:59"
-    },
-    {
-      "title": "Dremel 3000 130 Watt El Motoru - 25 Aksesuarlı",
-      "satis": "90,00 TL",
-      "ind": "%98",
-      "eski": "4.195,90 TL",
-      "asin": "B0156XHE90",
-      "link": "https://www.amazon.com.tr/dp/B0156XHE90?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 06:16:59"
-    },
-    {
-      "title": "Steelseries Arctis GameBuds Gaming Earbuds Siyah",
-      "satis": "8.799,00 TL",
-      "ind": "%12",
-      "eski": "9.999,00 TL",
-      "asin": "B0DF2GMH32",
-      "link": "https://www.amazon.com.tr/dp/B0DF2GMH32?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 05:36:09"
-    },
-    {
-      "title": "HI-LEVEL 256GB 2,5\" SATAIII 560-540MB/s ELITE SERI SSD",
-      "satis": "1.799,00 TL",
-      "ind": "%14",
-      "eski": "2.098,00 TL",
-      "asin": "B085QHSZY5",
-      "link": "https://www.amazon.com.tr/dp/B085QHSZY5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 05:36:09"
     }
   ]
 }
