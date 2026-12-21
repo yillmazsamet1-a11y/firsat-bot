@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-21 20:16:20",
-  "toplam_paylasim": 1991,
-  "paylasilan_adet": 15,
+  "son_tarama": "2026-12-22 02:40:58",
+  "toplam_paylasim": 2002,
+  "paylasilan_adet": 11,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-22 02:40:58",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-21 20:16:20",
       "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-20 07:00:48",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 06:16:59",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
-    "satis": "268,00 TL",
-    "ind": "%15",
-    "eski": "314,95 TL",
-    "asin": "B01GD0KZSC",
-    "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-21 20:16:20"
+    "title": "Evlilik İnsanları",
+    "satis": "50,00 TL",
+    "ind": "%10",
+    "eski": "283,50 TL",
+    "asin": "6259663293",
+    "link": "https://www.amazon.com.tr/dp/6259663293?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/91f+0AnHNXL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-22 02:40:58"
   },
   "son_paylasimlar": [
+    {
+      "title": "Evlilik İnsanları",
+      "satis": "50,00 TL",
+      "ind": "%10",
+      "eski": "283,50 TL",
+      "asin": "6259663293",
+      "link": "https://www.amazon.com.tr/dp/6259663293?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/91f+0AnHNXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "Thrustmaster TCA Sidestick Airbus Edition – Resmi lisanslı Sivil Havacılık Joystick",
+      "satis": "3.749,00 TL",
+      "ind": "%10",
+      "eski": "4.178,12 TL",
+      "asin": "B086J5Y814",
+      "link": "https://www.amazon.com.tr/dp/B086J5Y814?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71Fdm8iUk9L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
+      "satis": "27.899,00 TL",
+      "ind": "%10",
+      "eski": "30.999,00 TL",
+      "asin": "B0HR615LFB",
+      "link": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
+      "satis": "3.239,00 TL",
+      "ind": "%10",
+      "eski": "3.599,00 TL",
+      "asin": "B0F2NC69KK",
+      "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "Philips Xb2142/10 850 W Toz Torbasız Süpürge Türk Kahve Makinesi Hediyeli",
+      "satis": "6.499,00 TL",
+      "ind": "%13",
+      "eski": "7.500,00 TL",
+      "asin": "B0G3X6XL2P",
+      "link": "https://www.amazon.com.tr/dp/B0G3X6XL2P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "MSI CYBORG 15 B13WFKG-494XTR Dizüstü Bilgisayar, GeForce RTX5060 GDDR7 8GB, Intel",
+      "satis": "69.999,00 TL",
+      "ind": "%13",
+      "eski": "79.999,00 TL",
+      "asin": "B0FW4QYZS6",
+      "link": "https://www.amazon.com.tr/dp/B0FW4QYZS6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71BO6aGgmsL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "Bosch Aerotwin Silecek Seti Tesla Model Y (2019-2025), Vw T-Roc (2019-2024), Audi",
+      "satis": "919,00 TL",
+      "ind": "%16",
+      "eski": "1.087,99 TL",
+      "asin": "B07Z7B2KK8",
+      "link": "https://www.amazon.com.tr/dp/B07Z7B2KK8?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61DxUlgiw+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "Red Bull Enerji İçeceği 250 ML (1 Paket, 250 ML x 6 Adet), Enerji, Kutu",
+      "satis": "347,00 TL",
+      "ind": "%20",
+      "eski": "431,50 TL",
+      "asin": "B01CE3D2DM",
+      "link": "https://www.amazon.com.tr/dp/B01CE3D2DM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
+      "satis": "145,00 TL",
+      "ind": "%24",
+      "eski": "189,90 TL",
+      "asin": "B0CDHGZZ9P",
+      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "PANTENE Güç ve Parlaklık 3'ü 1 Arada Şampuan 400 ml",
+      "satis": "112,00 TL",
+      "ind": "%25",
+      "eski": "149,90 TL",
+      "asin": "B08F7RT8SZ",
+      "link": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61kWq2eXiDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 02:40:58"
+    },
+    {
+      "title": "Bosch Professional GSR 18V-45 Akülü Vidalama & GWS 18V-8 Akülü Taşlama & GBH 185",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "22.118,90 TL",
+      "asin": "B0FRSH6DGW",
+      "link": "https://www.amazon.com.tr/dp/B0FRSH6DGW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81VeVh5BfKL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 02:40:58"
+    },
     {
       "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
       "satis": "268,00 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H1N69BG4?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-21 10:43:34"
-    },
-    {
-      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
-      "satis": "149,00 TL",
-      "ind": "%21",
-      "eski": "189,00 TL",
-      "asin": "B0DX4CWV32",
-      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 10:43:34"
-    },
-    {
-      "title": "NIVEA Men Erkek Sprey Deodorant Deep Beat 150ml, 72 Saat Anti-Perspirant Koruma",
-      "satis": "120,00 TL",
-      "ind": "%32",
-      "eski": "176,00 TL",
-      "asin": "B0CNTJTTW9",
-      "link": "https://www.amazon.com.tr/dp/B0CNTJTTW9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 10:43:34"
-    },
-    {
-      "title": "GKE 18V-20 Solo Aküsüz | Yük başına 350 kesime kadar, 18 cm'ye kadar keser, kömürsüz",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "8.774,90 TL",
-      "asin": "B0FHHTQ1PY",
-      "link": "https://www.amazon.com.tr/dp/B0FHHTQ1PY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51xq+s6Ql-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 10:43:34"
-    },
-    {
-      "title": "Day2Day The Collagen Beauty Intense Ananas Aromalı 30 Saşe",
-      "satis": "948,00 TL",
-      "ind": "%13",
-      "eski": "1.084,00 TL",
-      "asin": "B08QRKC1NW",
-      "link": "https://www.amazon.com.tr/dp/B08QRKC1NW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 04:25:12"
-    },
-    {
-      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-      "satis": "575,00 TL",
-      "ind": "%13",
-      "eski": "659,00 TL",
-      "asin": "B0CGLZM9TK",
-      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 04:25:12"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-048",
-      "satis": "50,00 TL",
-      "ind": "%18",
-      "eski": "7.749,50 TL",
-      "asin": "B0GFFZP4F5",
-      "link": "https://www.amazon.com.tr/dp/B0GFFZP4F5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 04:25:12"
-    },
-    {
-      "title": "NIVEA MEN Erkek Hassas Tıraş Jeli 200 ml,Tahrişe ve Yanmaya…",
-      "satis": "170,00 TL",
-      "ind": "%24",
-      "eski": "225,00 TL",
-      "asin": "B001HBJ4CG",
-      "link": "https://www.amazon.com.tr/dp/B001HBJ4CG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 04:25:12"
-    },
-    {
-      "title": "M-Audio Oxygen 25 (MKV) – 25 tuşlu, Beat Pad, Aklıllı Akor, Akıll…",
-      "satis": "7.449,00 TL",
-      "ind": "%26",
-      "eski": "10.100,03 TL",
-      "asin": "B092XJ45ZB",
-      "link": "https://www.amazon.com.tr/dp/B092XJ45ZB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 04:25:12"
-    },
-    {
-      "title": "Anker Soundcore P31i Kulak İçi Bluetooth Kulaklık, Gerçek Zamanlı Uyarlanabilir",
-      "satis": "2.294,00 TL",
-      "ind": "%34",
-      "eski": "3.499,00 TL",
-      "asin": "B0FNWCYLZN",
-      "link": "https://www.amazon.com.tr/dp/B0FNWCYLZN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 04:25:12"
-    },
-    {
-      "title": "L'Oreal Paris Elseve Turunculaşma Karşıtı Mor Şampuan 200 ml",
-      "satis": "90,00 TL",
-      "ind": "%54",
-      "eski": "194,90 TL",
-      "asin": "B085CMLJ5K",
-      "link": "https://www.amazon.com.tr/dp/B085CMLJ5K?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 04:25:12"
-    },
-    {
-      "title": "DJI Romo S Robot Süpürge, Paspas Fonksiyonu, 25.000 Pa Emme Gücü, Drone Seviyesinde",
-      "satis": "37.999,00 TL",
-      "ind": "%13",
-      "eski": "43.589,00 TL",
-      "asin": "B0FPRJLLNB",
-      "link": "https://www.amazon.com.tr/dp/B0FPRJLLNB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 01:19:56"
     }
   ]
 }
