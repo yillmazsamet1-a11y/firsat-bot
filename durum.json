@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-21 10:43:34",
-  "toplam_paylasim": 1976,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-21 20:16:20",
+  "toplam_paylasim": 1991,
+  "paylasilan_adet": 15,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-21 20:16:20",
+      "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-21 10:43:34",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,169 @@
       "zaman": "2026-12-20 06:16:59",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 05:36:09",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
-    "satis": "27.999,00 TL",
-    "ind": "%10",
-    "eski": "30.999,00 TL",
-    "asin": "B0HR615LFB",
-    "link": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-21 10:43:34"
+    "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
+    "satis": "268,00 TL",
+    "ind": "%15",
+    "eski": "314,95 TL",
+    "asin": "B01GD0KZSC",
+    "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-21 20:16:20"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nutella Kakaolu Fındık Kreması 750 Gr | Glutensiz",
+      "satis": "268,00 TL",
+      "ind": "%15",
+      "eski": "314,95 TL",
+      "asin": "B01GD0KZSC",
+      "link": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
+      "satis": "6.599,00 TL",
+      "ind": "%15",
+      "eski": "7.739,00 TL",
+      "asin": "B0DHY29PSM",
+      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "JBL Tune 720BT Wireless Kulaklık, CT, OE,Beyaz",
+      "satis": "2.199,00 TL",
+      "ind": "%15",
+      "eski": "2.599,00 TL",
+      "asin": "B0BYWL962Q",
+      "link": "https://www.amazon.com.tr/dp/B0BYWL962Q?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51hHlj4OqZL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, 5XL)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "778,92 TL",
+      "asin": "B0997SF99L",
+      "link": "https://www.amazon.com.tr/dp/B0997SF99L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "Sütas Dilimli Yayık Tereyağı 1000 g x 2 adet",
+      "satis": "1.604,00 TL",
+      "ind": "%18",
+      "eski": "1.950,00 TL",
+      "asin": "B0CMMJNJPK",
+      "link": "https://www.amazon.com.tr/dp/B0CMMJNJPK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "Sheer Up Yarı Transparan & Parlak Bitişli Nemlendirici Ruj",
+      "satis": "260,00 TL",
+      "ind": "%19",
+      "eski": "322,49 TL",
+      "asin": "B0BKR165ST",
+      "link": "https://www.amazon.com.tr/dp/B0BKR165ST?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "Lazika Hediyelik Çay Seti – Anadolu Çay Koleksiyonu, Siyah Çay, Yeşil Çay, Earl Grey",
+      "satis": "348,00 TL",
+      "ind": "%20",
+      "eski": "435,00 TL",
+      "asin": "B0F2G8GS5D",
+      "link": "https://www.amazon.com.tr/dp/B0F2G8GS5D?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81u1wzycxBL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "BABY born Zapf Creation 43 cm Emma Bebeği",
+      "satis": "2.480,00 TL",
+      "ind": "%20",
+      "eski": "3.100,00 TL",
+      "asin": "B0CZ47VFR1",
+      "link": "https://www.amazon.com.tr/dp/B0CZ47VFR1?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71LOHVYfINL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "1.999,00 TL",
+      "asin": "B0FND2524R",
+      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
+      "satis": "1.999,00 TL",
+      "ind": "%26",
+      "eski": "2.699,00 TL",
+      "asin": "B0D1TRFJL2",
+      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "Perwoll Sıvı Çamaşır Deterjanı 5 X 2,97 (270 Yıkama) Renkli",
+      "satis": "90,00 TL",
+      "ind": "%26",
+      "eski": "1.149,90 TL",
+      "asin": "B0GPCZQ61C",
+      "link": "https://www.amazon.com.tr/dp/B0GPCZQ61C?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61hXVc8ueDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "Biscoff Bisküvi Ezmesi 380 g 4 Adet",
+      "satis": "889,00 TL",
+      "ind": "%32",
+      "eski": "1.299,90 TL",
+      "asin": "B0HK7RLBZF",
+      "link": "https://www.amazon.com.tr/dp/B0HK7RLBZF?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71LLYkmXc6L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "Urban Care Coconut Coffee Yenileyici ve Pürüzsüzleştirici Duş Jeli, 750 ml",
+      "satis": "100,00 TL",
+      "ind": "%35",
+      "eski": "153,00 TL",
+      "asin": "B0CVBDN82F",
+      "link": "https://www.amazon.com.tr/dp/B0CVBDN82F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "NUK Magic Sihirli Bardak, 230 ml, Gri, Mickey",
+      "satis": "90,00 TL",
+      "ind": "%51",
+      "eski": "499,90 TL",
+      "asin": "B0GLR394WG",
+      "link": "https://www.amazon.com.tr/dp/B0GLR394WG?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61kvRLI3aYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
+    {
+      "title": "Auhma Güçlü Vakumlu Şarjlı Dijital Göstergeli El Süpürgesi Çok Fonksiyonlu 3",
+      "satis": "90,00 TL",
+      "ind": "%92",
+      "eski": "1.099,90 TL",
+      "asin": "B0HJCXX2CL",
+      "link": "https://www.amazon.com.tr/dp/B0HJCXX2CL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61SDyoNZl-L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-21 20:16:20"
+    },
     {
       "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
       "satis": "27.999,00 TL",
@@ -317,156 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FPRJLLNB?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-21 01:19:56"
-    },
-    {
-      "title": "Flormar Nemlendirici Parlak Ruj- Sheer Up Lipstick - 003 Pinky Nude - 8682536012010",
-      "satis": "250,00 TL",
-      "ind": "%24",
-      "eski": "329,00 TL",
-      "asin": "B0BKQVWXJ7",
-      "link": "https://www.amazon.com.tr/dp/B0BKQVWXJ7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 01:19:56"
-    },
-    {
-      "title": "Zwilling Vitality Tencere Seti 5 parça | Cam kapak, ergonomik kulplar, dökme kenarı",
-      "satis": "99,00 TL",
-      "ind": "%24",
-      "eski": "14.219,99 TL",
-      "asin": "B01LZUSF8H",
-      "link": "https://www.amazon.com.tr/dp/B01LZUSF8H?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 01:19:56"
-    },
-    {
-      "title": "WMF Non-Stick Fry Tava Seti, Üç Parça",
-      "satis": "6.999,00 TL",
-      "ind": "%30",
-      "eski": "9.999,00 TL",
-      "asin": "B00ZVV1K9I",
-      "link": "https://www.amazon.com.tr/dp/B00ZVV1K9I?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51eN-f53svL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 01:19:56"
-    },
-    {
-      "title": "L'Oreal Paris Elseve Dream Long Onarıcı Bakım Kremi 250 ml",
-      "satis": "90,00 TL",
-      "ind": "%33",
-      "eski": "109,90 TL",
-      "asin": "B0FCMQLS8C",
-      "link": "https://www.amazon.com.tr/dp/B0FCMQLS8C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 01:19:56"
-    },
-    {
-      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
-      "satis": "4.399,00 TL",
-      "ind": "%37",
-      "eski": "6.999,00 TL",
-      "asin": "B0DDKST7YV",
-      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 01:19:56"
-    },
-    {
-      "title": "Ducray Sensinol Hassas Saç Derisindeki Rahatsızlık Hissini Azaltmaya Yardımcı",
-      "satis": "785,00 TL",
-      "ind": "%11",
-      "eski": "877,20 TL",
-      "asin": "B0DXFZC4WV",
-      "link": "https://www.amazon.com.tr/dp/B0DXFZC4WV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 00:31:26"
-    },
-    {
-      "title": "Prima Bebek Bezi Aktif Bebek Mega Fırsat Paketi 6 Beden 76 Adet",
-      "satis": "679,00 TL",
-      "ind": "%12",
-      "eski": "769,00 TL",
-      "asin": "B0GYT1XV3M",
-      "link": "https://www.amazon.com.tr/dp/B0GYT1XV3M?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81JiaB7APbL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 00:31:26"
-    },
-    {
-      "title": "Casio B650WD-1ADF Kol Saati, Retro, Digital, Gri, Unisex",
-      "satis": "2.206,00 TL",
-      "ind": "%15",
-      "eski": "2.604,00 TL",
-      "asin": "B07CGRCD33",
-      "link": "https://www.amazon.com.tr/dp/B07CGRCD33?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 00:31:26"
-    },
-    {
-      "title": "Avene-Cleanance Solaire 50 Ml",
-      "satis": "530,00 TL",
-      "ind": "%22",
-      "eski": "679,09 TL",
-      "asin": "B09R7Q1NKX",
-      "link": "https://www.amazon.com.tr/dp/B09R7Q1NKX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 00:31:26"
-    },
-    {
-      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
-      "satis": "145,00 TL",
-      "ind": "%24",
-      "eski": "189,90 TL",
-      "asin": "B0CDHGZZ9P",
-      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 00:31:26"
-    },
-    {
-      "title": "Royal Canin Mini Adult Köpek Maması, 8 Kg | Genel Gelişimi Desteklerken Kilo ve",
-      "satis": "71,00 TL",
-      "ind": "%98",
-      "eski": "2.997,71 TL",
-      "asin": "B000T4FWQ4",
-      "link": "https://www.amazon.com.tr/dp/B000T4FWQ4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 00:31:26"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 40",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GCFHB84",
-      "link": "https://www.amazon.com.tr/dp/B07GCFHB84?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 00:31:26"
-    },
-    {
-      "title": "oneisall Kedi ve Köpek Bakım Seti",
-      "satis": "10.999,00 TL",
-      "ind": "%12",
-      "eski": "12.506,40 TL",
-      "asin": "B0BHYZV3HY",
-      "link": "https://www.amazon.com.tr/dp/B0BHYZV3HY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 23:49:15"
-    },
-    {
-      "title": "Anthony Jackson 3'lü Kutu Premium Erkek T-Shirt Starlight (AJ-303 B, M)",
-      "satis": "72,00 TL",
-      "ind": "%18",
-      "eski": "811,72 TL",
-      "asin": "B0DC12J2KH",
-      "link": "https://www.amazon.com.tr/dp/B0DC12J2KH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 23:49:15"
-    },
-    {
-      "title": "ANTHONY JACKSON 6'LI KUTU PREMIUM BOXER THOMAS (SİYAH, XXL)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "696,92 TL",
-      "asin": "B0997ZP7YN",
-      "link": "https://www.amazon.com.tr/dp/B0997ZP7YN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-20 23:49:15"
     }
   ]
 }
