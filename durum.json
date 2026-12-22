@@ -1,11 +1,21 @@
 {
-  "son_tarama": "2026-12-22 02:40:58",
-  "toplam_paylasim": 2002,
-  "paylasilan_adet": 11,
+  "son_tarama": "2026-12-22 07:19:22",
+  "toplam_paylasim": 2011,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
-  "durum": "ok",
-  "hatalar": [],
+  "durum": "hata",
+  "hatalar": [
+    {
+      "zaman": "2026-12-22 07:19:22",
+      "mesaj": "Gönderim hatası (B00LHYCBNC): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
   "bildirimler": [
+    {
+      "zaman": "2026-12-22 07:19:22",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-22 02:40:58",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +160,109 @@
       "zaman": "2026-12-20 07:42:21",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 07:00:48",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Evlilik İnsanları",
-    "satis": "50,00 TL",
-    "ind": "%10",
-    "eski": "283,50 TL",
-    "asin": "6259663293",
-    "link": "https://www.amazon.com.tr/dp/6259663293?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/91f+0AnHNXL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-22 02:40:58"
+    "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
+    "satis": "1.185,00 TL",
+    "ind": "%19",
+    "eski": "1.456,90 TL",
+    "asin": "B0BX12DL56",
+    "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-22 07:19:22"
   },
   "son_paylasimlar": [
+    {
+      "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
+      "satis": "1.185,00 TL",
+      "ind": "%19",
+      "eski": "1.456,90 TL",
+      "asin": "B0BX12DL56",
+      "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 07:19:22"
+    },
+    {
+      "title": "Staub Nihale Mıknatıslı Ahşap 15 x 21 cm | Tüm manyetik tencere ve tavalar için",
+      "satis": "99,00 TL",
+      "ind": "%21",
+      "eski": "1.421,99 TL",
+      "asin": "B000T24SZM",
+      "link": "https://www.amazon.com.tr/dp/B000T24SZM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 07:19:22"
+    },
+    {
+      "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
+      "satis": "265,00 TL",
+      "ind": "%22",
+      "eski": "338,92 TL",
+      "asin": "B0HNT9YNRM",
+      "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 07:19:22"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Füme, Kabin Boy)",
+      "satis": "65,00 TL",
+      "ind": "%25",
+      "eski": "1.192,65 TL",
+      "asin": "B0FKH7BYHH",
+      "link": "https://www.amazon.com.tr/dp/B0FKH7BYHH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 07:19:22"
+    },
+    {
+      "title": "STANLEY The IceFlow™ Twist & Flip16oz Termos Su Şişesi 0.47 Litre - Yeşil (Shale)",
+      "satis": "1.399,00 TL",
+      "ind": "%26",
+      "eski": "1.899,00 TL",
+      "asin": "B0FM8LXT1X",
+      "link": "https://www.amazon.com.tr/dp/B0FM8LXT1X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 07:19:22"
+    },
+    {
+      "title": "Red Bull Enerji İçeceği, Yaban Mersini, 250 ML (24'Lü Paket, 24 x 250 ML), Enerji",
+      "satis": "58,00 TL",
+      "ind": "%26",
+      "eski": "1.278,58 TL",
+      "asin": "B088M2NFMT",
+      "link": "https://www.amazon.com.tr/dp/B088M2NFMT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 07:19:22"
+    },
+    {
+      "title": "Starbucks By Nespresso Blonde Espresso Kapsül Kahve 1 X 10 Adet",
+      "satis": "90,00 TL",
+      "ind": "%58",
+      "eski": "214,90 TL",
+      "asin": "B07SYYDKW7",
+      "link": "https://www.amazon.com.tr/dp/B07SYYDKW7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 07:19:22"
+    },
+    {
+      "title": "Mattel Disney Pixar Cars Die-Cast Araç 3-Paket | Lightning McQueen, Mater & Sheriff​",
+      "satis": "99,00 TL",
+      "ind": "%64",
+      "eski": "969,99 TL",
+      "asin": "B08J4FJ63D",
+      "link": "https://www.amazon.com.tr/dp/B08J4FJ63D?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 07:19:22"
+    },
+    {
+      "title": "ROBEVE 5K Ultra HD Aksiyon Kamera Çift Ekranlı Dokunmati…",
+      "satis": "90,00 TL",
+      "ind": "%98",
+      "eski": "3.899,90 TL",
+      "asin": "B0HLZWYBGK",
+      "link": "https://www.amazon.com.tr/dp/B0HLZWYBGK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 07:19:22"
+    },
     {
       "title": "Evlilik İnsanları",
       "satis": "50,00 TL",
@@ -377,96 +472,6 @@
       "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
       "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "Perwoll Sıvı Çamaşır Deterjanı 5 X 2,97 (270 Yıkama) Renkli",
-      "satis": "90,00 TL",
-      "ind": "%26",
-      "eski": "1.149,90 TL",
-      "asin": "B0GPCZQ61C",
-      "link": "https://www.amazon.com.tr/dp/B0GPCZQ61C?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61hXVc8ueDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "Biscoff Bisküvi Ezmesi 380 g 4 Adet",
-      "satis": "889,00 TL",
-      "ind": "%32",
-      "eski": "1.299,90 TL",
-      "asin": "B0HK7RLBZF",
-      "link": "https://www.amazon.com.tr/dp/B0HK7RLBZF?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71LLYkmXc6L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "Urban Care Coconut Coffee Yenileyici ve Pürüzsüzleştirici Duş Jeli, 750 ml",
-      "satis": "100,00 TL",
-      "ind": "%35",
-      "eski": "153,00 TL",
-      "asin": "B0CVBDN82F",
-      "link": "https://www.amazon.com.tr/dp/B0CVBDN82F?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "NUK Magic Sihirli Bardak, 230 ml, Gri, Mickey",
-      "satis": "90,00 TL",
-      "ind": "%51",
-      "eski": "499,90 TL",
-      "asin": "B0GLR394WG",
-      "link": "https://www.amazon.com.tr/dp/B0GLR394WG?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61kvRLI3aYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "Auhma Güçlü Vakumlu Şarjlı Dijital Göstergeli El Süpürgesi Çok Fonksiyonlu 3",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.099,90 TL",
-      "asin": "B0HJCXX2CL",
-      "link": "https://www.amazon.com.tr/dp/B0HJCXX2CL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61SDyoNZl-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
-      "satis": "27.999,00 TL",
-      "ind": "%10",
-      "eski": "30.999,00 TL",
-      "asin": "B0HR615LFB",
-      "link": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 10:43:34"
-    },
-    {
-      "title": "Karseell Kolajen Saç Bakım Maskesi Maca Özü Onarıcı Repair 250 ml",
-      "satis": "524,00 TL",
-      "ind": "%19",
-      "eski": "650,11 TL",
-      "asin": "B0FXVV3KS4",
-      "link": "https://www.amazon.com.tr/dp/B0FXVV3KS4?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51-w3qVbuPL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 10:43:34"
-    },
-    {
-      "title": "Philips Hue Play, Akıllı LED Aydınlatma, Siyah, Güç Adaptörü Dahil - 25.000 Saat",
-      "satis": "3.319,00 TL",
-      "ind": "%20",
-      "eski": "4.149,00 TL",
-      "asin": "B07FXRS4ZW",
-      "link": "https://www.amazon.com.tr/dp/B07FXRS4ZW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 10:43:34"
-    },
-    {
-      "title": "Extreme Tattoo Mat & Işıltılı Asansörlü Kalemtıraşlı Jel Göz Kalemi & Far Stick",
-      "satis": "420,00 TL",
-      "ind": "%21",
-      "eski": "535,00 TL",
-      "asin": "B0H1N69BG4",
-      "link": "https://www.amazon.com.tr/dp/B0H1N69BG4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 10:43:34"
     }
   ]
 }
