@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-22 21:40:34",
-  "toplam_paylasim": 2030,
-  "paylasilan_adet": 13,
+  "son_tarama": "2026-12-23 02:35:10",
+  "toplam_paylasim": 2037,
+  "paylasilan_adet": 7,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-23 02:35:10",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-22 21:40:34",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-20 09:45:04",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 08:55:36",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
-    "satis": "1.499,00 TL",
-    "ind": "%25",
-    "eski": "1.999,00 TL",
-    "asin": "B0FND2524R",
-    "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-22 21:40:34"
+    "title": "Gillette Venus Breeze Yedek Kadın Tıraş Bıçağı 4'lü",
+    "satis": "459,00 TL",
+    "ind": "%11",
+    "eski": "515,00 TL",
+    "asin": "B00159PZH8",
+    "link": "https://www.amazon.com.tr/dp/B00159PZH8?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-23 02:35:10"
   },
   "son_paylasimlar": [
+    {
+      "title": "Gillette Venus Breeze Yedek Kadın Tıraş Bıçağı 4'lü",
+      "satis": "459,00 TL",
+      "ind": "%11",
+      "eski": "515,00 TL",
+      "asin": "B00159PZH8",
+      "link": "https://www.amazon.com.tr/dp/B00159PZH8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 02:35:10"
+    },
+    {
+      "title": "Bref WC Power Aktiv Çam & Lavanta - Kir & Kireç Önleyici & Koku Giderici 4'lü Katı",
+      "satis": "90,00 TL",
+      "ind": "%15",
+      "eski": "146,90 TL",
+      "asin": "B08R97RTLC",
+      "link": "https://www.amazon.com.tr/dp/B08R97RTLC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 02:35:10"
+    },
+    {
+      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
+      "satis": "6.599,00 TL",
+      "ind": "%15",
+      "eski": "7.739,00 TL",
+      "asin": "B0DHY29PSM",
+      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 02:35:10"
+    },
+    {
+      "title": "Philips Hue Flare Akıllı Duvar Aydınlatma - Beyaz - Renkli ışık, ColorCast",
+      "satis": "5.490,00 TL",
+      "ind": "%16",
+      "eski": "6.500,00 TL",
+      "asin": "B0F9FT5X31",
+      "link": "https://www.amazon.com.tr/dp/B0F9FT5X31?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 02:35:10"
+    },
+    {
+      "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
+      "satis": "12.620,00 TL",
+      "ind": "%17",
+      "eski": "15.119,91 TL",
+      "asin": "B0D841YSZC",
+      "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 02:35:10"
+    },
+    {
+      "title": "Philips Hue Tap Dial Switch Döner Anahtar, Siyah, Hue Uygulaması ile",
+      "satis": "2.579,00 TL",
+      "ind": "%19",
+      "eski": "3.199,00 TL",
+      "asin": "B0B2PSDNV1",
+      "link": "https://www.amazon.com.tr/dp/B0B2PSDNV1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 02:35:10"
+    },
+    {
+      "title": "Mattel K POP Demon Hunters Ana Karakter Mira",
+      "satis": "95,00 TL",
+      "ind": "%95",
+      "eski": "1.771,95 TL",
+      "asin": "B0GC8W5HHN",
+      "link": "https://www.amazon.com.tr/dp/B0GC8W5HHN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 02:35:10"
+    },
     {
       "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
       "satis": "1.499,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FKH7BYHH?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-22 07:19:22"
-    },
-    {
-      "title": "STANLEY The IceFlow™ Twist & Flip16oz Termos Su Şişesi 0.47 Litre - Yeşil (Shale)",
-      "satis": "1.399,00 TL",
-      "ind": "%26",
-      "eski": "1.899,00 TL",
-      "asin": "B0FM8LXT1X",
-      "link": "https://www.amazon.com.tr/dp/B0FM8LXT1X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 07:19:22"
-    },
-    {
-      "title": "Red Bull Enerji İçeceği, Yaban Mersini, 250 ML (24'Lü Paket, 24 x 250 ML), Enerji",
-      "satis": "58,00 TL",
-      "ind": "%26",
-      "eski": "1.278,58 TL",
-      "asin": "B088M2NFMT",
-      "link": "https://www.amazon.com.tr/dp/B088M2NFMT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 07:19:22"
-    },
-    {
-      "title": "Starbucks By Nespresso Blonde Espresso Kapsül Kahve 1 X 10 Adet",
-      "satis": "90,00 TL",
-      "ind": "%58",
-      "eski": "214,90 TL",
-      "asin": "B07SYYDKW7",
-      "link": "https://www.amazon.com.tr/dp/B07SYYDKW7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 07:19:22"
-    },
-    {
-      "title": "Mattel Disney Pixar Cars Die-Cast Araç 3-Paket | Lightning McQueen, Mater & Sheriff​",
-      "satis": "99,00 TL",
-      "ind": "%64",
-      "eski": "969,99 TL",
-      "asin": "B08J4FJ63D",
-      "link": "https://www.amazon.com.tr/dp/B08J4FJ63D?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 07:19:22"
-    },
-    {
-      "title": "ROBEVE 5K Ultra HD Aksiyon Kamera Çift Ekranlı Dokunmati…",
-      "satis": "90,00 TL",
-      "ind": "%98",
-      "eski": "3.899,90 TL",
-      "asin": "B0HLZWYBGK",
-      "link": "https://www.amazon.com.tr/dp/B0HLZWYBGK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 07:19:22"
-    },
-    {
-      "title": "Evlilik İnsanları",
-      "satis": "50,00 TL",
-      "ind": "%10",
-      "eski": "283,50 TL",
-      "asin": "6259663293",
-      "link": "https://www.amazon.com.tr/dp/6259663293?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/91f+0AnHNXL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 02:40:58"
-    },
-    {
-      "title": "Thrustmaster TCA Sidestick Airbus Edition – Resmi lisanslı Sivil Havacılık Joystick",
-      "satis": "3.749,00 TL",
-      "ind": "%10",
-      "eski": "4.178,12 TL",
-      "asin": "B086J5Y814",
-      "link": "https://www.amazon.com.tr/dp/B086J5Y814?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71Fdm8iUk9L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 02:40:58"
     }
   ]
 }
