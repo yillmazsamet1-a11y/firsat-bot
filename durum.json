@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-22 07:19:22",
-  "toplam_paylasim": 2011,
-  "paylasilan_adet": 9,
-  "bulunan_link": 15,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-22 07:19:22",
-      "mesaj": "Gönderim hatası (B00LHYCBNC): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "son_tarama": "2026-12-22 14:52:37",
+  "toplam_paylasim": 2017,
+  "paylasilan_adet": 6,
+  "bulunan_link": 14,
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-22 14:52:37",
+      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-22 07:19:22",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -155,24 +155,79 @@
       "zaman": "2026-12-20 08:19:27",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 07:42:21",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
-    "satis": "1.185,00 TL",
-    "ind": "%19",
-    "eski": "1.456,90 TL",
-    "asin": "B0BX12DL56",
-    "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-22 07:19:22"
+    "title": "Pril Elde Yıkama Sıvı Bulaşık Deterjanı Elma Kokulu 4 kg (3.87L) Soğuk Suda Etkili",
+    "satis": "90,00 TL",
+    "ind": "%13",
+    "eski": "226,90 TL",
+    "asin": "B07KCXQT9V",
+    "link": "https://www.amazon.com.tr/dp/B07KCXQT9V?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-22 14:52:37"
   },
   "son_paylasimlar": [
+    {
+      "title": "Pril Elde Yıkama Sıvı Bulaşık Deterjanı Elma Kokulu 4 kg (3.87L) Soğuk Suda Etkili",
+      "satis": "90,00 TL",
+      "ind": "%13",
+      "eski": "226,90 TL",
+      "asin": "B07KCXQT9V",
+      "link": "https://www.amazon.com.tr/dp/B07KCXQT9V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 14:52:37"
+    },
+    {
+      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+      "satis": "575,00 TL",
+      "ind": "%13",
+      "eski": "659,00 TL",
+      "asin": "B0CGLZM9TK",
+      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 14:52:37"
+    },
+    {
+      "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
+      "satis": "21.500,00 TL",
+      "ind": "%20",
+      "eski": "26.999,99 TL",
+      "asin": "B0D2Q8DF1M",
+      "link": "https://www.amazon.com.tr/dp/B0D2Q8DF1M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 14:52:37"
+    },
+    {
+      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
+      "satis": "4.199,00 TL",
+      "ind": "%40",
+      "eski": "6.999,00 TL",
+      "asin": "B0DDKST7YV",
+      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-22 14:52:37"
+    },
+    {
+      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
+      "satis": "90,00 TL",
+      "ind": "%80",
+      "eski": "445,90 TL",
+      "asin": "B0H6VLP7YS",
+      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 14:52:37"
+    },
+    {
+      "title": "Royal Canin Mini Adult Köpek Maması, 8 Kg | Genel Gelişimi Desteklerken Kilo ve",
+      "satis": "71,00 TL",
+      "ind": "%98",
+      "eski": "2.997,71 TL",
+      "asin": "B000T4FWQ4",
+      "link": "https://www.amazon.com.tr/dp/B000T4FWQ4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-22 14:52:37"
+    },
     {
       "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
       "satis": "1.185,00 TL",
@@ -411,66 +466,6 @@
       "asin": "B0997SF99L",
       "link": "https://www.amazon.com.tr/dp/B0997SF99L?tag=anlikiindirim-21",
       "img": "",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "Sütas Dilimli Yayık Tereyağı 1000 g x 2 adet",
-      "satis": "1.604,00 TL",
-      "ind": "%18",
-      "eski": "1.950,00 TL",
-      "asin": "B0CMMJNJPK",
-      "link": "https://www.amazon.com.tr/dp/B0CMMJNJPK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "Sheer Up Yarı Transparan & Parlak Bitişli Nemlendirici Ruj",
-      "satis": "260,00 TL",
-      "ind": "%19",
-      "eski": "322,49 TL",
-      "asin": "B0BKR165ST",
-      "link": "https://www.amazon.com.tr/dp/B0BKR165ST?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "Lazika Hediyelik Çay Seti – Anadolu Çay Koleksiyonu, Siyah Çay, Yeşil Çay, Earl Grey",
-      "satis": "348,00 TL",
-      "ind": "%20",
-      "eski": "435,00 TL",
-      "asin": "B0F2G8GS5D",
-      "link": "https://www.amazon.com.tr/dp/B0F2G8GS5D?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81u1wzycxBL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "BABY born Zapf Creation 43 cm Emma Bebeği",
-      "satis": "2.480,00 TL",
-      "ind": "%20",
-      "eski": "3.100,00 TL",
-      "asin": "B0CZ47VFR1",
-      "link": "https://www.amazon.com.tr/dp/B0CZ47VFR1?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71LOHVYfINL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
-      "satis": "1.499,00 TL",
-      "ind": "%25",
-      "eski": "1.999,00 TL",
-      "asin": "B0FND2524R",
-      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-21 20:16:20"
-    },
-    {
-      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
-      "satis": "1.999,00 TL",
-      "ind": "%26",
-      "eski": "2.699,00 TL",
-      "asin": "B0D1TRFJL2",
-      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
       "zaman": "2026-12-21 20:16:20"
     }
   ]
