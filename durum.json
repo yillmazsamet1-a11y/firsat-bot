@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-23 13:57:13",
-  "toplam_paylasim": 2059,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-23 20:50:02",
+  "toplam_paylasim": 2071,
+  "paylasilan_adet": 12,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-23 20:50:02",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-23 13:57:13",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-20 12:06:18",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 11:24:04",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
-    "satis": "3.199,00 TL",
-    "ind": "%11",
-    "eski": "3.607,24 TL",
-    "asin": "B0CBPLVVTC",
-    "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-23 13:57:13"
+    "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
+    "satis": "1.185,00 TL",
+    "ind": "%19",
+    "eski": "1.456,90 TL",
+    "asin": "B0BX12DL56",
+    "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-23 20:50:02"
   },
   "son_paylasimlar": [
+    {
+      "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
+      "satis": "1.185,00 TL",
+      "ind": "%19",
+      "eski": "1.456,90 TL",
+      "asin": "B0BX12DL56",
+      "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "Bluefox Platinum Duş Filtresi, KDF 55 + Aktif Karbon + C Vitamini, Klor ve Ağır",
+      "satis": "1.599,00 TL",
+      "ind": "%20",
+      "eski": "1.999,00 TL",
+      "asin": "B0GTM5QNHR",
+      "link": "https://www.amazon.com.tr/dp/B0GTM5QNHR?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71ceB6-1z1L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "Minesk GoPlug 45W GaN III Evrensel Seyahat Adaptörü, 200+ Ülke Uyumlu Uluslararası",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "999,92 TL",
+      "asin": "B0H18HTPSZ",
+      "link": "https://www.amazon.com.tr/dp/B0H18HTPSZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71B69ZzX59L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "McStorey MacBook Türkçe Q Klavye Koruyucu M1-M5 | Air 13.6 A2681 A3113 A3240 A3449",
+      "satis": "305,00 TL",
+      "ind": "%21",
+      "eski": "385,00 TL",
+      "asin": "B0BFLVZCX1",
+      "link": "https://www.amazon.com.tr/dp/B0BFLVZCX1?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71Hm4jHe4cL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
+      "satis": "265,00 TL",
+      "ind": "%22",
+      "eski": "338,92 TL",
+      "asin": "B0HNT9YNRM",
+      "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "Thrustmaster TCA Captain Pack X Airbus Edition – Resmi Lisanslı Uçuş Simülasyonu",
+      "satis": "19.999,00 TL",
+      "ind": "%23",
+      "eski": "25.999,00 TL",
+      "asin": "B0B4SS2DNS",
+      "link": "https://www.amazon.com.tr/dp/B0B4SS2DNS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "Bref Power Aktiv Çam Kokulu Tuvalet Bloğu 10 Adet İkili Paket",
+      "satis": "90,00 TL",
+      "ind": "%25",
+      "eski": "789,90 TL",
+      "asin": "B0GPDWSV7T",
+      "link": "https://www.amazon.com.tr/dp/B0GPDWSV7T?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71pxc6S4IDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "WMF Non-Stick Fry Tava Seti, Üç Parça",
+      "satis": "6.999,00 TL",
+      "ind": "%30",
+      "eski": "9.999,00 TL",
+      "asin": "B00ZVV1K9I",
+      "link": "https://www.amazon.com.tr/dp/B00ZVV1K9I?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51eN-f53svL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "STANLEY The IceFlow™ Twist & Flip16oz Termos Su Şişesi 0.47 Litre - Lila | Paslanmaz",
+      "satis": "1.299,00 TL",
+      "ind": "%32",
+      "eski": "1.899,00 TL",
+      "asin": "B0FM8PWLXT",
+      "link": "https://www.amazon.com.tr/dp/B0FM8PWLXT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "Baseus Pudding Hızlı Şarj Özellikli Type-C to Type-C Kablo 100W, 1.2 Metre, Beyaz",
+      "satis": "199,00 TL",
+      "ind": "%34",
+      "eski": "300,00 TL",
+      "asin": "B0CG7SXS6R",
+      "link": "https://www.amazon.com.tr/dp/B0CG7SXS6R?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51RY1yxAf5L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "Stevig 4 Camp Klasik Vakumlu Kulplu Çelik Termos 2 LT. Green ST-272",
+      "satis": "999,00 TL",
+      "ind": "%38",
+      "eski": "1.599,00 TL",
+      "asin": "B0HPY7XXFX",
+      "link": "https://www.amazon.com.tr/dp/B0HPY7XXFX?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51pM10jXK3L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 20:50:02"
+    },
+    {
+      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
+      "satis": "90,00 TL",
+      "ind": "%80",
+      "eski": "445,90 TL",
+      "asin": "B0H6VLP7YS",
+      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 20:50:02"
+    },
     {
       "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
       "satis": "3.199,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0F9L5DQW3?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Michelin MC33597 500ml 2’ Si 1 Arada PRO Serisi Avokado Özlü Deri Temizleme/Bakım ve",
-      "satis": "550,00 TL",
-      "ind": "%35",
-      "eski": "845,08 TL",
-      "asin": "B0BT4XD984",
-      "link": "https://www.amazon.com.tr/dp/B0BT4XD984?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41-+ufGKe8L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "IRWIN Quick-Grip Bar Kelepçesi, Tek Kullanımlı, Mini, 6'lı Paket (1964749), Mavi",
-      "satis": "80,00 TL",
-      "ind": "%36",
-      "eski": "4.824,80 TL",
-      "asin": "B00M9IHYIC",
-      "link": "https://www.amazon.com.tr/dp/B00M9IHYIC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Erkek Lacivert Mont 50326242 VR033",
-      "satis": "97,00 TL",
-      "ind": "%46",
-      "eski": "4.589,97 TL",
-      "asin": "B0HVJNF18B",
-      "link": "https://www.amazon.com.tr/dp/B0HVJNF18B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Head&Shoulders Buzlu Menthol Ferahlığı Şampuan 800 Mililitre",
-      "satis": "286,00 TL",
-      "ind": "%52",
-      "eski": "599,00 TL",
-      "asin": "B0H11VNSF6",
-      "link": "https://www.amazon.com.tr/dp/B0H11VNSF6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Gillette Venus Breeze Yedek Kadın Tıraş Bıçağı 4'lü",
-      "satis": "459,00 TL",
-      "ind": "%11",
-      "eski": "515,00 TL",
-      "asin": "B00159PZH8",
-      "link": "https://www.amazon.com.tr/dp/B00159PZH8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 02:35:10"
-    },
-    {
-      "title": "Bref WC Power Aktiv Çam & Lavanta - Kir & Kireç Önleyici & Koku Giderici 4'lü Katı",
-      "satis": "90,00 TL",
-      "ind": "%15",
-      "eski": "146,90 TL",
-      "asin": "B08R97RTLC",
-      "link": "https://www.amazon.com.tr/dp/B08R97RTLC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 02:35:10"
-    },
-    {
-      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
-      "satis": "6.599,00 TL",
-      "ind": "%15",
-      "eski": "7.739,00 TL",
-      "asin": "B0DHY29PSM",
-      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 02:35:10"
-    },
-    {
-      "title": "Philips Hue Flare Akıllı Duvar Aydınlatma - Beyaz - Renkli ışık, ColorCast",
-      "satis": "5.490,00 TL",
-      "ind": "%16",
-      "eski": "6.500,00 TL",
-      "asin": "B0F9FT5X31",
-      "link": "https://www.amazon.com.tr/dp/B0F9FT5X31?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 02:35:10"
-    },
-    {
-      "title": "Yale Linus L2 Akıllı Kilit Gümüş Ayarlanabilir Silindir - 2'li Bundle Seti",
-      "satis": "12.620,00 TL",
-      "ind": "%17",
-      "eski": "15.119,91 TL",
-      "asin": "B0D841YSZC",
-      "link": "https://www.amazon.com.tr/dp/B0D841YSZC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 02:35:10"
-    },
-    {
-      "title": "Philips Hue Tap Dial Switch Döner Anahtar, Siyah, Hue Uygulaması ile",
-      "satis": "2.579,00 TL",
-      "ind": "%19",
-      "eski": "3.199,00 TL",
-      "asin": "B0B2PSDNV1",
-      "link": "https://www.amazon.com.tr/dp/B0B2PSDNV1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 02:35:10"
-    },
-    {
-      "title": "Mattel K POP Demon Hunters Ana Karakter Mira",
-      "satis": "95,00 TL",
-      "ind": "%95",
-      "eski": "1.771,95 TL",
-      "asin": "B0GC8W5HHN",
-      "link": "https://www.amazon.com.tr/dp/B0GC8W5HHN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 02:35:10"
-    },
-    {
-      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
-      "satis": "1.499,00 TL",
-      "ind": "%25",
-      "eski": "1.999,00 TL",
-      "asin": "B0FND2524R",
-      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
     }
   ]
 }
