@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-23 06:38:52",
-  "toplam_paylasim": 2051,
-  "paylasilan_adet": 14,
+  "son_tarama": "2026-12-23 13:57:13",
+  "toplam_paylasim": 2059,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-23 13:57:13",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-23 06:38:52",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-20 11:24:04",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 10:37:46",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bosch Açık Uçlu Kombine Anahtar Seti 12 Parça 1600A02Z9D",
-    "satis": "1.462,00 TL",
+    "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
+    "satis": "3.199,00 TL",
     "ind": "%11",
-    "eski": "1.651,96 TL",
-    "asin": "B0DGGDBZV1",
-    "link": "https://www.amazon.com.tr/dp/B0DGGDBZV1?tag=anlikiindirim-21",
+    "eski": "3.607,24 TL",
+    "asin": "B0CBPLVVTC",
+    "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-23 06:38:52"
+    "zaman": "2026-12-23 13:57:13"
   },
   "son_paylasimlar": [
+    {
+      "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
+      "satis": "3.199,00 TL",
+      "ind": "%11",
+      "eski": "3.607,24 TL",
+      "asin": "B0CBPLVVTC",
+      "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 13:57:13"
+    },
+    {
+      "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
+      "satis": "21.699,00 TL",
+      "ind": "%12",
+      "eski": "24.599,00 TL",
+      "asin": "B0HPW2N7GV",
+      "link": "https://www.amazon.com.tr/dp/B0HPW2N7GV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 13:57:13"
+    },
+    {
+      "title": "MSI CYBORG 15 B13WFKG-494XTR Dizüstü Bilgisayar, GeForce RTX5060 GDDR7 8GB, Intel",
+      "satis": "69.999,00 TL",
+      "ind": "%13",
+      "eski": "79.999,00 TL",
+      "asin": "B0FW4QYZS6",
+      "link": "https://www.amazon.com.tr/dp/B0FW4QYZS6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71BO6aGgmsL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 13:57:13"
+    },
+    {
+      "title": "ANTHONY JACKSON Likralı 6'lı Kutu Premium Erkek Boxer MERLIN (L, MERLIN)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "696,92 TL",
+      "asin": "B09JC7SRHV",
+      "link": "https://www.amazon.com.tr/dp/B09JC7SRHV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 13:57:13"
+    },
+    {
+      "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
+      "satis": "10.999,00 TL",
+      "ind": "%18",
+      "eski": "13.487,69 TL",
+      "asin": "B09CD393H7",
+      "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 13:57:13"
+    },
+    {
+      "title": "Julius Meinl President Blend Öğütülmüş Filtre Kahve, 220 Gram x 8 Adet",
+      "satis": "2.099,00 TL",
+      "ind": "%29",
+      "eski": "2.966,50 TL",
+      "asin": "B00N3VWV46",
+      "link": "https://www.amazon.com.tr/dp/B00N3VWV46?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 13:57:13"
+    },
+    {
+      "title": "Samsonite Unisex Yetişkin Tekerlekli Valiz, CRIMSON RED, 69 cm",
+      "satis": "67,00 TL",
+      "ind": "%31",
+      "eski": "10.710,67 TL",
+      "asin": "B007WQJPYW",
+      "link": "https://www.amazon.com.tr/dp/B007WQJPYW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 13:57:13"
+    },
+    {
+      "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Kavrulmuş, Yumuşak İçim",
+      "satis": "259,00 TL",
+      "ind": "%32",
+      "eski": "379,95 TL",
+      "asin": "B009PIIP82",
+      "link": "https://www.amazon.com.tr/dp/B009PIIP82?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 13:57:13"
+    },
     {
       "title": "Bosch Açık Uçlu Kombine Anahtar Seti 12 Parça 1600A02Z9D",
       "satis": "1.462,00 TL",
@@ -386,86 +466,6 @@
       "asin": "B0FND2524R",
       "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Çamaşır Deterjanı 3x2.97 + Çiçek Cazibesi 2.75 L Siyah+Renkli+Açık Renkliler+Çiçek",
-      "satis": "90,00 TL",
-      "ind": "%25",
-      "eski": "939,90 TL",
-      "asin": "B0CL25TD71",
-      "link": "https://www.amazon.com.tr/dp/B0CL25TD71?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61NN4JF1UXL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
-      "satis": "1.999,00 TL",
-      "ind": "%26",
-      "eski": "2.699,00 TL",
-      "asin": "B0D1TRFJL2",
-      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Inissia C40 Kırmızı ve Kireç Çözme Kiti",
-      "satis": "6.599,00 TL",
-      "ind": "%26",
-      "eski": "8.887,77 TL",
-      "asin": "B0HJWNL7BP",
-      "link": "https://www.amazon.com.tr/dp/B0HJWNL7BP?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61uRnNOwJWL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Bluefox 5'i 1 Arada Elektronik Temizlik Kiti – Yumuşak Kulaklık Temizleyici, Klavye",
-      "satis": "79,00 TL",
-      "ind": "%28",
-      "eski": "109,00 TL",
-      "asin": "B0BDWJ66Z7",
-      "link": "https://www.amazon.com.tr/dp/B0BDWJ66Z7?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61XGpbqHenL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Klasse MacBook Air 13.6 inç M5/M4/M3/M2 Uyumlu Sert Kılıf (Şeffaf) | Güney Kore",
-      "satis": "300,00 TL",
-      "ind": "%40",
-      "eski": "499,90 TL",
-      "asin": "B0DHT8VMCB",
-      "link": "https://www.amazon.com.tr/dp/B0DHT8VMCB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51rmNKAksGL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Sage SCG600 The Dose Control™ Pro Kahve Öğütücü | Konik Çapak Kahve Öğütücü, 60",
-      "satis": "19.999,00 TL",
-      "ind": "%41",
-      "eski": "33.999,00 TL",
-      "asin": "B00VVHHPGS",
-      "link": "https://www.amazon.com.tr/dp/B00VVHHPGS?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51IrG+1O2VL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Ogi Mogi Toys Doktor Oyun Seti Eğitici 2’si 1 Arada Sırt Çantası",
-      "satis": "90,00 TL",
-      "ind": "%42",
-      "eski": "1.072,90 TL",
-      "asin": "B0FLJQR9RW",
-      "link": "https://www.amazon.com.tr/dp/B0FLJQR9RW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71xfJegaiiL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Inissia D40 Siyah ve Kireç Çözme Kiti",
-      "satis": "6.599,00 TL",
-      "ind": "%46",
-      "eski": "12.168,00 TL",
-      "asin": "B0HJWZZVDB",
-      "link": "https://www.amazon.com.tr/dp/B0HJWZZVDB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61qnxloIg8L._AC_SR480,440_.jpg",
       "zaman": "2026-12-22 21:40:34"
     }
   ]
