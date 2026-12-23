@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-23 20:50:02",
-  "toplam_paylasim": 2071,
-  "paylasilan_adet": 12,
+  "son_tarama": "2026-12-24 01:25:54",
+  "toplam_paylasim": 2080,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-24 01:25:54",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-23 20:50:02",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-20 12:42:47",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 12:06:18",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
-    "satis": "1.185,00 TL",
-    "ind": "%19",
-    "eski": "1.456,90 TL",
-    "asin": "B0BX12DL56",
-    "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-23 20:50:02"
+    "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
+    "satis": "3.239,00 TL",
+    "ind": "%10",
+    "eski": "3.599,00 TL",
+    "asin": "B0F2NC69KK",
+    "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-24 01:25:54"
   },
   "son_paylasimlar": [
+    {
+      "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
+      "satis": "3.239,00 TL",
+      "ind": "%10",
+      "eski": "3.599,00 TL",
+      "asin": "B0F2NC69KK",
+      "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 01:25:54"
+    },
+    {
+      "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
+      "satis": "27.899,00 TL",
+      "ind": "%10",
+      "eski": "30.999,00 TL",
+      "asin": "B0HR615LFB",
+      "link": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 01:25:54"
+    },
+    {
+      "title": "Insta360 X5 Motorcycle Bundle Aksiyon Kamerası",
+      "satis": "29.499,00 TL",
+      "ind": "%11",
+      "eski": "32.999,00 TL",
+      "asin": "B0FNR8MS1R",
+      "link": "https://www.amazon.com.tr/dp/B0FNR8MS1R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 01:25:54"
+    },
+    {
+      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+      "satis": "575,00 TL",
+      "ind": "%13",
+      "eski": "659,00 TL",
+      "asin": "B0CGLZM9TK",
+      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 01:25:54"
+    },
+    {
+      "title": "Nintendo Switch 2 Mario Kart World Paketi + 3 Ay NSO (CD Media Turkey Garantili)",
+      "satis": "44.999,00 TL",
+      "ind": "%20",
+      "eski": "55.999,00 TL",
+      "asin": "B0HPT441XL",
+      "link": "https://www.amazon.com.tr/dp/B0HPT441XL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81sSHCHZtQL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 01:25:54"
+    },
+    {
+      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "1.999,00 TL",
+      "asin": "B0FND2524R",
+      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 01:25:54"
+    },
+    {
+      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
+      "satis": "1.999,00 TL",
+      "ind": "%26",
+      "eski": "2.699,00 TL",
+      "asin": "B0D1TRFJL2",
+      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 01:25:54"
+    },
+    {
+      "title": "Chuck Kedi Kumu, 10 lt Kalın, Marsilya",
+      "satis": "179,00 TL",
+      "ind": "%38",
+      "eski": "289,00 TL",
+      "asin": "B091D58HF5",
+      "link": "https://www.amazon.com.tr/dp/B091D58HF5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 01:25:54"
+    },
+    {
+      "title": "Bosch Professional 18V Akü Şarj Cihazı Seti (3 x 5.0 Ah; GAL 18V-40; L-Boxx)",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "12.054,90 TL",
+      "asin": "B0C25SGXCN",
+      "link": "https://www.amazon.com.tr/dp/B0C25SGXCN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 01:25:54"
+    },
     {
       "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
       "satis": "1.185,00 TL",
@@ -375,96 +465,6 @@
       "eski": "1.651,96 TL",
       "asin": "B0DGGDBZV1",
       "link": "https://www.amazon.com.tr/dp/B0DGGDBZV1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Ducavelli Cushy Hakiki Deri Comfort Ortopedik Erkek Günlük Ayakkabı, Baba",
-      "satis": "66,00 TL",
-      "ind": "%11",
-      "eski": "1.353,66 TL",
-      "asin": "B0BKZG5TFT",
-      "link": "https://www.amazon.com.tr/dp/B0BKZG5TFT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61tEZHBzlTL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Adidas SUPERNOVA EASE 2 GTX M Erkek Spor Ayakkabı Düşük Bilekli (Futbol Dışı)",
-      "satis": "75,00 TL",
-      "ind": "%16",
-      "eski": "5.501,75 TL",
-      "asin": "B0FVXJ4VTW",
-      "link": "https://www.amazon.com.tr/dp/B0FVXJ4VTW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "STANLEY Carry All Quencher Taşıma Çantası 1.18 L için - Siyah",
-      "satis": "1.699,00 TL",
-      "ind": "%17",
-      "eski": "2.039,00 TL",
-      "asin": "B0FV6843VC",
-      "link": "https://www.amazon.com.tr/dp/B0FV6843VC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Hacı Şakir Sıvı Sabun, Lavanta,1500 ml",
-      "satis": "179,00 TL",
-      "ind": "%19",
-      "eski": "219,95 TL",
-      "asin": "B07GDNJRDK",
-      "link": "https://www.amazon.com.tr/dp/B07GDNJRDK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
-      "satis": "149,00 TL",
-      "ind": "%21",
-      "eski": "189,00 TL",
-      "asin": "B0DX4CWV32",
-      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "DURU Natural Olive Zeytinyağlı Sabun, 150 Gramx4",
-      "satis": "72,00 TL",
-      "ind": "%22",
-      "eski": "104,72 TL",
-      "asin": "B07VX3ZNY6",
-      "link": "https://www.amazon.com.tr/dp/B07VX3ZNY6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
-      "satis": "145,00 TL",
-      "ind": "%24",
-      "eski": "189,90 TL",
-      "asin": "B0CDHGZZ9P",
-      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "PANTENE Güç ve Parlaklık 3'ü 1 Arada Şampuan 400 ml",
-      "satis": "112,00 TL",
-      "ind": "%25",
-      "eski": "149,90 TL",
-      "asin": "B08F7RT8SZ",
-      "link": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61kWq2eXiDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 06:38:52"
-    },
-    {
-      "title": "Xiaomi Masaj Tabancası Mini 2 EU",
-      "satis": "3.399,00 TL",
-      "ind": "%32",
-      "eski": "4.999,00 TL",
-      "asin": "B0F9L5DQW3",
-      "link": "https://www.amazon.com.tr/dp/B0F9L5DQW3?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-23 06:38:52"
     }
