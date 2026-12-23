@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-23 02:35:10",
-  "toplam_paylasim": 2037,
-  "paylasilan_adet": 7,
+  "son_tarama": "2026-12-23 06:38:52",
+  "toplam_paylasim": 2051,
+  "paylasilan_adet": 14,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-23 06:38:52",
+      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-23 02:35:10",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,159 @@
       "zaman": "2026-12-20 10:37:46",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 09:45:04",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Gillette Venus Breeze Yedek Kadın Tıraş Bıçağı 4'lü",
-    "satis": "459,00 TL",
+    "title": "Bosch Açık Uçlu Kombine Anahtar Seti 12 Parça 1600A02Z9D",
+    "satis": "1.462,00 TL",
     "ind": "%11",
-    "eski": "515,00 TL",
-    "asin": "B00159PZH8",
-    "link": "https://www.amazon.com.tr/dp/B00159PZH8?tag=anlikiindirim-21",
+    "eski": "1.651,96 TL",
+    "asin": "B0DGGDBZV1",
+    "link": "https://www.amazon.com.tr/dp/B0DGGDBZV1?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-23 02:35:10"
+    "zaman": "2026-12-23 06:38:52"
   },
   "son_paylasimlar": [
+    {
+      "title": "Bosch Açık Uçlu Kombine Anahtar Seti 12 Parça 1600A02Z9D",
+      "satis": "1.462,00 TL",
+      "ind": "%11",
+      "eski": "1.651,96 TL",
+      "asin": "B0DGGDBZV1",
+      "link": "https://www.amazon.com.tr/dp/B0DGGDBZV1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "Ducavelli Cushy Hakiki Deri Comfort Ortopedik Erkek Günlük Ayakkabı, Baba",
+      "satis": "66,00 TL",
+      "ind": "%11",
+      "eski": "1.353,66 TL",
+      "asin": "B0BKZG5TFT",
+      "link": "https://www.amazon.com.tr/dp/B0BKZG5TFT?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61tEZHBzlTL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "Adidas SUPERNOVA EASE 2 GTX M Erkek Spor Ayakkabı Düşük Bilekli (Futbol Dışı)",
+      "satis": "75,00 TL",
+      "ind": "%16",
+      "eski": "5.501,75 TL",
+      "asin": "B0FVXJ4VTW",
+      "link": "https://www.amazon.com.tr/dp/B0FVXJ4VTW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "STANLEY Carry All Quencher Taşıma Çantası 1.18 L için - Siyah",
+      "satis": "1.699,00 TL",
+      "ind": "%17",
+      "eski": "2.039,00 TL",
+      "asin": "B0FV6843VC",
+      "link": "https://www.amazon.com.tr/dp/B0FV6843VC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "Hacı Şakir Sıvı Sabun, Lavanta,1500 ml",
+      "satis": "179,00 TL",
+      "ind": "%19",
+      "eski": "219,95 TL",
+      "asin": "B07GDNJRDK",
+      "link": "https://www.amazon.com.tr/dp/B07GDNJRDK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
+      "satis": "149,00 TL",
+      "ind": "%21",
+      "eski": "189,00 TL",
+      "asin": "B0DX4CWV32",
+      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "DURU Natural Olive Zeytinyağlı Sabun, 150 Gramx4",
+      "satis": "72,00 TL",
+      "ind": "%22",
+      "eski": "104,72 TL",
+      "asin": "B07VX3ZNY6",
+      "link": "https://www.amazon.com.tr/dp/B07VX3ZNY6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
+      "satis": "145,00 TL",
+      "ind": "%24",
+      "eski": "189,90 TL",
+      "asin": "B0CDHGZZ9P",
+      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "PANTENE Güç ve Parlaklık 3'ü 1 Arada Şampuan 400 ml",
+      "satis": "112,00 TL",
+      "ind": "%25",
+      "eski": "149,90 TL",
+      "asin": "B08F7RT8SZ",
+      "link": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61kWq2eXiDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "Xiaomi Masaj Tabancası Mini 2 EU",
+      "satis": "3.399,00 TL",
+      "ind": "%32",
+      "eski": "4.999,00 TL",
+      "asin": "B0F9L5DQW3",
+      "link": "https://www.amazon.com.tr/dp/B0F9L5DQW3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "Michelin MC33597 500ml 2’ Si 1 Arada PRO Serisi Avokado Özlü Deri Temizleme/Bakım ve",
+      "satis": "550,00 TL",
+      "ind": "%35",
+      "eski": "845,08 TL",
+      "asin": "B0BT4XD984",
+      "link": "https://www.amazon.com.tr/dp/B0BT4XD984?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41-+ufGKe8L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "IRWIN Quick-Grip Bar Kelepçesi, Tek Kullanımlı, Mini, 6'lı Paket (1964749), Mavi",
+      "satis": "80,00 TL",
+      "ind": "%36",
+      "eski": "4.824,80 TL",
+      "asin": "B00M9IHYIC",
+      "link": "https://www.amazon.com.tr/dp/B00M9IHYIC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "Erkek Lacivert Mont 50326242 VR033",
+      "satis": "97,00 TL",
+      "ind": "%46",
+      "eski": "4.589,97 TL",
+      "asin": "B0HVJNF18B",
+      "link": "https://www.amazon.com.tr/dp/B0HVJNF18B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 06:38:52"
+    },
+    {
+      "title": "Head&Shoulders Buzlu Menthol Ferahlığı Şampuan 800 Mililitre",
+      "satis": "286,00 TL",
+      "ind": "%52",
+      "eski": "599,00 TL",
+      "asin": "B0H11VNSF6",
+      "link": "https://www.amazon.com.tr/dp/B0H11VNSF6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-23 06:38:52"
+    },
     {
       "title": "Gillette Venus Breeze Yedek Kadın Tıraş Bıçağı 4'lü",
       "satis": "459,00 TL",
@@ -327,146 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HJWZZVDB?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61qnxloIg8L._AC_SR480,440_.jpg",
       "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Klasse Apple iPad Air 5 / Air 4 10.9 inç Uyumlu Smart Kılıf, Apple Pencil",
-      "satis": "90,00 TL",
-      "ind": "%50",
-      "eski": "149,90 TL",
-      "asin": "B0DP83WLBK",
-      "link": "https://www.amazon.com.tr/dp/B0DP83WLBK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/611TU6iwTDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Anemoss Su Geçirmez Kumaşlı 15 inç Laptop Bölmeli Okul Sırt Çantası",
-      "satis": "90,00 TL",
-      "ind": "%92",
-      "eski": "1.150,90 TL",
-      "asin": "B0CWRKDJNR",
-      "link": "https://www.amazon.com.tr/dp/B0CWRKDJNR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61I-YBSNArL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Gillette Mach3 Start Yedek Tıraş Bıçağı 15 Adet",
-      "satis": "50,00 TL",
-      "ind": "%94",
-      "eski": "865,50 TL",
-      "asin": "B0D14K26KS",
-      "link": "https://www.amazon.com.tr/dp/B0D14K26KS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "GKE 18V-20 Solo Aküsüz | Yük başına 350 kesime kadar, 18 cm'ye kadar keser, kömürsüz",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "8.774,90 TL",
-      "asin": "B0FHHTQ1PY",
-      "link": "https://www.amazon.com.tr/dp/B0FHHTQ1PY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51xq+s6Ql-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 21:40:34"
-    },
-    {
-      "title": "Pril Elde Yıkama Sıvı Bulaşık Deterjanı Elma Kokulu 4 kg (3.87L) Soğuk Suda Etkili",
-      "satis": "90,00 TL",
-      "ind": "%13",
-      "eski": "226,90 TL",
-      "asin": "B07KCXQT9V",
-      "link": "https://www.amazon.com.tr/dp/B07KCXQT9V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 14:52:37"
-    },
-    {
-      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-      "satis": "575,00 TL",
-      "ind": "%13",
-      "eski": "659,00 TL",
-      "asin": "B0CGLZM9TK",
-      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 14:52:37"
-    },
-    {
-      "title": "Meaco AreteTwo® 50 m² büyüklüğünde bir ev için 12 l nem alıcı ve HEPA hava",
-      "satis": "21.500,00 TL",
-      "ind": "%20",
-      "eski": "26.999,99 TL",
-      "asin": "B0D2Q8DF1M",
-      "link": "https://www.amazon.com.tr/dp/B0D2Q8DF1M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 14:52:37"
-    },
-    {
-      "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövdeli, Gür ve Dolgun Dallı",
-      "satis": "4.199,00 TL",
-      "ind": "%40",
-      "eski": "6.999,00 TL",
-      "asin": "B0DDKST7YV",
-      "link": "https://www.amazon.com.tr/dp/B0DDKST7YV?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81efnpxJQiL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 14:52:37"
-    },
-    {
-      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "445,90 TL",
-      "asin": "B0H6VLP7YS",
-      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 14:52:37"
-    },
-    {
-      "title": "Royal Canin Mini Adult Köpek Maması, 8 Kg | Genel Gelişimi Desteklerken Kilo ve",
-      "satis": "71,00 TL",
-      "ind": "%98",
-      "eski": "2.997,71 TL",
-      "asin": "B000T4FWQ4",
-      "link": "https://www.amazon.com.tr/dp/B000T4FWQ4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 14:52:37"
-    },
-    {
-      "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
-      "satis": "1.185,00 TL",
-      "ind": "%19",
-      "eski": "1.456,90 TL",
-      "asin": "B0BX12DL56",
-      "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 07:19:22"
-    },
-    {
-      "title": "Staub Nihale Mıknatıslı Ahşap 15 x 21 cm | Tüm manyetik tencere ve tavalar için",
-      "satis": "99,00 TL",
-      "ind": "%21",
-      "eski": "1.421,99 TL",
-      "asin": "B000T24SZM",
-      "link": "https://www.amazon.com.tr/dp/B000T24SZM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 07:19:22"
-    },
-    {
-      "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
-      "satis": "265,00 TL",
-      "ind": "%22",
-      "eski": "338,92 TL",
-      "asin": "B0HNT9YNRM",
-      "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-22 07:19:22"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION (Füme, Kabin Boy)",
-      "satis": "65,00 TL",
-      "ind": "%25",
-      "eski": "1.192,65 TL",
-      "asin": "B0FKH7BYHH",
-      "link": "https://www.amazon.com.tr/dp/B0FKH7BYHH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-22 07:19:22"
     }
   ]
 }
