@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-24 05:52:52",
-  "toplam_paylasim": 2090,
-  "paylasilan_adet": 10,
+  "son_tarama": "2026-12-24 13:03:20",
+  "toplam_paylasim": 2099,
+  "paylasilan_adet": 9,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-24 13:03:20",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-24 05:52:52",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-20 13:53:05",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 13:16:02",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bosch Aerotwin Silecek Seti Tesla Model Y (2019-2025), Vw T-Roc (2019-2024), Audi",
-    "satis": "919,00 TL",
-    "ind": "%16",
-    "eski": "1.087,99 TL",
-    "asin": "B07Z7B2KK8",
-    "link": "https://www.amazon.com.tr/dp/B07Z7B2KK8?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61DxUlgiw+L._AC_SR480,440_.jpg",
-    "zaman": "2026-12-24 05:52:52"
+    "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
+    "satis": "203,00 TL",
+    "ind": "%12",
+    "eski": "229,90 TL",
+    "asin": "B0CTGN8J5L",
+    "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-24 13:03:20"
   },
   "son_paylasimlar": [
+    {
+      "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
+      "satis": "203,00 TL",
+      "ind": "%12",
+      "eski": "229,90 TL",
+      "asin": "B0CTGN8J5L",
+      "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 13:03:20"
+    },
+    {
+      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
+      "satis": "6.599,00 TL",
+      "ind": "%15",
+      "eski": "7.739,00 TL",
+      "asin": "B0DHY29PSM",
+      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 13:03:20"
+    },
+    {
+      "title": "Beyerdynamic DT 900 Pro X Limited Edition 48 Ohm Stüdyo Referans Kulaklığı",
+      "satis": "68,00 TL",
+      "ind": "%20",
+      "eski": "18.260,68 TL",
+      "asin": "B0HH9LX5T5",
+      "link": "https://www.amazon.com.tr/dp/B0HH9LX5T5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 13:03:20"
+    },
+    {
+      "title": "Red Bull Enerji İçeceği Hindistan Cevizi Ve Açai 250 ML (24'Lü Paket 24x250 ML)",
+      "satis": "58,00 TL",
+      "ind": "%25",
+      "eski": "1.278,58 TL",
+      "asin": "B088M141CP",
+      "link": "https://www.amazon.com.tr/dp/B088M141CP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 13:03:20"
+    },
+    {
+      "title": "Arzum Ok0028-05 Arzum Okka Espresso Pro M Tam Otomatik Espresso Makinesi -Krom",
+      "satis": "63,00 TL",
+      "ind": "%26",
+      "eski": "12.260,63 TL",
+      "asin": "B0DPDF2KDL",
+      "link": "https://www.amazon.com.tr/dp/B0DPDF2KDL?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51-2HpUDixL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 13:03:20"
+    },
+    {
+      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buharda Pişirme Aparatı 4,5 Litre",
+      "satis": "90,00 TL",
+      "ind": "%29",
+      "eski": "9.939,90 TL",
+      "asin": "B0DXFH5JZT",
+      "link": "https://www.amazon.com.tr/dp/B0DXFH5JZT?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51u2Kfhls4L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 13:03:20"
+    },
+    {
+      "title": "Julius Meinl Jubilaum Öğütülmüş Filtre Kahve 220 Gram",
+      "satis": "299,00 TL",
+      "ind": "%39",
+      "eski": "490,00 TL",
+      "asin": "B08QNRCS26",
+      "link": "https://www.amazon.com.tr/dp/B08QNRCS26?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 13:03:20"
+    },
+    {
+      "title": "Philips SpeedPro Max Kablosuz Dikey Elektrikli Süpürge 7000 Serisi, 360° Güçlü Emiş",
+      "satis": "88,00 TL",
+      "ind": "%99",
+      "eski": "14.073,88 TL",
+      "asin": "B0GZL3Y6DG",
+      "link": "https://www.amazon.com.tr/dp/B0GZL3Y6DG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 13:03:20"
+    },
+    {
+      "title": "Bosch Professional GSR 18V-45 Akülü Vidalama & GWS 18V-8 Akülü Taşlama & GBH 185",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "22.118,90 TL",
+      "asin": "B0FRSH6DGW",
+      "link": "https://www.amazon.com.tr/dp/B0FRSH6DGW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81VeVh5BfKL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 13:03:20"
+    },
     {
       "title": "Bosch Aerotwin Silecek Seti Tesla Model Y (2019-2025), Vw T-Roc (2019-2024), Audi",
       "satis": "919,00 TL",
@@ -376,96 +466,6 @@
       "asin": "B0GTM5QNHR",
       "link": "https://www.amazon.com.tr/dp/B0GTM5QNHR?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/71ceB6-1z1L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "Minesk GoPlug 45W GaN III Evrensel Seyahat Adaptörü, 200+ Ülke Uyumlu Uluslararası",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "999,92 TL",
-      "asin": "B0H18HTPSZ",
-      "link": "https://www.amazon.com.tr/dp/B0H18HTPSZ?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71B69ZzX59L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "McStorey MacBook Türkçe Q Klavye Koruyucu M1-M5 | Air 13.6 A2681 A3113 A3240 A3449",
-      "satis": "305,00 TL",
-      "ind": "%21",
-      "eski": "385,00 TL",
-      "asin": "B0BFLVZCX1",
-      "link": "https://www.amazon.com.tr/dp/B0BFLVZCX1?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71Hm4jHe4cL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
-      "satis": "265,00 TL",
-      "ind": "%22",
-      "eski": "338,92 TL",
-      "asin": "B0HNT9YNRM",
-      "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "Thrustmaster TCA Captain Pack X Airbus Edition – Resmi Lisanslı Uçuş Simülasyonu",
-      "satis": "19.999,00 TL",
-      "ind": "%23",
-      "eski": "25.999,00 TL",
-      "asin": "B0B4SS2DNS",
-      "link": "https://www.amazon.com.tr/dp/B0B4SS2DNS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "Bref Power Aktiv Çam Kokulu Tuvalet Bloğu 10 Adet İkili Paket",
-      "satis": "90,00 TL",
-      "ind": "%25",
-      "eski": "789,90 TL",
-      "asin": "B0GPDWSV7T",
-      "link": "https://www.amazon.com.tr/dp/B0GPDWSV7T?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71pxc6S4IDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "WMF Non-Stick Fry Tava Seti, Üç Parça",
-      "satis": "6.999,00 TL",
-      "ind": "%30",
-      "eski": "9.999,00 TL",
-      "asin": "B00ZVV1K9I",
-      "link": "https://www.amazon.com.tr/dp/B00ZVV1K9I?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51eN-f53svL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "STANLEY The IceFlow™ Twist & Flip16oz Termos Su Şişesi 0.47 Litre - Lila | Paslanmaz",
-      "satis": "1.299,00 TL",
-      "ind": "%32",
-      "eski": "1.899,00 TL",
-      "asin": "B0FM8PWLXT",
-      "link": "https://www.amazon.com.tr/dp/B0FM8PWLXT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "Baseus Pudding Hızlı Şarj Özellikli Type-C to Type-C Kablo 100W, 1.2 Metre, Beyaz",
-      "satis": "199,00 TL",
-      "ind": "%34",
-      "eski": "300,00 TL",
-      "asin": "B0CG7SXS6R",
-      "link": "https://www.amazon.com.tr/dp/B0CG7SXS6R?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51RY1yxAf5L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "Stevig 4 Camp Klasik Vakumlu Kulplu Çelik Termos 2 LT. Green ST-272",
-      "satis": "999,00 TL",
-      "ind": "%38",
-      "eski": "1.599,00 TL",
-      "asin": "B0HPY7XXFX",
-      "link": "https://www.amazon.com.tr/dp/B0HPY7XXFX?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51pM10jXK3L._AC_SR480,440_.jpg",
       "zaman": "2026-12-23 20:50:02"
     }
   ]
