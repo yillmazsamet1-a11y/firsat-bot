@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-24 01:25:54",
-  "toplam_paylasim": 2080,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-24 05:52:52",
+  "toplam_paylasim": 2090,
+  "paylasilan_adet": 10,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-24 05:52:52",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-24 01:25:54",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-20 13:16:02",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 12:42:47",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
-    "satis": "3.239,00 TL",
-    "ind": "%10",
-    "eski": "3.599,00 TL",
-    "asin": "B0F2NC69KK",
-    "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-24 01:25:54"
+    "title": "Bosch Aerotwin Silecek Seti Tesla Model Y (2019-2025), Vw T-Roc (2019-2024), Audi",
+    "satis": "919,00 TL",
+    "ind": "%16",
+    "eski": "1.087,99 TL",
+    "asin": "B07Z7B2KK8",
+    "link": "https://www.amazon.com.tr/dp/B07Z7B2KK8?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61DxUlgiw+L._AC_SR480,440_.jpg",
+    "zaman": "2026-12-24 05:52:52"
   },
   "son_paylasimlar": [
+    {
+      "title": "Bosch Aerotwin Silecek Seti Tesla Model Y (2019-2025), Vw T-Roc (2019-2024), Audi",
+      "satis": "919,00 TL",
+      "ind": "%16",
+      "eski": "1.087,99 TL",
+      "asin": "B07Z7B2KK8",
+      "link": "https://www.amazon.com.tr/dp/B07Z7B2KK8?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61DxUlgiw+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 05:52:52"
+    },
+    {
+      "title": "Bref WC Power Aktiv Çam & Lavanta - Kir & Kireç Önleyici & Koku Giderici 4'lü Katı",
+      "satis": "90,00 TL",
+      "ind": "%17",
+      "eski": "142,90 TL",
+      "asin": "B08R97RTLC",
+      "link": "https://www.amazon.com.tr/dp/B08R97RTLC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 05:52:52"
+    },
+    {
+      "title": "Camper Erkek Twins K101107-006",
+      "satis": "50,00 TL",
+      "ind": "%17",
+      "eski": "4.999,50 TL",
+      "asin": "B0GFGBNZTM",
+      "link": "https://www.amazon.com.tr/dp/B0GFGBNZTM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 05:52:52"
+    },
+    {
+      "title": "Camper Kadın Ada K201586-024",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.174,55 TL",
+      "asin": "B0GFFXJGKY",
+      "link": "https://www.amazon.com.tr/dp/B0GFFXJGKY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 05:52:52"
+    },
+    {
+      "title": "Camper Erkek Peu K101075-010",
+      "satis": "55,00 TL",
+      "ind": "%21",
+      "eski": "5.399,55 TL",
+      "asin": "B0GFGMD6F5",
+      "link": "https://www.amazon.com.tr/dp/B0GFGMD6F5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 05:52:52"
+    },
+    {
+      "title": "Süper Maylo Bambu Katkılı Kağıt Havlu 16'lı",
+      "satis": "199,00 TL",
+      "ind": "%31",
+      "eski": "287,25 TL",
+      "asin": "B0HD36GG68",
+      "link": "https://www.amazon.com.tr/dp/B0HD36GG68?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 05:52:52"
+    },
+    {
+      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
+      "satis": "50,00 TL",
+      "ind": "%34",
+      "eski": "269,50 TL",
+      "asin": "B00E3FQZK2",
+      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 05:52:52"
+    },
+    {
+      "title": "Parex Wondero Flat Şeffaf Temizlik Seti + 3 Adet Yedek Mop Avantaj Paketi",
+      "satis": "1.749,00 TL",
+      "ind": "%40",
+      "eski": "2.899,00 TL",
+      "asin": "B0HBX438LC",
+      "link": "https://www.amazon.com.tr/dp/B0HBX438LC?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61ARtsnPm8L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 05:52:52"
+    },
+    {
+      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 41",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "4.999,50 TL",
+      "asin": "B08379N4XW",
+      "link": "https://www.amazon.com.tr/dp/B08379N4XW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 05:52:52"
+    },
+    {
+      "title": "Fisher Price Eğlen & Öğren Yaşa Göre Gelişim, Eğitici Köpekçiğin Aktivite Masası",
+      "satis": "93,00 TL",
+      "ind": "%97",
+      "eski": "2.773,93 TL",
+      "asin": "B07CJLT5FW",
+      "link": "https://www.amazon.com.tr/dp/B07CJLT5FW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 05:52:52"
+    },
     {
       "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
       "satis": "3.239,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HPY7XXFX?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51pM10jXK3L._AC_SR480,440_.jpg",
       "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
-      "satis": "90,00 TL",
-      "ind": "%80",
-      "eski": "445,90 TL",
-      "asin": "B0H6VLP7YS",
-      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "Oral-B AquaCare Series 4 Ağız Duşu - Oxyjet Teknolojisine Sahip",
-      "satis": "3.199,00 TL",
-      "ind": "%11",
-      "eski": "3.607,24 TL",
-      "asin": "B0CBPLVVTC",
-      "link": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 13:57:13"
-    },
-    {
-      "title": "Asus Vivobook Go 15 E1504FA-BQ5647 Ryzen3 30 8GB 256SSD 15.6\" FHD FreeDOS",
-      "satis": "21.699,00 TL",
-      "ind": "%12",
-      "eski": "24.599,00 TL",
-      "asin": "B0HPW2N7GV",
-      "link": "https://www.amazon.com.tr/dp/B0HPW2N7GV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 13:57:13"
-    },
-    {
-      "title": "MSI CYBORG 15 B13WFKG-494XTR Dizüstü Bilgisayar, GeForce RTX5060 GDDR7 8GB, Intel",
-      "satis": "69.999,00 TL",
-      "ind": "%13",
-      "eski": "79.999,00 TL",
-      "asin": "B0FW4QYZS6",
-      "link": "https://www.amazon.com.tr/dp/B0FW4QYZS6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71BO6aGgmsL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 13:57:13"
-    },
-    {
-      "title": "ANTHONY JACKSON Likralı 6'lı Kutu Premium Erkek Boxer MERLIN (L, MERLIN)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "696,92 TL",
-      "asin": "B09JC7SRHV",
-      "link": "https://www.amazon.com.tr/dp/B09JC7SRHV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 13:57:13"
-    },
-    {
-      "title": "ASUS TUF GAMING B850M-PLUS WIFI7 W WiFi7 AMD AM5 mATX Anakart | AMD B850 AM5 DDR5",
-      "satis": "10.999,00 TL",
-      "ind": "%18",
-      "eski": "13.487,69 TL",
-      "asin": "B09CD393H7",
-      "link": "https://www.amazon.com.tr/dp/B09CD393H7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 13:57:13"
-    },
-    {
-      "title": "Julius Meinl President Blend Öğütülmüş Filtre Kahve, 220 Gram x 8 Adet",
-      "satis": "2.099,00 TL",
-      "ind": "%29",
-      "eski": "2.966,50 TL",
-      "asin": "B00N3VWV46",
-      "link": "https://www.amazon.com.tr/dp/B00N3VWV46?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 13:57:13"
-    },
-    {
-      "title": "Samsonite Unisex Yetişkin Tekerlekli Valiz, CRIMSON RED, 69 cm",
-      "satis": "67,00 TL",
-      "ind": "%31",
-      "eski": "10.710,67 TL",
-      "asin": "B007WQJPYW",
-      "link": "https://www.amazon.com.tr/dp/B007WQJPYW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 13:57:13"
-    },
-    {
-      "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Kavrulmuş, Yumuşak İçim",
-      "satis": "259,00 TL",
-      "ind": "%32",
-      "eski": "379,95 TL",
-      "asin": "B009PIIP82",
-      "link": "https://www.amazon.com.tr/dp/B009PIIP82?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 13:57:13"
-    },
-    {
-      "title": "Bosch Açık Uçlu Kombine Anahtar Seti 12 Parça 1600A02Z9D",
-      "satis": "1.462,00 TL",
-      "ind": "%11",
-      "eski": "1.651,96 TL",
-      "asin": "B0DGGDBZV1",
-      "link": "https://www.amazon.com.tr/dp/B0DGGDBZV1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-23 06:38:52"
     }
   ]
 }
