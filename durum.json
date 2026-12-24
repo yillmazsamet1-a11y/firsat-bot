@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-24 13:03:20",
-  "toplam_paylasim": 2099,
-  "paylasilan_adet": 9,
+  "son_tarama": "2026-12-24 19:57:28",
+  "toplam_paylasim": 2111,
+  "paylasilan_adet": 12,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-24 19:57:28",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-24 13:03:20",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-20 14:24:01",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 13:53:05",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
-    "satis": "203,00 TL",
-    "ind": "%12",
-    "eski": "229,90 TL",
-    "asin": "B0CTGN8J5L",
-    "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-24 13:03:20"
+    "title": "Perwoll Sıvı Çamaşır Deterjanı 5X2.97L (270 Yıkama) – Siyah Çamaşırlar İçin Güçlü",
+    "satis": "90,00 TL",
+    "ind": "%26",
+    "eski": "1.149,90 TL",
+    "asin": "B0GPDV4F31",
+    "link": "https://www.amazon.com.tr/dp/B0GPDV4F31?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/71xdM4+FPfL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-24 19:57:28"
   },
   "son_paylasimlar": [
+    {
+      "title": "Perwoll Sıvı Çamaşır Deterjanı 5X2.97L (270 Yıkama) – Siyah Çamaşırlar İçin Güçlü",
+      "satis": "90,00 TL",
+      "ind": "%26",
+      "eski": "1.149,90 TL",
+      "asin": "B0GPDV4F31",
+      "link": "https://www.amazon.com.tr/dp/B0GPDV4F31?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71xdM4+FPfL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "Bluefox Silver Duş Filtresi – Klor ve Ağır Metal Arıtmalı, KDF 55 + Aktif Karbon",
+      "satis": "699,00 TL",
+      "ind": "%26",
+      "eski": "939,00 TL",
+      "asin": "B08B6CHSQ7",
+      "link": "https://www.amazon.com.tr/dp/B08B6CHSQ7?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/716fPvNfqDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "Fillikutum Yılbaşı Çam Ağacı 250 cm 1600 Dal Demir Ayak Demir Gövde Premium Dal",
+      "satis": "9.499,00 TL",
+      "ind": "%27",
+      "eski": "12.999,00 TL",
+      "asin": "B0DDKPZ9J6",
+      "link": "https://www.amazon.com.tr/dp/B0DDKPZ9J6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/813vXM0ylXL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "Philips Kameralı Akıllı Mama Kabı | Çift Yönlü Ses, Uzaktan Kontrol, Mama Seviyesi",
+      "satis": "5.999,00 TL",
+      "ind": "%29",
+      "eski": "8.500,00 TL",
+      "asin": "B0CWVJBTZX",
+      "link": "https://www.amazon.com.tr/dp/B0CWVJBTZX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "McStorey ZEN XXL Mouse Pad 90x40 cm, Büyük Masa Matı, 3 mm Dikişli Kenar, Kaymaz",
+      "satis": "485,00 TL",
+      "ind": "%33",
+      "eski": "726,30 TL",
+      "asin": "B0H89ZZ957",
+      "link": "https://www.amazon.com.tr/dp/B0H89ZZ957?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71nsRssX2KL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "SCHONER® 7.5kw Taşınabilir Elektrikli Araç Şarj Istasyonu -Tak ve Şarj Et",
+      "satis": "9.999,00 TL",
+      "ind": "%35",
+      "eski": "15.499,00 TL",
+      "asin": "B0H4NB753C",
+      "link": "https://www.amazon.com.tr/dp/B0H4NB753C?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "Biscoff Bisküvi Ezmesi 380 g 2 Adet",
+      "satis": "499,00 TL",
+      "ind": "%38",
+      "eski": "799,90 TL",
+      "asin": "B0HK7ZFNN2",
+      "link": "https://www.amazon.com.tr/dp/B0HK7ZFNN2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61aMACLaSYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "French Avenue Liquid Brun EDP 100 ml Erkek Parfümü",
+      "satis": "62,00 TL",
+      "ind": "%39",
+      "eski": "2.543,62 TL",
+      "asin": "B0D8L92LQW",
+      "link": "https://www.amazon.com.tr/dp/B0D8L92LQW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "MATSU Pillow Saç ve Vücut Misti Beyaz Misk & Soft Çiçeksi Notalar Dingin ve Saf",
+      "satis": "270,00 TL",
+      "ind": "%47",
+      "eski": "513,00 TL",
+      "asin": "B0GPQKKV5Y",
+      "link": "https://www.amazon.com.tr/dp/B0GPQKKV5Y?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/41JgCn7KCmL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "Baseus EnerFill FE22 100 W GaN Şarj Adaptörü, 2 USB-C, 1 USB-A, Siyah",
+      "satis": "1.749,00 TL",
+      "ind": "%50",
+      "eski": "3.499,00 TL",
+      "asin": "B0HVVRR2H8",
+      "link": "https://www.amazon.com.tr/dp/B0HVVRR2H8?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51KGEerVnGL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "Koleston Supreme Kit Saç Boyası 66/46 Aşk Alevi",
+      "satis": "315,00 TL",
+      "ind": "%57",
+      "eski": "733,20 TL",
+      "asin": "B0CVTTF3FK",
+      "link": "https://www.amazon.com.tr/dp/B0CVTTF3FK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71wENaHw+EL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-24 19:57:28"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 45",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GC1G7GK",
+      "link": "https://www.amazon.com.tr/dp/B07GC1G7GK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-24 19:57:28"
+    },
     {
       "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
       "satis": "203,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08379N4XW?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "Fisher Price Eğlen & Öğren Yaşa Göre Gelişim, Eğitici Köpekçiğin Aktivite Masası",
-      "satis": "93,00 TL",
-      "ind": "%97",
-      "eski": "2.773,93 TL",
-      "asin": "B07CJLT5FW",
-      "link": "https://www.amazon.com.tr/dp/B07CJLT5FW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "Microsoft Xbox Wireless Controller Siyah, 9. Nesil (Microsoft Türkiye Garantili)",
-      "satis": "3.239,00 TL",
-      "ind": "%10",
-      "eski": "3.599,00 TL",
-      "asin": "B0F2NC69KK",
-      "link": "https://www.amazon.com.tr/dp/B0F2NC69KK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61DXzyoeqXL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 01:25:54"
-    },
-    {
-      "title": "Dyson V12s Detect Slim Submarine™ kablosuz dikey süpürge + Fluffy Optic Başlık",
-      "satis": "27.899,00 TL",
-      "ind": "%10",
-      "eski": "30.999,00 TL",
-      "asin": "B0HR615LFB",
-      "link": "https://www.amazon.com.tr/dp/B0HR615LFB?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51wuRTce+dL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 01:25:54"
-    },
-    {
-      "title": "Insta360 X5 Motorcycle Bundle Aksiyon Kamerası",
-      "satis": "29.499,00 TL",
-      "ind": "%11",
-      "eski": "32.999,00 TL",
-      "asin": "B0FNR8MS1R",
-      "link": "https://www.amazon.com.tr/dp/B0FNR8MS1R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 01:25:54"
-    },
-    {
-      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-      "satis": "575,00 TL",
-      "ind": "%13",
-      "eski": "659,00 TL",
-      "asin": "B0CGLZM9TK",
-      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 01:25:54"
-    },
-    {
-      "title": "Nintendo Switch 2 Mario Kart World Paketi + 3 Ay NSO (CD Media Turkey Garantili)",
-      "satis": "44.999,00 TL",
-      "ind": "%20",
-      "eski": "55.999,00 TL",
-      "asin": "B0HPT441XL",
-      "link": "https://www.amazon.com.tr/dp/B0HPT441XL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81sSHCHZtQL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 01:25:54"
-    },
-    {
-      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
-      "satis": "1.499,00 TL",
-      "ind": "%25",
-      "eski": "1.999,00 TL",
-      "asin": "B0FND2524R",
-      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 01:25:54"
-    },
-    {
-      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
-      "satis": "1.999,00 TL",
-      "ind": "%26",
-      "eski": "2.699,00 TL",
-      "asin": "B0D1TRFJL2",
-      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 01:25:54"
-    },
-    {
-      "title": "Chuck Kedi Kumu, 10 lt Kalın, Marsilya",
-      "satis": "179,00 TL",
-      "ind": "%38",
-      "eski": "289,00 TL",
-      "asin": "B091D58HF5",
-      "link": "https://www.amazon.com.tr/dp/B091D58HF5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 01:25:54"
-    },
-    {
-      "title": "Bosch Professional 18V Akü Şarj Cihazı Seti (3 x 5.0 Ah; GAL 18V-40; L-Boxx)",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "12.054,90 TL",
-      "asin": "B0C25SGXCN",
-      "link": "https://www.amazon.com.tr/dp/B0C25SGXCN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 01:25:54"
-    },
-    {
-      "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
-      "satis": "1.185,00 TL",
-      "ind": "%19",
-      "eski": "1.456,90 TL",
-      "asin": "B0BX12DL56",
-      "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 20:50:02"
-    },
-    {
-      "title": "Bluefox Platinum Duş Filtresi, KDF 55 + Aktif Karbon + C Vitamini, Klor ve Ağır",
-      "satis": "1.599,00 TL",
-      "ind": "%20",
-      "eski": "1.999,00 TL",
-      "asin": "B0GTM5QNHR",
-      "link": "https://www.amazon.com.tr/dp/B0GTM5QNHR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71ceB6-1z1L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-23 20:50:02"
     }
   ]
 }
