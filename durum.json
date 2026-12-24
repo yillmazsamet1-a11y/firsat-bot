@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-24 19:57:28",
-  "toplam_paylasim": 2111,
-  "paylasilan_adet": 12,
+  "son_tarama": "2026-12-25 00:56:14",
+  "toplam_paylasim": 2119,
+  "paylasilan_adet": 8,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-25 00:56:14",
+      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-24 19:57:28",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,99 @@
       "zaman": "2026-12-20 14:57:30",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 14:24:01",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Perwoll Sıvı Çamaşır Deterjanı 5X2.97L (270 Yıkama) – Siyah Çamaşırlar İçin Güçlü",
-    "satis": "90,00 TL",
-    "ind": "%26",
-    "eski": "1.149,90 TL",
-    "asin": "B0GPDV4F31",
-    "link": "https://www.amazon.com.tr/dp/B0GPDV4F31?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/71xdM4+FPfL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-24 19:57:28"
+    "title": "Bosch Home and Garden El Aleti Seti 34 Parça (Lokma- Vidalama uçları)",
+    "satis": "1.235,00 TL",
+    "ind": "%16",
+    "eski": "1.469,00 TL",
+    "asin": "B0C3CN13NJ",
+    "link": "https://www.amazon.com.tr/dp/B0C3CN13NJ?tag=anlikiindirim-21",
+    "img": "",
+    "zaman": "2026-12-25 00:56:14"
   },
   "son_paylasimlar": [
+    {
+      "title": "Bosch Home and Garden El Aleti Seti 34 Parça (Lokma- Vidalama uçları)",
+      "satis": "1.235,00 TL",
+      "ind": "%16",
+      "eski": "1.469,00 TL",
+      "asin": "B0C3CN13NJ",
+      "link": "https://www.amazon.com.tr/dp/B0C3CN13NJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 00:56:14"
+    },
+    {
+      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
+      "satis": "39.988,00 TL",
+      "ind": "%17",
+      "eski": "47.989,00 TL",
+      "asin": "B0HCYVGLS3",
+      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 00:56:14"
+    },
+    {
+      "title": "Focal Azurys Arkası Kapalı Kulaküstü Kulaklıklar",
+      "satis": "29.999,00 TL",
+      "ind": "%19",
+      "eski": "36.999,00 TL",
+      "asin": "B0D3LRWZV6",
+      "link": "https://www.amazon.com.tr/dp/B0D3LRWZV6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 00:56:14"
+    },
+    {
+      "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
+      "satis": "1.185,00 TL",
+      "ind": "%19",
+      "eski": "1.456,90 TL",
+      "asin": "B0BX12DL56",
+      "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 00:56:14"
+    },
+    {
+      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
+      "satis": "145,00 TL",
+      "ind": "%24",
+      "eski": "189,90 TL",
+      "asin": "B0CDHGZZ9P",
+      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 00:56:14"
+    },
+    {
+      "title": "Philips Hue Essential 4.7W GU10 345 Lumen Renkli Akıllı Spot Ampul (2'li Ekopaket)",
+      "satis": "1.824,00 TL",
+      "ind": "%27",
+      "eski": "2.499,00 TL",
+      "asin": "B0FP52VPCK",
+      "link": "https://www.amazon.com.tr/dp/B0FP52VPCK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 00:56:14"
+    },
+    {
+      "title": "Restorex Keratin & Argan Onarıcı Sıvı Saç Bakım Kremi 200 Mililitre, Yıpranmış ve",
+      "satis": "79,00 TL",
+      "ind": "%40",
+      "eski": "131,73 TL",
+      "asin": "B0DDPM41JH",
+      "link": "https://www.amazon.com.tr/dp/B0DDPM41JH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 00:56:14"
+    },
+    {
+      "title": "GKE 18V-20 Solo Aküsüz | Yük başına 350 kesime kadar, 18 cm'ye kadar keser, kömürsüz",
+      "satis": "90,00 TL",
+      "ind": "%99",
+      "eski": "8.774,90 TL",
+      "asin": "B0FHHTQ1PY",
+      "link": "https://www.amazon.com.tr/dp/B0FHHTQ1PY?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51xq+s6Ql-L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 00:56:14"
+    },
     {
       "title": "Perwoll Sıvı Çamaşır Deterjanı 5X2.97L (270 Yıkama) – Siyah Çamaşırlar İçin Güçlü",
       "satis": "90,00 TL",
@@ -386,86 +466,6 @@
       "asin": "B07Z7B2KK8",
       "link": "https://www.amazon.com.tr/dp/B07Z7B2KK8?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/61DxUlgiw+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "Bref WC Power Aktiv Çam & Lavanta - Kir & Kireç Önleyici & Koku Giderici 4'lü Katı",
-      "satis": "90,00 TL",
-      "ind": "%17",
-      "eski": "142,90 TL",
-      "asin": "B08R97RTLC",
-      "link": "https://www.amazon.com.tr/dp/B08R97RTLC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "Camper Erkek Twins K101107-006",
-      "satis": "50,00 TL",
-      "ind": "%17",
-      "eski": "4.999,50 TL",
-      "asin": "B0GFGBNZTM",
-      "link": "https://www.amazon.com.tr/dp/B0GFGBNZTM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "Camper Kadın Ada K201586-024",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "5.174,55 TL",
-      "asin": "B0GFFXJGKY",
-      "link": "https://www.amazon.com.tr/dp/B0GFFXJGKY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "Camper Erkek Peu K101075-010",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "5.399,55 TL",
-      "asin": "B0GFGMD6F5",
-      "link": "https://www.amazon.com.tr/dp/B0GFGMD6F5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "Süper Maylo Bambu Katkılı Kağıt Havlu 16'lı",
-      "satis": "199,00 TL",
-      "ind": "%31",
-      "eski": "287,25 TL",
-      "asin": "B0HD36GG68",
-      "link": "https://www.amazon.com.tr/dp/B0HD36GG68?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
-      "satis": "50,00 TL",
-      "ind": "%34",
-      "eski": "269,50 TL",
-      "asin": "B00E3FQZK2",
-      "link": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81qQn9ZmP+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "Parex Wondero Flat Şeffaf Temizlik Seti + 3 Adet Yedek Mop Avantaj Paketi",
-      "satis": "1.749,00 TL",
-      "ind": "%40",
-      "eski": "2.899,00 TL",
-      "asin": "B0HBX438LC",
-      "link": "https://www.amazon.com.tr/dp/B0HBX438LC?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61ARtsnPm8L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 05:52:52"
-    },
-    {
-      "title": "CAMPER Erkek Neuman Ayakkabı,Siyah, 41",
-      "satis": "50,00 TL",
-      "ind": "%50",
-      "eski": "4.999,50 TL",
-      "asin": "B08379N4XW",
-      "link": "https://www.amazon.com.tr/dp/B08379N4XW?tag=anlikiindirim-21",
-      "img": "",
       "zaman": "2026-12-24 05:52:52"
     }
   ]
