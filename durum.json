@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-25 05:19:36",
-  "toplam_paylasim": 2131,
-  "paylasilan_adet": 12,
+  "son_tarama": "2026-12-25 12:16:29",
+  "toplam_paylasim": 2141,
+  "paylasilan_adet": 10,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-25 12:16:29",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-25 05:19:36",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-20 16:35:04",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 15:45:38",
-      "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Brutus K300533-009",
-    "satis": "67,00 TL",
-    "ind": "%16",
-    "eski": "6.254,67 TL",
-    "asin": "B0GFG8TXSQ",
-    "link": "https://www.amazon.com.tr/dp/B0GFG8TXSQ?tag=anlikiindirim-21",
-    "img": "",
-    "zaman": "2026-12-25 05:19:36"
+    "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+    "satis": "575,00 TL",
+    "ind": "%13",
+    "eski": "659,00 TL",
+    "asin": "B0CGLZM9TK",
+    "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-25 12:16:29"
   },
   "son_paylasimlar": [
+    {
+      "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
+      "satis": "575,00 TL",
+      "ind": "%13",
+      "eski": "659,00 TL",
+      "asin": "B0CGLZM9TK",
+      "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 12:16:29"
+    },
+    {
+      "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
+      "satis": "1.019,00 TL",
+      "ind": "%15",
+      "eski": "1.199,00 TL",
+      "asin": "B0CMMLKWMG",
+      "link": "https://www.amazon.com.tr/dp/B0CMMLKWMG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 12:16:29"
+    },
+    {
+      "title": "Bosch Aerotwin Silecek Seti Tesla Model Y (2019-2025), Vw T-Roc (2019-2024), Audi",
+      "satis": "919,00 TL",
+      "ind": "%16",
+      "eski": "1.087,99 TL",
+      "asin": "B07Z7B2KK8",
+      "link": "https://www.amazon.com.tr/dp/B07Z7B2KK8?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61DxUlgiw+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 12:16:29"
+    },
+    {
+      "title": "Perwoll Yenileme Siyahlar için Sıvı Deterjan 54 Yıkama 2.97 Lt",
+      "satis": "229,00 TL",
+      "ind": "%21",
+      "eski": "289,43 TL",
+      "asin": "B00LN89EBO",
+      "link": "https://www.amazon.com.tr/dp/B00LN89EBO?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 12:16:29"
+    },
+    {
+      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "1.999,00 TL",
+      "asin": "B0FND2524R",
+      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/7100PHKkcYL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 12:16:29"
+    },
+    {
+      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
+      "satis": "1.999,00 TL",
+      "ind": "%26",
+      "eski": "2.699,00 TL",
+      "asin": "B0D1TRFJL2",
+      "link": "https://www.amazon.com.tr/dp/B0D1TRFJL2?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61UuDP2eR+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 12:16:29"
+    },
+    {
+      "title": "Charrier Parfums of France \"Collection Luxe\" hediye seti 5 minyatür Eau de Parfum",
+      "satis": "1.290,00 TL",
+      "ind": "%33",
+      "eski": "1.932,90 TL",
+      "asin": "B01FO03JM6",
+      "link": "https://www.amazon.com.tr/dp/B01FO03JM6?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71VoIDoRcCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 12:16:29"
+    },
+    {
+      "title": "Samsonite Unisex Yetişkin Tekerlekli Valiz, CRIMSON RED, 75 cm",
+      "satis": "69,00 TL",
+      "ind": "%39",
+      "eski": "10.226,69 TL",
+      "asin": "B007WQJSZI",
+      "link": "https://www.amazon.com.tr/dp/B007WQJSZI?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 12:16:29"
+    },
+    {
+      "title": "Camper Erkek Pelotas K101070-001",
+      "satis": "55,00 TL",
+      "ind": "%47",
+      "eski": "4.499,55 TL",
+      "asin": "B0FH7GZ92H",
+      "link": "https://www.amazon.com.tr/dp/B0FH7GZ92H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 12:16:29"
+    },
+    {
+      "title": "Opalescence Beyazlatıcı Diş Macunu, Cool Mint aromalı 133 g (1 tüp)",
+      "satis": "90,00 TL",
+      "ind": "%80",
+      "eski": "445,90 TL",
+      "asin": "B0H6VLP7YS",
+      "link": "https://www.amazon.com.tr/dp/B0H6VLP7YS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 12:16:29"
+    },
     {
       "title": "Camper Erkek Brutus K300533-009",
       "satis": "67,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0FHHTQ1PY?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51xq+s6Ql-L._AC_SR480,440_.jpg",
       "zaman": "2026-12-25 00:56:14"
-    },
-    {
-      "title": "Perwoll Sıvı Çamaşır Deterjanı 5X2.97L (270 Yıkama) – Siyah Çamaşırlar İçin Güçlü",
-      "satis": "90,00 TL",
-      "ind": "%26",
-      "eski": "1.149,90 TL",
-      "asin": "B0GPDV4F31",
-      "link": "https://www.amazon.com.tr/dp/B0GPDV4F31?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71xdM4+FPfL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "Bluefox Silver Duş Filtresi – Klor ve Ağır Metal Arıtmalı, KDF 55 + Aktif Karbon",
-      "satis": "699,00 TL",
-      "ind": "%26",
-      "eski": "939,00 TL",
-      "asin": "B08B6CHSQ7",
-      "link": "https://www.amazon.com.tr/dp/B08B6CHSQ7?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/716fPvNfqDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "Fillikutum Yılbaşı Çam Ağacı 250 cm 1600 Dal Demir Ayak Demir Gövde Premium Dal",
-      "satis": "9.499,00 TL",
-      "ind": "%27",
-      "eski": "12.999,00 TL",
-      "asin": "B0DDKPZ9J6",
-      "link": "https://www.amazon.com.tr/dp/B0DDKPZ9J6?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/813vXM0ylXL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "Philips Kameralı Akıllı Mama Kabı | Çift Yönlü Ses, Uzaktan Kontrol, Mama Seviyesi",
-      "satis": "5.999,00 TL",
-      "ind": "%29",
-      "eski": "8.500,00 TL",
-      "asin": "B0CWVJBTZX",
-      "link": "https://www.amazon.com.tr/dp/B0CWVJBTZX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "McStorey ZEN XXL Mouse Pad 90x40 cm, Büyük Masa Matı, 3 mm Dikişli Kenar, Kaymaz",
-      "satis": "485,00 TL",
-      "ind": "%33",
-      "eski": "726,30 TL",
-      "asin": "B0H89ZZ957",
-      "link": "https://www.amazon.com.tr/dp/B0H89ZZ957?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71nsRssX2KL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "SCHONER® 7.5kw Taşınabilir Elektrikli Araç Şarj Istasyonu -Tak ve Şarj Et",
-      "satis": "9.999,00 TL",
-      "ind": "%35",
-      "eski": "15.499,00 TL",
-      "asin": "B0H4NB753C",
-      "link": "https://www.amazon.com.tr/dp/B0H4NB753C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "Biscoff Bisküvi Ezmesi 380 g 2 Adet",
-      "satis": "499,00 TL",
-      "ind": "%38",
-      "eski": "799,90 TL",
-      "asin": "B0HK7ZFNN2",
-      "link": "https://www.amazon.com.tr/dp/B0HK7ZFNN2?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61aMACLaSYL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "French Avenue Liquid Brun EDP 100 ml Erkek Parfümü",
-      "satis": "62,00 TL",
-      "ind": "%39",
-      "eski": "2.543,62 TL",
-      "asin": "B0D8L92LQW",
-      "link": "https://www.amazon.com.tr/dp/B0D8L92LQW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "MATSU Pillow Saç ve Vücut Misti Beyaz Misk & Soft Çiçeksi Notalar Dingin ve Saf",
-      "satis": "270,00 TL",
-      "ind": "%47",
-      "eski": "513,00 TL",
-      "asin": "B0GPQKKV5Y",
-      "link": "https://www.amazon.com.tr/dp/B0GPQKKV5Y?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/41JgCn7KCmL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "Baseus EnerFill FE22 100 W GaN Şarj Adaptörü, 2 USB-C, 1 USB-A, Siyah",
-      "satis": "1.749,00 TL",
-      "ind": "%50",
-      "eski": "3.499,00 TL",
-      "asin": "B0HVVRR2H8",
-      "link": "https://www.amazon.com.tr/dp/B0HVVRR2H8?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51KGEerVnGL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 19:57:28"
     }
   ]
 }
