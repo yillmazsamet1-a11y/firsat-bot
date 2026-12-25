@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-25 00:56:14",
-  "toplam_paylasim": 2119,
-  "paylasilan_adet": 8,
+  "son_tarama": "2026-12-25 05:19:36",
+  "toplam_paylasim": 2131,
+  "paylasilan_adet": 12,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-25 05:19:36",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-25 00:56:14",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-20 15:45:38",
       "mesaj": "1 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 14:57:30",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Bosch Home and Garden El Aleti Seti 34 Parça (Lokma- Vidalama uçları)",
-    "satis": "1.235,00 TL",
+    "title": "Camper Erkek Brutus K300533-009",
+    "satis": "67,00 TL",
     "ind": "%16",
-    "eski": "1.469,00 TL",
-    "asin": "B0C3CN13NJ",
-    "link": "https://www.amazon.com.tr/dp/B0C3CN13NJ?tag=anlikiindirim-21",
+    "eski": "6.254,67 TL",
+    "asin": "B0GFG8TXSQ",
+    "link": "https://www.amazon.com.tr/dp/B0GFG8TXSQ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-25 00:56:14"
+    "zaman": "2026-12-25 05:19:36"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Brutus K300533-009",
+      "satis": "67,00 TL",
+      "ind": "%16",
+      "eski": "6.254,67 TL",
+      "asin": "B0GFG8TXSQ",
+      "link": "https://www.amazon.com.tr/dp/B0GFG8TXSQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "STANLEY The IceFlow™ Twist & Flip16oz Termos Su Şişesi 0.47 Litre - Mavi (Azure)",
+      "satis": "1.399,00 TL",
+      "ind": "%18",
+      "eski": "1.704,00 TL",
+      "asin": "B0FLDPB191",
+      "link": "https://www.amazon.com.tr/dp/B0FLDPB191?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz HERITAGE (Koyu Haki, Büyük Boy)",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "1.839,92 TL",
+      "asin": "B0HS24FNVM",
+      "link": "https://www.amazon.com.tr/dp/B0HS24FNVM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
+      "satis": "7.599,00 TL",
+      "ind": "%21",
+      "eski": "9.595,84 TL",
+      "asin": "B004V3Q1ZA",
+      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "Minercat Bebek Pudrasi Kokulu 10 Lt Kedi Kumu",
+      "satis": "149,00 TL",
+      "ind": "%21",
+      "eski": "189,00 TL",
+      "asin": "B0DX4CWV32",
+      "link": "https://www.amazon.com.tr/dp/B0DX4CWV32?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/618NnNXCf7L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "Urban Care Men Kopexil İçeren Saç Dökülmesine Karşı Dolgunlaştırıcı Şampuan, 500 ml",
+      "satis": "349,00 TL",
+      "ind": "%22",
+      "eski": "449,00 TL",
+      "asin": "B0HLSPC4M4",
+      "link": "https://www.amazon.com.tr/dp/B0HLSPC4M4?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51uHC5BLN+L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
+      "satis": "265,00 TL",
+      "ind": "%22",
+      "eski": "338,92 TL",
+      "asin": "B0HNT9YNRM",
+      "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "USR Superloop-5 Egzersiz Lastiği-Loop Band 5 li Set",
+      "satis": "73,00 TL",
+      "ind": "%30",
+      "eski": "3.096,73 TL",
+      "asin": "B0DYV3DGC4",
+      "link": "https://www.amazon.com.tr/dp/B0DYV3DGC4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "Busstier Dişi Köpek Külot Bezi Regl Dönemi İdrar Kaçırma Önleyici Süper Emici Pet",
+      "satis": "90,00 TL",
+      "ind": "%61",
+      "eski": "232,90 TL",
+      "asin": "B0H14Q4SMH",
+      "link": "https://www.amazon.com.tr/dp/B0H14Q4SMH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "Proline Kokusuz Bentonit Kedi Kumu 20 L",
+      "satis": "98,00 TL",
+      "ind": "%71",
+      "eski": "342,98 TL",
+      "asin": "B0DDT73T4L",
+      "link": "https://www.amazon.com.tr/dp/B0DDT73T4L?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "AEE® 5’i 1 Arada Otomatik Kablo Soyucu, Kesici, Kıvırıcı ve Pabuç Sıkma Pensesi",
+      "satis": "99,00 TL",
+      "ind": "%83",
+      "eski": "599,99 TL",
+      "asin": "B0FWD5LGXD",
+      "link": "https://www.amazon.com.tr/dp/B0FWD5LGXD?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/71O1Sbv-UDL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 05:19:36"
+    },
+    {
+      "title": "Nescafe Dolce Gusto Cafe Au Lait 48 Kapsül 160 Gr x 3",
+      "satis": "90,00 TL",
+      "ind": "%88",
+      "eski": "738,90 TL",
+      "asin": "B0BYD7SKDZ",
+      "link": "https://www.amazon.com.tr/dp/B0BYD7SKDZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 05:19:36"
+    },
     {
       "title": "Bosch Home and Garden El Aleti Seti 34 Parça (Lokma- Vidalama uçları)",
       "satis": "1.235,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HVVRR2H8?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51KGEerVnGL._AC_SR480,440_.jpg",
       "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "Koleston Supreme Kit Saç Boyası 66/46 Aşk Alevi",
-      "satis": "315,00 TL",
-      "ind": "%57",
-      "eski": "733,20 TL",
-      "asin": "B0CVTTF3FK",
-      "link": "https://www.amazon.com.tr/dp/B0CVTTF3FK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71wENaHw+EL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 45",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GC1G7GK",
-      "link": "https://www.amazon.com.tr/dp/B07GC1G7GK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 19:57:28"
-    },
-    {
-      "title": "URUCHI Ekran Koruyucu iPhone 15/16 İle Uyumlu PREMIUM Hizal…",
-      "satis": "203,00 TL",
-      "ind": "%12",
-      "eski": "229,90 TL",
-      "asin": "B0CTGN8J5L",
-      "link": "https://www.amazon.com.tr/dp/B0CTGN8J5L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 13:03:20"
-    },
-    {
-      "title": "ASUS ROG Pelta Siyah Kablosuz Gaming (Oyuncu) Kulaklık | Speednova 2.4GHz, USB-C",
-      "satis": "6.599,00 TL",
-      "ind": "%15",
-      "eski": "7.739,00 TL",
-      "asin": "B0DHY29PSM",
-      "link": "https://www.amazon.com.tr/dp/B0DHY29PSM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71DlIXoY+oL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 13:03:20"
-    },
-    {
-      "title": "Beyerdynamic DT 900 Pro X Limited Edition 48 Ohm Stüdyo Referans Kulaklığı",
-      "satis": "68,00 TL",
-      "ind": "%20",
-      "eski": "18.260,68 TL",
-      "asin": "B0HH9LX5T5",
-      "link": "https://www.amazon.com.tr/dp/B0HH9LX5T5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 13:03:20"
-    },
-    {
-      "title": "Red Bull Enerji İçeceği Hindistan Cevizi Ve Açai 250 ML (24'Lü Paket 24x250 ML)",
-      "satis": "58,00 TL",
-      "ind": "%25",
-      "eski": "1.278,58 TL",
-      "asin": "B088M141CP",
-      "link": "https://www.amazon.com.tr/dp/B088M141CP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 13:03:20"
-    },
-    {
-      "title": "Arzum Ok0028-05 Arzum Okka Espresso Pro M Tam Otomatik Espresso Makinesi -Krom",
-      "satis": "63,00 TL",
-      "ind": "%26",
-      "eski": "12.260,63 TL",
-      "asin": "B0DPDF2KDL",
-      "link": "https://www.amazon.com.tr/dp/B0DPDF2KDL?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51-2HpUDixL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 13:03:20"
-    },
-    {
-      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buharda Pişirme Aparatı 4,5 Litre",
-      "satis": "90,00 TL",
-      "ind": "%29",
-      "eski": "9.939,90 TL",
-      "asin": "B0DXFH5JZT",
-      "link": "https://www.amazon.com.tr/dp/B0DXFH5JZT?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51u2Kfhls4L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 13:03:20"
-    },
-    {
-      "title": "Julius Meinl Jubilaum Öğütülmüş Filtre Kahve 220 Gram",
-      "satis": "299,00 TL",
-      "ind": "%39",
-      "eski": "490,00 TL",
-      "asin": "B08QNRCS26",
-      "link": "https://www.amazon.com.tr/dp/B08QNRCS26?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 13:03:20"
-    },
-    {
-      "title": "Philips SpeedPro Max Kablosuz Dikey Elektrikli Süpürge 7000 Serisi, 360° Güçlü Emiş",
-      "satis": "88,00 TL",
-      "ind": "%99",
-      "eski": "14.073,88 TL",
-      "asin": "B0GZL3Y6DG",
-      "link": "https://www.amazon.com.tr/dp/B0GZL3Y6DG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-24 13:03:20"
-    },
-    {
-      "title": "Bosch Professional GSR 18V-45 Akülü Vidalama & GWS 18V-8 Akülü Taşlama & GBH 185",
-      "satis": "90,00 TL",
-      "ind": "%100",
-      "eski": "22.118,90 TL",
-      "asin": "B0FRSH6DGW",
-      "link": "https://www.amazon.com.tr/dp/B0FRSH6DGW?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/81VeVh5BfKL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 13:03:20"
-    },
-    {
-      "title": "Bosch Aerotwin Silecek Seti Tesla Model Y (2019-2025), Vw T-Roc (2019-2024), Audi",
-      "satis": "919,00 TL",
-      "ind": "%16",
-      "eski": "1.087,99 TL",
-      "asin": "B07Z7B2KK8",
-      "link": "https://www.amazon.com.tr/dp/B07Z7B2KK8?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61DxUlgiw+L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-24 05:52:52"
     }
   ]
 }
