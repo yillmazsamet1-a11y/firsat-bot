@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-25 12:16:29",
-  "toplam_paylasim": 2141,
-  "paylasilan_adet": 10,
+  "son_tarama": "2026-12-25 19:42:16",
+  "toplam_paylasim": 2155,
+  "paylasilan_adet": 14,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-25 19:42:16",
+      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-25 12:16:29",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,159 @@
       "zaman": "2026-12-20 17:30:03",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 16:35:04",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
-    "satis": "575,00 TL",
-    "ind": "%13",
-    "eski": "659,00 TL",
-    "asin": "B0CGLZM9TK",
-    "link": "https://www.amazon.com.tr/dp/B0CGLZM9TK?tag=anlikiindirim-21",
-    "img": "https://m.media-amazon.com/images/I/61FOe3WCUoL._AC_SR480,440_.jpg",
-    "zaman": "2026-12-25 12:16:29"
+    "title": "Baseus UltraJoy 10'u 1 Arada USB-C Hub Docking Station, 4K 60Hz HDMI, 100W PD",
+    "satis": "2.439,00 TL",
+    "ind": "%28",
+    "eski": "3.399,00 TL",
+    "asin": "B0CWS753WK",
+    "link": "https://www.amazon.com.tr/dp/B0CWS753WK?tag=anlikiindirim-21",
+    "img": "https://m.media-amazon.com/images/I/61+p-qt-bTL._AC_SR480,440_.jpg",
+    "zaman": "2026-12-25 19:42:16"
   },
   "son_paylasimlar": [
+    {
+      "title": "Baseus UltraJoy 10'u 1 Arada USB-C Hub Docking Station, 4K 60Hz HDMI, 100W PD",
+      "satis": "2.439,00 TL",
+      "ind": "%28",
+      "eski": "3.399,00 TL",
+      "asin": "B0CWS753WK",
+      "link": "https://www.amazon.com.tr/dp/B0CWS753WK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61+p-qt-bTL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "ZWILLING More Tencere Seti | 18/10 Paslanmaz Çelik | 5-parça",
+      "satis": "17.775,00 TL",
+      "ind": "%29",
+      "eski": "24.999,99 TL",
+      "asin": "B0H9S9LKJV",
+      "link": "https://www.amazon.com.tr/dp/B0H9S9LKJV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "Digithome Bambu 4 Çekmeceli Dolap Organizer Çok Amaçlı Düzenleyici Şifonyer DB-0014",
+      "satis": "2.999,00 TL",
+      "ind": "%30",
+      "eski": "4.299,00 TL",
+      "asin": "B0F7FSX288",
+      "link": "https://www.amazon.com.tr/dp/B0F7FSX288?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61eeju2CKsL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "Digithome Lines 7 Parça Desenli Altın Metal Kulplu Granit Güveç Tencere Seti Siyah",
+      "satis": "2.699,00 TL",
+      "ind": "%31",
+      "eski": "3.899,00 TL",
+      "asin": "B0HSXJ2SKR",
+      "link": "https://www.amazon.com.tr/dp/B0HSXJ2SKR?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51ExktmMNVL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "MITEPROOF Yastık 50X70 (No Mite Dust Pollen)",
+      "satis": "2.199,00 TL",
+      "ind": "%31",
+      "eski": "3.199,00 TL",
+      "asin": "B0GCNVX892",
+      "link": "https://www.amazon.com.tr/dp/B0GCNVX892?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61uD1mr42OL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "Digithome 6'lı Amerikan Servisi Supla Yeni Yıl Kırmızı – 77414",
+      "satis": "599,00 TL",
+      "ind": "%32",
+      "eski": "879,00 TL",
+      "asin": "B0HVDD3Y5S",
+      "link": "https://www.amazon.com.tr/dp/B0HVDD3Y5S?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61C89bVni8L._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "McStorey Ahşap Dikey Laptop Standı, Çift Yuvalı 2 Cihazlık MacBook ve Notebook",
+      "satis": "1.475,00 TL",
+      "ind": "%33",
+      "eski": "2.200,00 TL",
+      "asin": "B0G4WG44SW",
+      "link": "https://www.amazon.com.tr/dp/B0G4WG44SW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61-v96MRlwL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "McStorey Premium Metal Kalem Standı, Alüminyum Masaüstü Kalem Tutucu, Ağır Tabanlı",
+      "satis": "285,00 TL",
+      "ind": "%37",
+      "eski": "450,00 TL",
+      "asin": "B09M1CLT3Q",
+      "link": "https://www.amazon.com.tr/dp/B09M1CLT3Q?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/51kbrchyjML._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "Maxychef Hamur Yoğurma & Stand Mikser 10 Lt 2000w Siyah",
+      "satis": "8.999,00 TL",
+      "ind": "%39",
+      "eski": "14.698,95 TL",
+      "asin": "B0HC3HVSQD",
+      "link": "https://www.amazon.com.tr/dp/B0HC3HVSQD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "Digithome Coral Soğan Patates Saklama Kabı",
+      "satis": "599,00 TL",
+      "ind": "%40",
+      "eski": "999,00 TL",
+      "asin": "B0BWYY17RK",
+      "link": "https://www.amazon.com.tr/dp/B0BWYY17RK?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61x7iWy54TL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "Urban Care Kind Rituals Kinoa Almond Oil & Rose Water Chamomile Şampuan Seti",
+      "satis": "399,00 TL",
+      "ind": "%41",
+      "eski": "679,00 TL",
+      "asin": "B0FLF59XRY",
+      "link": "https://www.amazon.com.tr/dp/B0FLF59XRY?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/61dhsjxc1YL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "Philips SpeedPro Max Kablosuz Dikey Elektrikli Süpürge 7000 Serisi, 360° Güçlü Emiş",
+      "satis": "88,00 TL",
+      "ind": "%99",
+      "eski": "14.073,88 TL",
+      "asin": "B0GZL3Y6DG",
+      "link": "https://www.amazon.com.tr/dp/B0GZL3Y6DG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "Karaca Çaysever Robotea Pro Connect 4 in 1 Konuşan Cam Çay Makinesi Silver",
+      "satis": "58,00 TL",
+      "ind": "%99",
+      "eski": "9.210,58 TL",
+      "asin": "B0BZJKX3CZ",
+      "link": "https://www.amazon.com.tr/dp/B0BZJKX3CZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-25 19:42:16"
+    },
+    {
+      "title": "Bosch Professional GSR 18V-45 Akülü Vidalama & GWS 18V-8 Akülü Taşlama & GBH 185",
+      "satis": "90,00 TL",
+      "ind": "%100",
+      "eski": "22.118,90 TL",
+      "asin": "B0FRSH6DGW",
+      "link": "https://www.amazon.com.tr/dp/B0FRSH6DGW?tag=anlikiindirim-21",
+      "img": "https://m.media-amazon.com/images/I/81VeVh5BfKL._AC_SR480,440_.jpg",
+      "zaman": "2026-12-25 19:42:16"
+    },
     {
       "title": "Toi Moi 2’li Avantajlı Paket - Aktif Karbonlu Sodyum Bentonit Kedi Kumu 2x10 Kg",
       "satis": "575,00 TL",
@@ -327,146 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HLSPC4M4?tag=anlikiindirim-21",
       "img": "https://m.media-amazon.com/images/I/51uHC5BLN+L._AC_SR480,440_.jpg",
       "zaman": "2026-12-25 05:19:36"
-    },
-    {
-      "title": "MAMAAURA Pişik Önleyici Krem - Baby Diaper Cream 100 Ml",
-      "satis": "265,00 TL",
-      "ind": "%22",
-      "eski": "338,92 TL",
-      "asin": "B0HNT9YNRM",
-      "link": "https://www.amazon.com.tr/dp/B0HNT9YNRM?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/519saM-OlCL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-25 05:19:36"
-    },
-    {
-      "title": "USR Superloop-5 Egzersiz Lastiği-Loop Band 5 li Set",
-      "satis": "73,00 TL",
-      "ind": "%30",
-      "eski": "3.096,73 TL",
-      "asin": "B0DYV3DGC4",
-      "link": "https://www.amazon.com.tr/dp/B0DYV3DGC4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 05:19:36"
-    },
-    {
-      "title": "Busstier Dişi Köpek Külot Bezi Regl Dönemi İdrar Kaçırma Önleyici Süper Emici Pet",
-      "satis": "90,00 TL",
-      "ind": "%61",
-      "eski": "232,90 TL",
-      "asin": "B0H14Q4SMH",
-      "link": "https://www.amazon.com.tr/dp/B0H14Q4SMH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 05:19:36"
-    },
-    {
-      "title": "Proline Kokusuz Bentonit Kedi Kumu 20 L",
-      "satis": "98,00 TL",
-      "ind": "%71",
-      "eski": "342,98 TL",
-      "asin": "B0DDT73T4L",
-      "link": "https://www.amazon.com.tr/dp/B0DDT73T4L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 05:19:36"
-    },
-    {
-      "title": "AEE® 5’i 1 Arada Otomatik Kablo Soyucu, Kesici, Kıvırıcı ve Pabuç Sıkma Pensesi",
-      "satis": "99,00 TL",
-      "ind": "%83",
-      "eski": "599,99 TL",
-      "asin": "B0FWD5LGXD",
-      "link": "https://www.amazon.com.tr/dp/B0FWD5LGXD?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/71O1Sbv-UDL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-25 05:19:36"
-    },
-    {
-      "title": "Nescafe Dolce Gusto Cafe Au Lait 48 Kapsül 160 Gr x 3",
-      "satis": "90,00 TL",
-      "ind": "%88",
-      "eski": "738,90 TL",
-      "asin": "B0BYD7SKDZ",
-      "link": "https://www.amazon.com.tr/dp/B0BYD7SKDZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 05:19:36"
-    },
-    {
-      "title": "Bosch Home and Garden El Aleti Seti 34 Parça (Lokma- Vidalama uçları)",
-      "satis": "1.235,00 TL",
-      "ind": "%16",
-      "eski": "1.469,00 TL",
-      "asin": "B0C3CN13NJ",
-      "link": "https://www.amazon.com.tr/dp/B0C3CN13NJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 00:56:14"
-    },
-    {
-      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD 15.3\" WUXGA FreeDOS 83RR00HUTR",
-      "satis": "39.988,00 TL",
-      "ind": "%17",
-      "eski": "47.989,00 TL",
-      "asin": "B0HCYVGLS3",
-      "link": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 00:56:14"
-    },
-    {
-      "title": "Focal Azurys Arkası Kapalı Kulaküstü Kulaklıklar",
-      "satis": "29.999,00 TL",
-      "ind": "%19",
-      "eski": "36.999,00 TL",
-      "asin": "B0D3LRWZV6",
-      "link": "https://www.amazon.com.tr/dp/B0D3LRWZV6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 00:56:14"
-    },
-    {
-      "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
-      "satis": "1.185,00 TL",
-      "ind": "%19",
-      "eski": "1.456,90 TL",
-      "asin": "B0BX12DL56",
-      "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/611ffGJ+vEL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-25 00:56:14"
-    },
-    {
-      "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
-      "satis": "145,00 TL",
-      "ind": "%24",
-      "eski": "189,90 TL",
-      "asin": "B0CDHGZZ9P",
-      "link": "https://www.amazon.com.tr/dp/B0CDHGZZ9P?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61UzIb7FWSL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-25 00:56:14"
-    },
-    {
-      "title": "Philips Hue Essential 4.7W GU10 345 Lumen Renkli Akıllı Spot Ampul (2'li Ekopaket)",
-      "satis": "1.824,00 TL",
-      "ind": "%27",
-      "eski": "2.499,00 TL",
-      "asin": "B0FP52VPCK",
-      "link": "https://www.amazon.com.tr/dp/B0FP52VPCK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 00:56:14"
-    },
-    {
-      "title": "Restorex Keratin & Argan Onarıcı Sıvı Saç Bakım Kremi 200 Mililitre, Yıpranmış ve",
-      "satis": "79,00 TL",
-      "ind": "%40",
-      "eski": "131,73 TL",
-      "asin": "B0DDPM41JH",
-      "link": "https://www.amazon.com.tr/dp/B0DDPM41JH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 00:56:14"
-    },
-    {
-      "title": "GKE 18V-20 Solo Aküsüz | Yük başına 350 kesime kadar, 18 cm'ye kadar keser, kömürsüz",
-      "satis": "90,00 TL",
-      "ind": "%99",
-      "eski": "8.774,90 TL",
-      "asin": "B0FHHTQ1PY",
-      "link": "https://www.amazon.com.tr/dp/B0FHHTQ1PY?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51xq+s6Ql-L._AC_SR480,440_.jpg",
-      "zaman": "2026-12-25 00:56:14"
     }
   ]
 }
