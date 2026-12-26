@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-26 17:43:23",
-  "toplam_paylasim": 2200,
-  "paylasilan_adet": 12,
-  "bulunan_link": 13,
+  "son_tarama": "2026-12-26 22:08:12",
+  "toplam_paylasim": 2210,
+  "paylasilan_adet": 10,
+  "bulunan_link": 10,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-26 22:08:12",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-26 17:43:23",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-20 21:31:36",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 20:43:57",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
-    "satis": "4.499,00 TL",
-    "ind": "%15",
-    "eski": "5.299,00 TL",
-    "asin": "B0BD5L1ZJQ",
-    "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
+    "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre - Mavi (Hammertone Lake)",
+    "satis": "2.199,00 TL",
+    "ind": "%10",
+    "eski": "2.439,00 TL",
+    "asin": "B0DKFNVVB5",
+    "link": "https://www.amazon.com.tr/dp/B0DKFNVVB5?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-26 17:43:23"
+    "zaman": "2026-12-26 22:08:12"
   },
   "son_paylasimlar": [
+    {
+      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre - Mavi (Hammertone Lake)",
+      "satis": "2.199,00 TL",
+      "ind": "%10",
+      "eski": "2.439,00 TL",
+      "asin": "B0DKFNVVB5",
+      "link": "https://www.amazon.com.tr/dp/B0DKFNVVB5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
+    {
+      "title": "Capri-Sun Multi Vitamin Karışık Meyveli (200 ml x 20 Adet)",
+      "satis": "63,00 TL",
+      "ind": "%10",
+      "eski": "313,63 TL",
+      "asin": "B08TWTBY9G",
+      "link": "https://www.amazon.com.tr/dp/B08TWTBY9G?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
+    {
+      "title": "Kahve Dünyası Filtre Kahve Çekirdek 1 kg",
+      "satis": "799,00 TL",
+      "ind": "%11",
+      "eski": "897,30 TL",
+      "asin": "B0B724Q6Y8",
+      "link": "https://www.amazon.com.tr/dp/B0B724Q6Y8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
+    {
+      "title": "Tangle Teezer The Ultimate Detangler Millenial Pink Saç Fırçası-Tarak",
+      "satis": "66,00 TL",
+      "ind": "%14",
+      "eski": "1.127,66 TL",
+      "asin": "B07D395945",
+      "link": "https://www.amazon.com.tr/dp/B07D395945?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
+    {
+      "title": "Camper Erkek Brutus K300560-001",
+      "satis": "50,00 TL",
+      "ind": "%17",
+      "eski": "7.299,50 TL",
+      "asin": "B0GFGBZY7N",
+      "link": "https://www.amazon.com.tr/dp/B0GFGBZY7N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
+    {
+      "title": "L'Oréal Professionnel Paris Serie Expert Serioxyl Advanced Incelmiş Saç Telleri Için",
+      "satis": "1.185,00 TL",
+      "ind": "%19",
+      "eski": "1.456,90 TL",
+      "asin": "B0BX12DL56",
+      "link": "https://www.amazon.com.tr/dp/B0BX12DL56?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz HERITAGE (Koyu Haki, Orta Boy)",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "1.679,92 TL",
+      "asin": "B0HS336NR9",
+      "link": "https://www.amazon.com.tr/dp/B0HS336NR9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
+    {
+      "title": "Calitte Samurai SS Oyuncu Koltuğu Nefes Alabilir Kumaş Gaming Koltuk (Kumaş, Füme)",
+      "satis": "90,00 TL",
+      "ind": "%30",
+      "eski": "7.799,90 TL",
+      "asin": "B0GQQHZ9T1",
+      "link": "https://www.amazon.com.tr/dp/B0GQQHZ9T1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
+    {
+      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
+      "satis": "91,00 TL",
+      "ind": "%51",
+      "eski": "184,91 TL",
+      "asin": "B09MXBHQHL",
+      "link": "https://www.amazon.com.tr/dp/B09MXBHQHL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
+    {
+      "title": "SMA Optipro 3 Devam Sütü (1-3 Yaş, 400 g)",
+      "satis": "90,00 TL",
+      "ind": "%79",
+      "eski": "438,90 TL",
+      "asin": "B09DKXR9BB",
+      "link": "https://www.amazon.com.tr/dp/B09DKXR9BB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 22:08:12"
+    },
     {
       "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
       "satis": "4.499,00 TL",
@@ -365,106 +465,6 @@
       "eski": "1.167,55 TL",
       "asin": "B08ZB7MMHP",
       "link": "https://www.amazon.com.tr/dp/B08ZB7MMHP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "Camper Bayan Casi Myra K201629 Mary Jane, siyah 001, 39 EU",
-      "satis": "50,00 TL",
-      "ind": "%12",
-      "eski": "4.499,50 TL",
-      "asin": "B0C8K1FBCF",
-      "link": "https://www.amazon.com.tr/dp/B0C8K1FBCF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "HIKSEMI HS-SSD-WAVE(S) 512 GB Dahili SSD",
-      "satis": "2.999,00 TL",
-      "ind": "%12",
-      "eski": "3.399,00 TL",
-      "asin": "B0C4V2H238",
-      "link": "https://www.amazon.com.tr/dp/B0C4V2H238?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "NIVEA MEN Erkek HassasTıraş Sonrası Balsam Hassas 100 ml,…",
-      "satis": "255,00 TL",
-      "ind": "%15",
-      "eski": "299,90 TL",
-      "asin": "B01LYR4W5E",
-      "link": "https://www.amazon.com.tr/dp/B01LYR4W5E?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "Polly Pocket ve Gabby's Dollhouse mikro bebekler ve mi…",
-      "satis": "64,00 TL",
-      "ind": "%16",
-      "eski": "907,64 TL",
-      "asin": "B0DN6FPY1B",
-      "link": "https://www.amazon.com.tr/dp/B0DN6FPY1B?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "Anthony Jackson Likralı 5'lİ-3'lü Kutu Desenli Premium Erkek Boxer Palm Horizon",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "696,92 TL",
-      "asin": "B0DLWZ95QB",
-      "link": "https://www.amazon.com.tr/dp/B0DLWZ95QB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "PUMA PUMA CATCH SD Unisex Yetişkin Spor Ayakkabı Flat Bronze-PUMA White 42 | PUMA",
-      "satis": "67,00 TL",
-      "ind": "%19",
-      "eski": "3.217,67 TL",
-      "asin": "B0F9B1F7CL",
-      "link": "https://www.amazon.com.tr/dp/B0F9B1F7CL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "ELSEVE Growth Booster Dökülme Karşıtı Saç Bakım Serumu 102ml",
-      "satis": "70,00 TL",
-      "ind": "%19",
-      "eski": "308,70 TL",
-      "asin": "B0FR4HKJ63",
-      "link": "https://www.amazon.com.tr/dp/B0FR4HKJ63?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "Dobby (Harry Potter) Magical Creatures Noble Collection",
-      "satis": "3.999,00 TL",
-      "ind": "%20",
-      "eski": "4.999,00 TL",
-      "asin": "B01I5IH5VA",
-      "link": "https://www.amazon.com.tr/dp/B01I5IH5VA?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "New Era New York Yankees MLB League Essential Tonal Kahverengi 9Forty Ayarlanabilir",
-      "satis": "93,00 TL",
-      "ind": "%25",
-      "eski": "1.819,93 TL",
-      "asin": "B0CZ366N2L",
-      "link": "https://www.amazon.com.tr/dp/B0CZ366N2L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "Zwilling Gusto Cam Saklama Kabı Dikdörtgen 1,4 L",
-      "satis": "89,00 TL",
-      "ind": "%29",
-      "eski": "639,89 TL",
-      "asin": "B07L9ZL9JY",
-      "link": "https://www.amazon.com.tr/dp/B07L9ZL9JY?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-26 04:48:54"
     }
