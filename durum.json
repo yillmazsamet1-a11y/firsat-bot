@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-26 10:53:55",
-  "toplam_paylasim": 2188,
-  "paylasilan_adet": 7,
-  "bulunan_link": 9,
+  "son_tarama": "2026-12-26 17:43:23",
+  "toplam_paylasim": 2200,
+  "paylasilan_adet": 12,
+  "bulunan_link": 13,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-26 17:43:23",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-26 10:53:55",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-20 20:43:57",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 19:51:56",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Adidas TERREX SKYCHASER AX5 Erkek Spor Ayakkabı Düşük Bilekli (Futbol Dışı)",
-    "satis": "5.201,00 TL",
-    "ind": "%10",
-    "eski": "5.779,15 TL",
-    "asin": "B0DHVVN765",
-    "link": "https://www.amazon.com.tr/dp/B0DHVVN765?tag=anlikiindirim-21",
+    "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
+    "satis": "4.499,00 TL",
+    "ind": "%15",
+    "eski": "5.299,00 TL",
+    "asin": "B0BD5L1ZJQ",
+    "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-26 10:53:55"
+    "zaman": "2026-12-26 17:43:23"
   },
   "son_paylasimlar": [
+    {
+      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
+      "satis": "4.499,00 TL",
+      "ind": "%15",
+      "eski": "5.299,00 TL",
+      "asin": "B0BD5L1ZJQ",
+      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Molped Hijyen Max Karma Paket 114 Adet",
+      "satis": "99,00 TL",
+      "ind": "%16",
+      "eski": "434,99 TL",
+      "asin": "B0GNT9M3TJ",
+      "link": "https://www.amazon.com.tr/dp/B0GNT9M3TJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Emsan Cemre 6 Parça Sahan Set",
+      "satis": "1.499,00 TL",
+      "ind": "%17",
+      "eski": "1.798,99 TL",
+      "asin": "B07BP5LCKJ",
+      "link": "https://www.amazon.com.tr/dp/B07BP5LCKJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Bay-Bayan Uzun Çorap (ALBERT, 47-49)",
+      "satis": "92,00 TL",
+      "ind": "%18",
+      "eski": "491,92 TL",
+      "asin": "B0CLDRTT5V",
+      "link": "https://www.amazon.com.tr/dp/B0CLDRTT5V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Anker Şarj Cihazı, 100W Maksimum Güç, Kompakt, 3 Bağlantı Noktalı, GaN USB-C Şarj",
+      "satis": "3.674,00 TL",
+      "ind": "%18",
+      "eski": "4.499,00 TL",
+      "asin": "B0FG77P8RR",
+      "link": "https://www.amazon.com.tr/dp/B0FG77P8RR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz, Titanium Rengi, Dayanıklı Seyahat Bavulu",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "3.639,92 TL",
+      "asin": "B0H5KZLG8X",
+      "link": "https://www.amazon.com.tr/dp/B0H5KZLG8X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "1.999,00 TL",
+      "asin": "B0FND2524R",
+      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Lattafa Khamrah - Vanilla, Warm Spicy, Amber, Cinnamon - Eau de Parfum Long-Lasting",
+      "satis": "50,00 TL",
+      "ind": "%35",
+      "eski": "2.541,50 TL",
+      "asin": "B0B92Y18GT",
+      "link": "https://www.amazon.com.tr/dp/B0B92Y18GT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Samsonite S'CURE-SPINNER 75/28 Valiz,75 cm",
+      "satis": "74,00 TL",
+      "ind": "%39",
+      "eski": "13.352,74 TL",
+      "asin": "B0GHPJZR4P",
+      "link": "https://www.amazon.com.tr/dp/B0GHPJZR4P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "FOREO Total Facelift Paketi - BEAR 2 Gelişmiş Mikro Akımlı Yüz Cihazı + SUPERCHARGED",
+      "satis": "12.999,00 TL",
+      "ind": "%46",
+      "eski": "23.999,00 TL",
+      "asin": "B0D6GPNFN7",
+      "link": "https://www.amazon.com.tr/dp/B0D6GPNFN7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Eti Puf Kakaolu Bisküvi 18 g x 48 Adet",
+      "satis": "76,00 TL",
+      "ind": "%67",
+      "eski": "233,76 TL",
+      "asin": "B08YJT2164",
+      "link": "https://www.amazon.com.tr/dp/B08YJT2164?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
+    {
+      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
+      "satis": "75,00 TL",
+      "ind": "%98",
+      "eski": "4.287,75 TL",
+      "asin": "B0DK26195Y",
+      "link": "https://www.amazon.com.tr/dp/B0DK26195Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 17:43:23"
+    },
     {
       "title": "Adidas TERREX SKYCHASER AX5 Erkek Spor Ayakkabı Düşük Bilekli (Futbol Dışı)",
       "satis": "5.201,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B07L9ZL9JY?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "AEE® 53 Parça Lokma ve Tornavida Seti, 1/4 İnç Cırcır Kol…",
-      "satis": "99,00 TL",
-      "ind": "%94",
-      "eski": "1.599,99 TL",
-      "asin": "B0HRZXJFQZ",
-      "link": "https://www.amazon.com.tr/dp/B0HRZXJFQZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "Barbie Signature Celine Dion doll",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.351,99 TL",
-      "asin": "B0G3XC92BY",
-      "link": "https://www.amazon.com.tr/dp/B0G3XC92BY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "ZWILLING Sorrento Plus Çift Camlı French Press, 750 ml",
-      "satis": "97,00 TL",
-      "ind": "%97",
-      "eski": "2.865,97 TL",
-      "asin": "B07XNM3XT6",
-      "link": "https://www.amazon.com.tr/dp/B07XNM3XT6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
-    },
-    {
-      "title": "Bix PB120 20000mAh PD 65W Cep Boyu Kompakt Tasarımlı Dijital Göstergeli Powerbank",
-      "satis": "1.629,00 TL",
-      "ind": "%10",
-      "eski": "1.812,82 TL",
-      "asin": "B0GVJLZ9GR",
-      "link": "https://www.amazon.com.tr/dp/B0GVJLZ9GR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Haustier BLW02 Akıllı Kedi Tuvaleti - APP Kontrollü, Kızılötesi Sensörlü ve 6.5L",
-      "satis": "8.999,00 TL",
-      "ind": "%10",
-      "eski": "9.990,00 TL",
-      "asin": "B0HPF5MHNT",
-      "link": "https://www.amazon.com.tr/dp/B0HPF5MHNT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Eti Popkek Muzlu Kek 60 g x 24 Adet",
-      "satis": "61,00 TL",
-      "ind": "%11",
-      "eski": "333,61 TL",
-      "asin": "B08XGH7RPC",
-      "link": "https://www.amazon.com.tr/dp/B08XGH7RPC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Hifiman Sundara Closed Back | Kulak Üstü/Over Ear Full-Size Closed-Back/Arkası",
-      "satis": "10.099,00 TL",
-      "ind": "%13",
-      "eski": "11.625,12 TL",
-      "asin": "B0BF58RZQK",
-      "link": "https://www.amazon.com.tr/dp/B0BF58RZQK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Sony PlayStation 5 DualSense Wireless Controller Oyun Kolu - DS Cosmic Red v2",
-      "satis": "4.999,00 TL",
-      "ind": "%15",
-      "eski": "5.890,00 TL",
-      "asin": "B0GGB32S1G",
-      "link": "https://www.amazon.com.tr/dp/B0GGB32S1G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Bay-Bayan Uzun Çorap (ADRIAN, 39-42)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "491,92 TL",
-      "asin": "B0CLDSG4DC",
-      "link": "https://www.amazon.com.tr/dp/B0CLDSG4DC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Zwilling Tel Süzgeç, Paslanmaz Çelik, Gümüş, 16 cm | Bulaşık makinesinde",
-      "satis": "711,00 TL",
-      "ind": "%23",
-      "eski": "926,00 TL",
-      "asin": "B01LYJXF4L",
-      "link": "https://www.amazon.com.tr/dp/B01LYJXF4L?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
-      "satis": "58,00 TL",
-      "ind": "%25",
-      "eski": "1.278,58 TL",
-      "asin": "B088M22GFC",
-      "link": "https://www.amazon.com.tr/dp/B088M22GFC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Tangle Teezer Ultimate Detangler Chrome Choc Bronze Islak ve Kuru Düz ve Kıvırcık",
-      "satis": "77,00 TL",
-      "ind": "%28",
-      "eski": "1.378,77 TL",
-      "asin": "B0DCZXWTF2",
-      "link": "https://www.amazon.com.tr/dp/B0DCZXWTF2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
     }
   ]
 }
