@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-26 04:48:54",
-  "toplam_paylasim": 2181,
-  "paylasilan_adet": 14,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-26 10:53:55",
+  "toplam_paylasim": 2188,
+  "paylasilan_adet": 7,
+  "bulunan_link": 9,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-26 10:53:55",
+      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-26 04:48:54",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,89 @@
       "zaman": "2026-12-20 19:51:56",
       "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 18:56:07",
-      "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Tangle Teezer The Ultimate Detangler Naturally Curly Dalgalı & Kıvırcık Saç",
-    "satis": "55,00 TL",
-    "ind": "%11",
-    "eski": "1.167,55 TL",
-    "asin": "B08ZB7MMHP",
-    "link": "https://www.amazon.com.tr/dp/B08ZB7MMHP?tag=anlikiindirim-21",
+    "title": "Adidas TERREX SKYCHASER AX5 Erkek Spor Ayakkabı Düşük Bilekli (Futbol Dışı)",
+    "satis": "5.201,00 TL",
+    "ind": "%10",
+    "eski": "5.779,15 TL",
+    "asin": "B0DHVVN765",
+    "link": "https://www.amazon.com.tr/dp/B0DHVVN765?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-26 04:48:54"
+    "zaman": "2026-12-26 10:53:55"
   },
   "son_paylasimlar": [
+    {
+      "title": "Adidas TERREX SKYCHASER AX5 Erkek Spor Ayakkabı Düşük Bilekli (Futbol Dışı)",
+      "satis": "5.201,00 TL",
+      "ind": "%10",
+      "eski": "5.779,15 TL",
+      "asin": "B0DHVVN765",
+      "link": "https://www.amazon.com.tr/dp/B0DHVVN765?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 10:53:55"
+    },
+    {
+      "title": "illy Classico Espresso Kapsül Kahve, Nespresso Original Uyu…",
+      "satis": "50,00 TL",
+      "ind": "%10",
+      "eski": "382,50 TL",
+      "asin": "B07Q4XPFHC",
+      "link": "https://www.amazon.com.tr/dp/B07Q4XPFHC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 10:53:55"
+    },
+    {
+      "title": "Haustier PP003 Pro Beyaz Kameralı 1080P FHD Gece Görüş Akıllı Otomatik Kedi Mama",
+      "satis": "4.499,00 TL",
+      "ind": "%10",
+      "eski": "4.999,00 TL",
+      "asin": "B0H7STYCDP",
+      "link": "https://www.amazon.com.tr/dp/B0H7STYCDP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 10:53:55"
+    },
+    {
+      "title": "Eti Popkek Portakallı Kek 60 g x 24 Adet",
+      "satis": "61,00 TL",
+      "ind": "%24",
+      "eski": "333,61 TL",
+      "asin": "B092SZ3H1R",
+      "link": "https://www.amazon.com.tr/dp/B092SZ3H1R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 10:53:55"
+    },
+    {
+      "title": "Sleepy Sensitive Islak Havlu 24X90 lı",
+      "satis": "910,00 TL",
+      "ind": "%27",
+      "eski": "1.249,90 TL",
+      "asin": "B08SMLXMDR",
+      "link": "https://www.amazon.com.tr/dp/B08SMLXMDR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 10:53:55"
+    },
+    {
+      "title": "adidas Shopper Metallic PU Omuz Çantası",
+      "satis": "85,00 TL",
+      "ind": "%97",
+      "eski": "3.082,85 TL",
+      "asin": "B0HGD36X4Q",
+      "link": "https://www.amazon.com.tr/dp/B0HGD36X4Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 10:53:55"
+    },
+    {
+      "title": "Camper Pelotas Xlite Erkek Ayakkabı Lacivert 41",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "3.798,52 TL",
+      "asin": "B005BC71KE",
+      "link": "https://www.amazon.com.tr/dp/B005BC71KE?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-26 10:53:55"
+    },
     {
       "title": "Tangle Teezer The Ultimate Detangler Naturally Curly Dalgalı & Kıvırcık Saç",
       "satis": "55,00 TL",
@@ -397,76 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DCZXWTF2?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Starbucks By Nespresso Blonde Espresso Kapsül Kahve 1 X 10 Adet",
-      "satis": "90,00 TL",
-      "ind": "%58",
-      "eski": "214,90 TL",
-      "asin": "B07SYYDKW7",
-      "link": "https://www.amazon.com.tr/dp/B07SYYDKW7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "EMSAN Urban Midi Çaydanlık Takımı 1,35l & 1,95l",
-      "satis": "99,00 TL",
-      "ind": "%90",
-      "eski": "999,99 TL",
-      "asin": "B0GYS3RV2S",
-      "link": "https://www.amazon.com.tr/dp/B0GYS3RV2S?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Xiaomi 2K Gaming Monitor G27Qi Eu",
-      "satis": "500,00 TL",
-      "ind": "%94",
-      "eski": "7.999,00 TL",
-      "asin": "B0DFW6PRLJ",
-      "link": "https://www.amazon.com.tr/dp/B0DFW6PRLJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 00:39:44"
-    },
-    {
-      "title": "Baseus UltraJoy 10'u 1 Arada USB-C Hub Docking Station, 4K 60Hz HDMI, 100W PD",
-      "satis": "2.439,00 TL",
-      "ind": "%28",
-      "eski": "3.399,00 TL",
-      "asin": "B0CWS753WK",
-      "link": "https://www.amazon.com.tr/dp/B0CWS753WK?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61+p-qt-bTL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-25 19:42:16"
-    },
-    {
-      "title": "ZWILLING More Tencere Seti | 18/10 Paslanmaz Çelik | 5-parça",
-      "satis": "17.775,00 TL",
-      "ind": "%29",
-      "eski": "24.999,99 TL",
-      "asin": "B0H9S9LKJV",
-      "link": "https://www.amazon.com.tr/dp/B0H9S9LKJV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-25 19:42:16"
-    },
-    {
-      "title": "Digithome Bambu 4 Çekmeceli Dolap Organizer Çok Amaçlı Düzenleyici Şifonyer DB-0014",
-      "satis": "2.999,00 TL",
-      "ind": "%30",
-      "eski": "4.299,00 TL",
-      "asin": "B0F7FSX288",
-      "link": "https://www.amazon.com.tr/dp/B0F7FSX288?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/61eeju2CKsL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-25 19:42:16"
-    },
-    {
-      "title": "Digithome Lines 7 Parça Desenli Altın Metal Kulplu Granit Güveç Tencere Seti Siyah",
-      "satis": "2.699,00 TL",
-      "ind": "%31",
-      "eski": "3.899,00 TL",
-      "asin": "B0HSXJ2SKR",
-      "link": "https://www.amazon.com.tr/dp/B0HSXJ2SKR?tag=anlikiindirim-21",
-      "img": "https://m.media-amazon.com/images/I/51ExktmMNVL._AC_SR480,440_.jpg",
-      "zaman": "2026-12-25 19:42:16"
     }
   ]
 }
