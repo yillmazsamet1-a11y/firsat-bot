@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-26 22:08:12",
-  "toplam_paylasim": 2210,
-  "paylasilan_adet": 10,
-  "bulunan_link": 10,
+  "son_tarama": "2026-12-27 01:47:39",
+  "toplam_paylasim": 2221,
+  "paylasilan_adet": 11,
+  "bulunan_link": 14,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-27 01:47:39",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-26 22:08:12",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-20 22:20:46",
       "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 21:31:36",
-      "mesaj": "4 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre - Mavi (Hammertone Lake)",
-    "satis": "2.199,00 TL",
+    "title": "DVYEN G3 Akıllı Kamera Gözlüğü Bluetooth Müzik Dinleme Fotoğraf Video Kaydı AI",
+    "satis": "6.615,00 TL",
     "ind": "%10",
-    "eski": "2.439,00 TL",
-    "asin": "B0DKFNVVB5",
-    "link": "https://www.amazon.com.tr/dp/B0DKFNVVB5?tag=anlikiindirim-21",
+    "eski": "7.350,00 TL",
+    "asin": "B0HCXRBLPS",
+    "link": "https://www.amazon.com.tr/dp/B0HCXRBLPS?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-26 22:08:12"
+    "zaman": "2026-12-27 01:47:39"
   },
   "son_paylasimlar": [
+    {
+      "title": "DVYEN G3 Akıllı Kamera Gözlüğü Bluetooth Müzik Dinleme Fotoğraf Video Kaydı AI",
+      "satis": "6.615,00 TL",
+      "ind": "%10",
+      "eski": "7.350,00 TL",
+      "asin": "B0HCXRBLPS",
+      "link": "https://www.amazon.com.tr/dp/B0HCXRBLPS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.47 Litre - Beyaz (Frost) | Paslanmaz Çelik",
+      "satis": "1.999,00 TL",
+      "ind": "%11",
+      "eski": "2.239,00 TL",
+      "asin": "B0HCCZ46C3",
+      "link": "https://www.amazon.com.tr/dp/B0HCCZ46C3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "Camper Drift Trail K101084 erkek spor ayakkabısı, 41 EU",
+      "satis": "58,00 TL",
+      "ind": "%16",
+      "eski": "4.841,58 TL",
+      "asin": "B0GVSTT8JG",
+      "link": "https://www.amazon.com.tr/dp/B0GVSTT8JG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "GIGABYTE B850 AORUS ELITE WIFI7 ICE AMD AM5 ATX Gaming Anakart",
+      "satis": "14.299,00 TL",
+      "ind": "%17",
+      "eski": "17.269,02 TL",
+      "asin": "B0DQM7H82V",
+      "link": "https://www.amazon.com.tr/dp/B0DQM7H82V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "Eti Canga Yerfıstığı Kaplı Kakaolu Kremalı Gofret 34 Gram x 16 Adet",
+      "satis": "85,00 TL",
+      "ind": "%20",
+      "eski": "271,85 TL",
+      "asin": "B0H6G9WFVP",
+      "link": "https://www.amazon.com.tr/dp/B0H6G9WFVP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
+      "satis": "1.999,00 TL",
+      "ind": "%26",
+      "eski": "2.699,00 TL",
+      "asin": "B07T7M2VT2",
+      "link": "https://www.amazon.com.tr/dp/B07T7M2VT2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "FOREO LUNA 4 mini Yüz Temizleme Fırçası ve Yüz Masaj Aleti - Premium Yüz Bakımı",
+      "satis": "4.799,00 TL",
+      "ind": "%43",
+      "eski": "8.399,00 TL",
+      "asin": "B0BFJHB8G9",
+      "link": "https://www.amazon.com.tr/dp/B0BFJHB8G9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "FOREO Luna 4 Men Yüz Temizleme Fırçası",
+      "satis": "6.599,00 TL",
+      "ind": "%45",
+      "eski": "11.999,00 TL",
+      "asin": "B0BGLNQKBM",
+      "link": "https://www.amazon.com.tr/dp/B0BGLNQKBM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "American Tourister SOUNDBOX MINI-SPINNER 47/16 Valiz,47 cm",
+      "satis": "64,00 TL",
+      "ind": "%50",
+      "eski": "5.761,64 TL",
+      "asin": "B0DFGYJCPG",
+      "link": "https://www.amazon.com.tr/dp/B0DFGYJCPG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "Camper Kadın Mw adana K201586-001 Beyaz 37",
+      "satis": "88,00 TL",
+      "ind": "%98",
+      "eski": "5.557,88 TL",
+      "asin": "B0CGKBYXY9",
+      "link": "https://www.amazon.com.tr/dp/B0CGKBYXY9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
+    {
+      "title": "Jeam Kaz Tüyü Erkek Mont Siyah",
+      "satis": "99,00 TL",
+      "ind": "%99",
+      "eski": "7.649,99 TL",
+      "asin": "B0HGCWWQ9N",
+      "link": "https://www.amazon.com.tr/dp/B0HGCWWQ9N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 01:47:39"
+    },
     {
       "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre - Mavi (Hammertone Lake)",
       "satis": "2.199,00 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GHPJZR4P?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "FOREO Total Facelift Paketi - BEAR 2 Gelişmiş Mikro Akımlı Yüz Cihazı + SUPERCHARGED",
-      "satis": "12.999,00 TL",
-      "ind": "%46",
-      "eski": "23.999,00 TL",
-      "asin": "B0D6GPNFN7",
-      "link": "https://www.amazon.com.tr/dp/B0D6GPNFN7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Eti Puf Kakaolu Bisküvi 18 g x 48 Adet",
-      "satis": "76,00 TL",
-      "ind": "%67",
-      "eski": "233,76 TL",
-      "asin": "B08YJT2164",
-      "link": "https://www.amazon.com.tr/dp/B08YJT2164?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
-      "satis": "75,00 TL",
-      "ind": "%98",
-      "eski": "4.287,75 TL",
-      "asin": "B0DK26195Y",
-      "link": "https://www.amazon.com.tr/dp/B0DK26195Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Adidas TERREX SKYCHASER AX5 Erkek Spor Ayakkabı Düşük Bilekli (Futbol Dışı)",
-      "satis": "5.201,00 TL",
-      "ind": "%10",
-      "eski": "5.779,15 TL",
-      "asin": "B0DHVVN765",
-      "link": "https://www.amazon.com.tr/dp/B0DHVVN765?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 10:53:55"
-    },
-    {
-      "title": "illy Classico Espresso Kapsül Kahve, Nespresso Original Uyu…",
-      "satis": "50,00 TL",
-      "ind": "%10",
-      "eski": "382,50 TL",
-      "asin": "B07Q4XPFHC",
-      "link": "https://www.amazon.com.tr/dp/B07Q4XPFHC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 10:53:55"
-    },
-    {
-      "title": "Haustier PP003 Pro Beyaz Kameralı 1080P FHD Gece Görüş Akıllı Otomatik Kedi Mama",
-      "satis": "4.499,00 TL",
-      "ind": "%10",
-      "eski": "4.999,00 TL",
-      "asin": "B0H7STYCDP",
-      "link": "https://www.amazon.com.tr/dp/B0H7STYCDP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 10:53:55"
-    },
-    {
-      "title": "Eti Popkek Portakallı Kek 60 g x 24 Adet",
-      "satis": "61,00 TL",
-      "ind": "%24",
-      "eski": "333,61 TL",
-      "asin": "B092SZ3H1R",
-      "link": "https://www.amazon.com.tr/dp/B092SZ3H1R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 10:53:55"
-    },
-    {
-      "title": "Sleepy Sensitive Islak Havlu 24X90 lı",
-      "satis": "910,00 TL",
-      "ind": "%27",
-      "eski": "1.249,90 TL",
-      "asin": "B08SMLXMDR",
-      "link": "https://www.amazon.com.tr/dp/B08SMLXMDR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 10:53:55"
-    },
-    {
-      "title": "adidas Shopper Metallic PU Omuz Çantası",
-      "satis": "85,00 TL",
-      "ind": "%97",
-      "eski": "3.082,85 TL",
-      "asin": "B0HGD36X4Q",
-      "link": "https://www.amazon.com.tr/dp/B0HGD36X4Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 10:53:55"
-    },
-    {
-      "title": "Camper Pelotas Xlite Erkek Ayakkabı Lacivert 41",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "3.798,52 TL",
-      "asin": "B005BC71KE",
-      "link": "https://www.amazon.com.tr/dp/B005BC71KE?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 10:53:55"
-    },
-    {
-      "title": "Tangle Teezer The Ultimate Detangler Naturally Curly Dalgalı & Kıvırcık Saç",
-      "satis": "55,00 TL",
-      "ind": "%11",
-      "eski": "1.167,55 TL",
-      "asin": "B08ZB7MMHP",
-      "link": "https://www.amazon.com.tr/dp/B08ZB7MMHP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 04:48:54"
     }
   ]
 }
