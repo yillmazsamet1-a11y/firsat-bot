@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-27 01:47:39",
-  "toplam_paylasim": 2221,
-  "paylasilan_adet": 11,
-  "bulunan_link": 14,
+  "son_tarama": "2026-12-27 05:02:09",
+  "toplam_paylasim": 2231,
+  "paylasilan_adet": 10,
+  "bulunan_link": 12,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-27 05:02:09",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-27 01:47:39",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-20 22:56:10",
       "mesaj": "2 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 22:20:46",
-      "mesaj": "3 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "DVYEN G3 Akıllı Kamera Gözlüğü Bluetooth Müzik Dinleme Fotoğraf Video Kaydı AI",
-    "satis": "6.615,00 TL",
+    "title": "Juo JT3 Bluetooth 6.0 Open Ear OWS Kablosuz Bluetooth Kulaklık 14.2mm Sürücü Kulak",
+    "satis": "899,00 TL",
     "ind": "%10",
-    "eski": "7.350,00 TL",
-    "asin": "B0HCXRBLPS",
-    "link": "https://www.amazon.com.tr/dp/B0HCXRBLPS?tag=anlikiindirim-21",
+    "eski": "999,00 TL",
+    "asin": "B0HGLDTWB1",
+    "link": "https://www.amazon.com.tr/dp/B0HGLDTWB1?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-27 01:47:39"
+    "zaman": "2026-12-27 05:02:09"
   },
   "son_paylasimlar": [
+    {
+      "title": "Juo JT3 Bluetooth 6.0 Open Ear OWS Kablosuz Bluetooth Kulaklık 14.2mm Sürücü Kulak",
+      "satis": "899,00 TL",
+      "ind": "%10",
+      "eski": "999,00 TL",
+      "asin": "B0HGLDTWB1",
+      "link": "https://www.amazon.com.tr/dp/B0HGLDTWB1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
+    {
+      "title": "Under Armour UA W Charged Surge 4 Kadın Koşu Ayakkabısı Black/Black/Black 39",
+      "satis": "2.380,00 TL",
+      "ind": "%12",
+      "eski": "2.699,25 TL",
+      "asin": "B0BZXNBHTX",
+      "link": "https://www.amazon.com.tr/dp/B0BZXNBHTX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
+    {
+      "title": "Baseus EnerFill FM41 Mini Manyetik Powerbank 20.000 mAh 20W - Beyaz (C'den C'ye",
+      "satis": "2.199,00 TL",
+      "ind": "%12",
+      "eski": "2.496,00 TL",
+      "asin": "B0GF1YH49F",
+      "link": "https://www.amazon.com.tr/dp/B0GF1YH49F?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
+    {
+      "title": "WellHise WH 862D+ Sıcak Hava Üflemeli Hayva İstasyonu",
+      "satis": "52,00 TL",
+      "ind": "%15",
+      "eski": "3.641,52 TL",
+      "asin": "B09HMLZBXK",
+      "link": "https://www.amazon.com.tr/dp/B09HMLZBXK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
+    {
+      "title": "French Avenue Ghost Spectre EDP 80 ml Erkek Parfüm",
+      "satis": "2.805,00 TL",
+      "ind": "%15",
+      "eski": "3.300,00 TL",
+      "asin": "B0CKDKZ639",
+      "link": "https://www.amazon.com.tr/dp/B0CKDKZ639?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
+    {
+      "title": "Disney ILY 4ever Minnie'den Esinlenen Moda Bebekleri 11.5 \"Uzun Boylu 13 Eklem",
+      "satis": "99,00 TL",
+      "ind": "%18",
+      "eski": "2.754,99 TL",
+      "asin": "B0DDY7X3ND",
+      "link": "https://www.amazon.com.tr/dp/B0DDY7X3ND?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
+    {
+      "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kablo - Beyaz",
+      "satis": "349,00 TL",
+      "ind": "%30",
+      "eski": "499,00 TL",
+      "asin": "B0H637NYKW",
+      "link": "https://www.amazon.com.tr/dp/B0H637NYKW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
+    {
+      "title": "Julius Meinl Jubilaum Öğütülmüş Filtre Kahve, 220 Gram x 8 Adet",
+      "satis": "2.299,00 TL",
+      "ind": "%34",
+      "eski": "3.507,20 TL",
+      "asin": "B00N3VWRWC",
+      "link": "https://www.amazon.com.tr/dp/B00N3VWRWC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
+    {
+      "title": "Gravion VEXOR RGB Mekanik Gaming Oyuncu Klavyesi 82 Tuş…",
+      "satis": "1.479,00 TL",
+      "ind": "%75",
+      "eski": "",
+      "asin": "B0GV1BJ92J",
+      "link": "https://www.amazon.com.tr/dp/B0GV1BJ92J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
+    {
+      "title": "Tommy Hilfiger TJM REG ESSENTIAL POLO LS Erkek Uzun Kollu Polo Off White XL",
+      "satis": "89,00 TL",
+      "ind": "%97",
+      "eski": "2.795,89 TL",
+      "asin": "B0GFGH5ZFC",
+      "link": "https://www.amazon.com.tr/dp/B0GFGH5ZFC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 05:02:09"
+    },
     {
       "title": "DVYEN G3 Akıllı Kamera Gözlüğü Bluetooth Müzik Dinleme Fotoğraf Video Kaydı AI",
       "satis": "6.615,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B09MXBHQHL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-26 22:08:12"
-    },
-    {
-      "title": "SMA Optipro 3 Devam Sütü (1-3 Yaş, 400 g)",
-      "satis": "90,00 TL",
-      "ind": "%79",
-      "eski": "438,90 TL",
-      "asin": "B09DKXR9BB",
-      "link": "https://www.amazon.com.tr/dp/B09DKXR9BB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 22:08:12"
-    },
-    {
-      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
-      "satis": "4.499,00 TL",
-      "ind": "%15",
-      "eski": "5.299,00 TL",
-      "asin": "B0BD5L1ZJQ",
-      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Molped Hijyen Max Karma Paket 114 Adet",
-      "satis": "99,00 TL",
-      "ind": "%16",
-      "eski": "434,99 TL",
-      "asin": "B0GNT9M3TJ",
-      "link": "https://www.amazon.com.tr/dp/B0GNT9M3TJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Emsan Cemre 6 Parça Sahan Set",
-      "satis": "1.499,00 TL",
-      "ind": "%17",
-      "eski": "1.798,99 TL",
-      "asin": "B07BP5LCKJ",
-      "link": "https://www.amazon.com.tr/dp/B07BP5LCKJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Bay-Bayan Uzun Çorap (ALBERT, 47-49)",
-      "satis": "92,00 TL",
-      "ind": "%18",
-      "eski": "491,92 TL",
-      "asin": "B0CLDRTT5V",
-      "link": "https://www.amazon.com.tr/dp/B0CLDRTT5V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Anker Şarj Cihazı, 100W Maksimum Güç, Kompakt, 3 Bağlantı Noktalı, GaN USB-C Şarj",
-      "satis": "3.674,00 TL",
-      "ind": "%18",
-      "eski": "4.499,00 TL",
-      "asin": "B0FG77P8RR",
-      "link": "https://www.amazon.com.tr/dp/B0FG77P8RR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz, Titanium Rengi, Dayanıklı Seyahat Bavulu",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "3.639,92 TL",
-      "asin": "B0H5KZLG8X",
-      "link": "https://www.amazon.com.tr/dp/B0H5KZLG8X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Üfleme, Bilgisayar",
-      "satis": "1.499,00 TL",
-      "ind": "%25",
-      "eski": "1.999,00 TL",
-      "asin": "B0FND2524R",
-      "link": "https://www.amazon.com.tr/dp/B0FND2524R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Lattafa Khamrah - Vanilla, Warm Spicy, Amber, Cinnamon - Eau de Parfum Long-Lasting",
-      "satis": "50,00 TL",
-      "ind": "%35",
-      "eski": "2.541,50 TL",
-      "asin": "B0B92Y18GT",
-      "link": "https://www.amazon.com.tr/dp/B0B92Y18GT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
-    },
-    {
-      "title": "Samsonite S'CURE-SPINNER 75/28 Valiz,75 cm",
-      "satis": "74,00 TL",
-      "ind": "%39",
-      "eski": "13.352,74 TL",
-      "asin": "B0GHPJZR4P",
-      "link": "https://www.amazon.com.tr/dp/B0GHPJZR4P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 17:43:23"
     }
   ]
 }
