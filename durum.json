@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-27 11:42:48",
-  "toplam_paylasim": 2238,
-  "paylasilan_adet": 7,
-  "bulunan_link": 8,
+  "son_tarama": "2026-12-27 18:43:46",
+  "toplam_paylasim": 2248,
+  "paylasilan_adet": 10,
+  "bulunan_link": 10,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-27 18:43:46",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-27 11:42:48",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (8 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-21 00:31:26",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-20 23:49:15",
-      "mesaj": "5 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "SMA Optipro 2 Devam Sütü (6-12 Ay, 800 g x 3 Adet)",
-    "satis": "99,00 TL",
-    "ind": "%12",
-    "eski": "2.374,99 TL",
-    "asin": "B09RG3D3V4",
-    "link": "https://www.amazon.com.tr/dp/B09RG3D3V4?tag=anlikiindirim-21",
+    "title": "Medcursor Isıtmalı Shiatsu Ayak Masaj Aleti - Derin Doku Üç Boy…",
+    "satis": "8.999,00 TL",
+    "ind": "%10",
+    "eski": "9.999,00 TL",
+    "asin": "B08D6691Q1",
+    "link": "https://www.amazon.com.tr/dp/B08D6691Q1?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-27 11:42:48"
+    "zaman": "2026-12-27 18:43:46"
   },
   "son_paylasimlar": [
+    {
+      "title": "Medcursor Isıtmalı Shiatsu Ayak Masaj Aleti - Derin Doku Üç Boy…",
+      "satis": "8.999,00 TL",
+      "ind": "%10",
+      "eski": "9.999,00 TL",
+      "asin": "B08D6691Q1",
+      "link": "https://www.amazon.com.tr/dp/B08D6691Q1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
+    {
+      "title": "SENNHEISER HD 400U Kablolu Kulak Üstü Kulaklık (USB-C)",
+      "satis": "4.801,00 TL",
+      "ind": "%10",
+      "eski": "5.335,00 TL",
+      "asin": "B0GFXQ9SSZ",
+      "link": "https://www.amazon.com.tr/dp/B0GFXQ9SSZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
+    {
+      "title": "Mcdodo CH-8590 65 W Dijital Ekranlı USB-C ve USB-A Şarj Adaptörü, Siyah",
+      "satis": "999,00 TL",
+      "ind": "%12",
+      "eski": "1.136,00 TL",
+      "asin": "B0HF95CZ18",
+      "link": "https://www.amazon.com.tr/dp/B0HF95CZ18?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
+    {
+      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
+      "satis": "4.499,00 TL",
+      "ind": "%15",
+      "eski": "5.299,00 TL",
+      "asin": "B0BD5L1ZJQ",
+      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
+    {
+      "title": "Camper Kadın Ada K201586-024",
+      "satis": "55,00 TL",
+      "ind": "%25",
+      "eski": "5.174,55 TL",
+      "asin": "B0GFGFZPR6",
+      "link": "https://www.amazon.com.tr/dp/B0GFGFZPR6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
+    {
+      "title": "FOREO BEAR™ Mini Bölgesel Microcurrent Yüz Sıkılaştırma Cihazı, Lavender",
+      "satis": "7.259,00 TL",
+      "ind": "%45",
+      "eski": "13.199,00 TL",
+      "asin": "B08G9B22QS",
+      "link": "https://www.amazon.com.tr/dp/B08G9B22QS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
+    {
+      "title": "American Tourister AIRCONIC-SPINNER 55/20 TSA Valiz,55 cm",
+      "satis": "64,00 TL",
+      "ind": "%47",
+      "eski": "5.761,64 TL",
+      "asin": "B0GMJJNH2N",
+      "link": "https://www.amazon.com.tr/dp/B0GMJJNH2N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
+    {
+      "title": "Robeve 10 Metre 100 Ledli Fişli LED Işık RGB Karışık Renk Yılbaşı Led Işık Dekor",
+      "satis": "90,00 TL",
+      "ind": "%55",
+      "eski": "199,90 TL",
+      "asin": "B0CNLZHYHL",
+      "link": "https://www.amazon.com.tr/dp/B0CNLZHYHL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
+    {
+      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst white/white/white XL",
+      "satis": "78,00 TL",
+      "ind": "%96",
+      "eski": "1.821,78 TL",
+      "asin": "B0FFZPPGFK",
+      "link": "https://www.amazon.com.tr/dp/B0FFZPPGFK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
+    {
+      "title": "Calvin Klein WEBBING 2X STRAP CAMERA BAG Kadın Çapraz Askılı Çanta Fudge OS",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "3.724,52 TL",
+      "asin": "B0GGBLL9DR",
+      "link": "https://www.amazon.com.tr/dp/B0GGBLL9DR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-27 18:43:46"
+    },
     {
       "title": "SMA Optipro 2 Devam Sütü (6-12 Ay, 800 g x 3 Adet)",
       "satis": "99,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GVSTT8JG?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-27 01:47:39"
-    },
-    {
-      "title": "GIGABYTE B850 AORUS ELITE WIFI7 ICE AMD AM5 ATX Gaming Anakart",
-      "satis": "14.299,00 TL",
-      "ind": "%17",
-      "eski": "17.269,02 TL",
-      "asin": "B0DQM7H82V",
-      "link": "https://www.amazon.com.tr/dp/B0DQM7H82V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 01:47:39"
-    },
-    {
-      "title": "Eti Canga Yerfıstığı Kaplı Kakaolu Kremalı Gofret 34 Gram x 16 Adet",
-      "satis": "85,00 TL",
-      "ind": "%20",
-      "eski": "271,85 TL",
-      "asin": "B0H6G9WFVP",
-      "link": "https://www.amazon.com.tr/dp/B0H6G9WFVP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 01:47:39"
-    },
-    {
-      "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Arası Temizliği – 300 ml Su",
-      "satis": "1.999,00 TL",
-      "ind": "%26",
-      "eski": "2.699,00 TL",
-      "asin": "B07T7M2VT2",
-      "link": "https://www.amazon.com.tr/dp/B07T7M2VT2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 01:47:39"
-    },
-    {
-      "title": "FOREO LUNA 4 mini Yüz Temizleme Fırçası ve Yüz Masaj Aleti - Premium Yüz Bakımı",
-      "satis": "4.799,00 TL",
-      "ind": "%43",
-      "eski": "8.399,00 TL",
-      "asin": "B0BFJHB8G9",
-      "link": "https://www.amazon.com.tr/dp/B0BFJHB8G9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 01:47:39"
-    },
-    {
-      "title": "FOREO Luna 4 Men Yüz Temizleme Fırçası",
-      "satis": "6.599,00 TL",
-      "ind": "%45",
-      "eski": "11.999,00 TL",
-      "asin": "B0BGLNQKBM",
-      "link": "https://www.amazon.com.tr/dp/B0BGLNQKBM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 01:47:39"
-    },
-    {
-      "title": "American Tourister SOUNDBOX MINI-SPINNER 47/16 Valiz,47 cm",
-      "satis": "64,00 TL",
-      "ind": "%50",
-      "eski": "5.761,64 TL",
-      "asin": "B0DFGYJCPG",
-      "link": "https://www.amazon.com.tr/dp/B0DFGYJCPG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 01:47:39"
-    },
-    {
-      "title": "Camper Kadın Mw adana K201586-001 Beyaz 37",
-      "satis": "88,00 TL",
-      "ind": "%98",
-      "eski": "5.557,88 TL",
-      "asin": "B0CGKBYXY9",
-      "link": "https://www.amazon.com.tr/dp/B0CGKBYXY9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 01:47:39"
-    },
-    {
-      "title": "Jeam Kaz Tüyü Erkek Mont Siyah",
-      "satis": "99,00 TL",
-      "ind": "%99",
-      "eski": "7.649,99 TL",
-      "asin": "B0HGCWWQ9N",
-      "link": "https://www.amazon.com.tr/dp/B0HGCWWQ9N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 01:47:39"
-    },
-    {
-      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre - Mavi (Hammertone Lake)",
-      "satis": "2.199,00 TL",
-      "ind": "%10",
-      "eski": "2.439,00 TL",
-      "asin": "B0DKFNVVB5",
-      "link": "https://www.amazon.com.tr/dp/B0DKFNVVB5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 22:08:12"
-    },
-    {
-      "title": "Capri-Sun Multi Vitamin Karışık Meyveli (200 ml x 20 Adet)",
-      "satis": "63,00 TL",
-      "ind": "%10",
-      "eski": "313,63 TL",
-      "asin": "B08TWTBY9G",
-      "link": "https://www.amazon.com.tr/dp/B08TWTBY9G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-26 22:08:12"
     }
   ]
 }
