@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-27 23:13:39",
-  "toplam_paylasim": 2261,
-  "paylasilan_adet": 13,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-28 02:57:43",
+  "toplam_paylasim": 2273,
+  "paylasilan_adet": 12,
+  "bulunan_link": 13,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-28 02:57:43",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-27 23:13:39",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-21 04:25:12",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-21 01:19:56",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Alpro Barista Yulaf İçecek 1000 ml",
+    "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
     "satis": "90,00 TL",
     "ind": "%10",
-    "eski": "134,90 TL",
-    "asin": "B08W3DNTWZ",
-    "link": "https://www.amazon.com.tr/dp/B08W3DNTWZ?tag=anlikiindirim-21",
+    "eski": "627,90 TL",
+    "asin": "B09NZGRMZ7",
+    "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-27 23:13:39"
+    "zaman": "2026-12-28 02:57:43"
   },
   "son_paylasimlar": [
+    {
+      "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "627,90 TL",
+      "asin": "B09NZGRMZ7",
+      "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "Eti Puf Renkli Bisküvi 18 g x 48 Adet",
+      "satis": "76,00 TL",
+      "ind": "%11",
+      "eski": "233,76 TL",
+      "asin": "B08YJXMTL1",
+      "link": "https://www.amazon.com.tr/dp/B08YJXMTL1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "L'Oréal Professionnel Paris Serie Expert Absolut Repair Yıpranmış Saçlar Için",
+      "satis": "1.002,00 TL",
+      "ind": "%16",
+      "eski": "1.190,00 TL",
+      "asin": "B097J8DRV1",
+      "link": "https://www.amazon.com.tr/dp/B097J8DRV1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "Flormar Nemlendirici Parlak Ruj- Sheer Up Lipstick - 013 Gaia - 8682536012119",
+      "satis": "270,00 TL",
+      "ind": "%17",
+      "eski": "326,02 TL",
+      "asin": "B097CB4WPM",
+      "link": "https://www.amazon.com.tr/dp/B097CB4WPM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "Fastgo 2D Titreşimli Egzersiz Platformu,199 Hız Seviyesi, 5 Mod, Bluetooth Hoparlör",
+      "satis": "1.990,00 TL",
+      "ind": "%20",
+      "eski": "2.499,00 TL",
+      "asin": "B0HVV4QKZW",
+      "link": "https://www.amazon.com.tr/dp/B0HVV4QKZW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "L'Oréal Professionnel Paris Techni Art Full Volume Extra Ekstra Hacimlendirici Saç",
+      "satis": "703,00 TL",
+      "ind": "%20",
+      "eski": "877,00 TL",
+      "asin": "B07PFNS9LX",
+      "link": "https://www.amazon.com.tr/dp/B07PFNS9LX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "L'Oréal Professionnel Paris Serie Expert Vitamino Color Spectrum Cam Parlaklığı",
+      "satis": "650,00 TL",
+      "ind": "%21",
+      "eski": "822,86 TL",
+      "asin": "B0DSLKR6GW",
+      "link": "https://www.amazon.com.tr/dp/B0DSLKR6GW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "NIVEA MEN Erkek Sprey Deodorant Deodorant Black&W…",
+      "satis": "120,00 TL",
+      "ind": "%36",
+      "eski": "187,00 TL",
+      "asin": "B07L7QX26G",
+      "link": "https://www.amazon.com.tr/dp/B07L7QX26G?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "SMA Optipro 3 Devam Sütü (1-3 Yaş, 400 g)",
+      "satis": "90,00 TL",
+      "ind": "%79",
+      "eski": "438,90 TL",
+      "asin": "B09DKXR9BB",
+      "link": "https://www.amazon.com.tr/dp/B09DKXR9BB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "Mattel Games Scrabble kutu oyunu, aileyle birlikte kelime bulma eğlencesi, ahşap",
+      "satis": "66,00 TL",
+      "ind": "%93",
+      "eski": "964,66 TL",
+      "asin": "B0GGSG8XSN",
+      "link": "https://www.amazon.com.tr/dp/B0GGSG8XSN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "Minecraft Yay ve Ok Oyun Seti | Sesli dövüş oyuncağı, çocuk boyutunda aksesuar",
+      "satis": "88,00 TL",
+      "ind": "%95",
+      "eski": "1.622,88 TL",
+      "asin": "B0D9R7P11Q",
+      "link": "https://www.amazon.com.tr/dp/B0D9R7P11Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
+    {
+      "title": "U.S. Polo Assn. Büyük Boy Kumaş Valiz Siyah 26034",
+      "satis": "99,00 TL",
+      "ind": "%98",
+      "eski": "4.627,99 TL",
+      "asin": "B0HNP18VJB",
+      "link": "https://www.amazon.com.tr/dp/B0HNP18VJB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 02:57:43"
+    },
     {
       "title": "Alpro Barista Yulaf İçecek 1000 ml",
       "satis": "90,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFGFZPR6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "FOREO BEAR™ Mini Bölgesel Microcurrent Yüz Sıkılaştırma Cihazı, Lavender",
-      "satis": "7.259,00 TL",
-      "ind": "%45",
-      "eski": "13.199,00 TL",
-      "asin": "B08G9B22QS",
-      "link": "https://www.amazon.com.tr/dp/B08G9B22QS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "American Tourister AIRCONIC-SPINNER 55/20 TSA Valiz,55 cm",
-      "satis": "64,00 TL",
-      "ind": "%47",
-      "eski": "5.761,64 TL",
-      "asin": "B0GMJJNH2N",
-      "link": "https://www.amazon.com.tr/dp/B0GMJJNH2N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "Robeve 10 Metre 100 Ledli Fişli LED Işık RGB Karışık Renk Yılbaşı Led Işık Dekor",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B0CNLZHYHL",
-      "link": "https://www.amazon.com.tr/dp/B0CNLZHYHL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "Tommy Hilfiger 3p ss tee Erkek İç Giyim Üst white/white/white XL",
-      "satis": "78,00 TL",
-      "ind": "%96",
-      "eski": "1.821,78 TL",
-      "asin": "B0FFZPPGFK",
-      "link": "https://www.amazon.com.tr/dp/B0FFZPPGFK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "Calvin Klein WEBBING 2X STRAP CAMERA BAG Kadın Çapraz Askılı Çanta Fudge OS",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "3.724,52 TL",
-      "asin": "B0GGBLL9DR",
-      "link": "https://www.amazon.com.tr/dp/B0GGBLL9DR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "SMA Optipro 2 Devam Sütü (6-12 Ay, 800 g x 3 Adet)",
-      "satis": "99,00 TL",
-      "ind": "%12",
-      "eski": "2.374,99 TL",
-      "asin": "B09RG3D3V4",
-      "link": "https://www.amazon.com.tr/dp/B09RG3D3V4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 11:42:48"
-    },
-    {
-      "title": "PUMA Rebound V6 Low TDP Unisex Yetişkin Spor Ayakkabı PUMA White-Cool Light Gray 45",
-      "satis": "90,00 TL",
-      "ind": "%16",
-      "eski": "2.768,90 TL",
-      "asin": "B0GMSWJFTW",
-      "link": "https://www.amazon.com.tr/dp/B0GMSWJFTW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 11:42:48"
-    },
-    {
-      "title": "Stanley Vacuum Stein Vakumlu Termos Bardak, Yeşil (Hammertone Green), 0.7 Litre",
-      "satis": "1.399,00 TL",
-      "ind": "%18",
-      "eski": "1.699,00 TL",
-      "asin": "B07PYNBYMY",
-      "link": "https://www.amazon.com.tr/dp/B07PYNBYMY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 11:42:48"
-    },
-    {
-      "title": "Bix 200W 24000mAh Powerbank PD3.1 Hızlı Şarj, Çift USB-C + USB-A Dijital Ekranlı",
-      "satis": "3.649,00 TL",
-      "ind": "%19",
-      "eski": "4.500,00 TL",
-      "asin": "B0GGSM26RB",
-      "link": "https://www.amazon.com.tr/dp/B0GGSM26RB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 11:42:48"
-    },
-    {
-      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-      "satis": "90,00 TL",
-      "ind": "%32",
-      "eski": "399,90 TL",
-      "asin": "B0DFHKSLLP",
-      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 11:42:48"
-    },
-    {
-      "title": "Moliendo Finest Coffee Colombia Supremo Decaf (Kafeinsiz) Yöresel Kahve (Öğütülmüş",
-      "satis": "90,00 TL",
-      "ind": "%94",
-      "eski": "1.406,90 TL",
-      "asin": "B0B7XN92QW",
-      "link": "https://www.amazon.com.tr/dp/B0B7XN92QW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 11:42:48"
-    },
-    {
-      "title": "Tommy Hilfiger Erkek ETON CC AND COIN POCKET Cüzdan Black Tek Beden",
-      "satis": "89,00 TL",
-      "ind": "%97",
-      "eski": "2.549,89 TL",
-      "asin": "B00X0W9WZY",
-      "link": "https://www.amazon.com.tr/dp/B00X0W9WZY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 11:42:48"
     }
   ]
 }
