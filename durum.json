@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-28 02:57:43",
-  "toplam_paylasim": 2273,
-  "paylasilan_adet": 12,
-  "bulunan_link": 13,
+  "son_tarama": "2026-12-28 08:58:12",
+  "toplam_paylasim": 2287,
+  "paylasilan_adet": 14,
+  "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-28 08:58:12",
+      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-28 02:57:43",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
@@ -150,24 +155,159 @@
       "zaman": "2026-12-21 10:43:34",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-21 04:25:12",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
+    "title": "Nesquik Çikolatalı İçecek Tozu 180gr x 12",
     "satis": "90,00 TL",
     "ind": "%10",
-    "eski": "627,90 TL",
-    "asin": "B09NZGRMZ7",
-    "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
+    "eski": "1.139,90 TL",
+    "asin": "B0CLM6T1ST",
+    "link": "https://www.amazon.com.tr/dp/B0CLM6T1ST?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-28 02:57:43"
+    "zaman": "2026-12-28 08:58:12"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nesquik Çikolatalı İçecek Tozu 180gr x 12",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "1.139,90 TL",
+      "asin": "B0CLM6T1ST",
+      "link": "https://www.amazon.com.tr/dp/B0CLM6T1ST?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "STANLEY Adventure To-Go Food Jar 12oz Yemek Termosu 0.35 Litre - Beyaz (Frost)",
+      "satis": "1.599,00 TL",
+      "ind": "%12",
+      "eski": "1.819,00 TL",
+      "asin": "B0FL2FXJCH",
+      "link": "https://www.amazon.com.tr/dp/B0FL2FXJCH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Urban Care Style Guide Islak Görünüm Sağlayan Wax 100 ml",
+      "satis": "170,00 TL",
+      "ind": "%13",
+      "eski": "195,00 TL",
+      "asin": "B09ZTY7VS9",
+      "link": "https://www.amazon.com.tr/dp/B09ZTY7VS9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Bioblas Sarımsak Özlü Saç Dökülmesine Karşı Bitkisel Şampuan – Organik Zeytinyağlı",
+      "satis": "89,00 TL",
+      "ind": "%15",
+      "eski": "104,90 TL",
+      "asin": "B07JXYQMPZ",
+      "link": "https://www.amazon.com.tr/dp/B07JXYQMPZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Thinkfun Ravensburger 7700 Zingo, Ngilizce",
+      "satis": "1.300,00 TL",
+      "ind": "%16",
+      "eski": "1.549,00 TL",
+      "asin": "B00006408Q",
+      "link": "https://www.amazon.com.tr/dp/B00006408Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Desire Deluxe 47 Parça Manyetik Yapı Blok Seti | STEM & Montessori Eğitim Seti",
+      "satis": "1.299,00 TL",
+      "ind": "%28",
+      "eski": "1.799,00 TL",
+      "asin": "B07T1XJ6FR",
+      "link": "https://www.amazon.com.tr/dp/B07T1XJ6FR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Charrier Parfums of France \"Collection Luxe\" hediye seti 5 minyatür Eau de Parfum",
+      "satis": "1.290,00 TL",
+      "ind": "%33",
+      "eski": "1.932,90 TL",
+      "asin": "B01FO03JM6",
+      "link": "https://www.amazon.com.tr/dp/B01FO03JM6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "NIVEA Kadın Sprey Deodorant Fresh Natural 150 ml,Ter Kokusuna Karşı 48 Saat",
+      "satis": "123,00 TL",
+      "ind": "%38",
+      "eski": "199,90 TL",
+      "asin": "B07HNGLB8Y",
+      "link": "https://www.amazon.com.tr/dp/B07HNGLB8Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Starbucks By Nespresso Blonde Espresso Kapsül Kahve 1 X 10 Adet",
+      "satis": "90,00 TL",
+      "ind": "%58",
+      "eski": "214,90 TL",
+      "asin": "B07SYYDKW7",
+      "link": "https://www.amazon.com.tr/dp/B07SYYDKW7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Exception 17 inç & 17,3 inç Laptop Çantası Postacı Çantası, Evrak Çantası, Günlük",
+      "satis": "91,00 TL",
+      "ind": "%91",
+      "eski": "1.034,91 TL",
+      "asin": "B0HC6DZP3T",
+      "link": "https://www.amazon.com.tr/dp/B0HC6DZP3T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Yataş Nova Çift Kişilik Emboss Battaniye Gri",
+      "satis": "90,00 TL",
+      "ind": "%94",
+      "eski": "1.399,90 TL",
+      "asin": "B0CB6L2386",
+      "link": "https://www.amazon.com.tr/dp/B0CB6L2386?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Ducavelli Stern Hakiki Deri Erkek Günlük Klasik Ayakkabı, Derby Klasik Ayakkabı",
+      "satis": "91,00 TL",
+      "ind": "%94",
+      "eski": "1.424,91 TL",
+      "asin": "B0B87Z6QXT",
+      "link": "https://www.amazon.com.tr/dp/B0B87Z6QXT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Barbie Dream Besties™ Ana Karakter Bebekler Teresa | Değiştirilebilir moda ve oyun",
+      "satis": "51,00 TL",
+      "ind": "%95",
+      "eski": "1.024,51 TL",
+      "asin": "B0CMGKRZMS",
+      "link": "https://www.amazon.com.tr/dp/B0CMGKRZMS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
+    {
+      "title": "Lacivert Armürlü Slim Fit Kanvas Pantolon 50315265 VR033",
+      "satis": "68,00 TL",
+      "ind": "%95",
+      "eski": "1.343,68 TL",
+      "asin": "B0GWSP9M2R",
+      "link": "https://www.amazon.com.tr/dp/B0GWSP9M2R?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-28 08:58:12"
+    },
     {
       "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
       "satis": "90,00 TL",
@@ -327,146 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFGB22M1?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "Sheer Up Yarı Transparan & Parlak Bitişli Nemlendirici Ruj",
-      "satis": "260,00 TL",
-      "ind": "%19",
-      "eski": "322,49 TL",
-      "asin": "B0BKR165ST",
-      "link": "https://www.amazon.com.tr/dp/B0BKR165ST?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "Sleepy Sensitive Islak Havlu 24X90 lı",
-      "satis": "910,00 TL",
-      "ind": "%27",
-      "eski": "1.249,90 TL",
-      "asin": "B08SMLXMDR",
-      "link": "https://www.amazon.com.tr/dp/B08SMLXMDR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-049",
-      "satis": "50,00 TL",
-      "ind": "%27",
-      "eski": "7.749,50 TL",
-      "asin": "B0GFG4MMXV",
-      "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "ZWILLING Spices Baharat Değirmeni Seti",
-      "satis": "2.844,00 TL",
-      "ind": "%29",
-      "eski": "3.999,99 TL",
-      "asin": "B0DK2ZYKTB",
-      "link": "https://www.amazon.com.tr/dp/B0DK2ZYKTB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "American Tourister REJOY-SPINNER 77/28 TSA NAVY BLUE Valiz,77 cm",
-      "satis": "88,00 TL",
-      "ind": "%50",
-      "eski": "8.114,88 TL",
-      "asin": "B0DJWNM97Q",
-      "link": "https://www.amazon.com.tr/dp/B0DJWNM97Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "Kahve Dünyası Filtre Kahve 250gr",
-      "satis": "99,00 TL",
-      "ind": "%55",
-      "eski": "219,99 TL",
-      "asin": "B07XLD4Y8Q",
-      "link": "https://www.amazon.com.tr/dp/B07XLD4Y8Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "SMA Optipro 3 Devam Sütü (1-3 Yaş, 800 g x 3 Adet)",
-      "satis": "90,00 TL",
-      "ind": "%97",
-      "eski": "2.938,90 TL",
-      "asin": "B09RG7QNBL",
-      "link": "https://www.amazon.com.tr/dp/B09RG7QNBL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı Kahverengi 46",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B0741ZWDSF",
-      "link": "https://www.amazon.com.tr/dp/B0741ZWDSF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Beyaz-003, 42 EU",
-      "satis": "50,00 TL",
-      "ind": "%99",
-      "eski": "5.498,50 TL",
-      "asin": "B09ZVN2VCT",
-      "link": "https://www.amazon.com.tr/dp/B09ZVN2VCT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 23:13:39"
-    },
-    {
-      "title": "Medcursor Isıtmalı Shiatsu Ayak Masaj Aleti - Derin Doku Üç Boy…",
-      "satis": "8.999,00 TL",
-      "ind": "%10",
-      "eski": "9.999,00 TL",
-      "asin": "B08D6691Q1",
-      "link": "https://www.amazon.com.tr/dp/B08D6691Q1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "SENNHEISER HD 400U Kablolu Kulak Üstü Kulaklık (USB-C)",
-      "satis": "4.801,00 TL",
-      "ind": "%10",
-      "eski": "5.335,00 TL",
-      "asin": "B0GFXQ9SSZ",
-      "link": "https://www.amazon.com.tr/dp/B0GFXQ9SSZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "Mcdodo CH-8590 65 W Dijital Ekranlı USB-C ve USB-A Şarj Adaptörü, Siyah",
-      "satis": "999,00 TL",
-      "ind": "%12",
-      "eski": "1.136,00 TL",
-      "asin": "B0HF95CZ18",
-      "link": "https://www.amazon.com.tr/dp/B0HF95CZ18?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
-      "satis": "4.499,00 TL",
-      "ind": "%15",
-      "eski": "5.299,00 TL",
-      "asin": "B0BD5L1ZJQ",
-      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
-    },
-    {
-      "title": "Camper Kadın Ada K201586-024",
-      "satis": "55,00 TL",
-      "ind": "%25",
-      "eski": "5.174,55 TL",
-      "asin": "B0GFGFZPR6",
-      "link": "https://www.amazon.com.tr/dp/B0GFGFZPR6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-27 18:43:46"
     }
   ]
 }
