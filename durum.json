@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-29 03:41:22",
-  "toplam_paylasim": 2316,
-  "paylasilan_adet": 15,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-29 10:43:04",
+  "toplam_paylasim": 2325,
+  "paylasilan_adet": 9,
+  "bulunan_link": 9,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-29 10:43:04",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-29 03:41:22",
       "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-22 07:19:22",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-22 02:40:58",
-      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "BALLARINI 75002-931-0 kızartma tavası Sote tavası yuvarlak",
-    "satis": "74,00 TL",
-    "ind": "%15",
-    "eski": "1.599,74 TL",
-    "asin": "B0BXM13VP6",
-    "link": "https://www.amazon.com.tr/dp/B0BXM13VP6?tag=anlikiindirim-21",
+    "title": "Nutraxin Collagen 30 Tablet 3 Al 2 Ode",
+    "satis": "773,00 TL",
+    "ind": "%10",
+    "eski": "859,91 TL",
+    "asin": "B0BX467FGQ",
+    "link": "https://www.amazon.com.tr/dp/B0BX467FGQ?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-29 03:41:22"
+    "zaman": "2026-12-29 10:43:04"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nutraxin Collagen 30 Tablet 3 Al 2 Ode",
+      "satis": "773,00 TL",
+      "ind": "%10",
+      "eski": "859,91 TL",
+      "asin": "B0BX467FGQ",
+      "link": "https://www.amazon.com.tr/dp/B0BX467FGQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 10:43:04"
+    },
+    {
+      "title": "BABY born, Zapf Creation Oyuncak 3 Tekerlekli Bisiklet, 834299, Renkli",
+      "satis": "1.439,00 TL",
+      "ind": "%10",
+      "eski": "1.600,00 TL",
+      "asin": "B0BLWDWKXJ",
+      "link": "https://www.amazon.com.tr/dp/B0BLWDWKXJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 10:43:04"
+    },
+    {
+      "title": "Murad Essential C Cleanser C Vitaminli Yüz Temizleme Jeli (148 ml)",
+      "satis": "2.441,00 TL",
+      "ind": "%11",
+      "eski": "2.737,00 TL",
+      "asin": "B000R8WELS",
+      "link": "https://www.amazon.com.tr/dp/B000R8WELS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 10:43:04"
+    },
+    {
+      "title": "Julius Meinl Premium Collection Espresso Arabica Çekirdek 500 g",
+      "satis": "699,00 TL",
+      "ind": "%21",
+      "eski": "879,95 TL",
+      "asin": "B08HL9HQ9J",
+      "link": "https://www.amazon.com.tr/dp/B08HL9HQ9J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 10:43:04"
+    },
+    {
+      "title": "Armaf Hunter Jungle For Men Edp 100ml",
+      "satis": "63,00 TL",
+      "ind": "%21",
+      "eski": "2.385,63 TL",
+      "asin": "B0C45X3NCK",
+      "link": "https://www.amazon.com.tr/dp/B0C45X3NCK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 10:43:04"
+    },
+    {
+      "title": "Züber Sade Kurabiyeli Protein Müsli 70g x 20 Adet",
+      "satis": "1.999,00 TL",
+      "ind": "%27",
+      "eski": "2.742,71 TL",
+      "asin": "B0HF8DXLV8",
+      "link": "https://www.amazon.com.tr/dp/B0HF8DXLV8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 10:43:04"
+    },
+    {
+      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 26034",
+      "satis": "99,00 TL",
+      "ind": "%96",
+      "eski": "2.820,99 TL",
+      "asin": "B0HGTQWNMY",
+      "link": "https://www.amazon.com.tr/dp/B0HGTQWNMY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 10:43:04"
+    },
+    {
+      "title": "Quiksilver Everyday Surfwash Voleybol 15 Erkek Mayo (1'li Paket)",
+      "satis": "99,00 TL",
+      "ind": "%97",
+      "eski": "2.999,99 TL",
+      "asin": "B0FCRQ97HR",
+      "link": "https://www.amazon.com.tr/dp/B0FCRQ97HR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 10:43:04"
+    },
+    {
+      "title": "Burberry Classic EDT Erkek Parfümü 100 ml",
+      "satis": "65,00 TL",
+      "ind": "%98",
+      "eski": "2.816,65 TL",
+      "asin": "B008WBK4UU",
+      "link": "https://www.amazon.com.tr/dp/B008WBK4UU?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 10:43:04"
+    },
     {
       "title": "BALLARINI 75002-931-0 kızartma tavası Sote tavası yuvarlak",
       "satis": "74,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HG5MDV7X?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Red Bull Enerji İçeceği Şekersiz 250 ML (24’Lü Paket 24x250 ML), Enerji, Kutu",
-      "satis": "58,00 TL",
-      "ind": "%25",
-      "eski": "1.278,58 TL",
-      "asin": "B088M22GFC",
-      "link": "https://www.amazon.com.tr/dp/B088M22GFC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "ZWILLING Sur La Table Minis Döküm Balık Servis Tabağı, Kapaklı, Döküm Demir, Siyah",
-      "satis": "9.243,00 TL",
-      "ind": "%38",
-      "eski": "14.999,99 TL",
-      "asin": "B003A3Z5VS",
-      "link": "https://www.amazon.com.tr/dp/B003A3Z5VS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "CAMPER Kadın Runner K21 Spor Ayakkabı, Siyah, 40",
-      "satis": "50,00 TL",
-      "ind": "%39",
-      "eski": "5.499,50 TL",
-      "asin": "B0CBSM9F2C",
-      "link": "https://www.amazon.com.tr/dp/B0CBSM9F2C?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Robeve 10 Metre 100 Ledli Fişli LED Işık RGB Karışık Renk Yılbaşı Led Işık Dekor",
-      "satis": "90,00 TL",
-      "ind": "%55",
-      "eski": "199,90 TL",
-      "asin": "B0CNLZHYHL",
-      "link": "https://www.amazon.com.tr/dp/B0CNLZHYHL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Barbie BStyle Moda Haftası New York | Moda Haftası Bebek, New York Sokak Tarzı",
-      "satis": "98,00 TL",
-      "ind": "%94",
-      "eski": "1.563,98 TL",
-      "asin": "B0FFTBH4ZF",
-      "link": "https://www.amazon.com.tr/dp/B0FFTBH4ZF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Xiaomi 2K Gaming Monitor G27Qi Eu",
-      "satis": "500,00 TL",
-      "ind": "%94",
-      "eski": "7.999,00 TL",
-      "asin": "B0DFW6PRLJ",
-      "link": "https://www.amazon.com.tr/dp/B0DFW6PRLJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Nescafe Dolce Gusto Americano 48 Kapsül 136 Gr x 3 (2 paketi)",
-      "satis": "90,00 TL",
-      "ind": "%94",
-      "eski": "1.585,90 TL",
-      "asin": "B0G4DDFQQF",
-      "link": "https://www.amazon.com.tr/dp/B0G4DDFQQF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Stanley The IceFlow™ Twist & Flip Termos Su Şişesi, Beyaz (Frost), 710 ml",
-      "satis": "57,00 TL",
-      "ind": "%97",
-      "eski": "1.761,57 TL",
-      "asin": "B0FLDJVHXV",
-      "link": "https://www.amazon.com.tr/dp/B0FLDJVHXV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Nesquik Çikolatalı İçecek Tozu 180gr x 12",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "1.139,90 TL",
-      "asin": "B0CLM6T1ST",
-      "link": "https://www.amazon.com.tr/dp/B0CLM6T1ST?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
     }
   ]
 }
