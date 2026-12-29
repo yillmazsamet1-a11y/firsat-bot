@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-29 18:59:29",
-  "toplam_paylasim": 2339,
-  "paylasilan_adet": 14,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-30 01:08:54",
+  "toplam_paylasim": 2351,
+  "paylasilan_adet": 12,
+  "bulunan_link": 12,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-30 01:08:54",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-29 18:59:29",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-22 21:40:34",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-22 14:52:37",
-      "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Toppin Audio E30 II LITE DAC | Black",
+    "title": "Starbucks® Holiday Blend Öğütülmüş Kahve 190 G",
     "satis": "90,00 TL",
     "ind": "%10",
-    "eski": "6.760,90 TL",
-    "asin": "B0HHF8T6C9",
-    "link": "https://www.amazon.com.tr/dp/B0HHF8T6C9?tag=anlikiindirim-21",
+    "eski": "404,90 TL",
+    "asin": "B0CWH87Z2V",
+    "link": "https://www.amazon.com.tr/dp/B0CWH87Z2V?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-29 18:59:29"
+    "zaman": "2026-12-30 01:08:54"
   },
   "son_paylasimlar": [
+    {
+      "title": "Starbucks® Holiday Blend Öğütülmüş Kahve 190 G",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "404,90 TL",
+      "asin": "B0CWH87Z2V",
+      "link": "https://www.amazon.com.tr/dp/B0CWH87Z2V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "PlayStation 5 DualSense - Icon Blue Limited Edition Oyun Kolu (Bilkom Resmi",
+      "satis": "5.999,00 TL",
+      "ind": "%11",
+      "eski": "6.739,00 TL",
+      "asin": "B0HMD7LGGX",
+      "link": "https://www.amazon.com.tr/dp/B0HMD7LGGX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Kahverengi 41 EU",
+      "satis": "55,00 TL",
+      "ind": "%14",
+      "eski": "5.624,55 TL",
+      "asin": "B0FH7J7XKL",
+      "link": "https://www.amazon.com.tr/dp/B0FH7J7XKL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "Camper Erkek Peu K300285-048",
+      "satis": "50,00 TL",
+      "ind": "%18",
+      "eski": "7.749,50 TL",
+      "asin": "B0GFFZP4F5",
+      "link": "https://www.amazon.com.tr/dp/B0GFFZP4F5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "Kahve Dünyası Vanilya Aromalı Kapsül Kahve 10'lu Kutu",
+      "satis": "90,00 TL",
+      "ind": "%19",
+      "eski": "174,90 TL",
+      "asin": "B0CW1SJH9V",
+      "link": "https://www.amazon.com.tr/dp/B0CW1SJH9V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "Karrimor Kestrel Low Weathertite Erkek Siyah Outdoor Ayakkabı, 42 Beden",
+      "satis": "92,00 TL",
+      "ind": "%20",
+      "eski": "4.159,92 TL",
+      "asin": "B0D32145M6",
+      "link": "https://www.amazon.com.tr/dp/B0D32145M6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "FOREO Smooth & Resurface KIWI derma Mikrodermabrazyon Makinesi - Yüz için Siyah",
+      "satis": "5.279,00 TL",
+      "ind": "%45",
+      "eski": "9.599,00 TL",
+      "asin": "B0D7HSNB9K",
+      "link": "https://www.amazon.com.tr/dp/B0D7HSNB9K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
+      "satis": "91,00 TL",
+      "ind": "%51",
+      "eski": "184,91 TL",
+      "asin": "B09MXBHQHL",
+      "link": "https://www.amazon.com.tr/dp/B09MXBHQHL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "MCGOR 10 \"Kabine Aydınlatma Altında, 2 Paket Şarj Edilebilir Hareket Sensörü Işık",
+      "satis": "90,00 TL",
+      "ind": "%95",
+      "eski": "1.655,90 TL",
+      "asin": "B0CSJRZS97",
+      "link": "https://www.amazon.com.tr/dp/B0CSJRZS97?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Koyu Kahverengi 41",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GBZWZNM",
+      "link": "https://www.amazon.com.tr/dp/B07GBZWZNM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "Tommy Hilfiger TJM COTTON TWILL PADDED JACKET Ceket Erkek",
+      "satis": "68,00 TL",
+      "ind": "%99",
+      "eski": "5.148,68 TL",
+      "asin": "B0G2BRKHXP",
+      "link": "https://www.amazon.com.tr/dp/B0G2BRKHXP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
+    {
+      "title": "Tommy Hilfiger TH LOGOTAPE TOTE Kadın Tote Çanta Black OS",
+      "satis": "51,00 TL",
+      "ind": "%99",
+      "eski": "4.696,51 TL",
+      "asin": "B0GT2FFDTQ",
+      "link": "https://www.amazon.com.tr/dp/B0GT2FFDTQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 01:08:54"
+    },
     {
       "title": "Toppin Audio E30 II LITE DAC | Black",
       "satis": "90,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08HL9HQ9J?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-29 10:43:04"
-    },
-    {
-      "title": "Armaf Hunter Jungle For Men Edp 100ml",
-      "satis": "63,00 TL",
-      "ind": "%21",
-      "eski": "2.385,63 TL",
-      "asin": "B0C45X3NCK",
-      "link": "https://www.amazon.com.tr/dp/B0C45X3NCK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 10:43:04"
-    },
-    {
-      "title": "Züber Sade Kurabiyeli Protein Müsli 70g x 20 Adet",
-      "satis": "1.999,00 TL",
-      "ind": "%27",
-      "eski": "2.742,71 TL",
-      "asin": "B0HF8DXLV8",
-      "link": "https://www.amazon.com.tr/dp/B0HF8DXLV8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 10:43:04"
-    },
-    {
-      "title": "U.S. Polo Assn. Kabin Boy Kumaş Valiz Siyah 26034",
-      "satis": "99,00 TL",
-      "ind": "%96",
-      "eski": "2.820,99 TL",
-      "asin": "B0HGTQWNMY",
-      "link": "https://www.amazon.com.tr/dp/B0HGTQWNMY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 10:43:04"
-    },
-    {
-      "title": "Quiksilver Everyday Surfwash Voleybol 15 Erkek Mayo (1'li Paket)",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "2.999,99 TL",
-      "asin": "B0FCRQ97HR",
-      "link": "https://www.amazon.com.tr/dp/B0FCRQ97HR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 10:43:04"
-    },
-    {
-      "title": "Burberry Classic EDT Erkek Parfümü 100 ml",
-      "satis": "65,00 TL",
-      "ind": "%98",
-      "eski": "2.816,65 TL",
-      "asin": "B008WBK4UU",
-      "link": "https://www.amazon.com.tr/dp/B008WBK4UU?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 10:43:04"
-    },
-    {
-      "title": "BALLARINI 75002-931-0 kızartma tavası Sote tavası yuvarlak",
-      "satis": "74,00 TL",
-      "ind": "%15",
-      "eski": "1.599,74 TL",
-      "asin": "B0BXM13VP6",
-      "link": "https://www.amazon.com.tr/dp/B0BXM13VP6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Stanley The Adventure To Go Termos, 0.74 L, Beyaz | 20 Saat Sıcak - 25 Saat Soğuk",
-      "satis": "1.899,00 TL",
-      "ind": "%17",
-      "eski": "2.299,00 TL",
-      "asin": "B0FL28VYCC",
-      "link": "https://www.amazon.com.tr/dp/B0FL28VYCC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Camper Erkek Twins K100743-047",
-      "satis": "50,00 TL",
-      "ind": "%17",
-      "eski": "5.499,50 TL",
-      "asin": "B0H3LR6LPF",
-      "link": "https://www.amazon.com.tr/dp/B0H3LR6LPF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "STANLEY The IceFlow™ Twist & Flip16oz Termos Su Şişesi 0.47 Litre - Mavi (Azure)",
-      "satis": "1.399,00 TL",
-      "ind": "%18",
-      "eski": "1.704,00 TL",
-      "asin": "B0FLDPB191",
-      "link": "https://www.amazon.com.tr/dp/B0FLDPB191?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Sony PlayStation 5 DualSense Wireless Controller Oyun Kolu - Midnight Black USB",
-      "satis": "4.799,00 TL",
-      "ind": "%19",
-      "eski": "5.890,00 TL",
-      "asin": "B0H1QTYKKJ",
-      "link": "https://www.amazon.com.tr/dp/B0H1QTYKKJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Zwilling Gusto Cam Saklama Kabı Dikdörtgen 1,4 L",
-      "satis": "89,00 TL",
-      "ind": "%29",
-      "eski": "639,89 TL",
-      "asin": "B07L9ZL9JY",
-      "link": "https://www.amazon.com.tr/dp/B07L9ZL9JY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Protex Ultra Koruma Sıvı Sabun 1.5 L",
-      "satis": "257,00 TL",
-      "ind": "%29",
-      "eski": "360,00 TL",
-      "asin": "B08LVDPFTQ",
-      "link": "https://www.amazon.com.tr/dp/B08LVDPFTQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
     }
   ]
 }
