@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-29 10:43:04",
-  "toplam_paylasim": 2325,
-  "paylasilan_adet": 9,
-  "bulunan_link": 9,
+  "son_tarama": "2026-12-29 18:59:29",
+  "toplam_paylasim": 2339,
+  "paylasilan_adet": 14,
+  "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-29 18:59:29",
+      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-29 10:43:04",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
@@ -150,24 +155,159 @@
       "zaman": "2026-12-22 14:52:37",
       "mesaj": "6 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-22 07:19:22",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Nutraxin Collagen 30 Tablet 3 Al 2 Ode",
-    "satis": "773,00 TL",
+    "title": "Toppin Audio E30 II LITE DAC | Black",
+    "satis": "90,00 TL",
     "ind": "%10",
-    "eski": "859,91 TL",
-    "asin": "B0BX467FGQ",
-    "link": "https://www.amazon.com.tr/dp/B0BX467FGQ?tag=anlikiindirim-21",
+    "eski": "6.760,90 TL",
+    "asin": "B0HHF8T6C9",
+    "link": "https://www.amazon.com.tr/dp/B0HHF8T6C9?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-29 10:43:04"
+    "zaman": "2026-12-29 18:59:29"
   },
   "son_paylasimlar": [
+    {
+      "title": "Toppin Audio E30 II LITE DAC | Black",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "6.760,90 TL",
+      "asin": "B0HHF8T6C9",
+      "link": "https://www.amazon.com.tr/dp/B0HHF8T6C9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "TRUTHEAR Zero Kırmızı Dual Dynamic Drivers In-Ear Headphone | Sahne, Stüdyo veya",
+      "satis": "90,00 TL",
+      "ind": "%12",
+      "eski": "4.532,90 TL",
+      "asin": "B0CM3GGZDZ",
+      "link": "https://www.amazon.com.tr/dp/B0CM3GGZDZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "Lipton Doğu Karadeniz 500'lü Demlik Poşet Çay",
+      "satis": "98,00 TL",
+      "ind": "%13",
+      "eski": "650,98 TL",
+      "asin": "B0D5HXDGMH",
+      "link": "https://www.amazon.com.tr/dp/B0D5HXDGMH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "Steelseries Arctis GameBuds Gaming Earbuds Siyah",
+      "satis": "8.599,00 TL",
+      "ind": "%14",
+      "eski": "9.999,00 TL",
+      "asin": "B0DF2GMH32",
+      "link": "https://www.amazon.com.tr/dp/B0DF2GMH32?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "HUGO Erkek Güneş Gözlüğü,HG 1348/S",
+      "satis": "3.941,00 TL",
+      "ind": "%20",
+      "eski": "4.923,00 TL",
+      "asin": "B0DVGZQF1V",
+      "link": "https://www.amazon.com.tr/dp/B0DVGZQF1V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
+      "satis": "7.599,00 TL",
+      "ind": "%21",
+      "eski": "9.595,84 TL",
+      "asin": "B004V3Q1ZA",
+      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "Lipton Earl Grey 250'li Demlik Poşet Çay",
+      "satis": "60,00 TL",
+      "ind": "%23",
+      "eski": "437,60 TL",
+      "asin": "B0D5HXV93N",
+      "link": "https://www.amazon.com.tr/dp/B0D5HXV93N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "Desire Deluxe 94 Parça Manyetik Yapı Blok Seti | STEM & Montessori Eğitim Seti",
+      "satis": "1.499,00 TL",
+      "ind": "%25",
+      "eski": "1.999,00 TL",
+      "asin": "B07B4GG659",
+      "link": "https://www.amazon.com.tr/dp/B07B4GG659?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "Camper Erkek Peu K300285-049",
+      "satis": "50,00 TL",
+      "ind": "%27",
+      "eski": "7.749,50 TL",
+      "asin": "B0GFG4MMXV",
+      "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "ZWILLING Spices Baharat Değirmeni Seti",
+      "satis": "2.844,00 TL",
+      "ind": "%29",
+      "eski": "3.999,99 TL",
+      "asin": "B0DK2ZYKTB",
+      "link": "https://www.amazon.com.tr/dp/B0DK2ZYKTB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "Camper Erkek Pelotas K101070-001",
+      "satis": "55,00 TL",
+      "ind": "%43",
+      "eski": "4.499,55 TL",
+      "asin": "B0FH7GZ9JS",
+      "link": "https://www.amazon.com.tr/dp/B0FH7GZ9JS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
+      "satis": "85,00 TL",
+      "ind": "%98",
+      "eski": "4.394,85 TL",
+      "asin": "B0DK29D3X3",
+      "link": "https://www.amazon.com.tr/dp/B0DK29D3X3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı Bright White/Black 45",
+      "satis": "69,00 TL",
+      "ind": "%98",
+      "eski": "3.132,69 TL",
+      "asin": "B0DT1KFLGQ",
+      "link": "https://www.amazon.com.tr/dp/B0DT1KFLGQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
+    {
+      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Beyaz-003, 43 EU",
+      "satis": "52,00 TL",
+      "ind": "%99",
+      "eski": "5.223,52 TL",
+      "asin": "B09ZVJXC8H",
+      "link": "https://www.amazon.com.tr/dp/B09ZVJXC8H?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 18:59:29"
+    },
     {
       "title": "Nutraxin Collagen 30 Tablet 3 Al 2 Ode",
       "satis": "773,00 TL",
@@ -327,146 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B08LVDPFTQ?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Hugo Boss Erkek Güneş Gözlüğü,Boss 1718/S,Siyah",
-      "satis": "5.986,00 TL",
-      "ind": "%30",
-      "eski": "8.560,80 TL",
-      "asin": "B0DGGQWV89",
-      "link": "https://www.amazon.com.tr/dp/B0DGGQWV89?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "SONOFF SNZB-01M Zigbee 4 Tuşlu Kablosuz Akıllı Buton | SNZB-01M | 16 özel eylemler",
-      "satis": "89,00 TL",
-      "ind": "%30",
-      "eski": "1.274,89 TL",
-      "asin": "B0G2LNPCP7",
-      "link": "https://www.amazon.com.tr/dp/B0G2LNPCP7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "SMA Optipro1 0-6 Ay Bebek Sütü, 1.2 kg (2 x 600 g)",
-      "satis": "90,00 TL",
-      "ind": "%93",
-      "eski": "1.321,90 TL",
-      "asin": "B0BTRD5T1W",
-      "link": "https://www.amazon.com.tr/dp/B0BTRD5T1W?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Tommy Hilfiger Erkek ESSENTIAL PU WASHBAG Çanta Black Tek Beden",
-      "satis": "95,00 TL",
-      "ind": "%95",
-      "eski": "1.791,95 TL",
-      "asin": "B0B8CLMYR1",
-      "link": "https://www.amazon.com.tr/dp/B0B8CLMYR1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Doğumdan itibaren bebekler için gelişime yardımcı Fisher-Price bebek oyun minderi",
-      "satis": "98,00 TL",
-      "ind": "%96",
-      "eski": "2.273,98 TL",
-      "asin": "B0FL7YXPKP",
-      "link": "https://www.amazon.com.tr/dp/B0FL7YXPKP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Hot Wheels Uzaktan Kumandalı 1:16 Siyah Rodger Dodger",
-      "satis": "65,00 TL",
-      "ind": "%97",
-      "eski": "2.064,65 TL",
-      "asin": "B0G1V1JW15",
-      "link": "https://www.amazon.com.tr/dp/B0G1V1JW15?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
-      "satis": "75,00 TL",
-      "ind": "%98",
-      "eski": "4.287,75 TL",
-      "asin": "B0DK26195Y",
-      "link": "https://www.amazon.com.tr/dp/B0DK26195Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Tommy Hilfiger popette mini tote Kadın El Çantası Black 32 x 22.5 x 11.5 cm",
-      "satis": "58,00 TL",
-      "ind": "%98",
-      "eski": "3.206,58 TL",
-      "asin": "B0FBX2KRYY",
-      "link": "https://www.amazon.com.tr/dp/B0FBX2KRYY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 03:41:22"
-    },
-    {
-      "title": "Camper Kadın TWS Ayakkabı Çok Renkli 37 EU",
-      "satis": "50,00 TL",
-      "ind": "%12",
-      "eski": "4.749,50 TL",
-      "asin": "B0FN4N2XDC",
-      "link": "https://www.amazon.com.tr/dp/B0FN4N2XDC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
-      "satis": "4.499,00 TL",
-      "ind": "%15",
-      "eski": "5.299,00 TL",
-      "asin": "B0BD5L1ZJQ",
-      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Coverzone Kablosuz HDMI Verici Alıcı Kiti | Wireless HD Transmitter Receiver | 1080P",
-      "satis": "90,00 TL",
-      "ind": "%15",
-      "eski": "2.434,90 TL",
-      "asin": "B0FJYDVRG3",
-      "link": "https://www.amazon.com.tr/dp/B0FJYDVRG3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Robeve 8.1 Inç Motosiklet Carplay Android Auto Navigasyon Ekranı – IPS Dokunmatik",
-      "satis": "90,00 TL",
-      "ind": "%16",
-      "eski": "7.599,90 TL",
-      "asin": "B0HLBRK3WC",
-      "link": "https://www.amazon.com.tr/dp/B0HLBRK3WC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Camper Erkek Brutus Ayakkabı Kahverengi 42 EU",
-      "satis": "55,00 TL",
-      "ind": "%21",
-      "eski": "4.949,55 TL",
-      "asin": "B0FH7C5THK",
-      "link": "https://www.amazon.com.tr/dp/B0FH7C5THK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
-    },
-    {
-      "title": "Telvesse Aura-Pro Monitör Işığı, Ön-Arka Işıklı Monitör Lambası, Kumandalı | 600",
-      "satis": "90,00 TL",
-      "ind": "%21",
-      "eski": "2.997,90 TL",
-      "asin": "B0HG5MDV7X",
-      "link": "https://www.amazon.com.tr/dp/B0HG5MDV7X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 19:17:12"
     }
   ]
 }
