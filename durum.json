@@ -1,16 +1,16 @@
 {
-  "son_tarama": "2026-12-28 19:17:12",
-  "toplam_paylasim": 2301,
-  "paylasilan_adet": 14,
+  "son_tarama": "2026-12-29 03:41:22",
+  "toplam_paylasim": 2316,
+  "paylasilan_adet": 15,
   "bulunan_link": 15,
-  "durum": "hata",
-  "hatalar": [
-    {
-      "zaman": "2026-12-28 19:17:12",
-      "mesaj": "Gönderim hatası (B00N3VWV46): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
-  ],
+  "durum": "ok",
+  "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-29 03:41:22",
+      "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-28 19:17:12",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -155,24 +155,169 @@
       "zaman": "2026-12-22 02:40:58",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-21 20:16:20",
-      "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Kadın TWS Ayakkabı Çok Renkli 37 EU",
-    "satis": "50,00 TL",
-    "ind": "%12",
-    "eski": "4.749,50 TL",
-    "asin": "B0FN4N2XDC",
-    "link": "https://www.amazon.com.tr/dp/B0FN4N2XDC?tag=anlikiindirim-21",
+    "title": "BALLARINI 75002-931-0 kızartma tavası Sote tavası yuvarlak",
+    "satis": "74,00 TL",
+    "ind": "%15",
+    "eski": "1.599,74 TL",
+    "asin": "B0BXM13VP6",
+    "link": "https://www.amazon.com.tr/dp/B0BXM13VP6?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-28 19:17:12"
+    "zaman": "2026-12-29 03:41:22"
   },
   "son_paylasimlar": [
+    {
+      "title": "BALLARINI 75002-931-0 kızartma tavası Sote tavası yuvarlak",
+      "satis": "74,00 TL",
+      "ind": "%15",
+      "eski": "1.599,74 TL",
+      "asin": "B0BXM13VP6",
+      "link": "https://www.amazon.com.tr/dp/B0BXM13VP6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Stanley The Adventure To Go Termos, 0.74 L, Beyaz | 20 Saat Sıcak - 25 Saat Soğuk",
+      "satis": "1.899,00 TL",
+      "ind": "%17",
+      "eski": "2.299,00 TL",
+      "asin": "B0FL28VYCC",
+      "link": "https://www.amazon.com.tr/dp/B0FL28VYCC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Camper Erkek Twins K100743-047",
+      "satis": "50,00 TL",
+      "ind": "%17",
+      "eski": "5.499,50 TL",
+      "asin": "B0H3LR6LPF",
+      "link": "https://www.amazon.com.tr/dp/B0H3LR6LPF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "STANLEY The IceFlow™ Twist & Flip16oz Termos Su Şişesi 0.47 Litre - Mavi (Azure)",
+      "satis": "1.399,00 TL",
+      "ind": "%18",
+      "eski": "1.704,00 TL",
+      "asin": "B0FLDPB191",
+      "link": "https://www.amazon.com.tr/dp/B0FLDPB191?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Sony PlayStation 5 DualSense Wireless Controller Oyun Kolu - Midnight Black USB",
+      "satis": "4.799,00 TL",
+      "ind": "%19",
+      "eski": "5.890,00 TL",
+      "asin": "B0H1QTYKKJ",
+      "link": "https://www.amazon.com.tr/dp/B0H1QTYKKJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Zwilling Gusto Cam Saklama Kabı Dikdörtgen 1,4 L",
+      "satis": "89,00 TL",
+      "ind": "%29",
+      "eski": "639,89 TL",
+      "asin": "B07L9ZL9JY",
+      "link": "https://www.amazon.com.tr/dp/B07L9ZL9JY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Protex Ultra Koruma Sıvı Sabun 1.5 L",
+      "satis": "257,00 TL",
+      "ind": "%29",
+      "eski": "360,00 TL",
+      "asin": "B08LVDPFTQ",
+      "link": "https://www.amazon.com.tr/dp/B08LVDPFTQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Hugo Boss Erkek Güneş Gözlüğü,Boss 1718/S,Siyah",
+      "satis": "5.986,00 TL",
+      "ind": "%30",
+      "eski": "8.560,80 TL",
+      "asin": "B0DGGQWV89",
+      "link": "https://www.amazon.com.tr/dp/B0DGGQWV89?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "SONOFF SNZB-01M Zigbee 4 Tuşlu Kablosuz Akıllı Buton | SNZB-01M | 16 özel eylemler",
+      "satis": "89,00 TL",
+      "ind": "%30",
+      "eski": "1.274,89 TL",
+      "asin": "B0G2LNPCP7",
+      "link": "https://www.amazon.com.tr/dp/B0G2LNPCP7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "SMA Optipro1 0-6 Ay Bebek Sütü, 1.2 kg (2 x 600 g)",
+      "satis": "90,00 TL",
+      "ind": "%93",
+      "eski": "1.321,90 TL",
+      "asin": "B0BTRD5T1W",
+      "link": "https://www.amazon.com.tr/dp/B0BTRD5T1W?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Tommy Hilfiger Erkek ESSENTIAL PU WASHBAG Çanta Black Tek Beden",
+      "satis": "95,00 TL",
+      "ind": "%95",
+      "eski": "1.791,95 TL",
+      "asin": "B0B8CLMYR1",
+      "link": "https://www.amazon.com.tr/dp/B0B8CLMYR1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Doğumdan itibaren bebekler için gelişime yardımcı Fisher-Price bebek oyun minderi",
+      "satis": "98,00 TL",
+      "ind": "%96",
+      "eski": "2.273,98 TL",
+      "asin": "B0FL7YXPKP",
+      "link": "https://www.amazon.com.tr/dp/B0FL7YXPKP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Hot Wheels Uzaktan Kumandalı 1:16 Siyah Rodger Dodger",
+      "satis": "65,00 TL",
+      "ind": "%97",
+      "eski": "2.064,65 TL",
+      "asin": "B0G1V1JW15",
+      "link": "https://www.amazon.com.tr/dp/B0G1V1JW15?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
+      "satis": "75,00 TL",
+      "ind": "%98",
+      "eski": "4.287,75 TL",
+      "asin": "B0DK26195Y",
+      "link": "https://www.amazon.com.tr/dp/B0DK26195Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
+    {
+      "title": "Tommy Hilfiger popette mini tote Kadın El Çantası Black 32 x 22.5 x 11.5 cm",
+      "satis": "58,00 TL",
+      "ind": "%98",
+      "eski": "3.206,58 TL",
+      "asin": "B0FBX2KRYY",
+      "link": "https://www.amazon.com.tr/dp/B0FBX2KRYY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-29 03:41:22"
+    },
     {
       "title": "Camper Kadın TWS Ayakkabı Çok Renkli 37 EU",
       "satis": "50,00 TL",
@@ -322,156 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CLM6T1ST?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "STANLEY Adventure To-Go Food Jar 12oz Yemek Termosu 0.35 Litre - Beyaz (Frost)",
-      "satis": "1.599,00 TL",
-      "ind": "%12",
-      "eski": "1.819,00 TL",
-      "asin": "B0FL2FXJCH",
-      "link": "https://www.amazon.com.tr/dp/B0FL2FXJCH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Urban Care Style Guide Islak Görünüm Sağlayan Wax 100 ml",
-      "satis": "170,00 TL",
-      "ind": "%13",
-      "eski": "195,00 TL",
-      "asin": "B09ZTY7VS9",
-      "link": "https://www.amazon.com.tr/dp/B09ZTY7VS9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Bioblas Sarımsak Özlü Saç Dökülmesine Karşı Bitkisel Şampuan – Organik Zeytinyağlı",
-      "satis": "89,00 TL",
-      "ind": "%15",
-      "eski": "104,90 TL",
-      "asin": "B07JXYQMPZ",
-      "link": "https://www.amazon.com.tr/dp/B07JXYQMPZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Thinkfun Ravensburger 7700 Zingo, Ngilizce",
-      "satis": "1.300,00 TL",
-      "ind": "%16",
-      "eski": "1.549,00 TL",
-      "asin": "B00006408Q",
-      "link": "https://www.amazon.com.tr/dp/B00006408Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Desire Deluxe 47 Parça Manyetik Yapı Blok Seti | STEM & Montessori Eğitim Seti",
-      "satis": "1.299,00 TL",
-      "ind": "%28",
-      "eski": "1.799,00 TL",
-      "asin": "B07T1XJ6FR",
-      "link": "https://www.amazon.com.tr/dp/B07T1XJ6FR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Charrier Parfums of France \"Collection Luxe\" hediye seti 5 minyatür Eau de Parfum",
-      "satis": "1.290,00 TL",
-      "ind": "%33",
-      "eski": "1.932,90 TL",
-      "asin": "B01FO03JM6",
-      "link": "https://www.amazon.com.tr/dp/B01FO03JM6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "NIVEA Kadın Sprey Deodorant Fresh Natural 150 ml,Ter Kokusuna Karşı 48 Saat",
-      "satis": "123,00 TL",
-      "ind": "%38",
-      "eski": "199,90 TL",
-      "asin": "B07HNGLB8Y",
-      "link": "https://www.amazon.com.tr/dp/B07HNGLB8Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Starbucks By Nespresso Blonde Espresso Kapsül Kahve 1 X 10 Adet",
-      "satis": "90,00 TL",
-      "ind": "%58",
-      "eski": "214,90 TL",
-      "asin": "B07SYYDKW7",
-      "link": "https://www.amazon.com.tr/dp/B07SYYDKW7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Exception 17 inç & 17,3 inç Laptop Çantası Postacı Çantası, Evrak Çantası, Günlük",
-      "satis": "91,00 TL",
-      "ind": "%91",
-      "eski": "1.034,91 TL",
-      "asin": "B0HC6DZP3T",
-      "link": "https://www.amazon.com.tr/dp/B0HC6DZP3T?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Yataş Nova Çift Kişilik Emboss Battaniye Gri",
-      "satis": "90,00 TL",
-      "ind": "%94",
-      "eski": "1.399,90 TL",
-      "asin": "B0CB6L2386",
-      "link": "https://www.amazon.com.tr/dp/B0CB6L2386?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Ducavelli Stern Hakiki Deri Erkek Günlük Klasik Ayakkabı, Derby Klasik Ayakkabı",
-      "satis": "91,00 TL",
-      "ind": "%94",
-      "eski": "1.424,91 TL",
-      "asin": "B0B87Z6QXT",
-      "link": "https://www.amazon.com.tr/dp/B0B87Z6QXT?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Barbie Dream Besties™ Ana Karakter Bebekler Teresa | Değiştirilebilir moda ve oyun",
-      "satis": "51,00 TL",
-      "ind": "%95",
-      "eski": "1.024,51 TL",
-      "asin": "B0CMGKRZMS",
-      "link": "https://www.amazon.com.tr/dp/B0CMGKRZMS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Lacivert Armürlü Slim Fit Kanvas Pantolon 50315265 VR033",
-      "satis": "68,00 TL",
-      "ind": "%95",
-      "eski": "1.343,68 TL",
-      "asin": "B0GWSP9M2R",
-      "link": "https://www.amazon.com.tr/dp/B0GWSP9M2R?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 08:58:12"
-    },
-    {
-      "title": "Comb Yıldızlı gökyüzü gece lambası, projektör, astronot projektör lamba, odayı",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "627,90 TL",
-      "asin": "B09NZGRMZ7",
-      "link": "https://www.amazon.com.tr/dp/B09NZGRMZ7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 02:57:43"
-    },
-    {
-      "title": "Eti Puf Renkli Bisküvi 18 g x 48 Adet",
-      "satis": "76,00 TL",
-      "ind": "%11",
-      "eski": "233,76 TL",
-      "asin": "B08YJXMTL1",
-      "link": "https://www.amazon.com.tr/dp/B08YJXMTL1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-28 02:57:43"
     }
   ]
 }
