@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-30 05:42:14",
-  "toplam_paylasim": 2363,
-  "paylasilan_adet": 12,
-  "bulunan_link": 14,
+  "son_tarama": "2026-12-30 12:56:32",
+  "toplam_paylasim": 2373,
+  "paylasilan_adet": 10,
+  "bulunan_link": 10,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-30 12:56:32",
+      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-30 05:42:14",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
@@ -150,24 +155,119 @@
       "zaman": "2026-12-23 06:38:52",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-23 02:35:10",
-      "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Siku Kepçe Oyuncak",
-    "satis": "78,00 TL",
-    "ind": "%10",
-    "eski": "317,78 TL",
-    "asin": "B0002HR202",
-    "link": "https://www.amazon.com.tr/dp/B0002HR202?tag=anlikiindirim-21",
+    "title": "Camper Erkek Peu K300558-005",
+    "satis": "50,00 TL",
+    "ind": "%12",
+    "eski": "5.499,50 TL",
+    "asin": "B0GFG1VLRX",
+    "link": "https://www.amazon.com.tr/dp/B0GFG1VLRX?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-30 05:42:14"
+    "zaman": "2026-12-30 12:56:32"
   },
   "son_paylasimlar": [
+    {
+      "title": "Camper Erkek Peu K300558-005",
+      "satis": "50,00 TL",
+      "ind": "%12",
+      "eski": "5.499,50 TL",
+      "asin": "B0GFG1VLRX",
+      "link": "https://www.amazon.com.tr/dp/B0GFG1VLRX?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
+    {
+      "title": "Metapen A8 iPad Kalemi 2018–2026, Eğim Hassasiyeti, Avuç İçi Reddi, iPad",
+      "satis": "899,00 TL",
+      "ind": "%18",
+      "eski": "1.099,00 TL",
+      "asin": "B0C4L8GKR6",
+      "link": "https://www.amazon.com.tr/dp/B0C4L8GKR6?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
+    {
+      "title": "Baseus Cafule, 60 W 3.0 A USB-C & USB-C Hızlı Şarj & Data Aktarımı Kablosu, 1 Metre",
+      "satis": "225,00 TL",
+      "ind": "%25",
+      "eski": "300,00 TL",
+      "asin": "B0144AE0PM",
+      "link": "https://www.amazon.com.tr/dp/B0144AE0PM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
+    {
+      "title": "FRENCH AVENUE Vulcan Feu Parfüm, 100ml, Turkuaz | 100 ml",
+      "satis": "2.495,00 TL",
+      "ind": "%36",
+      "eski": "3.918,50 TL",
+      "asin": "B0F1DG61ND",
+      "link": "https://www.amazon.com.tr/dp/B0F1DG61ND?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
+    {
+      "title": "Under Armour M UA Performance Tech 6 İnç Erkek İç Giyim, Siyah, L",
+      "satis": "83,00 TL",
+      "ind": "%37",
+      "eski": "2.196,83 TL",
+      "asin": "B0CBKYMYPF",
+      "link": "https://www.amazon.com.tr/dp/B0CBKYMYPF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
+    {
+      "title": "FORE0 Siyah Nokta Temizleyici KIWI Paketi - Yüz için Beyaz Nokta ve Siyah Nokta",
+      "satis": "4.289,00 TL",
+      "ind": "%45",
+      "eski": "7.799,00 TL",
+      "asin": "B0CLRNK8GL",
+      "link": "https://www.amazon.com.tr/dp/B0CLRNK8GL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
+    {
+      "title": "American Tourister AIRCONIC-SPINNER 55/20 TSA Valiz,55 cm",
+      "satis": "64,00 TL",
+      "ind": "%47",
+      "eski": "5.761,64 TL",
+      "asin": "B0GMJJNH2N",
+      "link": "https://www.amazon.com.tr/dp/B0GMJJNH2N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
+    {
+      "title": "Robeve 450ML Bebek Mama Saklama Termosu Vakumlu Çift Taraflı Termos",
+      "satis": "90,00 TL",
+      "ind": "%85",
+      "eski": "599,90 TL",
+      "asin": "B0DHDB5WDJ",
+      "link": "https://www.amazon.com.tr/dp/B0DHDB5WDJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
+    {
+      "title": "Clementoni Science & Play İnteraktif Uygulamalı Dijital Mikroskop, 8+ | Wi-Fi",
+      "satis": "91,00 TL",
+      "ind": "%98",
+      "eski": "5.014,91 TL",
+      "asin": "B0FD4B3LCB",
+      "link": "https://www.amazon.com.tr/dp/B0FD4B3LCB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
+    {
+      "title": "CAMPER Erkek Chasisk100836 Spor Ayakkabı, Siyah, 44",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "4.499,50 TL",
+      "asin": "B098PBH2WB",
+      "link": "https://www.amazon.com.tr/dp/B098PBH2WB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 12:56:32"
+    },
     {
       "title": "Siku Kepçe Oyuncak",
       "satis": "78,00 TL",
@@ -367,106 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B09MXBHQHL?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "MCGOR 10 \"Kabine Aydınlatma Altında, 2 Paket Şarj Edilebilir Hareket Sensörü Işık",
-      "satis": "90,00 TL",
-      "ind": "%95",
-      "eski": "1.655,90 TL",
-      "asin": "B0CSJRZS97",
-      "link": "https://www.amazon.com.tr/dp/B0CSJRZS97?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Koyu Kahverengi 41",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GBZWZNM",
-      "link": "https://www.amazon.com.tr/dp/B07GBZWZNM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "Tommy Hilfiger TJM COTTON TWILL PADDED JACKET Ceket Erkek",
-      "satis": "68,00 TL",
-      "ind": "%99",
-      "eski": "5.148,68 TL",
-      "asin": "B0G2BRKHXP",
-      "link": "https://www.amazon.com.tr/dp/B0G2BRKHXP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "Tommy Hilfiger TH LOGOTAPE TOTE Kadın Tote Çanta Black OS",
-      "satis": "51,00 TL",
-      "ind": "%99",
-      "eski": "4.696,51 TL",
-      "asin": "B0GT2FFDTQ",
-      "link": "https://www.amazon.com.tr/dp/B0GT2FFDTQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "Toppin Audio E30 II LITE DAC | Black",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "6.760,90 TL",
-      "asin": "B0HHF8T6C9",
-      "link": "https://www.amazon.com.tr/dp/B0HHF8T6C9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "TRUTHEAR Zero Kırmızı Dual Dynamic Drivers In-Ear Headphone | Sahne, Stüdyo veya",
-      "satis": "90,00 TL",
-      "ind": "%12",
-      "eski": "4.532,90 TL",
-      "asin": "B0CM3GGZDZ",
-      "link": "https://www.amazon.com.tr/dp/B0CM3GGZDZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Lipton Doğu Karadeniz 500'lü Demlik Poşet Çay",
-      "satis": "98,00 TL",
-      "ind": "%13",
-      "eski": "650,98 TL",
-      "asin": "B0D5HXDGMH",
-      "link": "https://www.amazon.com.tr/dp/B0D5HXDGMH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Steelseries Arctis GameBuds Gaming Earbuds Siyah",
-      "satis": "8.599,00 TL",
-      "ind": "%14",
-      "eski": "9.999,00 TL",
-      "asin": "B0DF2GMH32",
-      "link": "https://www.amazon.com.tr/dp/B0DF2GMH32?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "HUGO Erkek Güneş Gözlüğü,HG 1348/S",
-      "satis": "3.941,00 TL",
-      "ind": "%20",
-      "eski": "4.923,00 TL",
-      "asin": "B0DVGZQF1V",
-      "link": "https://www.amazon.com.tr/dp/B0DVGZQF1V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Shure SE215 Profesyonel Ses Yalıtımlı Kulak içi Kulaklık, Şeffaf",
-      "satis": "7.599,00 TL",
-      "ind": "%21",
-      "eski": "9.595,84 TL",
-      "asin": "B004V3Q1ZA",
-      "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
     }
   ]
 }
