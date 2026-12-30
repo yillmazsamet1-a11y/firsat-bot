@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-30 20:34:33",
-  "toplam_paylasim": 2388,
-  "paylasilan_adet": 15,
+  "son_tarama": "2026-12-31 01:57:13",
+  "toplam_paylasim": 2401,
+  "paylasilan_adet": 13,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-31 01:57:13",
+      "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-30 20:34:33",
       "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,149 @@
       "zaman": "2026-12-23 20:50:02",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-23 13:57:13",
-      "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Nescafe Dolce Gusto Espresso Intenso 48 Kapsül 112 Gr x 3",
-    "satis": "90,00 TL",
-    "ind": "%10",
-    "eski": "872,90 TL",
-    "asin": "B0BYD8P2Z4",
-    "link": "https://www.amazon.com.tr/dp/B0BYD8P2Z4?tag=anlikiindirim-21",
+    "title": "Felix Multipack Somonlu ve Ton Balıklı Yetişkin Kedi Yaş Maması 4x85gr",
+    "satis": "89,90 TL",
+    "ind": "%13",
+    "eski": "90,00 TL",
+    "asin": "B08YDFBWX7",
+    "link": "https://www.amazon.com.tr/dp/B08YDFBWX7?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-30 20:34:33"
+    "zaman": "2026-12-31 01:57:13"
   },
   "son_paylasimlar": [
+    {
+      "title": "Felix Multipack Somonlu ve Ton Balıklı Yetişkin Kedi Yaş Maması 4x85gr",
+      "satis": "89,90 TL",
+      "ind": "%13",
+      "eski": "90,00 TL",
+      "asin": "B08YDFBWX7",
+      "link": "https://www.amazon.com.tr/dp/B08YDFBWX7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Sony PlayStation 5 DualSense Wireless Controller Oyun Kolu - Midnight Black USB",
+      "satis": "4.799,00 TL",
+      "ind": "%19",
+      "eski": "5.890,00 TL",
+      "asin": "B0H1QTYKKJ",
+      "link": "https://www.amazon.com.tr/dp/B0H1QTYKKJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Camper Kadın Sneaker, Çoklu - Karışık 006 Tws, 36 EU",
+      "satis": "64,00 TL",
+      "ind": "%19",
+      "eski": "3.642,64 TL",
+      "asin": "B0DVZRGZXN",
+      "link": "https://www.amazon.com.tr/dp/B0DVZRGZXN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Camper Erkek Drift Trail Ayakkabı Siyah 45 EU",
+      "satis": "55,00 TL",
+      "ind": "%22",
+      "eski": "5.574,55 TL",
+      "asin": "B0DJNVSMS9",
+      "link": "https://www.amazon.com.tr/dp/B0DJNVSMS9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Anker Soundcore Q20i Kulak Üstü Bluetooth Kulaklık, Hibrit Aktif Gürültü Engelleme",
+      "satis": "2.924,00 TL",
+      "ind": "%23",
+      "eski": "3.799,00 TL",
+      "asin": "B0CQXMXJC5",
+      "link": "https://www.amazon.com.tr/dp/B0CQXMXJC5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Camper Andratx K100231 erkek spor ayakkabısı, Mavi 023, 43 EU",
+      "satis": "96,00 TL",
+      "ind": "%39",
+      "eski": "4.114,96 TL",
+      "asin": "B0B6DDPZY1",
+      "link": "https://www.amazon.com.tr/dp/B0B6DDPZY1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Shokz OpenFit Bluetooth 5.2, Açık Kulak Tasarımı, IP54 Suya Dayanıklı, 28 Saat Pil",
+      "satis": "6.669,00 TL",
+      "ind": "%44",
+      "eski": "11.899,00 TL",
+      "asin": "B0CB76NZ7P",
+      "link": "https://www.amazon.com.tr/dp/B0CB76NZ7P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "DARDANEL 125 GR Zeytinyağlı Uskumru",
+      "satis": "185,00 TL",
+      "ind": "%49",
+      "eski": "359,90 TL",
+      "asin": "B0D8BJTGS2",
+      "link": "https://www.amazon.com.tr/dp/B0D8BJTGS2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Orret Home Isıyla Daralan Makaron Seti, 560 Parça, Farklı…",
+      "satis": "90,00 TL",
+      "ind": "%68",
+      "eski": "279,90 TL",
+      "asin": "B0DSSNMB56",
+      "link": "https://www.amazon.com.tr/dp/B0DSSNMB56?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Tommy Hilfiger Erkek ETON CC AND COIN POCKET Cüzdan Black Tek Beden",
+      "satis": "89,00 TL",
+      "ind": "%97",
+      "eski": "2.549,89 TL",
+      "asin": "B00X0W9WZY",
+      "link": "https://www.amazon.com.tr/dp/B00X0W9WZY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Under Armour Rival Woven Erkek Mavi Ceket",
+      "satis": "76,00 TL",
+      "ind": "%98",
+      "eski": "3.662,76 TL",
+      "asin": "B0H9KT7YDP",
+      "link": "https://www.amazon.com.tr/dp/B0H9KT7YDP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Tommy Jeans tjw reg s flag hoodie Kadın Sweatshirt black M",
+      "satis": "68,00 TL",
+      "ind": "%98",
+      "eski": "3.013,68 TL",
+      "asin": "B0CVRYWKVZ",
+      "link": "https://www.amazon.com.tr/dp/B0CVRYWKVZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
+    {
+      "title": "Armaf Club de Nuit Precieux 1 Extrait de Parf 55ml",
+      "satis": "50,00 TL",
+      "ind": "%99",
+      "eski": "3.731,50 TL",
+      "asin": "B0D3PT9QTW",
+      "link": "https://www.amazon.com.tr/dp/B0D3PT9QTW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 01:57:13"
+    },
     {
       "title": "Nescafe Dolce Gusto Espresso Intenso 48 Kapsül 112 Gr x 3",
       "satis": "90,00 TL",
@@ -337,136 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0C4L8GKR6?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "Baseus Cafule, 60 W 3.0 A USB-C & USB-C Hızlı Şarj & Data Aktarımı Kablosu, 1 Metre",
-      "satis": "225,00 TL",
-      "ind": "%25",
-      "eski": "300,00 TL",
-      "asin": "B0144AE0PM",
-      "link": "https://www.amazon.com.tr/dp/B0144AE0PM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "FRENCH AVENUE Vulcan Feu Parfüm, 100ml, Turkuaz | 100 ml",
-      "satis": "2.495,00 TL",
-      "ind": "%36",
-      "eski": "3.918,50 TL",
-      "asin": "B0F1DG61ND",
-      "link": "https://www.amazon.com.tr/dp/B0F1DG61ND?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "Under Armour M UA Performance Tech 6 İnç Erkek İç Giyim, Siyah, L",
-      "satis": "83,00 TL",
-      "ind": "%37",
-      "eski": "2.196,83 TL",
-      "asin": "B0CBKYMYPF",
-      "link": "https://www.amazon.com.tr/dp/B0CBKYMYPF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "FORE0 Siyah Nokta Temizleyici KIWI Paketi - Yüz için Beyaz Nokta ve Siyah Nokta",
-      "satis": "4.289,00 TL",
-      "ind": "%45",
-      "eski": "7.799,00 TL",
-      "asin": "B0CLRNK8GL",
-      "link": "https://www.amazon.com.tr/dp/B0CLRNK8GL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "American Tourister AIRCONIC-SPINNER 55/20 TSA Valiz,55 cm",
-      "satis": "64,00 TL",
-      "ind": "%47",
-      "eski": "5.761,64 TL",
-      "asin": "B0GMJJNH2N",
-      "link": "https://www.amazon.com.tr/dp/B0GMJJNH2N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "Robeve 450ML Bebek Mama Saklama Termosu Vakumlu Çift Taraflı Termos",
-      "satis": "90,00 TL",
-      "ind": "%85",
-      "eski": "599,90 TL",
-      "asin": "B0DHDB5WDJ",
-      "link": "https://www.amazon.com.tr/dp/B0DHDB5WDJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "Clementoni Science & Play İnteraktif Uygulamalı Dijital Mikroskop, 8+ | Wi-Fi",
-      "satis": "91,00 TL",
-      "ind": "%98",
-      "eski": "5.014,91 TL",
-      "asin": "B0FD4B3LCB",
-      "link": "https://www.amazon.com.tr/dp/B0FD4B3LCB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "CAMPER Erkek Chasisk100836 Spor Ayakkabı, Siyah, 44",
-      "satis": "50,00 TL",
-      "ind": "%99",
-      "eski": "4.499,50 TL",
-      "asin": "B098PBH2WB",
-      "link": "https://www.amazon.com.tr/dp/B098PBH2WB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "Siku Kepçe Oyuncak",
-      "satis": "78,00 TL",
-      "ind": "%10",
-      "eski": "317,78 TL",
-      "asin": "B0002HR202",
-      "link": "https://www.amazon.com.tr/dp/B0002HR202?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Fellas Meyve Bar, 35gr Karma Kutu, 12 Adet (4 Çeşit)",
-      "satis": "60,00 TL",
-      "ind": "%10",
-      "eski": "313,60 TL",
-      "asin": "B0CCSCN63M",
-      "link": "https://www.amazon.com.tr/dp/B0CCSCN63M?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Starbucks Dark Espresso Roast Çekirdek Kahve 200g",
-      "satis": "90,00 TL",
-      "ind": "%11",
-      "eski": "398,90 TL",
-      "asin": "B0DT72H6PM",
-      "link": "https://www.amazon.com.tr/dp/B0DT72H6PM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Samsung EP-T5020X Type C & Type C Hızlı Şarj Adaptörü İkili (50W, 25W + 25W) - Siyah",
-      "satis": "2.115,00 TL",
-      "ind": "%15",
-      "eski": "2.499,00 TL",
-      "asin": "B0CWXDBHKP",
-      "link": "https://www.amazon.com.tr/dp/B0CWXDBHKP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "TER0117 Tutku Penye Düz Boxer (6 Adet), Siyah, M",
-      "satis": "486,00 TL",
-      "ind": "%19",
-      "eski": "600,00 TL",
-      "asin": "B0CF272NVZ",
-      "link": "https://www.amazon.com.tr/dp/B0CF272NVZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
     }
   ]
 }
