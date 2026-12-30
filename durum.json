@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-30 12:56:32",
-  "toplam_paylasim": 2373,
-  "paylasilan_adet": 10,
-  "bulunan_link": 10,
+  "son_tarama": "2026-12-30 20:34:33",
+  "toplam_paylasim": 2388,
+  "paylasilan_adet": 15,
+  "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-30 20:34:33",
+      "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-30 12:56:32",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (10 aday incelendi).",
@@ -150,24 +155,169 @@
       "zaman": "2026-12-23 13:57:13",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-23 06:38:52",
-      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Camper Erkek Peu K300558-005",
-    "satis": "50,00 TL",
-    "ind": "%12",
-    "eski": "5.499,50 TL",
-    "asin": "B0GFG1VLRX",
-    "link": "https://www.amazon.com.tr/dp/B0GFG1VLRX?tag=anlikiindirim-21",
+    "title": "Nescafe Dolce Gusto Espresso Intenso 48 Kapsül 112 Gr x 3",
+    "satis": "90,00 TL",
+    "ind": "%10",
+    "eski": "872,90 TL",
+    "asin": "B0BYD8P2Z4",
+    "link": "https://www.amazon.com.tr/dp/B0BYD8P2Z4?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-30 12:56:32"
+    "zaman": "2026-12-30 20:34:33"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nescafe Dolce Gusto Espresso Intenso 48 Kapsül 112 Gr x 3",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "872,90 TL",
+      "asin": "B0BYD8P2Z4",
+      "link": "https://www.amazon.com.tr/dp/B0BYD8P2Z4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Gerber Organik Buğday ve Yulaflı Domates, Havuç ve Bebek Atıştırmalığı 35 g x 5",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "508,90 TL",
+      "asin": "B0BYDJ8G97",
+      "link": "https://www.amazon.com.tr/dp/B0BYDJ8G97?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
+      "satis": "4.499,00 TL",
+      "ind": "%15",
+      "eski": "5.299,00 TL",
+      "asin": "B0BD5L1ZJQ",
+      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Camper Erkek Ground K300330-020",
+      "satis": "67,00 TL",
+      "ind": "%16",
+      "eski": "6.254,67 TL",
+      "asin": "B0H3LYYMCL",
+      "link": "https://www.amazon.com.tr/dp/B0H3LYYMCL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Einhell Akülü Avuç Taşlama Makinesi TE-AG 18/115-2 Li-Solo 4431166 | PXC | 18 V | Ø",
+      "satis": "2.499,00 TL",
+      "ind": "%22",
+      "eski": "3.196,97 TL",
+      "asin": "B0CT3LYLKC",
+      "link": "https://www.amazon.com.tr/dp/B0CT3LYLKC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kablo - Beyaz",
+      "satis": "349,00 TL",
+      "ind": "%30",
+      "eski": "499,00 TL",
+      "asin": "B0H637NYKW",
+      "link": "https://www.amazon.com.tr/dp/B0H637NYKW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Camper Erkek Peu Path+ K101114 Basket, 41 EU",
+      "satis": "86,00 TL",
+      "ind": "%33",
+      "eski": "3.450,86 TL",
+      "asin": "B0GFG3TKBR",
+      "link": "https://www.amazon.com.tr/dp/B0GFG3TKBR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Camper Kadın Peu Serra Ayakkabı Çok Renkli 41 EU",
+      "satis": "6.117,00 TL",
+      "ind": "%49",
+      "eski": "11.999,00 TL",
+      "asin": "B0FN4NLFL5",
+      "link": "https://www.amazon.com.tr/dp/B0FN4NLFL5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "American Tourister SOUNDBOX MINI-SPINNER 47/16 Valiz,47 cm",
+      "satis": "64,00 TL",
+      "ind": "%50",
+      "eski": "5.761,64 TL",
+      "asin": "B0DFGYJCPG",
+      "link": "https://www.amazon.com.tr/dp/B0DFGYJCPG?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Kurukahveci Mehmet Efendi Colombia Filtre Kahve 250g",
+      "satis": "99,00 TL",
+      "ind": "%60",
+      "eski": "249,99 TL",
+      "asin": "B0824BQDQF",
+      "link": "https://www.amazon.com.tr/dp/B0824BQDQF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Camper C-1913 Ayakkabı Erkek Kahverengi 42",
+      "satis": "86,00 TL",
+      "ind": "%62",
+      "eski": "3.450,86 TL",
+      "asin": "B0FJY5GW5P",
+      "link": "https://www.amazon.com.tr/dp/B0FJY5GW5P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Calvin Klein trunk 3pk Erkek İç Çamaşırı black/black/black XL",
+      "satis": "63,00 TL",
+      "ind": "%96",
+      "eski": "1.697,63 TL",
+      "asin": "B0CC9N81TW",
+      "link": "https://www.amazon.com.tr/dp/B0CC9N81TW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Oyuncak Uzaktan Kumandalı Sensörlü Akıllı Robot Kedi İngili…",
+      "satis": "90,00 TL",
+      "ind": "%96",
+      "eski": "2.149,90 TL",
+      "asin": "B0HP6JDQSQ",
+      "link": "https://www.amazon.com.tr/dp/B0HP6JDQSQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Camper Runner Four Erkek Spor Ayakkabı, Kahverengi 42",
+      "satis": "74,00 TL",
+      "ind": "%98",
+      "eski": "4.223,74 TL",
+      "asin": "B074252FPH",
+      "link": "https://www.amazon.com.tr/dp/B074252FPH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
+    {
+      "title": "Camper Atom Work Erkek Ayakkabı Siyah 45",
+      "satis": "55,00 TL",
+      "ind": "%99",
+      "eski": "4.499,55 TL",
+      "asin": "B07GC1G7GK",
+      "link": "https://www.amazon.com.tr/dp/B07GC1G7GK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 20:34:33"
+    },
     {
       "title": "Camper Erkek Peu K300558-005",
       "satis": "50,00 TL",
@@ -317,156 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0CF272NVZ?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Lipton Earl Grey Dökme Bergamot Aromalı Siyah Çay Özel Seri 1000 GR",
-      "satis": "409,00 TL",
-      "ind": "%19",
-      "eski": "501,90 TL",
-      "asin": "B078GP5VN3",
-      "link": "https://www.amazon.com.tr/dp/B078GP5VN3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Kadın Askılı 15\" Laptop Çantası",
-      "satis": "99,00 TL",
-      "ind": "%29",
-      "eski": "1.499,99 TL",
-      "asin": "B0HN2PC97V",
-      "link": "https://www.amazon.com.tr/dp/B0HN2PC97V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "ONLY Kadın Tahoe Palto Gündelik, Siyah , 34 (Üretici ölçüsü: XS)",
-      "satis": "1.199,00 TL",
-      "ind": "%32",
-      "eski": "1.765,28 TL",
-      "asin": "B07CJRP512",
-      "link": "https://www.amazon.com.tr/dp/B07CJRP512?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Julius Meinl Jubilaum Öğütülmüş Filtre Kahve, 220 Gram x 8 Adet",
-      "satis": "2.299,00 TL",
-      "ind": "%34",
-      "eski": "3.507,20 TL",
-      "asin": "B00N3VWRWC",
-      "link": "https://www.amazon.com.tr/dp/B00N3VWRWC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning Uyumlu (iP) Hızlı Şarj ve Veri",
-      "satis": "379,00 TL",
-      "ind": "%37",
-      "eski": "599,00 TL",
-      "asin": "B07S9HW38X",
-      "link": "https://www.amazon.com.tr/dp/B07S9HW38X?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Telvesse 4 Adet Dijital Oda Termometresi, Mini Sıcaklık Ne…",
-      "satis": "90,00 TL",
-      "ind": "%69",
-      "eski": "289,90 TL",
-      "asin": "B0FB47S32Y",
-      "link": "https://www.amazon.com.tr/dp/B0FB47S32Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Calvin Klein SSNL GRAPHIC POUCH Erkek Çanta Black OS",
-      "satis": "83,00 TL",
-      "ind": "%95",
-      "eski": "1.703,83 TL",
-      "asin": "B0GGBBLP49",
-      "link": "https://www.amazon.com.tr/dp/B0GGBBLP49?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 05:42:14"
-    },
-    {
-      "title": "Starbucks® Holiday Blend Öğütülmüş Kahve 190 G",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "404,90 TL",
-      "asin": "B0CWH87Z2V",
-      "link": "https://www.amazon.com.tr/dp/B0CWH87Z2V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "PlayStation 5 DualSense - Icon Blue Limited Edition Oyun Kolu (Bilkom Resmi",
-      "satis": "5.999,00 TL",
-      "ind": "%11",
-      "eski": "6.739,00 TL",
-      "asin": "B0HMD7LGGX",
-      "link": "https://www.amazon.com.tr/dp/B0HMD7LGGX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "Camper Erkek Drift Trail Ayakkabı Kahverengi 41 EU",
-      "satis": "55,00 TL",
-      "ind": "%14",
-      "eski": "5.624,55 TL",
-      "asin": "B0FH7J7XKL",
-      "link": "https://www.amazon.com.tr/dp/B0FH7J7XKL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-048",
-      "satis": "50,00 TL",
-      "ind": "%18",
-      "eski": "7.749,50 TL",
-      "asin": "B0GFFZP4F5",
-      "link": "https://www.amazon.com.tr/dp/B0GFFZP4F5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "Kahve Dünyası Vanilya Aromalı Kapsül Kahve 10'lu Kutu",
-      "satis": "90,00 TL",
-      "ind": "%19",
-      "eski": "174,90 TL",
-      "asin": "B0CW1SJH9V",
-      "link": "https://www.amazon.com.tr/dp/B0CW1SJH9V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "Karrimor Kestrel Low Weathertite Erkek Siyah Outdoor Ayakkabı, 42 Beden",
-      "satis": "92,00 TL",
-      "ind": "%20",
-      "eski": "4.159,92 TL",
-      "asin": "B0D32145M6",
-      "link": "https://www.amazon.com.tr/dp/B0D32145M6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "FOREO Smooth & Resurface KIWI derma Mikrodermabrazyon Makinesi - Yüz için Siyah",
-      "satis": "5.279,00 TL",
-      "ind": "%45",
-      "eski": "9.599,00 TL",
-      "asin": "B0D7HSNB9K",
-      "link": "https://www.amazon.com.tr/dp/B0D7HSNB9K?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
-    },
-    {
-      "title": "OBEV 10 Metre 100 Ledli Fişli Led Işık Günışığı Dekor Lambası Yılbaşı Ağacı",
-      "satis": "91,00 TL",
-      "ind": "%51",
-      "eski": "184,91 TL",
-      "asin": "B09MXBHQHL",
-      "link": "https://www.amazon.com.tr/dp/B09MXBHQHL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 01:08:54"
     }
   ]
 }
