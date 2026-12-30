@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-30 01:08:54",
-  "toplam_paylasim": 2351,
+  "son_tarama": "2026-12-30 05:42:14",
+  "toplam_paylasim": 2363,
   "paylasilan_adet": 12,
-  "bulunan_link": 12,
+  "bulunan_link": 14,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-30 05:42:14",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (14 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-30 01:08:54",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-23 02:35:10",
       "mesaj": "7 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-22 21:40:34",
-      "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Starbucks® Holiday Blend Öğütülmüş Kahve 190 G",
-    "satis": "90,00 TL",
+    "title": "Siku Kepçe Oyuncak",
+    "satis": "78,00 TL",
     "ind": "%10",
-    "eski": "404,90 TL",
-    "asin": "B0CWH87Z2V",
-    "link": "https://www.amazon.com.tr/dp/B0CWH87Z2V?tag=anlikiindirim-21",
+    "eski": "317,78 TL",
+    "asin": "B0002HR202",
+    "link": "https://www.amazon.com.tr/dp/B0002HR202?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-30 01:08:54"
+    "zaman": "2026-12-30 05:42:14"
   },
   "son_paylasimlar": [
+    {
+      "title": "Siku Kepçe Oyuncak",
+      "satis": "78,00 TL",
+      "ind": "%10",
+      "eski": "317,78 TL",
+      "asin": "B0002HR202",
+      "link": "https://www.amazon.com.tr/dp/B0002HR202?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "Fellas Meyve Bar, 35gr Karma Kutu, 12 Adet (4 Çeşit)",
+      "satis": "60,00 TL",
+      "ind": "%10",
+      "eski": "313,60 TL",
+      "asin": "B0CCSCN63M",
+      "link": "https://www.amazon.com.tr/dp/B0CCSCN63M?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "Starbucks Dark Espresso Roast Çekirdek Kahve 200g",
+      "satis": "90,00 TL",
+      "ind": "%11",
+      "eski": "398,90 TL",
+      "asin": "B0DT72H6PM",
+      "link": "https://www.amazon.com.tr/dp/B0DT72H6PM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "Samsung EP-T5020X Type C & Type C Hızlı Şarj Adaptörü İkili (50W, 25W + 25W) - Siyah",
+      "satis": "2.115,00 TL",
+      "ind": "%15",
+      "eski": "2.499,00 TL",
+      "asin": "B0CWXDBHKP",
+      "link": "https://www.amazon.com.tr/dp/B0CWXDBHKP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "TER0117 Tutku Penye Düz Boxer (6 Adet), Siyah, M",
+      "satis": "486,00 TL",
+      "ind": "%19",
+      "eski": "600,00 TL",
+      "asin": "B0CF272NVZ",
+      "link": "https://www.amazon.com.tr/dp/B0CF272NVZ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "Lipton Earl Grey Dökme Bergamot Aromalı Siyah Çay Özel Seri 1000 GR",
+      "satis": "409,00 TL",
+      "ind": "%19",
+      "eski": "501,90 TL",
+      "asin": "B078GP5VN3",
+      "link": "https://www.amazon.com.tr/dp/B078GP5VN3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "Kadın Askılı 15\" Laptop Çantası",
+      "satis": "99,00 TL",
+      "ind": "%29",
+      "eski": "1.499,99 TL",
+      "asin": "B0HN2PC97V",
+      "link": "https://www.amazon.com.tr/dp/B0HN2PC97V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "ONLY Kadın Tahoe Palto Gündelik, Siyah , 34 (Üretici ölçüsü: XS)",
+      "satis": "1.199,00 TL",
+      "ind": "%32",
+      "eski": "1.765,28 TL",
+      "asin": "B07CJRP512",
+      "link": "https://www.amazon.com.tr/dp/B07CJRP512?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "Julius Meinl Jubilaum Öğütülmüş Filtre Kahve, 220 Gram x 8 Adet",
+      "satis": "2.299,00 TL",
+      "ind": "%34",
+      "eski": "3.507,20 TL",
+      "asin": "B00N3VWRWC",
+      "link": "https://www.amazon.com.tr/dp/B00N3VWRWC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning Uyumlu (iP) Hızlı Şarj ve Veri",
+      "satis": "379,00 TL",
+      "ind": "%37",
+      "eski": "599,00 TL",
+      "asin": "B07S9HW38X",
+      "link": "https://www.amazon.com.tr/dp/B07S9HW38X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "Telvesse 4 Adet Dijital Oda Termometresi, Mini Sıcaklık Ne…",
+      "satis": "90,00 TL",
+      "ind": "%69",
+      "eski": "289,90 TL",
+      "asin": "B0FB47S32Y",
+      "link": "https://www.amazon.com.tr/dp/B0FB47S32Y?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
+    {
+      "title": "Calvin Klein SSNL GRAPHIC POUCH Erkek Çanta Black OS",
+      "satis": "83,00 TL",
+      "ind": "%95",
+      "eski": "1.703,83 TL",
+      "asin": "B0GGBBLP49",
+      "link": "https://www.amazon.com.tr/dp/B0GGBBLP49?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-30 05:42:14"
+    },
     {
       "title": "Starbucks® Holiday Blend Öğütülmüş Kahve 190 G",
       "satis": "90,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B004V3Q1ZA?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Lipton Earl Grey 250'li Demlik Poşet Çay",
-      "satis": "60,00 TL",
-      "ind": "%23",
-      "eski": "437,60 TL",
-      "asin": "B0D5HXV93N",
-      "link": "https://www.amazon.com.tr/dp/B0D5HXV93N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Desire Deluxe 94 Parça Manyetik Yapı Blok Seti | STEM & Montessori Eğitim Seti",
-      "satis": "1.499,00 TL",
-      "ind": "%25",
-      "eski": "1.999,00 TL",
-      "asin": "B07B4GG659",
-      "link": "https://www.amazon.com.tr/dp/B07B4GG659?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Camper Erkek Peu K300285-049",
-      "satis": "50,00 TL",
-      "ind": "%27",
-      "eski": "7.749,50 TL",
-      "asin": "B0GFG4MMXV",
-      "link": "https://www.amazon.com.tr/dp/B0GFG4MMXV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "ZWILLING Spices Baharat Değirmeni Seti",
-      "satis": "2.844,00 TL",
-      "ind": "%29",
-      "eski": "3.999,99 TL",
-      "asin": "B0DK2ZYKTB",
-      "link": "https://www.amazon.com.tr/dp/B0DK2ZYKTB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Camper Erkek Pelotas K101070-001",
-      "satis": "55,00 TL",
-      "ind": "%43",
-      "eski": "4.499,55 TL",
-      "asin": "B0FH7GZ9JS",
-      "link": "https://www.amazon.com.tr/dp/B0FH7GZ9JS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Tommy Jeans TJM ESSENTIAL PADDED JACKET EXT Ceket Erkek",
-      "satis": "85,00 TL",
-      "ind": "%98",
-      "eski": "4.394,85 TL",
-      "asin": "B0DK29D3X3",
-      "link": "https://www.amazon.com.tr/dp/B0DK29D3X3?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Calvin Klein CLASSIC CUPSOLE LACEUP LTH Erkek Spor Ayakkabı Bright White/Black 45",
-      "satis": "69,00 TL",
-      "ind": "%98",
-      "eski": "3.132,69 TL",
-      "asin": "B0DT1KFLGQ",
-      "link": "https://www.amazon.com.tr/dp/B0DT1KFLGQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "CAMPER Runner K21 Erkek Spor Ayakkabı, Beyaz-003, 43 EU",
-      "satis": "52,00 TL",
-      "ind": "%99",
-      "eski": "5.223,52 TL",
-      "asin": "B09ZVJXC8H",
-      "link": "https://www.amazon.com.tr/dp/B09ZVJXC8H?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 18:59:29"
-    },
-    {
-      "title": "Nutraxin Collagen 30 Tablet 3 Al 2 Ode",
-      "satis": "773,00 TL",
-      "ind": "%10",
-      "eski": "859,91 TL",
-      "asin": "B0BX467FGQ",
-      "link": "https://www.amazon.com.tr/dp/B0BX467FGQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 10:43:04"
-    },
-    {
-      "title": "BABY born, Zapf Creation Oyuncak 3 Tekerlekli Bisiklet, 834299, Renkli",
-      "satis": "1.439,00 TL",
-      "ind": "%10",
-      "eski": "1.600,00 TL",
-      "asin": "B0BLWDWKXJ",
-      "link": "https://www.amazon.com.tr/dp/B0BLWDWKXJ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 10:43:04"
-    },
-    {
-      "title": "Murad Essential C Cleanser C Vitaminli Yüz Temizleme Jeli (148 ml)",
-      "satis": "2.441,00 TL",
-      "ind": "%11",
-      "eski": "2.737,00 TL",
-      "asin": "B000R8WELS",
-      "link": "https://www.amazon.com.tr/dp/B000R8WELS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 10:43:04"
-    },
-    {
-      "title": "Julius Meinl Premium Collection Espresso Arabica Çekirdek 500 g",
-      "satis": "699,00 TL",
-      "ind": "%21",
-      "eski": "879,95 TL",
-      "asin": "B08HL9HQ9J",
-      "link": "https://www.amazon.com.tr/dp/B08HL9HQ9J?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-29 10:43:04"
     }
   ]
 }
