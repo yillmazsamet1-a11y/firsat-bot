@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-31 01:57:13",
-  "toplam_paylasim": 2401,
-  "paylasilan_adet": 13,
-  "bulunan_link": 15,
+  "son_tarama": "2026-12-31 06:35:14",
+  "toplam_paylasim": 2412,
+  "paylasilan_adet": 11,
+  "bulunan_link": 12,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-31 06:35:14",
+      "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-31 01:57:13",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,129 @@
       "zaman": "2026-12-24 01:25:54",
       "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-23 20:50:02",
-      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Felix Multipack Somonlu ve Ton Balıklı Yetişkin Kedi Yaş Maması 4x85gr",
-    "satis": "89,90 TL",
-    "ind": "%13",
-    "eski": "90,00 TL",
-    "asin": "B08YDFBWX7",
-    "link": "https://www.amazon.com.tr/dp/B08YDFBWX7?tag=anlikiindirim-21",
+    "title": "Maybelline New York Super Stay Teddy Tint Uzun Süre Kalıcı Likit Mat Tint 10 Current",
+    "satis": "515,00 TL",
+    "ind": "%10",
+    "eski": "572,10 TL",
+    "asin": "B0DHCSZFDM",
+    "link": "https://www.amazon.com.tr/dp/B0DHCSZFDM?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-31 01:57:13"
+    "zaman": "2026-12-31 06:35:14"
   },
   "son_paylasimlar": [
+    {
+      "title": "Maybelline New York Super Stay Teddy Tint Uzun Süre Kalıcı Likit Mat Tint 10 Current",
+      "satis": "515,00 TL",
+      "ind": "%10",
+      "eski": "572,10 TL",
+      "asin": "B0DHCSZFDM",
+      "link": "https://www.amazon.com.tr/dp/B0DHCSZFDM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "Starbucks Dark Caffè Verona Öğütülmüş Kahve 200 g",
+      "satis": "90,00 TL",
+      "ind": "%11",
+      "eski": "398,90 TL",
+      "asin": "B0CRHVHRXW",
+      "link": "https://www.amazon.com.tr/dp/B0CRHVHRXW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "SONNORS 3-Çift Erkek Termal Çorap, Nefes Alabilir Bambu Yumuşaklığı Outdoor Kamp Kar",
+      "satis": "399,00 TL",
+      "ind": "%11",
+      "eski": "449,00 TL",
+      "asin": "B0CRJ1K44P",
+      "link": "https://www.amazon.com.tr/dp/B0CRJ1K44P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "USB - Wind-Up Bus",
+      "satis": "66,00 TL",
+      "ind": "%20",
+      "eski": "858,66 TL",
+      "asin": "1409565297",
+      "link": "https://www.amazon.com.tr/dp/1409565297?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "Busstier 10000 Lümen Mıknatıslı Mini El Feneri 15W Güçlü LED Şarjlı Yedek Pilli",
+      "satis": "90,00 TL",
+      "ind": "%83",
+      "eski": "538,90 TL",
+      "asin": "B0GYQ3JG49",
+      "link": "https://www.amazon.com.tr/dp/B0GYQ3JG49?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "Tutku Erkek Termal İçlik Takım, Pamuklu, Siyah, XL Beden",
+      "satis": "94,00 TL",
+      "ind": "%84",
+      "eski": "598,94 TL",
+      "asin": "B0GBXBTPRL",
+      "link": "https://www.amazon.com.tr/dp/B0GBXBTPRL?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "AEE® 4’lü Segman Pensesi Seti – İç Dış Düz ve Açılı Sekman Pensesi, 7” Profesyonel",
+      "satis": "99,00 TL",
+      "ind": "%88",
+      "eski": "799,99 TL",
+      "asin": "B0GHSMP1Q5",
+      "link": "https://www.amazon.com.tr/dp/B0GHSMP1Q5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "Coverzone iPad 11.Nesil /10.Nesil 10.9 inç ile uyumlu Kalem Koyma Bölmeli Ultra",
+      "satis": "75,00 TL",
+      "ind": "%88",
+      "eski": "611,75 TL",
+      "asin": "B0HCJ2KGGF",
+      "link": "https://www.amazon.com.tr/dp/B0HCJ2KGGF?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "Coverzone 1.8 Metre Thunderbolt 5 USB-C Data Kablosu, 120Gbps Veri Aktarımı, PD 3.1",
+      "satis": "90,00 TL",
+      "ind": "%91",
+      "eski": "948,90 TL",
+      "asin": "B0HF4XCQDQ",
+      "link": "https://www.amazon.com.tr/dp/B0HF4XCQDQ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "Telesin Aksiyon Kamera Göğüs Askısı (CHESTY) - GoPro - Insta360 - DJI Osmo Action",
+      "satis": "90,00 TL",
+      "ind": "%91",
+      "eski": "1.043,90 TL",
+      "asin": "B0CT3RBJYY",
+      "link": "https://www.amazon.com.tr/dp/B0CT3RBJYY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
+    {
+      "title": "Oyuncak Uzaktan Kumandalı El Sensörlü Akıllı WALL-E Robot D…",
+      "satis": "90,00 TL",
+      "ind": "%91",
+      "eski": "989,90 TL",
+      "asin": "B0FJ8XT3CW",
+      "link": "https://www.amazon.com.tr/dp/B0FJ8XT3CW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 06:35:14"
+    },
     {
       "title": "Felix Multipack Somonlu ve Ton Balıklı Yetişkin Kedi Yaş Maması 4x85gr",
       "satis": "89,90 TL",
@@ -357,116 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0H637NYKW?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Camper Erkek Peu Path+ K101114 Basket, 41 EU",
-      "satis": "86,00 TL",
-      "ind": "%33",
-      "eski": "3.450,86 TL",
-      "asin": "B0GFG3TKBR",
-      "link": "https://www.amazon.com.tr/dp/B0GFG3TKBR?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Camper Kadın Peu Serra Ayakkabı Çok Renkli 41 EU",
-      "satis": "6.117,00 TL",
-      "ind": "%49",
-      "eski": "11.999,00 TL",
-      "asin": "B0FN4NLFL5",
-      "link": "https://www.amazon.com.tr/dp/B0FN4NLFL5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "American Tourister SOUNDBOX MINI-SPINNER 47/16 Valiz,47 cm",
-      "satis": "64,00 TL",
-      "ind": "%50",
-      "eski": "5.761,64 TL",
-      "asin": "B0DFGYJCPG",
-      "link": "https://www.amazon.com.tr/dp/B0DFGYJCPG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Kurukahveci Mehmet Efendi Colombia Filtre Kahve 250g",
-      "satis": "99,00 TL",
-      "ind": "%60",
-      "eski": "249,99 TL",
-      "asin": "B0824BQDQF",
-      "link": "https://www.amazon.com.tr/dp/B0824BQDQF?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Camper C-1913 Ayakkabı Erkek Kahverengi 42",
-      "satis": "86,00 TL",
-      "ind": "%62",
-      "eski": "3.450,86 TL",
-      "asin": "B0FJY5GW5P",
-      "link": "https://www.amazon.com.tr/dp/B0FJY5GW5P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Calvin Klein trunk 3pk Erkek İç Çamaşırı black/black/black XL",
-      "satis": "63,00 TL",
-      "ind": "%96",
-      "eski": "1.697,63 TL",
-      "asin": "B0CC9N81TW",
-      "link": "https://www.amazon.com.tr/dp/B0CC9N81TW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Oyuncak Uzaktan Kumandalı Sensörlü Akıllı Robot Kedi İngili…",
-      "satis": "90,00 TL",
-      "ind": "%96",
-      "eski": "2.149,90 TL",
-      "asin": "B0HP6JDQSQ",
-      "link": "https://www.amazon.com.tr/dp/B0HP6JDQSQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Camper Runner Four Erkek Spor Ayakkabı, Kahverengi 42",
-      "satis": "74,00 TL",
-      "ind": "%98",
-      "eski": "4.223,74 TL",
-      "asin": "B074252FPH",
-      "link": "https://www.amazon.com.tr/dp/B074252FPH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 45",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GC1G7GK",
-      "link": "https://www.amazon.com.tr/dp/B07GC1G7GK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Camper Erkek Peu K300558-005",
-      "satis": "50,00 TL",
-      "ind": "%12",
-      "eski": "5.499,50 TL",
-      "asin": "B0GFG1VLRX",
-      "link": "https://www.amazon.com.tr/dp/B0GFG1VLRX?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
-    },
-    {
-      "title": "Metapen A8 iPad Kalemi 2018–2026, Eğim Hassasiyeti, Avuç İçi Reddi, iPad",
-      "satis": "899,00 TL",
-      "ind": "%18",
-      "eski": "1.099,00 TL",
-      "asin": "B0C4L8GKR6",
-      "link": "https://www.amazon.com.tr/dp/B0C4L8GKR6?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 12:56:32"
     }
   ]
 }
