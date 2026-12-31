@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-31 06:35:14",
-  "toplam_paylasim": 2412,
-  "paylasilan_adet": 11,
-  "bulunan_link": 12,
+  "son_tarama": "2026-12-31 14:34:30",
+  "toplam_paylasim": 2421,
+  "paylasilan_adet": 9,
+  "bulunan_link": 9,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2026-12-31 14:34:30",
+      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (9 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-31 06:35:14",
       "mesaj": "11 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -150,24 +155,109 @@
       "zaman": "2026-12-24 05:52:52",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-24 01:25:54",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Maybelline New York Super Stay Teddy Tint Uzun Süre Kalıcı Likit Mat Tint 10 Current",
-    "satis": "515,00 TL",
+    "title": "Nescafé Nescafe Classic Çözünebilir Kahve Ekopaket, 200 g",
+    "satis": "90,00 TL",
     "ind": "%10",
-    "eski": "572,10 TL",
-    "asin": "B0DHCSZFDM",
-    "link": "https://www.amazon.com.tr/dp/B0DHCSZFDM?tag=anlikiindirim-21",
+    "eski": "269,90 TL",
+    "asin": "B087QXF255",
+    "link": "https://www.amazon.com.tr/dp/B087QXF255?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-31 06:35:14"
+    "zaman": "2026-12-31 14:34:30"
   },
   "son_paylasimlar": [
+    {
+      "title": "Nescafé Nescafe Classic Çözünebilir Kahve Ekopaket, 200 g",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "269,90 TL",
+      "asin": "B087QXF255",
+      "link": "https://www.amazon.com.tr/dp/B087QXF255?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 14:34:30"
+    },
+    {
+      "title": "Gerber Organik Pirinçli, Buğdaylı, Muzlu ve Ahududulu Bebek Atıştırmalığı 35 g",
+      "satis": "90,00 TL",
+      "ind": "%10",
+      "eski": "101,90 TL",
+      "asin": "B09DL17KZN",
+      "link": "https://www.amazon.com.tr/dp/B09DL17KZN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 14:34:30"
+    },
+    {
+      "title": "Starbucks Medium Pike Place Çekirdek Kahve 200g",
+      "satis": "90,00 TL",
+      "ind": "%11",
+      "eski": "398,90 TL",
+      "asin": "B0DT71DZHS",
+      "link": "https://www.amazon.com.tr/dp/B0DT71DZHS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 14:34:30"
+    },
+    {
+      "title": "Adidas Adizero Evo Sl J Genç Koşu Ayakkabısı KI8482 Beyaz",
+      "satis": "5.297,00 TL",
+      "ind": "%12",
+      "eski": "6.030,26 TL",
+      "asin": "B0FHK7XNDD",
+      "link": "https://www.amazon.com.tr/dp/B0FHK7XNDD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 14:34:30"
+    },
+    {
+      "title": "Mark Ryden Expandos Laptop Sırt Çantası Genişletilebilir İç Hacim Şarj Kiti",
+      "satis": "3.485,00 TL",
+      "ind": "%15",
+      "eski": "4.100,00 TL",
+      "asin": "B0HCBKT18N",
+      "link": "https://www.amazon.com.tr/dp/B0HCBKT18N?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 14:34:30"
+    },
+    {
+      "title": "Clementoni Coding Lab - Super Doc - Eğitici Konuşan Robot Oyuncak",
+      "satis": "91,00 TL",
+      "ind": "%15",
+      "eski": "3.994,91 TL",
+      "asin": "B08DS5P5J4",
+      "link": "https://www.amazon.com.tr/dp/B08DS5P5J4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 14:34:30"
+    },
+    {
+      "title": "Camper Erkek Ada K100864-055",
+      "satis": "73,00 TL",
+      "ind": "%16",
+      "eski": "4.195,73 TL",
+      "asin": "B0GFGB22M1",
+      "link": "https://www.amazon.com.tr/dp/B0GFGB22M1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 14:34:30"
+    },
+    {
+      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
+      "satis": "90,00 TL",
+      "ind": "%32",
+      "eski": "399,90 TL",
+      "asin": "B0DFHKSLLP",
+      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 14:34:30"
+    },
+    {
+      "title": "Tommy Jeans TJW Reg S Flag Crew Sweatshirt Kadın",
+      "satis": "79,00 TL",
+      "ind": "%97",
+      "eski": "2.516,79 TL",
+      "asin": "B0CVS22SV2",
+      "link": "https://www.amazon.com.tr/dp/B0CVS22SV2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2026-12-31 14:34:30"
+    },
     {
       "title": "Maybelline New York Super Stay Teddy Tint Uzun Süre Kalıcı Likit Mat Tint 10 Current",
       "satis": "515,00 TL",
@@ -377,96 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B00X0W9WZY?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-31 01:57:13"
-    },
-    {
-      "title": "Under Armour Rival Woven Erkek Mavi Ceket",
-      "satis": "76,00 TL",
-      "ind": "%98",
-      "eski": "3.662,76 TL",
-      "asin": "B0H9KT7YDP",
-      "link": "https://www.amazon.com.tr/dp/B0H9KT7YDP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 01:57:13"
-    },
-    {
-      "title": "Tommy Jeans tjw reg s flag hoodie Kadın Sweatshirt black M",
-      "satis": "68,00 TL",
-      "ind": "%98",
-      "eski": "3.013,68 TL",
-      "asin": "B0CVRYWKVZ",
-      "link": "https://www.amazon.com.tr/dp/B0CVRYWKVZ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 01:57:13"
-    },
-    {
-      "title": "Armaf Club de Nuit Precieux 1 Extrait de Parf 55ml",
-      "satis": "50,00 TL",
-      "ind": "%99",
-      "eski": "3.731,50 TL",
-      "asin": "B0D3PT9QTW",
-      "link": "https://www.amazon.com.tr/dp/B0D3PT9QTW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 01:57:13"
-    },
-    {
-      "title": "Nescafe Dolce Gusto Espresso Intenso 48 Kapsül 112 Gr x 3",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "872,90 TL",
-      "asin": "B0BYD8P2Z4",
-      "link": "https://www.amazon.com.tr/dp/B0BYD8P2Z4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Gerber Organik Buğday ve Yulaflı Domates, Havuç ve Bebek Atıştırmalığı 35 g x 5",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "508,90 TL",
-      "asin": "B0BYDJ8G97",
-      "link": "https://www.amazon.com.tr/dp/B0BYDJ8G97?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Faresi (19 Programlanabilir",
-      "satis": "4.499,00 TL",
-      "ind": "%15",
-      "eski": "5.299,00 TL",
-      "asin": "B0BD5L1ZJQ",
-      "link": "https://www.amazon.com.tr/dp/B0BD5L1ZJQ?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Camper Erkek Ground K300330-020",
-      "satis": "67,00 TL",
-      "ind": "%16",
-      "eski": "6.254,67 TL",
-      "asin": "B0H3LYYMCL",
-      "link": "https://www.amazon.com.tr/dp/B0H3LYYMCL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Einhell Akülü Avuç Taşlama Makinesi TE-AG 18/115-2 Li-Solo 4431166 | PXC | 18 V | Ø",
-      "satis": "2.499,00 TL",
-      "ind": "%22",
-      "eski": "3.196,97 TL",
-      "asin": "B0CT3LYLKC",
-      "link": "https://www.amazon.com.tr/dp/B0CT3LYLKC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
-    },
-    {
-      "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kablo - Beyaz",
-      "satis": "349,00 TL",
-      "ind": "%30",
-      "eski": "499,00 TL",
-      "asin": "B0H637NYKW",
-      "link": "https://www.amazon.com.tr/dp/B0H637NYKW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-30 20:34:33"
     }
   ]
 }
