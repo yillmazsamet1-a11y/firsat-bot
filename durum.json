@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2027-01-01 03:19:33",
-  "toplam_paylasim": 2450,
+  "son_tarama": "2027-01-01 10:21:34",
+  "toplam_paylasim": 2465,
   "paylasilan_adet": 15,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2027-01-01 10:21:34",
+      "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2027-01-01 03:19:33",
       "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,169 @@
       "zaman": "2026-12-25 00:56:14",
       "mesaj": "8 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-24 19:57:28",
-      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Dagi Erkek Basic Micro Modal 3'lü Boxer Siyah XL",
-    "satis": "99,00 TL",
-    "ind": "%10",
-    "eski": "1.034,99 TL",
-    "asin": "B0C46NQC23",
-    "link": "https://www.amazon.com.tr/dp/B0C46NQC23?tag=anlikiindirim-21",
+    "title": "Wefood Çilekli & Hibiskuslu Karnıyarık Otu Tozu 90 g | Psyllium Husk | Psyllium Husk",
+    "satis": "250,00 TL",
+    "ind": "%15",
+    "eski": "293,25 TL",
+    "asin": "B0HPGJCMXY",
+    "link": "https://www.amazon.com.tr/dp/B0HPGJCMXY?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2027-01-01 03:19:33"
+    "zaman": "2027-01-01 10:21:34"
   },
   "son_paylasimlar": [
+    {
+      "title": "Wefood Çilekli & Hibiskuslu Karnıyarık Otu Tozu 90 g | Psyllium Husk | Psyllium Husk",
+      "satis": "250,00 TL",
+      "ind": "%15",
+      "eski": "293,25 TL",
+      "asin": "B0HPGJCMXY",
+      "link": "https://www.amazon.com.tr/dp/B0HPGJCMXY?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Ravla Yeşim Gua Sha Yüz Masaj Taşı",
+      "satis": "60,00 TL",
+      "ind": "%22",
+      "eski": "432,60 TL",
+      "asin": "B0FJ2S3LC8",
+      "link": "https://www.amazon.com.tr/dp/B0FJ2S3LC8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Voultage Type-C to USB-A Dönüştürücü - USB 3.0 OTG Adaptör, 5 Gbps Yüksek Hızlı Veri",
+      "satis": "98,00 TL",
+      "ind": "%34",
+      "eski": "149,00 TL",
+      "asin": "B0HCYVX2W8",
+      "link": "https://www.amazon.com.tr/dp/B0HCYVX2W8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Busstier Köpek Kaka Poşeti Seti, Dayanıklı Atık Torbaları, Çevre Dostu Pet Tuvalet",
+      "satis": "90,00 TL",
+      "ind": "%50",
+      "eski": "178,90 TL",
+      "asin": "B0D4K9HBZ2",
+      "link": "https://www.amazon.com.tr/dp/B0D4K9HBZ2?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Telvesse Sıcak Silikon Tabancası 20W, Okul Projesi ve El İşi, 10 Çu…",
+      "satis": "90,00 TL",
+      "ind": "%52",
+      "eski": "186,90 TL",
+      "asin": "B0HN77MX73",
+      "link": "https://www.amazon.com.tr/dp/B0HN77MX73?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Tchibo Cafissimo Kahve Kapsülü, Aromalı Espresso Pumpkin Spi…",
+      "satis": "90,00 TL",
+      "ind": "%63",
+      "eski": "244,90 TL",
+      "asin": "B0HL9D73RK",
+      "link": "https://www.amazon.com.tr/dp/B0HL9D73RK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Orret Home Uzun Saplı Paslanmaz Metal Süzgeç – Makarna, Sebze ve Meyve Yıkama Süzek",
+      "satis": "90,00 TL",
+      "ind": "%65",
+      "eski": "258,90 TL",
+      "asin": "B0GCR4THRC",
+      "link": "https://www.amazon.com.tr/dp/B0GCR4THRC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Orret Home Duşa Kabin Teker Seti,4 Adet Krom Banyo Tekerleği,Tüm Duşa Kabinlere",
+      "satis": "90,00 TL",
+      "ind": "%65",
+      "eski": "258,90 TL",
+      "asin": "B0CX5KJF7Q",
+      "link": "https://www.amazon.com.tr/dp/B0CX5KJF7Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Orret Home Yün Çamaşır Kurutma Makinesi Topu, 3 Adet…",
+      "satis": "90,00 TL",
+      "ind": "%65",
+      "eski": "256,90 TL",
+      "asin": "B0G1H9XG72",
+      "link": "https://www.amazon.com.tr/dp/B0G1H9XG72?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Busstier Krom 3 Fonksiyonlu Mutfak Lavabo Başlığı, 720 Derece Döner, Su Tasarruflu",
+      "satis": "90,00 TL",
+      "ind": "%67",
+      "eski": "268,90 TL",
+      "asin": "B0DSVCCZ12",
+      "link": "https://www.amazon.com.tr/dp/B0DSVCCZ12?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Deconox Döküm Ayarlanabilir Peynir Kesici, Metal Tel ve Rulolu Peynir Dilimleme",
+      "satis": "60,00 TL",
+      "ind": "%77",
+      "eski": "263,60 TL",
+      "asin": "B0HMRJ4W12",
+      "link": "https://www.amazon.com.tr/dp/B0HMRJ4W12?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Busstier 6 Fonksiyonlu Filtreli Duş Başlığı Seti, Yüksek Basınçlı ve Su Tasarruflu",
+      "satis": "90,00 TL",
+      "ind": "%77",
+      "eski": "385,90 TL",
+      "asin": "B0H5CV75YB",
+      "link": "https://www.amazon.com.tr/dp/B0H5CV75YB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Orret Home 6 Bölmeli Büyütülebilir Kaşıklık – Çekmece İçi Çatal Kaşık Bıçak",
+      "satis": "90,00 TL",
+      "ind": "%77",
+      "eski": "388,90 TL",
+      "asin": "B0FJ736L8Q",
+      "link": "https://www.amazon.com.tr/dp/B0FJ736L8Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "AEE® 6V/12V/24V Dijital LED Otomotiv Devre Test Cihazı – Voltaj, Süreklilik ve",
+      "satis": "99,00 TL",
+      "ind": "%78",
+      "eski": "449,99 TL",
+      "asin": "B0HF6CG8LW",
+      "link": "https://www.amazon.com.tr/dp/B0HF6CG8LW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
+    {
+      "title": "Coverzone Type-c 3in1 Hdmi 4K Usb 3.0 Görüntü Veri Aktarımı Sağlar Usb Adaptör",
+      "satis": "53,00 TL",
+      "ind": "%81",
+      "eski": "274,53 TL",
+      "asin": "B0C1GYJLVP",
+      "link": "https://www.amazon.com.tr/dp/B0C1GYJLVP?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 10:21:34"
+    },
     {
       "title": "Dagi Erkek Basic Micro Modal 3'lü Boxer Siyah XL",
       "satis": "99,00 TL",
@@ -317,156 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0DKCJXNDB?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2027-01-01 03:19:33"
-    },
-    {
-      "title": "Joop! Homme Edt 200 ml Erkek Parfüm",
-      "satis": "53,00 TL",
-      "ind": "%11",
-      "eski": "1.867,53 TL",
-      "asin": "B005MQNX2Y",
-      "link": "https://www.amazon.com.tr/dp/B005MQNX2Y?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "MERRELL Speed Strike 2 Trek Erkek Outdoor Ayakkabı, Pigeon/Aqua, 41",
-      "satis": "4.060,00 TL",
-      "ind": "%11",
-      "eski": "4.549,99 TL",
-      "asin": "B0FCYJ4XJ5",
-      "link": "https://www.amazon.com.tr/dp/B0FCYJ4XJ5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "Zwilling Thermo Yemek Kavanozu, Paslanmaz Çelik, Siyah, 700 ml | Çift duvar",
-      "satis": "50,00 TL",
-      "ind": "%12",
-      "eski": "1.777,50 TL",
-      "asin": "B08GMDJXK7",
-      "link": "https://www.amazon.com.tr/dp/B08GMDJXK7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "Sony PlayStation 5 DualSense Wireless Controller Oyun Kolu - DS Cosmic Red v2",
-      "satis": "4.999,00 TL",
-      "ind": "%15",
-      "eski": "5.890,00 TL",
-      "asin": "B0GGB32S1G",
-      "link": "https://www.amazon.com.tr/dp/B0GGB32S1G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "BY COMEOR erkek pamuklu eşofman, jogger antrenman pantolonu (gri, 3XL)",
-      "satis": "329,00 TL",
-      "ind": "%15",
-      "eski": "389,00 TL",
-      "asin": "B096N276ZL",
-      "link": "https://www.amazon.com.tr/dp/B096N276ZL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "Camper Kadın Drift K201885-006",
-      "satis": "71,00 TL",
-      "ind": "%16",
-      "eski": "4.175,71 TL",
-      "asin": "B0GFG1NJ95",
-      "link": "https://www.amazon.com.tr/dp/B0GFG1NJ95?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "PUMA X-RAY 4 LT Unisex Yetişkin Koşu Ayakkabısı Gray-Clyde Royal-Black 44",
-      "satis": "90,00 TL",
-      "ind": "%17",
-      "eski": "3.479,90 TL",
-      "asin": "B0H1JN5QPW",
-      "link": "https://www.amazon.com.tr/dp/B0H1JN5QPW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "Camper Erkek Drift K101098-006",
-      "satis": "67,00 TL",
-      "ind": "%23",
-      "eski": "3.747,67 TL",
-      "asin": "B0FFBC6N8V",
-      "link": "https://www.amazon.com.tr/dp/B0FFBC6N8V?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "FRENCH AVENUE Vulcan Feu Parfüm, 100ml, Turkuaz | 100 ml",
-      "satis": "2.495,00 TL",
-      "ind": "%36",
-      "eski": "3.918,50 TL",
-      "asin": "B0F1DG61ND",
-      "link": "https://www.amazon.com.tr/dp/B0F1DG61ND?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "Kurukahveci Mehmet Efendi Brazil Filtre Kahve 250g",
-      "satis": "50,00 TL",
-      "ind": "%78",
-      "eski": "230,50 TL",
-      "asin": "B08QYG2GZ5",
-      "link": "https://www.amazon.com.tr/dp/B08QYG2GZ5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "U Green Clean Organik Portakal Yağlı Bitkisel Bulaşık Makinesi Jel Deterjanı 1000ml.",
-      "satis": "84,00 TL",
-      "ind": "%93",
-      "eski": "1.275,84 TL",
-      "asin": "B0DK6SBNNS",
-      "link": "https://www.amazon.com.tr/dp/B0DK6SBNNS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "3’li Valiz Seti Büyük + Orta + Kabin Boy Kumaş Valiz Körüklü Geniş Hacimli 4 Teker",
-      "satis": "99,00 TL",
-      "ind": "%97",
-      "eski": "3.329,99 TL",
-      "asin": "B0DK7487WC",
-      "link": "https://www.amazon.com.tr/dp/B0DK7487WC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "PUMA PUMA CATCH SD Unisex Yetişkin Spor Ayakkabı, Candy Apple-PUMA White, 44.5",
-      "satis": "90,00 TL",
-      "ind": "%98",
-      "eski": "3.642,90 TL",
-      "asin": "B0FBRBP4W8",
-      "link": "https://www.amazon.com.tr/dp/B0FBRBP4W8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "Camper Atom Work Erkek Ayakkabı Siyah 45",
-      "satis": "55,00 TL",
-      "ind": "%99",
-      "eski": "4.499,55 TL",
-      "asin": "B07GC1G7GK",
-      "link": "https://www.amazon.com.tr/dp/B07GC1G7GK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 22:00:31"
-    },
-    {
-      "title": "Nescafé Nescafe Classic Çözünebilir Kahve Ekopaket, 200 g",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "269,90 TL",
-      "asin": "B087QXF255",
-      "link": "https://www.amazon.com.tr/dp/B087QXF255?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 14:34:30"
     }
   ]
 }
