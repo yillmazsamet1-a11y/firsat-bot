@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2027-01-01 18:57:25",
-  "toplam_paylasim": 2477,
-  "paylasilan_adet": 12,
-  "bulunan_link": 12,
+  "son_tarama": "2027-01-02 01:06:13",
+  "toplam_paylasim": 2490,
+  "paylasilan_adet": 13,
+  "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2027-01-02 01:06:13",
+      "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2027-01-01 18:57:25",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
@@ -150,24 +155,149 @@
       "zaman": "2026-12-25 12:16:29",
       "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-25 05:19:36",
-      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Lexar Jumpdrive 128gb M400 USB3.0 130MB/s Usb Flash Bellek",
-    "satis": "719,00 TL",
-    "ind": "%10",
-    "eski": "799,00 TL",
-    "asin": "B0BHDQSKYB",
-    "link": "https://www.amazon.com.tr/dp/B0BHDQSKYB?tag=anlikiindirim-21",
+    "title": "Baseus MagPro Series II 7in1 USB C Hub, 15W Qi2 Manyetik Kablosuz Şarj Standlı, 4K",
+    "satis": "3.999,00 TL",
+    "ind": "%11",
+    "eski": "4.499,00 TL",
+    "asin": "B0DQYBPKNR",
+    "link": "https://www.amazon.com.tr/dp/B0DQYBPKNR?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2027-01-01 18:57:25"
+    "zaman": "2027-01-02 01:06:13"
   },
   "son_paylasimlar": [
+    {
+      "title": "Baseus MagPro Series II 7in1 USB C Hub, 15W Qi2 Manyetik Kablosuz Şarj Standlı, 4K",
+      "satis": "3.999,00 TL",
+      "ind": "%11",
+      "eski": "4.499,00 TL",
+      "asin": "B0DQYBPKNR",
+      "link": "https://www.amazon.com.tr/dp/B0DQYBPKNR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "IGOR W10259 Neu Çocuk Kürklü Pembe Bot",
+      "satis": "91,00 TL",
+      "ind": "%15",
+      "eski": "3.144,91 TL",
+      "asin": "B09KYB48R7",
+      "link": "https://www.amazon.com.tr/dp/B09KYB48R7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Camper Erkek Smith Ayakkabı, Lacivert 42 EU",
+      "satis": "86,00 TL",
+      "ind": "%19",
+      "eski": "3.450,86 TL",
+      "asin": "B0DHCKG8M4",
+      "link": "https://www.amazon.com.tr/dp/B0DHCKG8M4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kablo - Beyaz",
+      "satis": "349,00 TL",
+      "ind": "%30",
+      "eski": "499,00 TL",
+      "asin": "B0H637NYKW",
+      "link": "https://www.amazon.com.tr/dp/B0H637NYKW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Anker Nano 3, 30W USB-C Hızlı Şarj Adaptörü, GaN Teknolojisi, PPS, PIQ 3.0, Beyaz",
+      "satis": "769,00 TL",
+      "ind": "%30",
+      "eski": "1.099,00 TL",
+      "asin": "B0B2VQ462Z",
+      "link": "https://www.amazon.com.tr/dp/B0B2VQ462Z?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "PUMA Unisex King Top Tt Futbol Ayakkabısı, Puma siyah Puma beyaz, 43 EU",
+      "satis": "50,00 TL",
+      "ind": "%50",
+      "eski": "5.199,50 TL",
+      "asin": "B0F6NH4GRH",
+      "link": "https://www.amazon.com.tr/dp/B0F6NH4GRH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Type C-C, 2Metre ÖRGÜLÜ ve GÜÇLENDİRİLMİŞ BOYUN 60Watt Hızlı Şarj Kablosu (1Ad x",
+      "satis": "91,00 TL",
+      "ind": "%56",
+      "eski": "206,91 TL",
+      "asin": "B0GC5RP4C5",
+      "link": "https://www.amazon.com.tr/dp/B0GC5RP4C5?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Maybelline New York Lifter Stix Yüz Şekillendirici Stick- 45 | Kızılcık çekirdeği",
+      "satis": "98,00 TL",
+      "ind": "%67",
+      "eski": "299,98 TL",
+      "asin": "B0DPJ5GZK1",
+      "link": "https://www.amazon.com.tr/dp/B0DPJ5GZK1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Gravion VEXOR RGB Mekanik Gaming Oyuncu Klavyesi 82 Tuş…",
+      "satis": "1.479,00 TL",
+      "ind": "%75",
+      "eski": "",
+      "asin": "B0GV1BJ92J",
+      "link": "https://www.amazon.com.tr/dp/B0GV1BJ92J?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Deconox Tela Telli Dolap Düzenleyici Kutu (40x50x30 cm…",
+      "satis": "79,00 TL",
+      "ind": "%78",
+      "eski": "352,79 TL",
+      "asin": "B0GCH2YDM8",
+      "link": "https://www.amazon.com.tr/dp/B0GCH2YDM8?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Karaca Home Lynora Çift Kişilik Peştamal Pike Takımı Turuncu",
+      "satis": "98,00 TL",
+      "ind": "%86",
+      "eski": "689,98 TL",
+      "asin": "B0FZVGQBH7",
+      "link": "https://www.amazon.com.tr/dp/B0FZVGQBH7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Kiperin 5x Multi Magnezyum Kompleksi Akıllı Takviye | Klinik…",
+      "satis": "55,00 TL",
+      "ind": "%88",
+      "eski": "462,55 TL",
+      "asin": "B0FGDFKJPW",
+      "link": "https://www.amazon.com.tr/dp/B0FGDFKJPW?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
+    {
+      "title": "Giffy/Oyuncak 2.4 GhZ Uzaktan ve Bilekten Kumandalı Şarjlı 8 Teker Akrobat Robot",
+      "satis": "90,00 TL",
+      "ind": "%94",
+      "eski": "1.619,90 TL",
+      "asin": "B0FRZDP483",
+      "link": "https://www.amazon.com.tr/dp/B0FRZDP483?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 01:06:13"
+    },
     {
       "title": "Lexar Jumpdrive 128gb M400 USB3.0 130MB/s Usb Flash Bellek",
       "satis": "719,00 TL",
@@ -337,136 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0HN77MX73?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Tchibo Cafissimo Kahve Kapsülü, Aromalı Espresso Pumpkin Spi…",
-      "satis": "90,00 TL",
-      "ind": "%63",
-      "eski": "244,90 TL",
-      "asin": "B0HL9D73RK",
-      "link": "https://www.amazon.com.tr/dp/B0HL9D73RK?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Orret Home Uzun Saplı Paslanmaz Metal Süzgeç – Makarna, Sebze ve Meyve Yıkama Süzek",
-      "satis": "90,00 TL",
-      "ind": "%65",
-      "eski": "258,90 TL",
-      "asin": "B0GCR4THRC",
-      "link": "https://www.amazon.com.tr/dp/B0GCR4THRC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Orret Home Duşa Kabin Teker Seti,4 Adet Krom Banyo Tekerleği,Tüm Duşa Kabinlere",
-      "satis": "90,00 TL",
-      "ind": "%65",
-      "eski": "258,90 TL",
-      "asin": "B0CX5KJF7Q",
-      "link": "https://www.amazon.com.tr/dp/B0CX5KJF7Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Orret Home Yün Çamaşır Kurutma Makinesi Topu, 3 Adet…",
-      "satis": "90,00 TL",
-      "ind": "%65",
-      "eski": "256,90 TL",
-      "asin": "B0G1H9XG72",
-      "link": "https://www.amazon.com.tr/dp/B0G1H9XG72?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Busstier Krom 3 Fonksiyonlu Mutfak Lavabo Başlığı, 720 Derece Döner, Su Tasarruflu",
-      "satis": "90,00 TL",
-      "ind": "%67",
-      "eski": "268,90 TL",
-      "asin": "B0DSVCCZ12",
-      "link": "https://www.amazon.com.tr/dp/B0DSVCCZ12?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Deconox Döküm Ayarlanabilir Peynir Kesici, Metal Tel ve Rulolu Peynir Dilimleme",
-      "satis": "60,00 TL",
-      "ind": "%77",
-      "eski": "263,60 TL",
-      "asin": "B0HMRJ4W12",
-      "link": "https://www.amazon.com.tr/dp/B0HMRJ4W12?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Busstier 6 Fonksiyonlu Filtreli Duş Başlığı Seti, Yüksek Basınçlı ve Su Tasarruflu",
-      "satis": "90,00 TL",
-      "ind": "%77",
-      "eski": "385,90 TL",
-      "asin": "B0H5CV75YB",
-      "link": "https://www.amazon.com.tr/dp/B0H5CV75YB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Orret Home 6 Bölmeli Büyütülebilir Kaşıklık – Çekmece İçi Çatal Kaşık Bıçak",
-      "satis": "90,00 TL",
-      "ind": "%77",
-      "eski": "388,90 TL",
-      "asin": "B0FJ736L8Q",
-      "link": "https://www.amazon.com.tr/dp/B0FJ736L8Q?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "AEE® 6V/12V/24V Dijital LED Otomotiv Devre Test Cihazı – Voltaj, Süreklilik ve",
-      "satis": "99,00 TL",
-      "ind": "%78",
-      "eski": "449,99 TL",
-      "asin": "B0HF6CG8LW",
-      "link": "https://www.amazon.com.tr/dp/B0HF6CG8LW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Coverzone Type-c 3in1 Hdmi 4K Usb 3.0 Görüntü Veri Aktarımı Sağlar Usb Adaptör",
-      "satis": "53,00 TL",
-      "ind": "%81",
-      "eski": "274,53 TL",
-      "asin": "B0C1GYJLVP",
-      "link": "https://www.amazon.com.tr/dp/B0C1GYJLVP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Dagi Erkek Basic Micro Modal 3'lü Boxer Siyah XL",
-      "satis": "99,00 TL",
-      "ind": "%10",
-      "eski": "1.034,99 TL",
-      "asin": "B0C46NQC23",
-      "link": "https://www.amazon.com.tr/dp/B0C46NQC23?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 03:19:33"
-    },
-    {
-      "title": "TIMSHEL Full Zip Kapüşonlu Sweatshirt (Siyah, L) | OEKO-TEX® Sertifikalı",
-      "satis": "749,00 TL",
-      "ind": "%11",
-      "eski": "840,00 TL",
-      "asin": "B0HJDFH7V9",
-      "link": "https://www.amazon.com.tr/dp/B0HJDFH7V9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 03:19:33"
-    },
-    {
-      "title": "Turan Home 40 L Slim Pedallı Çöp Kovası, Dar Alanlara Uygun İnce Tasarım Çöp Kutusu",
-      "satis": "781,00 TL",
-      "ind": "%11",
-      "eski": "882,00 TL",
-      "asin": "B09Y5Y71WC",
-      "link": "https://www.amazon.com.tr/dp/B09Y5Y71WC?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 03:19:33"
     }
   ]
 }
