@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2026-12-31 22:00:31",
-  "toplam_paylasim": 2435,
-  "paylasilan_adet": 14,
+  "son_tarama": "2027-01-01 03:19:33",
+  "toplam_paylasim": 2450,
+  "paylasilan_adet": 15,
   "bulunan_link": 15,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2027-01-01 03:19:33",
+      "mesaj": "15 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2026-12-31 22:00:31",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,169 @@
       "zaman": "2026-12-24 19:57:28",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-24 13:03:20",
-      "mesaj": "9 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Joop! Homme Edt 200 ml Erkek Parfüm",
-    "satis": "53,00 TL",
-    "ind": "%11",
-    "eski": "1.867,53 TL",
-    "asin": "B005MQNX2Y",
-    "link": "https://www.amazon.com.tr/dp/B005MQNX2Y?tag=anlikiindirim-21",
+    "title": "Dagi Erkek Basic Micro Modal 3'lü Boxer Siyah XL",
+    "satis": "99,00 TL",
+    "ind": "%10",
+    "eski": "1.034,99 TL",
+    "asin": "B0C46NQC23",
+    "link": "https://www.amazon.com.tr/dp/B0C46NQC23?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2026-12-31 22:00:31"
+    "zaman": "2027-01-01 03:19:33"
   },
   "son_paylasimlar": [
+    {
+      "title": "Dagi Erkek Basic Micro Modal 3'lü Boxer Siyah XL",
+      "satis": "99,00 TL",
+      "ind": "%10",
+      "eski": "1.034,99 TL",
+      "asin": "B0C46NQC23",
+      "link": "https://www.amazon.com.tr/dp/B0C46NQC23?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "TIMSHEL Full Zip Kapüşonlu Sweatshirt (Siyah, L) | OEKO-TEX® Sertifikalı",
+      "satis": "749,00 TL",
+      "ind": "%11",
+      "eski": "840,00 TL",
+      "asin": "B0HJDFH7V9",
+      "link": "https://www.amazon.com.tr/dp/B0HJDFH7V9?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Turan Home 40 L Slim Pedallı Çöp Kovası, Dar Alanlara Uygun İnce Tasarım Çöp Kutusu",
+      "satis": "781,00 TL",
+      "ind": "%11",
+      "eski": "882,00 TL",
+      "asin": "B09Y5Y71WC",
+      "link": "https://www.amazon.com.tr/dp/B09Y5Y71WC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Ravla 500ml Renkli Seri 500+ mg/kg Polifenollü Natürel Sızma Zeytinyağı",
+      "satis": "1.015,00 TL",
+      "ind": "%12",
+      "eski": "1.148,40 TL",
+      "asin": "B08S95W68B",
+      "link": "https://www.amazon.com.tr/dp/B08S95W68B?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Baseus 30W Hızlı Şarj Cihazı, Palm 1C USB-C Duvar Adaptörü, BCT Soğutma Teknolojisi",
+      "satis": "499,00 TL",
+      "ind": "%15",
+      "eski": "589,00 TL",
+      "asin": "B0DNZFZ8SM",
+      "link": "https://www.amazon.com.tr/dp/B0DNZFZ8SM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Voultage Type-C To Type-C 240W 1.2 M Dijital Watt Göstergeli Metal Uçlu Şarj Kablosu",
+      "satis": "259,00 TL",
+      "ind": "%24",
+      "eski": "338,99 TL",
+      "asin": "B0GQCMJ9PH",
+      "link": "https://www.amazon.com.tr/dp/B0GQCMJ9PH?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Desire Deluxe 47 Parça Manyetik Yapı Blok Seti | STEM & Montessori Eğitim Seti",
+      "satis": "1.299,00 TL",
+      "ind": "%28",
+      "eski": "1.799,00 TL",
+      "asin": "B07T1XJ6FR",
+      "link": "https://www.amazon.com.tr/dp/B07T1XJ6FR?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning Uyumlu (iP) Hızlı Şarj ve Veri",
+      "satis": "379,00 TL",
+      "ind": "%37",
+      "eski": "599,00 TL",
+      "asin": "B07S9HW38X",
+      "link": "https://www.amazon.com.tr/dp/B07S9HW38X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Any Morning SIN2633 Dijital Göstergeli 1.8 Lt Çelik Su Isıtıcı | 4 farklı sıcaklık",
+      "satis": "90,00 TL",
+      "ind": "%50",
+      "eski": "1.399,90 TL",
+      "asin": "B0HFK6CR8T",
+      "link": "https://www.amazon.com.tr/dp/B0HFK6CR8T?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Her Şeyin Sonu - 2026 BOOKER ÖDÜLÜ KAZANANI",
+      "satis": "70,00 TL",
+      "ind": "%61",
+      "eski": "179,70 TL",
+      "asin": "625615553X",
+      "link": "https://www.amazon.com.tr/dp/625615553X?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Su Geçirmez LRF Kutusu, Yaylı Şeffaf Kapakları ile Mikro Silikon ve Jigheadlerinizi",
+      "satis": "94,00 TL",
+      "ind": "%71",
+      "eski": "324,94 TL",
+      "asin": "B0H738KDW4",
+      "link": "https://www.amazon.com.tr/dp/B0H738KDW4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Dagi Erkek Compact O Yaka T-Shirt Beyaz 2XL",
+      "satis": "99,00 TL",
+      "ind": "%79",
+      "eski": "474,99 TL",
+      "asin": "B085P6L969",
+      "link": "https://www.amazon.com.tr/dp/B085P6L969?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "DeFacto Straight Wide Ekstra Rahat Düz İnen Geniş Kesim Jean Pantolon Kız Çocuk",
+      "satis": "73,00 TL",
+      "ind": "%90",
+      "eski": "756,73 TL",
+      "asin": "B0HC5WRWWT",
+      "link": "https://www.amazon.com.tr/dp/B0HC5WRWWT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Coverzone 7.1 Gaming Ses Kartı USB Type-C Bluetooth 5.0 Audio Mixer ZR1333",
+      "satis": "90,00 TL",
+      "ind": "%91",
+      "eski": "948,90 TL",
+      "asin": "B0HG22DW4V",
+      "link": "https://www.amazon.com.tr/dp/B0HG22DW4V?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
+    {
+      "title": "Hummel Memphis Erkek Günlük Spor Ayakkabı Siyah 41",
+      "satis": "89,00 TL",
+      "ind": "%92",
+      "eski": "1.061,89 TL",
+      "asin": "B0DKCJXNDB",
+      "link": "https://www.amazon.com.tr/dp/B0DKCJXNDB?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-01 03:19:33"
+    },
     {
       "title": "Joop! Homme Edt 200 ml Erkek Parfüm",
       "satis": "53,00 TL",
@@ -317,156 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B087QXF255?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2026-12-31 14:34:30"
-    },
-    {
-      "title": "Gerber Organik Pirinçli, Buğdaylı, Muzlu ve Ahududulu Bebek Atıştırmalığı 35 g",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "101,90 TL",
-      "asin": "B09DL17KZN",
-      "link": "https://www.amazon.com.tr/dp/B09DL17KZN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 14:34:30"
-    },
-    {
-      "title": "Starbucks Medium Pike Place Çekirdek Kahve 200g",
-      "satis": "90,00 TL",
-      "ind": "%11",
-      "eski": "398,90 TL",
-      "asin": "B0DT71DZHS",
-      "link": "https://www.amazon.com.tr/dp/B0DT71DZHS?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 14:34:30"
-    },
-    {
-      "title": "Adidas Adizero Evo Sl J Genç Koşu Ayakkabısı KI8482 Beyaz",
-      "satis": "5.297,00 TL",
-      "ind": "%12",
-      "eski": "6.030,26 TL",
-      "asin": "B0FHK7XNDD",
-      "link": "https://www.amazon.com.tr/dp/B0FHK7XNDD?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 14:34:30"
-    },
-    {
-      "title": "Mark Ryden Expandos Laptop Sırt Çantası Genişletilebilir İç Hacim Şarj Kiti",
-      "satis": "3.485,00 TL",
-      "ind": "%15",
-      "eski": "4.100,00 TL",
-      "asin": "B0HCBKT18N",
-      "link": "https://www.amazon.com.tr/dp/B0HCBKT18N?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 14:34:30"
-    },
-    {
-      "title": "Clementoni Coding Lab - Super Doc - Eğitici Konuşan Robot Oyuncak",
-      "satis": "91,00 TL",
-      "ind": "%15",
-      "eski": "3.994,91 TL",
-      "asin": "B08DS5P5J4",
-      "link": "https://www.amazon.com.tr/dp/B08DS5P5J4?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 14:34:30"
-    },
-    {
-      "title": "Camper Erkek Ada K100864-055",
-      "satis": "73,00 TL",
-      "ind": "%16",
-      "eski": "4.195,73 TL",
-      "asin": "B0GFGB22M1",
-      "link": "https://www.amazon.com.tr/dp/B0GFGB22M1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 14:34:30"
-    },
-    {
-      "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül Kahve 24 Adet",
-      "satis": "90,00 TL",
-      "ind": "%32",
-      "eski": "399,90 TL",
-      "asin": "B0DFHKSLLP",
-      "link": "https://www.amazon.com.tr/dp/B0DFHKSLLP?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 14:34:30"
-    },
-    {
-      "title": "Tommy Jeans TJW Reg S Flag Crew Sweatshirt Kadın",
-      "satis": "79,00 TL",
-      "ind": "%97",
-      "eski": "2.516,79 TL",
-      "asin": "B0CVS22SV2",
-      "link": "https://www.amazon.com.tr/dp/B0CVS22SV2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 14:34:30"
-    },
-    {
-      "title": "Maybelline New York Super Stay Teddy Tint Uzun Süre Kalıcı Likit Mat Tint 10 Current",
-      "satis": "515,00 TL",
-      "ind": "%10",
-      "eski": "572,10 TL",
-      "asin": "B0DHCSZFDM",
-      "link": "https://www.amazon.com.tr/dp/B0DHCSZFDM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 06:35:14"
-    },
-    {
-      "title": "Starbucks Dark Caffè Verona Öğütülmüş Kahve 200 g",
-      "satis": "90,00 TL",
-      "ind": "%11",
-      "eski": "398,90 TL",
-      "asin": "B0CRHVHRXW",
-      "link": "https://www.amazon.com.tr/dp/B0CRHVHRXW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 06:35:14"
-    },
-    {
-      "title": "SONNORS 3-Çift Erkek Termal Çorap, Nefes Alabilir Bambu Yumuşaklığı Outdoor Kamp Kar",
-      "satis": "399,00 TL",
-      "ind": "%11",
-      "eski": "449,00 TL",
-      "asin": "B0CRJ1K44P",
-      "link": "https://www.amazon.com.tr/dp/B0CRJ1K44P?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 06:35:14"
-    },
-    {
-      "title": "USB - Wind-Up Bus",
-      "satis": "66,00 TL",
-      "ind": "%20",
-      "eski": "858,66 TL",
-      "asin": "1409565297",
-      "link": "https://www.amazon.com.tr/dp/1409565297?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 06:35:14"
-    },
-    {
-      "title": "Busstier 10000 Lümen Mıknatıslı Mini El Feneri 15W Güçlü LED Şarjlı Yedek Pilli",
-      "satis": "90,00 TL",
-      "ind": "%83",
-      "eski": "538,90 TL",
-      "asin": "B0GYQ3JG49",
-      "link": "https://www.amazon.com.tr/dp/B0GYQ3JG49?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 06:35:14"
-    },
-    {
-      "title": "Tutku Erkek Termal İçlik Takım, Pamuklu, Siyah, XL Beden",
-      "satis": "94,00 TL",
-      "ind": "%84",
-      "eski": "598,94 TL",
-      "asin": "B0GBXBTPRL",
-      "link": "https://www.amazon.com.tr/dp/B0GBXBTPRL?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 06:35:14"
-    },
-    {
-      "title": "AEE® 4’lü Segman Pensesi Seti – İç Dış Düz ve Açılı Sekman Pensesi, 7” Profesyonel",
-      "satis": "99,00 TL",
-      "ind": "%88",
-      "eski": "799,99 TL",
-      "asin": "B0GHSMP1Q5",
-      "link": "https://www.amazon.com.tr/dp/B0GHSMP1Q5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2026-12-31 06:35:14"
     }
   ]
 }
