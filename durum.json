@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2027-01-02 01:06:13",
-  "toplam_paylasim": 2490,
-  "paylasilan_adet": 13,
-  "bulunan_link": 15,
+  "son_tarama": "2027-01-02 05:40:54",
+  "toplam_paylasim": 2502,
+  "paylasilan_adet": 12,
+  "bulunan_link": 13,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2027-01-02 05:40:54",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2027-01-02 01:06:13",
       "mesaj": "13 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-25 19:42:16",
       "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-25 12:16:29",
-      "mesaj": "10 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Baseus MagPro Series II 7in1 USB C Hub, 15W Qi2 Manyetik Kablosuz Şarj Standlı, 4K",
-    "satis": "3.999,00 TL",
-    "ind": "%11",
-    "eski": "4.499,00 TL",
-    "asin": "B0DQYBPKNR",
-    "link": "https://www.amazon.com.tr/dp/B0DQYBPKNR?tag=anlikiindirim-21",
+    "title": "Karaca Alina French Press Gri 800 ml, 000001000200136006",
+    "satis": "98,00 TL",
+    "ind": "%10",
+    "eski": "539,98 TL",
+    "asin": "B0GH9KP7F3",
+    "link": "https://www.amazon.com.tr/dp/B0GH9KP7F3?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2027-01-02 01:06:13"
+    "zaman": "2027-01-02 05:40:54"
   },
   "son_paylasimlar": [
+    {
+      "title": "Karaca Alina French Press Gri 800 ml, 000001000200136006",
+      "satis": "98,00 TL",
+      "ind": "%10",
+      "eski": "539,98 TL",
+      "asin": "B0GH9KP7F3",
+      "link": "https://www.amazon.com.tr/dp/B0GH9KP7F3?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Danger Erkek Baggy Fit Pileli Kumaş Pantolon Vizon 0172DNGR",
+      "satis": "91,00 TL",
+      "ind": "%14",
+      "eski": "944,91 TL",
+      "asin": "B0HGRT2N1K",
+      "link": "https://www.amazon.com.tr/dp/B0HGRT2N1K?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Baseus Crystal Shine Hızlı Şarj Kablosu, Lightning – 1.2m, iPhone Uyumlu",
+      "satis": "259,00 TL",
+      "ind": "%14",
+      "eski": "300,00 TL",
+      "asin": "B0B46R7SL4",
+      "link": "https://www.amazon.com.tr/dp/B0B46R7SL4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Baseus Crystal Shine USB-A - Type-C Hızlı Şarj Veri Kablosu 100W 5A 1,2M – Siyah",
+      "satis": "259,00 TL",
+      "ind": "%14",
+      "eski": "300,00 TL",
+      "asin": "B0B46PK8LD",
+      "link": "https://www.amazon.com.tr/dp/B0B46PK8LD?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Baseus 30W Hızlı Şarj Cihazı, Palm 1C USB-C Duvar Adaptörü, BCT Soğutma Teknolojisi",
+      "satis": "499,00 TL",
+      "ind": "%15",
+      "eski": "589,00 TL",
+      "asin": "B0DNZFZ8SM",
+      "link": "https://www.amazon.com.tr/dp/B0DNZFZ8SM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Baseus Cafule, 60 W 3.0 A USB-C & USB-C Hızlı Şarj & Data Aktarımı Kablosu, 1 Metre",
+      "satis": "225,00 TL",
+      "ind": "%25",
+      "eski": "300,00 TL",
+      "asin": "B0144AE0PM",
+      "link": "https://www.amazon.com.tr/dp/B0144AE0PM?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Diz Boyu Bağcıklı Çizme 40 | Kalın platform taban",
+      "satis": "97,00 TL",
+      "ind": "%35",
+      "eski": "1.039,97 TL",
+      "asin": "B0HRNP6CJC",
+      "link": "https://www.amazon.com.tr/dp/B0HRNP6CJC?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Busstier Elekli Kedi Tuvalet Önü Paspası, Kedi Kumu Paspası, Evcil Hayvan Hijyenine",
+      "satis": "90,00 TL",
+      "ind": "%50",
+      "eski": "178,90 TL",
+      "asin": "B0CWZ3NNNS",
+      "link": "https://www.amazon.com.tr/dp/B0CWZ3NNNS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Busstier Universal Pil Test Cihazı, Dijital Pil Ölçer ve Pil Kontrol Cihazı, Alkalin",
+      "satis": "90,00 TL",
+      "ind": "%60",
+      "eski": "223,90 TL",
+      "asin": "B0H8TKNYFS",
+      "link": "https://www.amazon.com.tr/dp/B0H8TKNYFS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Orret Home 25x25 Cm 304 Paslanmaz Çelik Tepe Duşu – Geniş Kare Duş Başlığı, Sabit",
+      "satis": "90,00 TL",
+      "ind": "%83",
+      "eski": "531,90 TL",
+      "asin": "B0FJ1HQ679",
+      "link": "https://www.amazon.com.tr/dp/B0FJ1HQ679?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Telvesse Barfiks Lastiği Seti 2'li, 35-45 Kg, Direnç Bandı 210 cm | Mor, yeşil, uzun",
+      "satis": "90,00 TL",
+      "ind": "%87",
+      "eski": "687,90 TL",
+      "asin": "B0FM82Y76P",
+      "link": "https://www.amazon.com.tr/dp/B0FM82Y76P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
+    {
+      "title": "Coverzone 360° Dönebilen Bullet Time Kamera Tutucu, Mini Masa Tripodu, Çift 1/4 Vida",
+      "satis": "55,00 TL",
+      "ind": "%93",
+      "eski": "805,55 TL",
+      "asin": "B0GV4QPJCN",
+      "link": "https://www.amazon.com.tr/dp/B0GV4QPJCN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 05:40:54"
+    },
     {
       "title": "Baseus MagPro Series II 7in1 USB C Hub, 15W Qi2 Manyetik Kablosuz Şarj Standlı, 4K",
       "satis": "3.999,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0GFG8DFYM?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Desire Deluxe 40 Parça Manyetik Yapı Blok Seti | STEM & Montessori Eğitim Seti",
-      "satis": "999,00 TL",
-      "ind": "%23",
-      "eski": "1.299,00 TL",
-      "asin": "B07QCPP9ZN",
-      "link": "https://www.amazon.com.tr/dp/B07QCPP9ZN?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Vegmann Avalon Laptop Bölmeli PP Kırılmaz Kabin Boy Valiz",
-      "satis": "50,00 TL",
-      "ind": "%25",
-      "eski": "2.812,50 TL",
-      "asin": "B0G7KXXT88",
-      "link": "https://www.amazon.com.tr/dp/B0G7KXXT88?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Levi's Mechanics Full-Zip Ceket Mont,Siyah L",
-      "satis": "93,00 TL",
-      "ind": "%34",
-      "eski": "3.964,93 TL",
-      "asin": "B0H2FCB47G",
-      "link": "https://www.amazon.com.tr/dp/B0H2FCB47G?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Camper Erkek Pelotas XLF Ayakkabı Beyaz 43 EU",
-      "satis": "55,00 TL",
-      "ind": "%55",
-      "eski": "3.374,55 TL",
-      "asin": "B005ARSGLI",
-      "link": "https://www.amazon.com.tr/dp/B005ARSGLI?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Süper Bag 60'lı Mono Blok Çekmece Seti Mega Büyük Boy Hobby Organizer Seti Vida",
-      "satis": "50,00 TL",
-      "ind": "%96",
-      "eski": "1.396,50 TL",
-      "asin": "B09FKCKRN1",
-      "link": "https://www.amazon.com.tr/dp/B09FKCKRN1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Melissa & Doug Kes-Oyna Meyveler, sembolik oyun, ahşap yiyecek, 3+ yaş, erkek veya",
-      "satis": "72,00 TL",
-      "ind": "%97",
-      "eski": "2.403,72 TL",
-      "asin": "B000NV9G88",
-      "link": "https://www.amazon.com.tr/dp/B000NV9G88?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Serenk Modernist 5 Parça Çelik Tencere ve Tava Seti",
-      "satis": "90,00 TL",
-      "ind": "%98",
-      "eski": "3.653,90 TL",
-      "asin": "B0CWVLCMJG",
-      "link": "https://www.amazon.com.tr/dp/B0CWVLCMJG?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Wefood Çilekli & Hibiskuslu Karnıyarık Otu Tozu 90 g | Psyllium Husk | Psyllium Husk",
-      "satis": "250,00 TL",
-      "ind": "%15",
-      "eski": "293,25 TL",
-      "asin": "B0HPGJCMXY",
-      "link": "https://www.amazon.com.tr/dp/B0HPGJCMXY?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Ravla Yeşim Gua Sha Yüz Masaj Taşı",
-      "satis": "60,00 TL",
-      "ind": "%22",
-      "eski": "432,60 TL",
-      "asin": "B0FJ2S3LC8",
-      "link": "https://www.amazon.com.tr/dp/B0FJ2S3LC8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Voultage Type-C to USB-A Dönüştürücü - USB 3.0 OTG Adaptör, 5 Gbps Yüksek Hızlı Veri",
-      "satis": "98,00 TL",
-      "ind": "%34",
-      "eski": "149,00 TL",
-      "asin": "B0HCYVX2W8",
-      "link": "https://www.amazon.com.tr/dp/B0HCYVX2W8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Busstier Köpek Kaka Poşeti Seti, Dayanıklı Atık Torbaları, Çevre Dostu Pet Tuvalet",
-      "satis": "90,00 TL",
-      "ind": "%50",
-      "eski": "178,90 TL",
-      "asin": "B0D4K9HBZ2",
-      "link": "https://www.amazon.com.tr/dp/B0D4K9HBZ2?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
-    },
-    {
-      "title": "Telvesse Sıcak Silikon Tabancası 20W, Okul Projesi ve El İşi, 10 Çu…",
-      "satis": "90,00 TL",
-      "ind": "%52",
-      "eski": "186,90 TL",
-      "asin": "B0HN77MX73",
-      "link": "https://www.amazon.com.tr/dp/B0HN77MX73?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 10:21:34"
     }
   ]
 }
