@@ -1,11 +1,16 @@
 {
-  "son_tarama": "2027-01-02 05:40:54",
-  "toplam_paylasim": 2502,
+  "son_tarama": "2027-01-02 12:38:43",
+  "toplam_paylasim": 2514,
   "paylasilan_adet": 12,
   "bulunan_link": 13,
   "durum": "ok",
   "hatalar": [],
   "bildirimler": [
+    {
+      "zaman": "2027-01-02 12:38:43",
+      "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
+      "tip": "ok"
+    },
     {
       "zaman": "2027-01-02 05:40:54",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (13 aday incelendi).",
@@ -150,24 +155,139 @@
       "zaman": "2026-12-26 00:39:44",
       "mesaj": "12 yeni fırsat @anlikiindirim kanalına paylaşıldı (12 aday incelendi).",
       "tip": "ok"
-    },
-    {
-      "zaman": "2026-12-25 19:42:16",
-      "mesaj": "14 yeni fırsat @anlikiindirim kanalına paylaşıldı (15 aday incelendi).",
-      "tip": "ok"
     }
   ],
   "son_urun": {
-    "title": "Karaca Alina French Press Gri 800 ml, 000001000200136006",
-    "satis": "98,00 TL",
+    "title": "Tchibo Eduscho Espresso Classic, 1kg Çekirdek Kahve",
+    "satis": "899,00 TL",
     "ind": "%10",
-    "eski": "539,98 TL",
-    "asin": "B0GH9KP7F3",
-    "link": "https://www.amazon.com.tr/dp/B0GH9KP7F3?tag=anlikiindirim-21",
+    "eski": "999,00 TL",
+    "asin": "B0CZ3F9RCK",
+    "link": "https://www.amazon.com.tr/dp/B0CZ3F9RCK?tag=anlikiindirim-21",
     "img": "",
-    "zaman": "2027-01-02 05:40:54"
+    "zaman": "2027-01-02 12:38:43"
   },
   "son_paylasimlar": [
+    {
+      "title": "Tchibo Eduscho Espresso Classic, 1kg Çekirdek Kahve",
+      "satis": "899,00 TL",
+      "ind": "%10",
+      "eski": "999,00 TL",
+      "asin": "B0CZ3F9RCK",
+      "link": "https://www.amazon.com.tr/dp/B0CZ3F9RCK?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "Marvel Legends Serisi Gamerverse Velocity Suit Peter Parker, Örümcek Adam Video",
+      "satis": "2.760,00 TL",
+      "ind": "%11",
+      "eski": "3.086,55 TL",
+      "asin": "B0FQJ2KN6Q",
+      "link": "https://www.amazon.com.tr/dp/B0FQJ2KN6Q?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "RAPTIC S26 Ultra için Koruyucu Kılıf, MagSafe ile uyumlu, [6 m askeri düzeyinde",
+      "satis": "91,00 TL",
+      "ind": "%15",
+      "eski": "2.464,91 TL",
+      "asin": "B0G4GF83DS",
+      "link": "https://www.amazon.com.tr/dp/B0G4GF83DS?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "Wefood Organik Ham Kakao Tozu 140 gr. 8681749104291",
+      "satis": "460,00 TL",
+      "ind": "%19",
+      "eski": "569,00 TL",
+      "asin": "B07QQZFBV7",
+      "link": "https://www.amazon.com.tr/dp/B07QQZFBV7?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "Camper Path Kadın Spor Ayakkabı Beyaz 37",
+      "satis": "2.836,00 TL",
+      "ind": "%31",
+      "eski": "4.342,91 TL",
+      "asin": "B0B3KJXNH1",
+      "link": "https://www.amazon.com.tr/dp/B0B3KJXNH1?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "PUMA K-Moda Kadın Spor Ayakkabı, PUMA White-PUMA Black-Gum, 37",
+      "satis": "2.162,00 TL",
+      "ind": "%41",
+      "eski": "3.637,00 TL",
+      "asin": "B0F62Z1F68",
+      "link": "https://www.amazon.com.tr/dp/B0F62Z1F68?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "Coverzone Apple Pencil ile Uyumlu 6 Adet Hassas Yedek Kalem Ucu Seti Kutulu | 1.",
+      "satis": "90,00 TL",
+      "ind": "%64",
+      "eski": "249,90 TL",
+      "asin": "B0H991D8GN",
+      "link": "https://www.amazon.com.tr/dp/B0H991D8GN?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "Coverzone iPad Air 11 M4 için Kılıf A3460 11 inç (2026) ile uyumlu Kalem Koyma",
+      "satis": "75,00 TL",
+      "ind": "%88",
+      "eski": "630,75 TL",
+      "asin": "B0GWMZF8RJ",
+      "link": "https://www.amazon.com.tr/dp/B0GWMZF8RJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "STANLEY The Aerolight Transit Mug12oz Termos 0.35 Litre - Violet Blossom | Paslanmaz",
+      "satis": "99,00 TL",
+      "ind": "%93",
+      "eski": "1.448,99 TL",
+      "asin": "B0FQV6YNJJ",
+      "link": "https://www.amazon.com.tr/dp/B0FQV6YNJJ?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "AEE® 40 Parça Metrik Kılavuz ve Pafta Seti – M3–M12 Vida Dişi Açma Seti, Alaşımlı",
+      "satis": "99,00 TL",
+      "ind": "%94",
+      "eski": "1.799,99 TL",
+      "asin": "B0GHSWBP6P",
+      "link": "https://www.amazon.com.tr/dp/B0GHSWBP6P?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "DANGER Erkek Süet Kadife Yaka Astarlı Ceket Mont 4361DNGR, Bordo, XL",
+      "satis": "90,00 TL",
+      "ind": "%95",
+      "eski": "1.649,90 TL",
+      "asin": "B0HX4K1JP4",
+      "link": "https://www.amazon.com.tr/dp/B0HX4K1JP4?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
+    {
+      "title": "Danger Erkek Su Geçirmez Çıkarılabilir Kapüşonlu Şişme Mont Siyah-720DNGR-2XL",
+      "satis": "91,00 TL",
+      "ind": "%95",
+      "eski": "1.699,91 TL",
+      "asin": "B0C5XL2YPT",
+      "link": "https://www.amazon.com.tr/dp/B0C5XL2YPT?tag=anlikiindirim-21",
+      "img": "",
+      "zaman": "2027-01-02 12:38:43"
+    },
     {
       "title": "Karaca Alina French Press Gri 800 ml, 000001000200136006",
       "satis": "98,00 TL",
@@ -347,126 +467,6 @@
       "link": "https://www.amazon.com.tr/dp/B0F6NH4GRH?tag=anlikiindirim-21",
       "img": "",
       "zaman": "2027-01-02 01:06:13"
-    },
-    {
-      "title": "Type C-C, 2Metre ÖRGÜLÜ ve GÜÇLENDİRİLMİŞ BOYUN 60Watt Hızlı Şarj Kablosu (1Ad x",
-      "satis": "91,00 TL",
-      "ind": "%56",
-      "eski": "206,91 TL",
-      "asin": "B0GC5RP4C5",
-      "link": "https://www.amazon.com.tr/dp/B0GC5RP4C5?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-02 01:06:13"
-    },
-    {
-      "title": "Maybelline New York Lifter Stix Yüz Şekillendirici Stick- 45 | Kızılcık çekirdeği",
-      "satis": "98,00 TL",
-      "ind": "%67",
-      "eski": "299,98 TL",
-      "asin": "B0DPJ5GZK1",
-      "link": "https://www.amazon.com.tr/dp/B0DPJ5GZK1?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-02 01:06:13"
-    },
-    {
-      "title": "Gravion VEXOR RGB Mekanik Gaming Oyuncu Klavyesi 82 Tuş…",
-      "satis": "1.479,00 TL",
-      "ind": "%75",
-      "eski": "",
-      "asin": "B0GV1BJ92J",
-      "link": "https://www.amazon.com.tr/dp/B0GV1BJ92J?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-02 01:06:13"
-    },
-    {
-      "title": "Deconox Tela Telli Dolap Düzenleyici Kutu (40x50x30 cm…",
-      "satis": "79,00 TL",
-      "ind": "%78",
-      "eski": "352,79 TL",
-      "asin": "B0GCH2YDM8",
-      "link": "https://www.amazon.com.tr/dp/B0GCH2YDM8?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-02 01:06:13"
-    },
-    {
-      "title": "Karaca Home Lynora Çift Kişilik Peştamal Pike Takımı Turuncu",
-      "satis": "98,00 TL",
-      "ind": "%86",
-      "eski": "689,98 TL",
-      "asin": "B0FZVGQBH7",
-      "link": "https://www.amazon.com.tr/dp/B0FZVGQBH7?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-02 01:06:13"
-    },
-    {
-      "title": "Kiperin 5x Multi Magnezyum Kompleksi Akıllı Takviye | Klinik…",
-      "satis": "55,00 TL",
-      "ind": "%88",
-      "eski": "462,55 TL",
-      "asin": "B0FGDFKJPW",
-      "link": "https://www.amazon.com.tr/dp/B0FGDFKJPW?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-02 01:06:13"
-    },
-    {
-      "title": "Giffy/Oyuncak 2.4 GhZ Uzaktan ve Bilekten Kumandalı Şarjlı 8 Teker Akrobat Robot",
-      "satis": "90,00 TL",
-      "ind": "%94",
-      "eski": "1.619,90 TL",
-      "asin": "B0FRZDP483",
-      "link": "https://www.amazon.com.tr/dp/B0FRZDP483?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-02 01:06:13"
-    },
-    {
-      "title": "Lexar Jumpdrive 128gb M400 USB3.0 130MB/s Usb Flash Bellek",
-      "satis": "719,00 TL",
-      "ind": "%10",
-      "eski": "799,00 TL",
-      "asin": "B0BHDQSKYB",
-      "link": "https://www.amazon.com.tr/dp/B0BHDQSKYB?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Busstier Elektronik Dijital Terazi, Bakkal Manav Market ve Kasap Kullanımına Uygun",
-      "satis": "90,00 TL",
-      "ind": "%10",
-      "eski": "1.169,90 TL",
-      "asin": "B0DT2LDTV9",
-      "link": "https://www.amazon.com.tr/dp/B0DT2LDTV9?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Stanley The IceFlow™ Twist & Flip Termos Su Şişesi, Beyaz (Frost), 710 ml",
-      "satis": "99,00 TL",
-      "ind": "%10",
-      "eski": "1.577,99 TL",
-      "asin": "B0FLDJVHXV",
-      "link": "https://www.amazon.com.tr/dp/B0FLDJVHXV?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Anker Nano USB-C Şarj Cihazı, 3 Bağlantı Noktalı Type-C Şarj Cihazı, 70W, Kompakt ve",
-      "satis": "1.959,00 TL",
-      "ind": "%11",
-      "eski": "2.199,00 TL",
-      "asin": "B0GXDX9KZH",
-      "link": "https://www.amazon.com.tr/dp/B0GXDX9KZH?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
-    },
-    {
-      "title": "Camper Kadın Runner K201907-013",
-      "satis": "99,00 TL",
-      "ind": "%15",
-      "eski": "4.439,99 TL",
-      "asin": "B0GFG8DFYM",
-      "link": "https://www.amazon.com.tr/dp/B0GFG8DFYM?tag=anlikiindirim-21",
-      "img": "",
-      "zaman": "2027-01-01 18:57:25"
     }
   ]
 }
